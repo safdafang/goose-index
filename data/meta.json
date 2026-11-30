@@ -1,6 +1,6 @@
 {
  "version": 1,
- "fetched_at": "2026-11-29T14:18:41Z",
+ "fetched_at": "2026-11-30T14:41:42Z",
  "entries": {
   "a55uka-zed-goose": {
    "exists": true,
@@ -22,11 +22,11 @@
    "latest_tag": "v2026.4",
    "tag_count": 5,
    "created": "2026-08-30T21:10:01Z",
-   "stars": 3951,
+   "stars": 3966,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "The Goose Programming Language",
-   "last_commit": "2026-11-28T00:17:35Z",
+   "last_commit": "2026-11-30T02:39:48Z",
    "latest_tag_commit": "6c1fbc788f6eb1f17db4cab998353d7540ed825d"
   },
   "aardappel-goose-gfx": {
@@ -95,7 +95,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": null,
-   "last_commit": "2026-11-29T13:41:56Z",
+   "last_commit": "2026-11-30T11:54:49Z",
    "latest_tag_commit": "8932735b83553b299d95741140c5a3af3924600c"
   },
   "aguspiza-raytracing-goose": {
@@ -187,7 +187,7 @@
    "latest_tag": null,
    "tag_count": 0,
    "created": "2026-10-14T13:35:09Z",
-   "stars": 98,
+   "stars": 99,
    "archived": false,
    "license": "MIT",
    "upstream_description": null,
@@ -462,7 +462,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "The Goose Programming Language",
-   "last_commit": "2026-11-28T01:02:50Z"
+   "last_commit": "2026-11-30T03:03:51Z"
   },
   "dan-stowell-rules-goose": {
    "exists": true,
@@ -648,7 +648,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": "Unofficial community Goose checks that report to GitHub Code scanning via SARIF. Not made or endorsed by GitHub, the CodeQL team or the Goose authors. https://github.com/marketplace/actions/goose-analyzer-for-code-scanning-unofficial",
-   "last_commit": "2026-11-28T14:16:20Z",
+   "last_commit": "2026-11-30T12:30:13Z",
    "latest_tag_commit": "e02b72bd09abe8e94a724edfd1e8bb5560a949d0"
   },
   "goose-pond-phonelib": {
@@ -836,7 +836,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "The Goose Programming Language",
-   "last_commit": "2026-11-29T06:36:09Z",
+   "last_commit": "2026-11-29T19:49:35Z",
    "latest_tag_commit": "8511ae34bdc9aabf77baaab80b4d659ea87835e2"
   },
   "kaitk-goose-acme": {
@@ -1021,15 +1021,15 @@
    "exists": true,
    "repo_id": "R_kgDORBDKNA",
    "default_branch": "master",
-   "latest_tag": "2026-11-04",
-   "tag_count": 18,
+   "latest_tag": "2026-11-28",
+   "tag_count": 19,
    "created": "2026-01-25T17:56:43Z",
    "stars": 64,
    "archived": false,
    "license": "MIT",
    "upstream_description": "LangArena: Programming Language Evaluation Suite",
-   "last_commit": "2026-11-20T05:35:52Z",
-   "latest_tag_commit": "6708df3248e0d51b2546c3a6f451cda0b8e0b51e"
+   "last_commit": "2026-11-29T18:15:15Z",
+   "latest_tag_commit": "0188321272cb9788580be7888d40e4bf76e25040"
   },
   "ks250206-goose-poc": {
    "exists": true,
@@ -1045,18 +1045,8 @@
    "last_commit": "2026-10-27T06:30:13Z"
   },
   "kyambuthia-ur-goose-is-cooked": {
-   "exists": true,
-   "repo_id": "R_kgDOVXA7Ng",
-   "default_branch": "main",
-   "latest_tag": null,
-   "tag_count": 0,
-   "created": "2026-10-25T16:48:09Z",
-   "stars": 0,
-   "archived": false,
-   "license": "none",
-   "upstream_description": "A tiny starter repository for the Goose programming language",
-   "last_commit": "2026-11-23T09:06:00Z",
-   "canonical_repo": "https://github.com/kyambuthia/a-cooked-goose"
+   "exists": false,
+   "repo_id": "R_kgDOVXA7Ng"
   },
   "lamweilun-raygoose": {
    "exists": true,
@@ -1331,7 +1321,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Fast, self-hosted Goose compiler targeting direct WebAssembly and native C",
-   "last_commit": "2026-11-29T13:51:17Z",
+   "last_commit": "2026-11-29T18:21:53Z",
    "latest_tag_commit": "e8dd2d1d84e040c43d57af9f7a6b6bc5fba9655b"
   },
   "mg3994-ideatoapp": {
@@ -1996,7 +1986,7 @@
    "archived": false,
    "license": "none",
    "upstream_description": "Source for teoyujie.org: posts by Yu Jie Teo, built into a static site with Bun.",
-   "last_commit": "2026-11-29T09:17:53Z"
+   "last_commit": "2026-11-30T13:27:02Z"
   },
   "yujieteo-skein": {
    "exists": false

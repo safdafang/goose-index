@@ -70,7 +70,7 @@ _Sockets, HTTP clients and servers, web frameworks, URLs, ACME._
 - **[honk](https://github.com/korolenkowork/honk)** — A web framework where routes declare typed structs and the request parsing, validation, JSON responses and OpenAPI schema with Swagger UI follow from those types. ★ 1
 - **[httpgoose](https://github.com/SorinS/httpgoose)** — HTTP/1.1 and HTTP/2 protocol code with no I/O of its own (parsing, framing, chunked bodies, URLs), so the caller owns the sockets; HTTPS comes from tlsgoose. Also part of gslib. 🏷 v0.9.5 · ❌ ❌ ❌
   `import http from "github.com/SorinS/httpgoose@v0.9.5";`
-- **[ldapgoose](https://github.com/SorinS/ldapgoose)** — An LDAPv3 client modelled on go-ldap that encodes requests and decodes responses without touching sockets, with command-line tools mirroring the OpenLDAP utilities. 🏷 v0.9.5 · ✅ ✅ ✅
+- **[ldapgoose](https://github.com/SorinS/ldapgoose)** — An LDAPv3 client modelled on go-ldap that encodes requests and decodes responses without touching sockets, with command-line tools mirroring the OpenLDAP utilities. 🏷 v0.9.5 · ❌ ❌ ❌
   `import ldap from "github.com/SorinS/ldapgoose@v0.9.5";`
 - **[net](https://github.com/jdrobertso/net)** — General networking: TCP clients and servers with client-side TLS, URL handling, and a full-featured HTTP/1.1 client with cookies, redirects and a non-blocking threaded mode. TLS uses Schannel on Windows and OpenSSL elsewhere. 🏷 v0.2.0 · ✅ ✅ ✅
   `import net from "github.com/jdrobertso/net@v0.2.0";`
@@ -81,7 +81,7 @@ _Sockets, HTTP clients and servers, web frameworks, URLs, ACME._
 
 _TLS, hashes, ciphers, X.509, SSH, big-number arithmetic for crypto._
 
-- **[bigmongoose](https://github.com/SorinS/bigmongoose)** — Big-number arithmetic and cryptographic primitives in Goose, modelled on Go's crypto packages and tested against Wycheproof vectors; it underlies the author's TLS stack. 🏷 v0.9.5 · ✅ ✅ ✅
+- **[bigmongoose](https://github.com/SorinS/bigmongoose)** — Big-number arithmetic and cryptographic primitives in Goose, modelled on Go's crypto packages and tested against Wycheproof vectors; it underlies the author's TLS stack. 🏷 v0.9.5 · ❌ ✅ ❌
   `import bignum from "github.com/SorinS/bigmongoose@v0.9.5";`
 - **[goose-crypto](https://github.com/Macho0x/goose-crypto)** — Hash functions, ciphers and public-key algorithms implemented in Goose alone, with no foreign calls, each tested against published vectors. ★ 1 · 🏷 v0.18.1 · ✅ ✅ ✅
   `import crypto from "github.com/Macho0x/goose-crypto@v0.18.1";`
@@ -212,7 +212,7 @@ _Widget toolkits, desktop UI, terminal UI frameworks._
   `import tui from "github.com/ZHENGSY/goose-tui@v0.1.0";`
 - **[mygoose](https://github.com/akeit0/mygoose)** — A retained desktop UI toolkit whose layout, controls, focus handling and text editing are all Goose, drawn by a thin native layer: Direct2D on Windows, Cairo and Pango on Linux, AppKit on macOS. ★ 3 · 🏷 v0.1.0 · ✅ ✅ ✅
   `import mygoose from "github.com/akeit0/mygoose@v0.1.0";`
-- **[goose-imgui](https://github.com/haseeb-heaven/goose-imgui)** _binding_ — Dear ImGui with docking, drawn through SDL3's GPU API, behind a typed layer that takes plain Goose strings and f64 or i64 values and closes windows at the end of a block. The whole mechanically bound C surface is in imgui.raw, and frames can be rendered offscreen to PNG for tests. ★ 1
+- **[goose-imgui](https://github.com/haseeb-heaven/goose-imgui)** _binding_ — Dear ImGui with docking, drawn through SDL3's GPU API, behind a typed layer that takes plain Goose strings and f64 or i64 values and closes windows at the end of a block. The whole mechanically bound C surface is in imgui.raw, and frames can be rendered offscreen to PNG for tests. ★ 1 · ✅ ✅ ✅
   `import imgui from "github.com/haseeb-heaven/goose-imgui@develop";`
 - **[goose-term](https://github.com/tobiolo/goose-term)** — A headless terminal core (VT parser, screen grids, scrollback) that follows alacritty's screen rules and is timed against the terminal cores of alacritty and Neovim, plus a small terminal window built on it.
 
@@ -273,7 +273,7 @@ _Package managers, dependency tools and build-system integrations (Bazel, Nix) f
 
 _Test runners, assertion libraries, property testing, fuzzing._
 
-- **[goose-lit](https://github.com/Lemon4ksan/goose-lit)** — Unit-test library (lit::T assertions, mocks, allocation tracking, benchmarks, wire stream checks) paired with a CLI runner for parallel FileCheck pipelines, source-instrumented branch coverage with LCOV output, SanitizerCoverage fuzzing, and complexity/SLOC gates. 🏷 v0.1.0
+- **[goose-lit](https://github.com/Lemon4ksan/goose-lit)** — Unit-test library (lit::T assertions, mocks, allocation tracking, benchmarks, wire stream checks) paired with a CLI runner for parallel FileCheck pipelines, source-instrumented branch coverage with LCOV output, SanitizerCoverage fuzzing, and complexity/SLOC gates. 🏷 v0.1.0 · ✅ ✅ ✅
   `import lit from "github.com/Lemon4ksan/goose-lit@v0.1.0";`
 - **[goosetest](https://github.com/rx-bob/goosetest)** _tool_ — Finds test_* functions by convention, generates the runner and runs unit and integration suites, with assertion helpers, fixtures and before and after hooks. ⚠️ no license · ✅ ✅ 🟡
 
@@ -311,7 +311,7 @@ _Editor plugins, syntax grammars, LSP clients._
 _Forks of the Goose compiler, other backends, languages derived from Goose._
 
 - **[arwad](https://github.com/bashar-al-agha/arwad)** _tool_ — An R package that keeps R syntax but compiles numeric kernels to native code through Goose, aimed at faster bootstraps with results identical to R. ★ 7 · 🏷 v0.2.0
-- **[Goose](https://github.com/aardappel/goose)** _tool_ — The Goose compiler, standard library, language server and VS Code extension: the reference implementation every other entry builds on. ★ 3951 · 🏷 v2026.4
+- **[Goose](https://github.com/aardappel/goose)** _tool_ — The Goose compiler, standard library, language server and VS Code extension: the reference implementation every other entry builds on. ★ 3966 · 🏷 v2026.4
 - **[goose-core2](https://github.com/nurupoga/goose-core2)** _tool_ — An experimental port that runs Goose-generated C as ESP-IDF firmware on the M5Stack Core2 (ESP32), with benchmarks against C and no_std Rust on the device. ★ 1 · ⚠️ no license
 - **[goose-to-wasm](https://github.com/mewhhaha/goose-to-wasm)** _tool_ — A backend that reuses the Goose frontend and emits WebAssembly directly, without C or LLVM, for a documented subset of the language; benchmarked on V8 and Wasmtime. 🏷 v2026.4-12
 - **[goose-wasm](https://github.com/nenaaki/goose-wasm)** _tool_ — An unofficial WebAssembly backend that builds against a pinned upstream Goose checkout kept as a submodule.
@@ -371,8 +371,8 @@ _Performance comparisons of Goose against other languages._
 - **[symidx](https://github.com/artsensiva/symidx)** — A symbol index for Python code bases built three ways to compare Goose with Rust on save and near-instant load of a binary image. ★ 1 · 🏷 v1.2.1 · ✅ ✅ 🟡
 - **[goose-evaluations](https://github.com/calpeyser/goose-evaluations)** _learning_ — Four parsing workloads (a Ninja build graph, JSON, YAML and a jq core) written in Goose and measured against common and best-in-class C, C++ and Rust programs, with the generated C and harnesses included. ★ 10
 - **[goose-lab](https://github.com/inuverse44/goose-lab)** _learning_ — Small experiments and two benchmarks against idiomatic Rust (order parsing and totals, a lattice heat simulation), with written notes on the language and the results.
-- **[LangArena](https://github.com/kostya/LangArena)** _learning_ — A suite of 50 tasks implemented in 27 languages, Goose among them, comparing run time, memory, compile time and code size, with a published results page. ★ 64 · 🏷 2026-11-04
-- **[Multicore Server Challenge](https://github.com/arjaythedev/multicore-server-challenge)** _learning_ — A public challenge measuring how many users one 8-core server can carry for a real web app on Postgres, across languages; it includes Goose submissions with hand-written epoll servers. ★ 98
+- **[LangArena](https://github.com/kostya/LangArena)** _learning_ — A suite of 50 tasks implemented in 27 languages, Goose among them, comparing run time, memory, compile time and code size, with a published results page. ★ 64 · 🏷 2026-11-28
+- **[Multicore Server Challenge](https://github.com/arjaythedev/multicore-server-challenge)** _learning_ — A public challenge measuring how many users one 8-core server can carry for a real web app on Postgres, across languages; it includes Goose submissions with hand-written epoll servers. ★ 99
 
 ## Learning
 
@@ -387,7 +387,7 @@ _Tutorials, guides, articles, notes, starter templates and example collections._
 - **[goose-guide](https://github.com/subhdotsol/goose-guide)** _learning_ — A learner's numbered walk through Goose, from program structure to the memory model, modules and calling C, with a runnable example for each topic. ★ 1 · ⚠️ no license
 - **[goose-lab](https://github.com/akeit0/goose-lab)** _learning_ — A Windows-centred sandbox of libraries and small apps for learning which designs suit Goose's value semantics; it builds with the author's own compiler branch. ★ 4
 - **[goose-playground](https://github.com/akari-iku/goose-playground)** _learning_ — Small Japanese-language experiments that probe Goose's lifetime rules: which dangling references the compiler rejects, plus an L-system written in Goose, Rust and C++ side by side. ⚠️ no license
-- **[ur-goose-is-cooked](https://github.com/kyambuthia/a-cooked-goose)** _learning_ — A minimal starter: a hello-world, a window opened through gfx and a low-poly retro graphics demo that shows a program with its own C. ⚠️ no license
+- **[ur-goose-is-cooked](https://github.com/kyambuthia/ur-goose-is-cooked)** _learning_ — A minimal starter: a hello-world, a window opened through gfx and a low-poly retro graphics demo that shows a program with its own C. **repository unavailable**
 
 ## How the index works
 
@@ -403,4 +403,4 @@ Adding a project is one file, `packages/<id>.toml`, in a pull request: see [CONT
 
 The code here (`scripts/`, `web/`, `.github/`) is [MIT](LICENSE); the entry data and descriptions (`packages/`, `data/`, this README and `index.json`) are [CC0 1.0](LICENSE). Listed projects keep their own licenses. Goose is a project of its own authors; this index is not affiliated with it.
 
-<sub>Generated 2026-11-29T14:18:41Z.</sub>
+<sub>Generated 2026-11-30T14:41:42Z.</sub>
