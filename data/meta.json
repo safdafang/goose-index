@@ -1,6 +1,6 @@
 {
  "version": 1,
- "fetched_at": "2026-11-30T16:59:05Z",
+ "fetched_at": "2026-12-01T09:25:56Z",
  "entries": {
   "a55uka-zed-goose": {
    "exists": true,
@@ -22,11 +22,11 @@
    "latest_tag": "v2026.4",
    "tag_count": 5,
    "created": "2026-08-30T21:10:01Z",
-   "stars": 3971,
+   "stars": 3989,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "The Goose Programming Language",
-   "last_commit": "2026-11-30T02:39:48Z",
+   "last_commit": "2026-12-01T00:20:30Z",
    "latest_tag_commit": "6c1fbc788f6eb1f17db4cab998353d7540ed825d"
   },
   "aardappel-goose-gfx": {
@@ -95,7 +95,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": null,
-   "last_commit": "2026-11-30T15:56:05Z",
+   "last_commit": "2026-12-01T06:53:59Z",
    "latest_tag_commit": "8932735b83553b299d95741140c5a3af3924600c"
   },
   "aguspiza-raytracing-goose": {
@@ -462,7 +462,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "The Goose Programming Language",
-   "last_commit": "2026-11-30T03:03:51Z"
+   "last_commit": "2026-12-01T01:02:50Z"
   },
   "dan-stowell-rules-goose": {
    "exists": true,
@@ -648,7 +648,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": "Unofficial community Goose checks that report to GitHub Code scanning via SARIF. Not made or endorsed by GitHub, the CodeQL team or the Goose authors. https://github.com/marketplace/actions/goose-analyzer-for-code-scanning-unofficial",
-   "last_commit": "2026-11-30T15:04:54Z",
+   "last_commit": "2026-12-01T00:42:16Z",
    "latest_tag_commit": "e02b72bd09abe8e94a724edfd1e8bb5560a949d0"
   },
   "goose-pond-phonelib": {
@@ -1206,7 +1206,7 @@
    "latest_tag": "v0.3.4",
    "tag_count": 6,
    "created": "2026-11-01T13:01:23Z",
-   "stars": 0,
+   "stars": 1,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Process log lines for Goose",
@@ -1287,13 +1287,13 @@
    "repo_id": "R_kgDOTuUIgw",
    "default_branch": "main",
    "latest_tag": "v3.0.18",
-   "tag_count": 2104,
+   "tag_count": 2105,
    "created": "2026-08-05T04:40:51Z",
    "stars": 53,
    "archived": false,
    "license": "AGPL-3.0",
-   "upstream_description": "A schema compiler that generates fast bit-packed serialization code from one definition. A better, faster and more complete alternative to Protocol Buffers and FlatBuffers across all languages.",
-   "last_commit": "2026-11-30T15:09:29Z",
+   "upstream_description": "A schema compiler that generates fast bit-packed serialization code from one definition. A better, faster and more complete alternative to Protocol Buffers and FlatBuffers across many languages.",
+   "last_commit": "2026-11-30T19:10:07Z",
    "latest_tag_commit": "9f0eb99d19ed41a11e1b9a6daf221c42779b0291"
   },
   "mas-bandwidth-serialize-goose": {
@@ -1321,7 +1321,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Fast, self-hosted Goose compiler targeting direct WebAssembly and native C",
-   "last_commit": "2026-11-29T18:21:53Z",
+   "last_commit": "2026-12-01T08:52:07Z",
    "latest_tag_commit": "e8dd2d1d84e040c43d57af9f7a6b6bc5fba9655b"
   },
   "mg3994-ideatoapp": {
