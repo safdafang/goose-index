@@ -1,0 +1,15 @@
+id = "bgourlie-zed-goose"
+name = "zed-goose"
+kind = "editor"
+category = "editor-support"
+tags = ["zed", "tree-sitter", "language-server", "highlighting"]
+repo = "https://github.com/bgourlie/zed-goose"
+description = "A Zed extension that highlights Goose files with a vendored tree-sitter grammar and runs the compiler's own language server for diagnostics, hover, and navigation."
+platforms = []
+
+[native]
+c = false
+cmake = false
+
+[compat]
+skip = "an editor extension"

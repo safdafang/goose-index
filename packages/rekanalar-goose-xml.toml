@@ -1,0 +1,15 @@
+id = "rekanalar-goose-xml"
+name = "goose-xml"
+kind = "package"
+category = "encoding-and-serialization"
+tags = ["xml", "parser", "elementtree", "canonicalization", "pull-parser"]
+repo = "https://github.com/rekanalar/goose-xml"
+description = "An XML 1.0 parser and writer modeled on Python's ElementTree API, with an ElementPath-style search language, a pull reader, C14N canonicalization and many text encodings. Written in pure Goose with no C."
+platforms = []
+
+[import]
+name = "xml"
+
+[native]
+c = false
+cmake = false

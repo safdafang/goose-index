@@ -1,0 +1,13 @@
+id = "clover1980-goose-ai"
+name = "goose_ai"
+kind = "app"
+category = "applications"
+tags = ["terminal-assistant", "llama-server", "self-modifying", "c-ffi", "cli"]
+repo = "https://github.com/clover1980/goose_ai"
+description = "A terminal chat assistant that talks to a local OpenAI-compatible server such as llama-server or Ollama, with saved sessions, Markdown export and GPU and memory diagnostics. Its control flow is in Goose and its HTTP streaming bridge is in C."
+platforms = []
+
+[native]
+c = false
+cmake = false
+system_libs.linux = ["libcurl4-openssl-dev"]

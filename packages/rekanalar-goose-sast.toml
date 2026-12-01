@@ -1,0 +1,12 @@
+id = "rekanalar-goose-sast"
+name = "goose-sast"
+kind = "tool"
+category = "code-quality"
+tags = ["security", "sast", "linter", "dependency-audit", "sarif"]
+repo = "https://github.com/rekanalar/goose-sast"
+description = "A static security linter for Goose source that reports findings with rule IDs, CWE numbers and severities, and also checks dependency manifests against ban, licence, source and advisory policies."
+platforms = ["linux", "macos", "windows"]
+
+[native]
+c = true
+cmake = false

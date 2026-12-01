@@ -1,0 +1,15 @@
+id = "rekanalar-goose-process"
+name = "goose-process"
+kind = "binding"
+category = "os-and-system"
+tags = ["subprocess", "process", "pipes", "timeout", "child-process"]
+repo = "https://github.com/rekanalar/goose-process"
+description = "Starts child programs from Goose with live handles to read stdout and stderr separately as they arrive, feed stdin, set environment and directory, and stop on a timeout."
+platforms = []
+
+[import]
+name = "process"
+
+[native]
+c = true
+cmake = false

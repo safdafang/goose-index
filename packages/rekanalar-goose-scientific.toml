@@ -1,0 +1,15 @@
+id = "rekanalar-goose-scientific"
+name = "goose-scientific"
+kind = "package"
+category = "math-and-science"
+tags = ["ndarray", "linear-algebra", "fft", "numpy-compatible", "scipy"]
+repo = "https://github.com/rekanalar/goose-scientific"
+description = "A NumPy-style N-dimensional array library with broadcasting, reductions and dense decompositions, plus FFT, polynomials, random sampling and sparse solvers, written in pure Goose on the standard library."
+platforms = []
+
+[import]
+name = "scientific"
+
+[native]
+c = false
+cmake = false

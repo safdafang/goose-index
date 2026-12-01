@@ -1,0 +1,15 @@
+id = "rekanalar-goose-encoding"
+name = "goose-encoding"
+kind = "package"
+category = "encoding-and-serialization"
+tags = ["base32", "hex", "base85", "z85", "ascii85", "crockford"]
+repo = "https://github.com/rekanalar/goose-encoding"
+description = "Strict decoders that point to the first bad character for several text encodings, plus chunked streaming variants and a user-supplied 32-symbol alphabet mode, all written as pure Goose modules."
+platforms = ["linux", "macos", "windows"]
+
+[import]
+name = "encoding"
+
+[native]
+c = false
+cmake = false

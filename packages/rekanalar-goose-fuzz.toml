@@ -1,0 +1,15 @@
+id = "rekanalar-goose-fuzz"
+name = "goose-fuzz"
+kind = "package"
+category = "testing"
+tags = ["fuzzing", "coverage", "mutation", "shrinking", "crash-isolation"]
+repo = "https://github.com/rekanalar/goose-fuzz"
+description = "Fuzzer for Goose functions that runs each mutated input in a contained worker, so an abort becomes a finding rather than ending the run. It adds coverage guidance, replay of saved crashers and input shrinking."
+platforms = ["linux", "macos", "windows"]
+
+[import]
+name = "fuzz"
+
+[native]
+c = true
+cmake = false

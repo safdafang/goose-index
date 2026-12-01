@@ -1,0 +1,16 @@
+id = "beretdt-goose-ide"
+name = "goose-ide"
+kind = "tool"
+category = "applications"
+tags = ["ios", "editor", "interpreter", "swift", "offline"]
+repo = "https://github.com/beretdt/goose-ide"
+description = "An offline iPhone editor that runs Goose programs with a Swift interpreter, checking its output against the official compiler, and that can open and commit .goose files through the GitHub API."
+platforms = ["macos"]
+
+[native]
+c = false
+cmake = false
+tools = ["swift"]
+
+[compat]
+skip = "an editor and interpreter app for iOS, built with Xcode; it is not a buildable Goose package"

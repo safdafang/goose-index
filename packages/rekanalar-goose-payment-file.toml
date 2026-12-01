@@ -1,0 +1,15 @@
+id = "rekanalar-goose-payment-file"
+name = "goose-payment-file"
+kind = "package"
+category = "domain-specific"
+tags = ["bank-transfers", "direct-debit", "ach", "money-minor-units", "pacs008"]
+repo = "https://github.com/rekanalar/goose-payment-file"
+description = "Builds and parses European credit-transfer, direct-debit and US batch payment XML and fixed-width files, storing amounts as integer minor units and bounding each parse by configurable size limits."
+platforms = []
+
+[import]
+name = "payment_file"
+
+[native]
+c = false
+cmake = false

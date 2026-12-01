@@ -1,0 +1,13 @@
+id = "kumatheworld-advent-of-code-goose"
+name = "advent-of-code-goose"
+kind = "app"
+category = "applications"
+tags = ["advent-of-code", "template", "puzzles", "scaffolding"]
+repo = "https://github.com/kumatheworld/advent-of-code-goose"
+description = "A template for Advent of Code solutions with a driver that scaffolds day modules, fetches puzzle inputs, runs and tests them, and guards submissions against answers already known to be wrong."
+platforms = ["linux", "macos"]
+
+[native]
+c = false
+cmake = false
+tools = ["curl"]

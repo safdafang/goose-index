@@ -1,0 +1,13 @@
+id = "mopsgamer-spacelint"
+name = "spacelint"
+kind = "app"
+category = "applications"
+tags = ["linter", "whitespace", "cli", "formatter", "editor-config"]
+repo = "https://github.com/Mopsgamer/spacelint"
+description = "A command-line linter and auto-fixer for trailing spaces, carriage returns and mixed indentation, aware of comments and multiline strings across dozens of file types."
+platforms = []
+
+[native]
+c = false
+cmake = false
+tools = ["python3"]

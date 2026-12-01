@@ -1,0 +1,12 @@
+id = "bubio-gooswan"
+name = "Gooswan"
+kind = "app"
+category = "applications"
+tags = ["emulator", "wonderswan", "retro-console", "save-states", "link-play"]
+repo = "https://github.com/bubio/Gooswan"
+description = "A WonderSwan and WonderSwan Color emulator with a Goose core for CPU, PPU, APU and cartridge banking, a C host layer for audio, paths and link play, and save states."
+platforms = ["linux", "macos", "windows"]
+
+[native]
+c = true
+cmake = false

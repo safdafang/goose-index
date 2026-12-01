@@ -1,0 +1,15 @@
+id = "endorpheen-gooseinfer"
+name = "GooseInfer"
+kind = "app"
+category = "applications"
+tags = ["llm-inference", "cuda", "vulkan", "gguf", "mixture-of-experts"]
+repo = "https://github.com/Endorpheen/GooseInfer"
+description = "An LLM inference engine with CUDA and experimental Vulkan backends that streams expert weights so models larger than GPU memory can run on consumer cards. Includes a terminal dashboard and HTTP servers."
+platforms = ["linux", "windows"]
+
+[native]
+c = false
+cmake = false
+
+[compat]
+skip = "needs a CUDA or Vulkan GPU and external GGUF model weights to run"

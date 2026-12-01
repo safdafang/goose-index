@@ -1,0 +1,13 @@
+id = "deactivated0-goosy"
+name = "Goosy"
+kind = "app"
+category = "applications"
+tags = ["wayland", "terminal-emulator", "pixman", "kitty-graphics", "sixel"]
+repo = "https://github.com/deactivated0/Goosy"
+description = "A native Wayland terminal emulator whose terminal state machine and ANSI parser are in Goose, with a small C99 layer for PTY, epoll and the Wayland protocols. Renders through Vulkan, OpenGL ES or a Pixman software fallback."
+platforms = ["linux"]
+
+[native]
+c = true
+cmake = false
+system_libs.linux = ["libegl-dev", "libfontconfig-dev", "libfreetype-dev", "libgles-dev", "libharfbuzz-dev", "libpixman-1-dev", "libvulkan-dev", "libwayland-bin", "libwayland-dev"]

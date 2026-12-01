@@ -1,0 +1,15 @@
+id = "rekanalar-goose-glob"
+name = "goose-glob"
+kind = "package"
+category = "os-and-system"
+tags = ["glob", "path", "filesystem", "wildcard", "walk"]
+repo = "https://github.com/rekanalar/goose-glob"
+description = "Glob matching, path helpers and a filtered directory walk for Goose. Offers fnmatch-style single-name checks, capture of wildcard parts, and case-insensitive matching over Unicode letters, with a small C file for symlink detection."
+platforms = ["linux", "macos", "windows"]
+
+[import]
+name = "glob"
+
+[native]
+c = true
+cmake = false

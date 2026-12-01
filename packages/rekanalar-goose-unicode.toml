@@ -1,0 +1,15 @@
+id = "rekanalar-goose-unicode"
+name = "goose-unicode"
+kind = "package"
+category = "text-and-templates"
+tags = ["unicode", "utf-8", "normalization", "grapheme", "bidi"]
+repo = "https://github.com/rekanalar/goose-unicode"
+description = "Pure-Goose Unicode library covering UTF-8, UTF-16 and UTF-32 conversion, the four normalization forms, locale-aware case mapping, grapheme, word and sentence segmentation, and the bidirectional algorithm."
+platforms = []
+
+[import]
+name = "unicode"
+
+[native]
+c = false
+cmake = false

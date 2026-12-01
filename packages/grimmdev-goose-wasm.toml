@@ -1,0 +1,17 @@
+id = "grimmdev-goose-wasm"
+name = "Goose-WASM (grimmdev's WebAssembly fork)"
+kind = "fork"
+category = "compilers-and-runtimes"
+tags = ["wasm", "webassembly", "browser", "webgl", "shader-compiler"]
+repo = "https://github.com/grimmdev/Goose-WASM"
+description = "Emscripten build of the Goose compiler for the browser, giving JSON diagnostics, a C transpiler and an AST dump, plus packages for a WebGL renderer that turns Goose distance functions into fragment shaders."
+platforms = ["linux", "macos", "windows"]
+upstream_fork = "Emscripten WASM build patch, in-browser linter and AST dump, C transpile output, WebGL shader translator, and extra gfx, ui and physics packages."
+
+[native]
+c = false
+cmake = true
+tools = ["emsdk", "node"]
+
+[compat]
+skip = "a fork of the compiler"

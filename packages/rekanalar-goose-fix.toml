@@ -1,0 +1,15 @@
+id = "rekanalar-goose-fix"
+name = "goose-fix"
+kind = "package"
+category = "encoding-and-serialization"
+tags = ["fix", "financial-protocol", "codec", "data-dictionary", "validation"]
+repo = "https://github.com/rekanalar/goose-fix"
+description = "A pure Goose codec for the FIX trading protocol that reads and writes messages, checks body length and checksum, and ships data dictionaries for FIX 4.2, 4.4 and 5.0 SP2 with rule-based validation."
+platforms = ["linux", "macos", "windows"]
+
+[import]
+name = "fix"
+
+[native]
+c = false
+cmake = false

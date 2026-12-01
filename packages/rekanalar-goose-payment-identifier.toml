@@ -1,0 +1,15 @@
+id = "rekanalar-goose-payment-identifier"
+name = "goose-payment-identifier"
+kind = "package"
+category = "domain-specific"
+tags = ["iban", "bic", "payments", "luhn", "credit-card", "check-digits"]
+repo = "https://github.com/rekanalar/goose-payment-identifier"
+description = "Checks and composes bank and card identifiers: IBAN with per-country registry rules, BIC, creditor references, US routing numbers and card brand matching, plus generic check-digit calculators."
+platforms = []
+
+[import]
+name = "payment_identifier"
+
+[native]
+c = false
+cmake = false

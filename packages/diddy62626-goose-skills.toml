@@ -1,0 +1,15 @@
+id = "diddy62626-goose-skills"
+name = "Goose-skills"
+kind = "learning-resource"
+category = "learning"
+tags = ["agent-skills", "skill-md", "ai-agents", "tutorial", "reference"]
+repo = "https://github.com/diddy62626/Goose-skills"
+description = "A set of 77 Markdown skill files, organized by topic, that give AI coding agents syntax, idioms and pitfalls for writing Goose. Each entry cites the official docs it condenses, so readers can verify claims against the source."
+platforms = []
+
+[native]
+c = false
+cmake = false
+
+[compat]
+skip = "a guide with no buildable entry point"

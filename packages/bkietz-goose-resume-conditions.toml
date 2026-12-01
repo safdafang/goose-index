@@ -1,0 +1,15 @@
+id = "bkietz-goose-resume-conditions"
+name = "goose-resume-conditions"
+kind = "learning-resource"
+category = "learning"
+tags = ["coroutines", "proposal", "design", "resume-conditions"]
+repo = "https://github.com/bkietz/goose-resume-conditions"
+description = "A design proposal for Goose coroutines that replaces the shared Wait and Event enums with named resume conditions, with echo-server and watchdog examples showing the scheduler side."
+platforms = []
+
+[native]
+c = false
+cmake = false
+
+[compat]
+skip = "a design proposal with illustrative examples, not a buildable project"

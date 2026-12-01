@@ -1,0 +1,15 @@
+id = "rekanalar-goose-finance"
+name = "goose-finance"
+kind = "package"
+category = "math-and-science"
+tags = ["finance", "money", "time-value-of-money", "currency", "calendar"]
+repo = "https://github.com/rekanalar/goose-finance"
+description = "Money in integer minor units with ISO 4217 currencies, rounding modes, locale formatting, annuity and return functions, day counts, business-day calendars and ISIN, CUSIP, FIGI and LEI checks."
+platforms = ["linux", "macos", "windows"]
+
+[import]
+name = "finance"
+
+[native]
+c = false
+cmake = false

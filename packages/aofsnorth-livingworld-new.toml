@@ -1,0 +1,12 @@
+id = "aofsnorth-livingworld-new"
+name = "LivingWorld (Goose Edition)"
+kind = "app"
+category = "applications"
+tags = ["minecraft", "server", "cross-play", "bedrock", "native-ffi"]
+repo = "https://github.com/Aofsnorth/LivingWorld-New"
+description = "A Minecraft Java and Bedrock cross-play server written in Goose, with its own protocol encoders, DEFLATE and zlib code, and a C99 FFI layer for sockets, crypto and the worldgen bridge."
+platforms = []
+
+[native]
+c = true
+cmake = false

@@ -1,0 +1,15 @@
+id = "rekanalar-goose-statistics"
+name = "goose-statistics"
+kind = "package"
+category = "math-and-science"
+tags = ["statistics", "quantile", "descriptive-statistics", "exact-sum", "distributions"]
+repo = "https://github.com/rekanalar/goose-statistics"
+description = "A Goose library of descriptive statistics that sums exactly, offers quantiles under nine methods, trimmed and weighted forms, and sixty-seven probability families with their moments."
+platforms = []
+
+[import]
+name = "statistics"
+
+[native]
+c = false
+cmake = false

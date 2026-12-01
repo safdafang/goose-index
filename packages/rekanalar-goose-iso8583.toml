@@ -1,0 +1,15 @@
+id = "rekanalar-goose-iso8583"
+name = "goose-iso8583"
+kind = "package"
+category = "domain-specific"
+tags = ["iso8583", "card-payments", "ebcdic", "bcd", "tlv"]
+repo = "https://github.com/rekanalar/goose-iso8583"
+description = "Packs and unpacks ISO 8583 card messages with dialect-driven field tables, BER and tagged composite subfields, magnetic track parsing and masked text output for logs."
+platforms = []
+
+[import]
+name = "iso8583"
+
+[native]
+c = false
+cmake = false

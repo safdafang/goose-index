@@ -1,0 +1,15 @@
+id = "rekanalar-goose-ansi"
+name = "goose-ansi"
+kind = "package"
+category = "text-and-templates"
+tags = ["ansi", "terminal", "sgr", "colors", "width"]
+repo = "https://github.com/rekanalar/goose-ansi"
+description = "Writes SGR styling, 256 and truecolor palettes, OSC 8 hyperlinks and width-aware measuring and wrapping for terminal text, with a small C layer for TTY and size checks."
+platforms = ["linux", "macos", "windows"]
+
+[import]
+name = "ansi"
+
+[native]
+c = true
+cmake = false

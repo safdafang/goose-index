@@ -1,0 +1,15 @@
+id = "arjaythedev-million-users-challenge"
+name = "goose-epoll-api (Million Users Challenge submission)"
+kind = "app"
+category = "benchmarks"
+tags = ["epoll", "libpq", "postgres", "http-server", "benchmark"]
+repo = "https://github.com/arjaythedev/million-users-challenge"
+description = "A Million Users Challenge entry: an HTTP API server in Goose driving epoll sockets through a C layer and Postgres through libpq pipeline mode, with its own JSON validation and crypto."
+platforms = []
+
+[native]
+c = true
+cmake = false
+
+[compat]
+skip = "a benchmark submission with a C layer and a Postgres dependency"

@@ -1,0 +1,15 @@
+id = "bgourlie-gander"
+name = "gander"
+kind = "tool"
+category = "package-management"
+tags = ["version-manager", "toolchain", "installer", "rustup-like"]
+repo = "https://github.com/bgourlie/gander"
+description = "A Go command-line version manager that installs several Goose compiler releases side by side, pins one per folder, and links local builds under custom names."
+platforms = ["linux", "macos", "windows"]
+
+[native]
+c = false
+cmake = false
+
+[compat]
+skip = "a tool written in another language (Go) that manages compiler installs"
