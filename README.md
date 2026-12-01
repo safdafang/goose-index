@@ -315,7 +315,7 @@ _Forks of the Goose compiler, other backends, languages derived from Goose._
 - **[goose-core2](https://github.com/nurupoga/goose-core2)** _tool_ — An experimental port that runs Goose-generated C as ESP-IDF firmware on the M5Stack Core2 (ESP32), with benchmarks against C and no_std Rust on the device. ★ 1 · ⚠️ no license
 - **[goose-to-wasm](https://github.com/mewhhaha/goose-to-wasm)** _tool_ — A backend that reuses the Goose frontend and emits WebAssembly directly, without C or LLVM, for a documented subset of the language; benchmarked on V8 and Wasmtime. 🏷 v2026.4-12
 - **[goose-wasm](https://github.com/nenaaki/goose-wasm)** _tool_ — An unofficial WebAssembly backend that builds against a pinned upstream Goose checkout kept as a submodule.
-- **[goose.go](https://github.com/robtandy/goose.go)** _tool_ — A backend that keeps the upstream Goose frontend and emits plain Go with a pure-Go data stack runtime, so Goose code can live in Go services without cgo. ★ 3
+- **[goose.go](https://github.com/robtandy/goose.go)** _tool_ — A backend that keeps the upstream Goose frontend and emits plain Go with a pure-Go data stack runtime, so Goose code can live in Go services without cgo. ★ 4
 - **[skein](https://github.com/yujieteo/skein)** _tool_ — A units-checked modelling language for finite-element and finite-volume simulation whose compiler, written in Goose, emits Goose and can produce a browser page via WebAssembly. **repository unavailable**
 - **[goose (binji's WebAssembly fork)](https://github.com/binji/goose)** _fork_ — A Goose co-maintainer's fork adding a WebAssembly backend over the interpreter's bytecode and a browser playground running the compiler as WASI.
 - **[goose (joshuarli's fork)](https://github.com/joshuarli/goose)** _fork_ — A heavily diverged fork, thousands of commits ahead, with a linter, Lean proof work on the compiler's root analysis and Linux runtime changes, regularly reconciled with upstream.
@@ -325,7 +325,7 @@ _Forks of the Goose compiler, other backends, languages derived from Goose._
 - **[goose (robtandy's fork)](https://github.com/robtandy/goose)** _fork_ — A fork working on typed resource handles whose kinds the checker tracks through generic instances.
 - **[goose (self-hosting experiment)](https://github.com/dan-stowell/goose)** _fork_ — A paused experiment toward a Goose compiler written in Goose, with its bootstrap and the plan recording which gaps remained.
 - **[goose (vietnt's rome fork)](https://github.com/vietnt/goose)** _fork_ — A fork that keeps its own release line with SPIR-V and Vulkan fixes, extra file functions, and gfx, audio and ui packages pinned from the author's goose_gfx fork. 🏷 v2026.1-rome.7
-- **[goose-wasm](https://github.com/compusophy/goose-wasm)** _fork_ — Runs Goose programs on bare wasm32 without WASI or libc and races them against Rust in the browser on Goose's own benchmark set. ⚠️ no license
+- **[goose-wasm](https://github.com/compusophy/goose-wasm)** _fork_ — Runs Goose programs on bare wasm32 without WASI or libc and races them against Rust in the browser on Goose's own benchmark set. ★ 1 · ⚠️ no license
 - **[gust](https://github.com/appdoze/gust)** _fork_ — A renamed fork of the Goose language that aims to beat Rust on speed through better code generation, C library access and parallelism.
 
 ## Applications
@@ -403,4 +403,4 @@ Adding a project is one file, `packages/<id>.toml`, in a pull request: see [CONT
 
 The code here (`scripts/`, `web/`, `.github/`) is [MIT](LICENSE); the entry data and descriptions (`packages/`, `data/`, this README and `index.json`) are [CC0 1.0](LICENSE). Listed projects keep their own licenses. Goose is a project of its own authors; this index is not affiliated with it.
 
-<sub>Generated 2026-12-01T09:25:56Z.</sub>
+<sub>Generated 2026-12-01T10:12:41Z.</sub>

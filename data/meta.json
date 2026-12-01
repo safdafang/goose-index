@@ -1,6 +1,6 @@
 {
  "version": 1,
- "fetched_at": "2026-12-01T09:25:56Z",
+ "fetched_at": "2026-12-01T10:12:41Z",
  "entries": {
   "a55uka-zed-goose": {
    "exists": true,
@@ -432,7 +432,7 @@
    "latest_tag": null,
    "tag_count": 0,
    "created": "2026-10-08T22:15:11Z",
-   "stars": 0,
+   "stars": 1,
    "archived": false,
    "license": "none",
    "upstream_description": "The Goose language on bare WebAssembly (wasm32-unknown-unknown), raced against Rust on Goose's own benchmark suite",
@@ -1491,7 +1491,7 @@
    "latest_tag": null,
    "tag_count": 0,
    "created": "2026-11-01T14:00:32Z",
-   "stars": 3,
+   "stars": 4,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Go backend and pure-Go mmap Data Stack runtime for the Goose programming language",
