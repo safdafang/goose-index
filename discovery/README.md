@@ -38,15 +38,32 @@ Every Monday the `scout` workflow runs **`scripts/scout.py`**, the same pipeline
   `candidates.csv` nor `scouted.json`, plus one more: a big project with only a Goose file or two (three at
   most among 300 or more files, such as a syntax sample in GitHub Linguist) is incidental, not a Goose project.
 
-Anything left needs a person, so the workflow opens an issue labelled `scout` with one checkbox per
-candidate: its evidence (Goose files, sidecars, fork commits, the start of its README) and a draft
-`packages/<id>.toml` with the facts filled in and `kind`, `category`, `tags` and `description` left to write.
-To add a project, finish its draft and open a pull request. To drop one, do nothing.
+What is left goes to a model, through **`scripts/judge.py`**. It reads each candidate's facts, README and
+up to three Goose files, and answers with a verdict and, for a Goose project, the whole entry. The
+instructions are in `scripts/judge_prompt.md`: what Goose is (newer than any model's training data), the
+namesakes, what belongs, and how entries are written, with real entries as examples. The script then
+checks the entry against the schema and against the repository's own wording (six words in a row from the
+GitHub description or the README fail it) and sends problems back once.
 
-`scouted.json` records every repository the scout looked at: `review` (reported in an issue) or `excluded`
-with the reason. Nothing is reported twice. An exclusion that can stop being true (an empty repository, no
-Goose source yet, a fork with no commits of its own) is looked at again when a search finds the repository
-again, at most every four weeks. Delete a repository's record to have it looked at on the next run.
+- `anthropic/claude-haiku-5.5` judges every candidate. When it is unsure, has low confidence or cannot
+  produce a valid entry, `deepseek/deepseek-v4.1-flash-1017` judges it again. Both were picked on
+  2026-12-01 by judging 86 repositories whose answer was known; a run costs a few cents.
+- The entries it is sure of go into one pull request labelled `scout`, after `validate.py` and a site build
+  pass, and the build test is started on its branch. Nothing is published until a person merges it: fix or
+  delete any file first.
+- The rest go into an issue labelled `scout`: the doubtful ones with the model's reasoning and a draft
+  entry, and the ones it excluded, folded away, in case it got one wrong.
+
+Set repository variables to change it: `JUDGE_MODEL`, `JUDGE_ESCALATE_MODEL` (any OpenRouter model id)
+and `JUDGE_BUDGET_USD` (default 1, per run). Without the `OPENROUTER_API_KEY` secret the model step is
+skipped and the issue lists every candidate with a draft for a person, as before. Judge repositories by
+hand with `python scripts/judge.py --repos owner/name,owner/other`.
+
+`scouted.json` records every repository the scout looked at: `review` (left for a person), `proposed` (in a
+pull request) or `excluded` with the reason. Nothing is reported twice. An exclusion that can stop being
+true (an empty repository, no Goose source yet, a fork with no commits of its own, a project the model
+found too small so far) is looked at again when a search finds the repository again, at most every four
+weeks. Delete a repository's record to have it looked at on the next run.
 
 A run reads at most 250 repositories, because the workflow's token gets 1,000 API calls an hour. Finds
 from topics, code search, the upstream tracker and README links are read before those from name search,
@@ -54,8 +71,8 @@ which are mostly namesakes. The rest wait in `scouted.json` under `pending`, and
 them, so the first runs work through a backlog over a few weeks.
 
 Run it by hand with `--dry-run` to see the report without recording anything, `--since YYYY-MM-DD` to look
-further back, and `--sources` to pick searches. `--json` writes the candidates with their drafts as data, for
-a later step such as a model writing the descriptions.
+further back, and `--sources` to pick searches. `--json` writes the candidates with what was read about
+them, which is what `judge.py` takes.
 
 For a full sweep instead, run steps 1–3 again. `raw/review.txt` then lists every candidate with Goose
 evidence. Anything in it that is in neither `packages/` nor `candidates.csv` is new.

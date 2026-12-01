@@ -1,7 +1,9 @@
 name: scout
 
-# Once a week: look for Goose projects that appeared since the last look and open an issue with
-# a draft entry for each, for a person to judge. Nothing is added to the index by itself.
+# Once a week: look for Goose projects that appeared since the last look, have a model judge them
+# (scripts/judge.py), open a pull request with the entries it is sure of and an issue with the rest.
+# Nothing reaches the index until a person merges the pull request. Without the OPENROUTER_API_KEY
+# secret, the issue lists every candidate with a draft, as before.
 
 on:
   schedule:
@@ -16,6 +18,8 @@ on:
 permissions:
   contents: write
   issues: write
+  pull-requests: write
+  actions: write      # to start the build test on the pull request's branch
 
 concurrency:
   group: scout
@@ -24,7 +28,10 @@ concurrency:
 jobs:
   scout:
     runs-on: ubuntu-latest
-    timeout-minutes: 240
+    timeout-minutes: 300
+    env:
+      HAS_JUDGE_KEY: ${{ secrets.OPENROUTER_API_KEY != '' }}
+      RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -32,6 +39,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - run: python -m pip install -r requirements.txt
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
       - name: Look for new projects
         id: scout
         env:
@@ -40,29 +51,108 @@ jobs:
         run: |
           python scripts/scout.py --report "$RUNNER_TEMP/scout.md" --json "$RUNNER_TEMP/scout.json" \
             ${SINCE:+--since "$SINCE"}
+
+      - name: Judge them with a model
+        id: judge
+        if: steps.scout.outputs.count != '0' && env.HAS_JUDGE_KEY == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          # repository variables override the defaults in judge.py
+          JUDGE_MODEL: ${{ vars.JUDGE_MODEL }}
+          JUDGE_ESCALATE_MODEL: ${{ vars.JUDGE_ESCALATE_MODEL || 'deepseek/deepseek-v4.1-flash-1017' }}
+          JUDGE_BUDGET_USD: ${{ vars.JUDGE_BUDGET_USD }}
+        run: |
+          python scripts/judge.py "$RUNNER_TEMP/scout.json" --write --record --out "$RUNNER_TEMP/judged.json" \
+            --pr-body "$RUNNER_TEMP/pr.md" --issue-body "$RUNNER_TEMP/issue.md" --run-url "$RUN_URL"
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: scout
-          path: ${{ runner.temp }}/scout.json
+          path: |
+            ${{ runner.temp }}/scout.json
+            ${{ runner.temp }}/judged.json
           if-no-files-found: ignore
+
+      - name: Check the new entries
+        id: check
+        if: steps.judge.outputs.included != ''
+        env:
+          IDS: ${{ steps.judge.outputs.included }}
+        run: |
+          python scripts/validate.py --strict "$IDS"
+          python scripts/build.py --site "$RUNNER_TEMP/site"
+          git checkout -- README.md index.json     # build.py regenerates them; the update workflow owns them
+
+      - name: Open a pull request
+        id: pr
+        if: steps.judge.outputs.included != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          IDS: ${{ steps.judge.outputs.included }}
+          N: ${{ steps.judge.outputs.n_included }}
+        run: |
+          gh label create scout --color 5E8C61 --description "New projects found by the weekly scout" 2>/dev/null || true
+          branch="scout/$(date -u +%F)-$GITHUB_RUN_ID"
+          noun=entries; [ "$N" = 1 ] && noun=entry
+          git switch -c "$branch"
+          git add packages/
+          git commit -m "Add $N $noun found by the scout"
+          git push origin "$branch"
+          git switch main
+          echo "branch=$branch" >> "$GITHUB_OUTPUT"
+          if url=$(gh pr create --base main --head "$branch" --label scout --body-file "$RUNNER_TEMP/pr.md" \
+                     --title "Scout: $N new $noun"); then
+            echo "url=$url" >> "$GITHUB_OUTPUT"
+          else
+            # Settings > Actions > General > "Allow GitHub Actions to create and approve pull requests" is off
+            url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/compare/main...$branch?expand=1"
+            echo "::warning::could not open the pull request; open it from $url"
+            echo "compare=$url" >> "$GITHUB_OUTPUT"
+          fi
+          # a pull request opened with this token starts no workflow, so start the build test here
+          gh workflow run compat.yml --ref "$branch" -f only="$IDS" || echo "::warning::could not start the build test"
+
       - name: Open an issue
-        if: steps.scout.outputs.count != '0'
+        id: issue
+        # also when the model step failed: then the issue lists every candidate, as without a model
+        if: >-
+          always() && steps.scout.outcome == 'success' && steps.scout.outputs.count != '0' &&
+          steps.check.outcome != 'failure' && steps.pr.outcome != 'failure'
         env:
           GH_TOKEN: ${{ github.token }}
           COUNT: ${{ steps.scout.outputs.count }}
           SINCE: ${{ steps.scout.outputs.since }}
+          JUDGED: ${{ steps.judge.outcome }}
+          ISSUE: ${{ steps.judge.outputs.issue }}
+          PR_URL: ${{ steps.pr.outputs.url }}
+          COMPARE: ${{ steps.pr.outputs.compare }}
+          N: ${{ steps.judge.outputs.n_included }}
         run: |
           gh label create scout --color 5E8C61 --description "New projects found by the weekly scout" 2>/dev/null || true
           noun=candidates; [ "$COUNT" = 1 ] && noun=candidate
-          gh issue create --label scout --body-file "$RUNNER_TEMP/scout.md" \
-            --title "Scout: $COUNT new $noun since $SINCE"
-      # after the issue, so a run that could not open one reports the same candidates next time
+          if [ "$JUDGED" != success ]; then
+            body="$RUNNER_TEMP/scout.md"     # no model: every candidate, for a person
+          elif [ -n "$ISSUE" ]; then
+            body="$RUNNER_TEMP/issue-full.md"
+            {
+              if [ -n "$PR_URL" ]; then echo "Pull request with the $N entries the model is sure of: $PR_URL"; echo; fi
+              if [ -n "$COMPARE" ]; then echo "The $N entries the model is sure of are on a branch: [open the pull request]($COMPARE)"; echo; fi
+              cat "$RUNNER_TEMP/issue.md"
+            } > "$body"
+          else
+            exit 0                           # all of them went into the pull request
+          fi
+          gh issue create --label scout --body-file "$body" --title "Scout: $COUNT new $noun since $SINCE"
+
+      # last, so a run that could not report reports the same candidates next time
       - name: Record what was looked at
+        if: >-
+          always() && steps.scout.outcome == 'success' && steps.check.outcome != 'failure' &&
+          steps.pr.outcome != 'failure' && steps.issue.outcome != 'failure'
         run: |
           git add discovery/scouted.json
           if git diff --cached --quiet; then exit 0; fi
-          git -c user.name="github-actions[bot]" \
-              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
-              commit -m "Record the scout's findings"
+          git commit -m "Record the scout's findings"
           git pull --rebase origin main
           git push origin HEAD:main

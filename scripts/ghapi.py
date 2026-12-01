@@ -1,6 +1,7 @@
 """Wrapper over the `gh` CLI: REST, paginated REST and GraphQL, with retries."""
 
 import json
+import re
 import subprocess
 import sys
 import time
@@ -33,6 +34,13 @@ def _run(args, stdin=None):
         if "api rate limit exceeded" in err.lower():
             wait = _until_reset()
             print(f"  gh: rate limit; waiting {wait}s for the reset", file=sys.stderr)
+            time.sleep(wait)
+            continue
+        # code search answers a burst with HTTP 429 and says how long to wait: "try again in 17.7s"
+        m = re.search(r"try again in ([\d.]+)(ms|s)", err)
+        if m or "http 429" in err.lower():
+            wait = (float(m.group(1)) / (1000 if m.group(2) == "ms" else 1) if m else 30) + 2 + 5 * attempt
+            print(f"  gh: HTTP 429; waiting {wait:.0f}s", file=sys.stderr)
             time.sleep(wait)
             continue
         if any(t in err.lower() for t in transient):

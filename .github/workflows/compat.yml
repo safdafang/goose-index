@@ -102,7 +102,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: ${{ github.event_name == 'pull_request' && github.sha || 'main' }}
+          # a run started on another branch (the scout's pull request) merges into that branch's file
+          ref: ${{ (github.event_name == 'pull_request' || github.ref != 'refs/heads/main') && github.sha || 'main' }}
           persist-credentials: false
       - uses: actions/setup-python@v5
         with:
@@ -125,7 +126,8 @@ jobs:
   # the only job that may write to the repository; it runs none of the tested code
   record:
     needs: [plan, merge]
-    if: ${{ !cancelled() && needs.merge.result == 'success' && github.event_name != 'pull_request' }}
+    # only runs on main record; the scout starts runs on its pull request's branch to show the result
+    if: ${{ !cancelled() && needs.merge.result == 'success' && github.event_name != 'pull_request' && github.ref == 'refs/heads/main' }}
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -141,8 +143,9 @@ jobs:
         run: |
           git add data/compat.json
           if git diff --cached --quiet; then exit 0; fi
-          git -c user.name="github-actions[bot]" \
-              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
-              commit -m "Record build-test results"
+          # set for the repository, not with -c: the rebase below re-commits when main has moved
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Record build-test results"
           git pull --rebase origin main
           git push origin HEAD:main

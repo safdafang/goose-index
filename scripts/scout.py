@@ -44,7 +44,7 @@ CANDIDATES = ROOT / "discovery" / "candidates.csv"
 FIRST_DISCOVERY = "2026-11-03"  # when candidates.csv was decided
 RECHECK_DAYS = 28
 RECHECKABLE = ("no .goose files", "fork of aardappel/goose with no commits", "empty repository",
-               "not found", "inspect failed")
+               "not found", "inspect failed", "model: too-little-code")  # the last from judge.py
 SOURCES = ("repos", "topics", "code", "forks", "tracker")
 SELF = "safdafang/goose-index"  # this repository, which has the Goose topics too; GITHUB_REPOSITORY wins in Actions
 INCIDENTAL_FILES, INCIDENTAL_OF = 3, 300  # up to this many .goose files among at least this many files
@@ -300,6 +300,8 @@ def draft(s, sources):
         "sidecars": side, "installs": installs, "fork": s.get("fork_of_goose"),
         "readme_excerpt": readme_text(readme, 700), "found_by": sources,
         "guesses": guesses, "draft": entry,
+        # what verify.py read, so that judge.py need not read it again
+        "signals": {k: v for k, v in s.items() if k != "readme_links"},
     }
 
 
