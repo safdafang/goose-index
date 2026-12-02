@@ -1,6 +1,6 @@
 {
  "version": 1,
- "fetched_at": "2026-12-02T07:57:08Z",
+ "fetched_at": "2026-12-02T08:00:32Z",
  "entries": {
   "a55uka-zed-goose": {
    "exists": true,
@@ -163,6 +163,19 @@
    "license": "none",
    "upstream_description": "Goose language bindings for RayLib",
    "last_commit": "2026-10-26T15:08:18Z"
+  },
+  "allbinary-allbinary-platform-goose": {
+   "exists": true,
+   "repo_id": "R_kgDOVxd5bg",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-11-17T09:00:33Z",
+   "stars": 1,
+   "archived": false,
+   "license": "other",
+   "upstream_description": "Do not create PRs for this repo. Instead create any PRs on the main https://github.com/AllBinary/AllBinary-Platform project. This repo is the generated Goose code by the AllBinary Platform for Goose and the like support.",
+   "last_commit": "2026-11-30T12:54:11Z"
   },
   "anugunjnaman-gander": {
    "exists": false
@@ -366,6 +379,20 @@
    "upstream_description": "A Zed extension for Goose, on Goose's own tree-sitter grammar, and the compiler's language server",
    "last_commit": "2026-11-12T01:46:50Z"
   },
+  "bhare1985-goose-igzip": {
+   "exists": true,
+   "repo_id": "R_kgDOVtjdpw",
+   "default_branch": "main",
+   "latest_tag": "v0.4.1",
+   "tag_count": 4,
+   "created": "2026-11-13T20:11:04Z",
+   "stars": 0,
+   "archived": false,
+   "license": "BSD-3-Clause",
+   "upstream_description": null,
+   "last_commit": "2026-11-14T06:04:25Z",
+   "latest_tag_commit": "f0e696d86f036e32c9c9c267caf80c1e97ff729b"
+  },
   "bhare1985-goose-io": {
    "exists": true,
    "repo_id": "R_kgDOVvmtrw",
@@ -380,6 +407,58 @@
    "last_commit": "2026-11-28T23:43:12Z",
    "latest_tag_commit": "eead9cf844e3e01e1a1ae7e44394da0bf4e77064"
   },
+  "bhare1985-goose-io-dns": {
+   "exists": true,
+   "repo_id": "R_kgDOV8Dngw",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-11-25T19:39:05Z",
+   "stars": 0,
+   "archived": false,
+   "license": "Apache-2.0",
+   "upstream_description": "Host names for goose-io programs: a resolver library and a tcpproxy forwarding example",
+   "last_commit": "2026-11-26T01:01:07Z"
+  },
+  "bhare1985-goose-io-epoll": {
+   "exists": true,
+   "repo_id": "R_kgDOVzMXnw",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-11-18T15:15:40Z",
+   "stars": 0,
+   "archived": false,
+   "license": "none",
+   "upstream_description": null,
+   "last_commit": "2026-11-25T22:04:39Z"
+  },
+  "bhare1985-goose-io-iouring": {
+   "exists": true,
+   "repo_id": "R_kgDOV8FbkQ",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-11-25T20:11:07Z",
+   "stars": 0,
+   "archived": false,
+   "license": "none",
+   "upstream_description": "io_uring event loop for goose-io (example): core, half-close, sizing, abort, inspection, batching, name-resolution",
+   "last_commit": "2026-11-26T00:54:33Z"
+  },
+  "bhare1985-goose-io-tcpproxy": {
+   "exists": true,
+   "repo_id": "R_kgDOVzOOeQ",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-11-18T15:40:51Z",
+   "stars": 0,
+   "archived": false,
+   "license": "Apache-2.0",
+   "upstream_description": null,
+   "last_commit": "2026-11-18T03:30:57Z"
+  },
   "bhare1985-goose-libdeflate": {
    "exists": true,
    "repo_id": "R_kgDOVeTM-g",
@@ -393,6 +472,19 @@
    "upstream_description": "libdeflate (DEFLATE, zlib, gzip, CRC-32, Adler-32) for the Goose language",
    "last_commit": "2026-11-14T20:14:47Z",
    "latest_tag_commit": "91eb299d974968acc969788cd9bd577b3a07105c"
+  },
+  "bhare1985-goose-postgres-with-io": {
+   "exists": true,
+   "repo_id": "R_kgDOVyVZDw",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-11-17T22:58:15Z",
+   "stars": 0,
+   "archived": false,
+   "license": "Apache-2.0",
+   "upstream_description": "goose-postgres rewritten with i/o",
+   "last_commit": "2026-11-12T20:00:30Z"
   },
   "binji-goose": {
    "exists": true,
@@ -420,6 +512,32 @@
    "upstream_description": null,
    "last_commit": "2026-11-02T06:15:16Z"
   },
+  "binji-goose-imgui": {
+   "exists": true,
+   "repo_id": "R_kgDOVk4jGA",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-11-06T07:28:21Z",
+   "stars": 1,
+   "archived": false,
+   "license": "Apache-2.0",
+   "upstream_description": null,
+   "last_commit": "2026-11-06T07:26:25Z"
+  },
+  "bkase-goose-jq": {
+   "exists": true,
+   "repo_id": "R_kgDOVoFDUw",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-11-09T12:00:44Z",
+   "stars": 0,
+   "archived": false,
+   "license": "MIT",
+   "upstream_description": "Fast, low-memory jq-language interpreter written in Goose",
+   "last_commit": "2026-11-09T10:30:39Z"
+  },
   "bkietz-goose-resume-conditions": {
    "exists": true,
    "repo_id": "R_kgDOVrEajg",
@@ -432,6 +550,32 @@
    "license": "none",
    "upstream_description": "Description and worked examples of a goose coroutines proposal",
    "last_commit": "2026-11-12T16:35:45Z"
+  },
+  "bluewater0121-mayoi-goose": {
+   "exists": true,
+   "repo_id": "R_kgDOV5Y4pA",
+   "default_branch": "master",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-11-24T00:24:07Z",
+   "stars": 0,
+   "archived": false,
+   "license": "none",
+   "upstream_description": "Mayoi-Goose",
+   "last_commit": "2026-11-24T07:00:17Z"
+  },
+  "bsandham-goost": {
+   "exists": true,
+   "repo_id": "R_kgDOVh_rog",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-11-03T23:13:51Z",
+   "stars": 1,
+   "archived": false,
+   "license": "BSL-1.0",
+   "upstream_description": "Fork of the boost.org repository, where all implementations are done with Goose.",
+   "last_commit": "2026-11-29T13:48:52Z"
   },
   "bubio-gooswan": {
    "exists": true,
@@ -446,6 +590,19 @@
    "upstream_description": "WonderSwan / WonderSwan Color Emulator written in Goose.",
    "last_commit": "2026-11-25T13:09:46Z",
    "latest_tag_commit": "1d76251a52ee1c897584640a4dee0bed85eacfa5"
+  },
+  "buddy502-goose-game": {
+   "exists": true,
+   "repo_id": "R_kgDOV_3hsw",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-11-29T04:29:51Z",
+   "stars": 0,
+   "archived": false,
+   "license": "none",
+   "upstream_description": "Create a game in goose programming language using Windows API.",
+   "last_commit": "2026-12-01T04:08:38Z"
   },
   "calpeyser-goose-evaluations": {
    "exists": true,
@@ -513,6 +670,19 @@
    "last_commit": "2026-11-05T21:35:41Z",
    "latest_tag_commit": "c2d190b613c541a5dba839ce380de8b111c9ab0c"
   },
+  "carabistouflette-goose-base64": {
+   "exists": true,
+   "repo_id": "R_kgDOVmdkVg",
+   "default_branch": "master",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-11-07T18:10:17Z",
+   "stars": 0,
+   "archived": false,
+   "license": "Apache-2.0",
+   "upstream_description": "Strict bounded RFC 4648 Base64 and Base64url for the Goose programming language",
+   "last_commit": "2026-11-07T18:19:15Z"
+  },
   "carabistouflette-goose-check": {
    "exists": true,
    "repo_id": "R_kgDOVjLCmA",
@@ -526,6 +696,19 @@
    "upstream_description": "Bounded command fixture checks for compilers and CLI tools, written in Goose",
    "last_commit": "2026-11-07T16:53:02Z",
    "latest_tag_commit": "45eeb950a83a5404e6da6a615d81bc6e93e9e6ac"
+  },
+  "carabistouflette-goose-compress": {
+   "exists": true,
+   "repo_id": "R_kgDOVmeHbw",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-11-07T18:21:46Z",
+   "stars": 0,
+   "archived": false,
+   "license": "Apache-2.0",
+   "upstream_description": "Bounded incremental gzip zlib and raw DEFLATE decoding for Goose using zlib",
+   "last_commit": "2026-11-07T23:30:30Z"
   },
   "carabistouflette-goose-config": {
    "exists": true,
@@ -568,6 +751,20 @@
    "last_commit": "2026-11-05T20:50:02Z",
    "latest_tag_commit": "60165e4053d4b2eaa01dc34b2fd3e7411558f0e1"
   },
+  "carabistouflette-goose-diff": {
+   "exists": true,
+   "repo_id": "R_kgDOVl3GCg",
+   "default_branch": "main",
+   "latest_tag": "v0.1.0",
+   "tag_count": 4,
+   "created": "2026-11-07T03:23:14Z",
+   "stars": 0,
+   "archived": false,
+   "license": "Apache-2.0",
+   "upstream_description": "Bounded byte-exact line differences and unified patches for Goose",
+   "last_commit": "2026-11-07T15:24:31Z",
+   "latest_tag_commit": "129dc794b62ad987784db0a1d52ef618c85fccf4"
+  },
   "carabistouflette-goose-fs": {
    "exists": true,
    "repo_id": "R_kgDOViaSsw",
@@ -580,6 +777,20 @@
    "license": "Apache-2.0",
    "upstream_description": "Bounded, explicit filesystem operations for Goose on Linux. Apache-2.0.",
    "last_commit": "2026-11-05T21:13:53Z"
+  },
+  "carabistouflette-goose-glob": {
+   "exists": true,
+   "repo_id": "R_kgDOVljm6g",
+   "default_branch": "main",
+   "latest_tag": "v0.1.0",
+   "tag_count": 6,
+   "created": "2026-11-06T19:30:47Z",
+   "stars": 0,
+   "archived": false,
+   "license": "Apache-2.0",
+   "upstream_description": "Small bounded byte-path glob matching and optional no-follow file collection for Goose",
+   "last_commit": "2026-11-07T15:52:24Z",
+   "latest_tag_commit": "5543007cc02e324c0fce51919291b40ffb2af922"
   },
   "carabistouflette-goose-http": {
    "exists": true,
@@ -623,6 +834,33 @@
    "last_commit": "2026-11-05T21:10:00Z",
    "latest_tag_commit": "e93a71c0ff2f852b2d68f0a2c70f25ded3e8893a"
   },
+  "carabistouflette-goose-msgpack": {
+   "exists": true,
+   "repo_id": "R_kgDOVmd_Sg",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-11-07T18:19:01Z",
+   "stars": 0,
+   "archived": false,
+   "license": "Apache-2.0",
+   "upstream_description": "Bounded MessagePack token reader and writer for the Goose programming language",
+   "last_commit": "2026-11-07T22:34:04Z"
+  },
+  "carabistouflette-goose-nest": {
+   "exists": true,
+   "repo_id": "R_kgDOVw6o8A",
+   "default_branch": "main",
+   "latest_tag": "v0.1.0-alpha.1",
+   "tag_count": 1,
+   "created": "2026-11-16T21:14:15Z",
+   "stars": 0,
+   "archived": false,
+   "license": "Apache-2.0",
+   "upstream_description": "The native Goose package registry for Honk: sparse indexes, verified content cache, and reproducible offline resolution.",
+   "last_commit": "2026-11-22T03:17:30Z",
+   "latest_tag_commit": "8fbe62c6d4d1dee8769a43b8976c80ce227f9a01"
+  },
   "carabistouflette-goose-process": {
    "exists": true,
    "repo_id": "R_kgDOViam2w",
@@ -636,6 +874,34 @@
    "upstream_description": "Bounded synchronous subprocesses for Goose with explicit arguments, cancellation deadlines and child ownership. Apache-2.0.",
    "last_commit": "2026-11-05T20:54:04Z",
    "latest_tag_commit": "470c23f8244d17ff2597bca3da35f3a98cc3ca50"
+  },
+  "carabistouflette-goose-regex": {
+   "exists": true,
+   "repo_id": "R_kgDOVmc2QQ",
+   "default_branch": "main",
+   "latest_tag": "v0.1.0-alpha.1",
+   "tag_count": 1,
+   "created": "2026-11-07T17:55:17Z",
+   "stars": 0,
+   "archived": false,
+   "license": "Apache-2.0",
+   "upstream_description": "Bounded reusable byte regular expressions for Goose using PCRE2",
+   "last_commit": "2026-11-10T09:44:22Z",
+   "latest_tag_commit": "eed3c9d11f28fea30d5f43aa72c77076ab85f1b2"
+  },
+  "carabistouflette-goose-search": {
+   "exists": true,
+   "repo_id": "R_kgDOVmiUpA",
+   "default_branch": "main",
+   "latest_tag": "v0.1.0-alpha.2",
+   "tag_count": 2,
+   "created": "2026-11-07T19:57:22Z",
+   "stars": 0,
+   "archived": false,
+   "license": "Apache-2.0",
+   "upstream_description": "Bounded byte-regex file search for Goose",
+   "last_commit": "2026-11-10T09:44:28Z",
+   "latest_tag_commit": "c9c07cceeba41575e53cfdeb0095667e3e826551"
   },
   "carabistouflette-goose-semver": {
    "exists": true,
@@ -663,6 +929,34 @@
    "license": "none",
    "upstream_description": "Small synchronous SQLite connections and prepared statements for Goose, with copied values and checked resource lifetimes.",
    "last_commit": "2026-11-05T22:06:20Z"
+  },
+  "carabistouflette-goose-task": {
+   "exists": true,
+   "repo_id": "R_kgDOVmP4ig",
+   "default_branch": "main",
+   "latest_tag": "v0.1.0-alpha.1",
+   "tag_count": 1,
+   "created": "2026-11-07T13:40:51Z",
+   "stars": 0,
+   "archived": false,
+   "license": "Apache-2.0",
+   "upstream_description": "Bounded dependency graph planning and caller-driven task scheduling for Goose",
+   "last_commit": "2026-11-07T22:40:03Z",
+   "latest_tag_commit": "166b684ca96403fea94072cc8e0c630321fb832d"
+  },
+  "carabistouflette-goose-terminal": {
+   "exists": true,
+   "repo_id": "R_kgDOVlu5yw",
+   "default_branch": "main",
+   "latest_tag": "v0.1.0-alpha.1",
+   "tag_count": 1,
+   "created": "2026-11-06T23:30:44Z",
+   "stars": 0,
+   "archived": false,
+   "license": "Apache-2.0",
+   "upstream_description": "Bounded terminal rendering for Goose: escaped styled lines, tables, progress bars and spinner frames.",
+   "last_commit": "2026-11-07T00:13:01Z",
+   "latest_tag_commit": "9f00a40fc1f66520f723c28dab27861924ab181c"
   },
   "carabistouflette-goose-text": {
    "exists": true,
@@ -733,6 +1027,20 @@
    "last_commit": "2026-11-10T09:44:18Z",
    "latest_tag_commit": "52cc3c9c810f8c413eaf1fd64661cc0c865fbd0a"
   },
+  "carabistouflette-goose-watch": {
+   "exists": true,
+   "repo_id": "R_kgDOVl115Q",
+   "default_branch": "main",
+   "latest_tag": "v0.1.0-alpha.3",
+   "tag_count": 3,
+   "created": "2026-11-07T02:47:36Z",
+   "stars": 0,
+   "archived": false,
+   "license": "Apache-2.0",
+   "upstream_description": "Bounded Linux directory notifications for the Goose programming language",
+   "last_commit": "2026-11-07T17:43:52Z",
+   "latest_tag_commit": "db39c02739bc6e5301e1deedad0caba0e2f11188"
+  },
   "carabistouflette-honk": {
    "exists": true,
    "repo_id": "R_kgDOViAurA",
@@ -760,6 +1068,34 @@
    "upstream_description": "The Goose Programming Language",
    "last_commit": "2026-11-05T18:06:34Z",
    "latest_tag_commit": "8511ae34bdc9aabf77baaab80b4d659ea87835e2"
+  },
+  "chrisx101010-flock": {
+   "exists": true,
+   "repo_id": "R_kgDOVkz2aA",
+   "default_branch": "master",
+   "latest_tag": "v0.1.0-devnet",
+   "tag_count": 1,
+   "created": "2026-11-06T05:51:24Z",
+   "stars": 0,
+   "archived": false,
+   "license": "Apache-2.0",
+   "upstream_description": "Deterministic blockchain systems project with FlockVM, explicit resource bounds and Goose.",
+   "last_commit": "2026-11-12T04:37:41Z",
+   "latest_tag_commit": "9fdc1479d751681ce01afc7b540d8e0e5e85a653"
+  },
+  "chrisx101010-gander": {
+   "exists": true,
+   "repo_id": "R_kgDOVkSM8g",
+   "default_branch": "master",
+   "latest_tag": "v1.0.0",
+   "tag_count": 2,
+   "created": "2026-11-05T17:54:29Z",
+   "stars": 0,
+   "archived": false,
+   "license": "Apache-2.0",
+   "upstream_description": "Bounded-memory event and state reduction engine in Goose, with Rust differential oracles, deterministic correctness tests, and reproducible benchmarks.",
+   "last_commit": "2026-11-06T04:57:52Z",
+   "latest_tag_commit": "5c0716946aabd3dece0303f5e2228f4a70fcb283"
   },
   "cilie23-can-anything-beat-c": {
    "exists": true,
@@ -885,6 +1221,32 @@
    "upstream_description": "Grow your own Ai, self-evolving local terminal AI assistant & standalone llama2.c-style transformer inference engine written in Goose and C.",
    "last_commit": "2026-11-29T02:39:14Z"
   },
+  "clover1980-goose-llm": {
+   "exists": true,
+   "repo_id": "R_kgDOV2kT1w",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-11-21T12:07:23Z",
+   "stars": 0,
+   "archived": false,
+   "license": "Unlicense",
+   "upstream_description": "A Standalone Pure-Goose Neural Network Inference Engine (goose_llm) (llama2.c style)—with zero Python, zero PyTorch, zero llama.cpp server, and zero heap allocations.",
+   "last_commit": "2026-11-21T16:07:51Z"
+  },
+  "codynnyt-goose-tutorial-and-benchmarks": {
+   "exists": true,
+   "repo_id": "R_kgDOVy_Mow",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-11-18T12:10:04Z",
+   "stars": 1,
+   "archived": false,
+   "license": "none",
+   "upstream_description": null,
+   "last_commit": "2026-11-18T12:10:55Z"
+  },
   "compusophy-goose-wasm": {
    "exists": true,
    "repo_id": "R_kgDOVBpEXg",
@@ -910,6 +1272,19 @@
    "license": "none",
    "upstream_description": "Implementation and benchmarking of the Bybit feed protection component in Goose",
    "last_commit": "2026-10-28T09:53:45Z"
+  },
+  "d12programmer-goose-llama": {
+   "exists": true,
+   "repo_id": "R_kgDOViE9Zg",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-11-04T01:19:47Z",
+   "stars": 0,
+   "archived": false,
+   "license": "none",
+   "upstream_description": "llama.cpp's CPU inference path rewritten in Goose",
+   "last_commit": "2026-11-04T06:55:50Z"
   },
   "dadyutenga-research": {
    "exists": true,
@@ -977,6 +1352,47 @@
    "upstream_description": "a fast linker, written in goose",
    "last_commit": "2026-10-27T19:40:33Z",
    "latest_tag_commit": "ab385f74b1a48ef3a73c51037359709c2036e041"
+  },
+  "ddawnlll-bar": {
+   "exists": true,
+   "repo_id": "R_kgDOV-jZdA",
+   "default_branch": "main",
+   "latest_tag": "v0.1.3",
+   "tag_count": 3,
+   "created": "2026-11-27T20:27:00Z",
+   "stars": 0,
+   "archived": false,
+   "license": "MIT",
+   "upstream_description": "Native Wayland panel, activity monitor, and settings utility in Goose and C",
+   "last_commit": "2026-11-28T11:13:26Z",
+   "latest_tag_commit": "53f4f916f0f869788879792117c79b21570bc645"
+  },
+  "ddawnlll-ddesktop": {
+   "exists": true,
+   "repo_id": "R_kgDOWCDJwg",
+   "default_branch": "main",
+   "latest_tag": "v0.4.0",
+   "tag_count": 10,
+   "created": "2026-11-30T22:54:26Z",
+   "stars": 0,
+   "archived": false,
+   "license": "none",
+   "upstream_description": "Single-process, single-thread Wayland desktop in Goose + thin C wlroots/GPU layer",
+   "last_commit": "2026-11-30T23:42:38Z",
+   "latest_tag_commit": "9c8b93707f2752165128c7e8afbe57ded3b9c492"
+  },
+  "ddawnlll-sketchdl": {
+   "exists": true,
+   "repo_id": "R_kgDOVsN7kQ",
+   "default_branch": "master",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-11-12T17:58:05Z",
+   "stars": 0,
+   "archived": false,
+   "license": "none",
+   "upstream_description": "Pencil-on-paper YouTube MP4 downloader: single-owner, zero-JavaScript, Goose + yt-dlp, verified H.264/AAC",
+   "last_commit": "2026-11-12T19:09:23Z"
   },
   "deactivated0-goosy": {
    "exists": true,

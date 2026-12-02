@@ -2,12 +2,12 @@
  "$schema": "https://safdafang.github.io/goose-index/schema/index.schema.json",
  "format": "goose-index",
  "version": 1,
- "generated_at": "2026-12-02T07:57:08Z",
- "meta_fetched_at": "2026-12-02T07:57:08Z",
+ "generated_at": "2026-12-02T08:00:32Z",
+ "meta_fetched_at": "2026-12-02T08:00:32Z",
  "compat": {
   "goose": "v2026.4",
-  "ran_at": "2026-12-02T07:19:32Z",
-  "run_url": "https://github.com/safdafang/goose-index/actions/runs/46829993671"
+  "ran_at": "2026-12-02T07:59:09Z",
+  "run_url": "https://github.com/safdafang/goose-index/actions/runs/46836821780"
  },
  "site": "https://safdafang.github.io/goose-index/",
  "source": "https://github.com/safdafang/goose-index",
@@ -16,7 +16,7 @@
    "id": "networking",
    "title": "Networking and web",
    "scope": "Sockets, HTTP clients and servers, web frameworks, URLs, ACME.",
-   "count": 15
+   "count": 20
   },
   {
    "id": "crypto-and-security",
@@ -28,25 +28,25 @@
    "id": "databases",
    "title": "Databases",
    "scope": "Database bindings, drivers and engines.",
-   "count": 5
+   "count": 6
   },
   {
    "id": "compression-and-archives",
    "title": "Compression and archives",
    "scope": "DEFLATE, gzip, zstd and friends; tar and zip.",
-   "count": 10
+   "count": 12
   },
   {
    "id": "encoding-and-serialization",
    "title": "Encoding and serialization",
    "scope": "Data formats: JSON, YAML, ASN.1, binary layouts, bit packing.",
-   "count": 24
+   "count": 26
   },
   {
    "id": "text-and-templates",
    "title": "Text and templates",
    "scope": "Template engines, string utilities, parsing helpers, logging formats.",
-   "count": 13
+   "count": 15
   },
   {
    "id": "math-and-science",
@@ -64,13 +64,13 @@
    "id": "gui-and-terminal",
    "title": "GUI and terminal UI",
    "scope": "Widget toolkits, desktop UI, terminal UI frameworks.",
-   "count": 4
+   "count": 6
   },
   {
    "id": "os-and-system",
    "title": "OS, files and time",
    "scope": "Files and streams, processes, dates and times, command-line arguments, logging to the system.",
-   "count": 17
+   "count": 20
   },
   {
    "id": "language-extensions",
@@ -88,13 +88,13 @@
    "id": "domain-specific",
    "title": "Domain-specific",
    "scope": "Libraries for one field that fits no other category: finance, blockchains, telephony.",
-   "count": 9
+   "count": 10
   },
   {
    "id": "package-management",
    "title": "Build and package management",
    "scope": "Package managers, dependency tools and build-system integrations (Bazel, Nix) for Goose.",
-   "count": 6
+   "count": 7
   },
   {
    "id": "testing",
@@ -130,13 +130,13 @@
    "id": "applications",
    "title": "Applications",
    "scope": "Programs written in Goose: tools, games, servers, simulations.",
-   "count": 64
+   "count": 75
   },
   {
    "id": "benchmarks",
    "title": "Benchmarks",
    "scope": "Performance comparisons of Goose against other languages.",
-   "count": 11
+   "count": 12
   },
   {
    "id": "learning",
@@ -481,6 +481,112 @@
    }
   },
   {
+   "id": "bhare1985-goose-io-dns",
+   "name": "goose-io-dns",
+   "kind": "package",
+   "category": "networking",
+   "tags": [
+    "dns",
+    "name-resolution",
+    "getaddrinfo",
+    "goose-io",
+    "tcpproxy"
+   ],
+   "description": "Adds host-name lookup to a goose-io event loop by wrapping the system resolver in a layer that delivers ip:port strings to dial. Includes standalone parse and lookup helpers for synchronous use.",
+   "repo": "https://github.com/BHare1985/goose-io-dns",
+   "url": "https://github.com/BHare1985/goose-io-dns",
+   "page": "https://safdafang.github.io/goose-index/p/bhare1985-goose-io-dns/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-11-26T01:01:07Z",
+   "created": "2026-11-25T19:39:05Z",
+   "stars": 0,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "goose_io_dns",
+    "source": "github.com/BHare1985/goose-io-dns",
+    "ref": "main",
+    "pinned": false,
+    "commit": null,
+    "line": "import goose_io_dns from \"github.com/BHare1985/goose-io-dns@main\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
+   "id": "bhare1985-goose-io-epoll",
+   "name": "goose-io-epoll",
+   "kind": "package",
+   "category": "networking",
+   "tags": [
+    "epoll",
+    "event-loop",
+    "linux",
+    "tcp",
+    "goose-io"
+   ],
+   "description": "A Linux epoll event loop implementing the goose-io contract on real sockets, one loop per thread, with conformance tests and a C layer for socket calls. It omits the unix, relay and peek capabilities.",
+   "repo": "https://github.com/BHare1985/goose-io-epoll",
+   "url": "https://github.com/BHare1985/goose-io-epoll",
+   "page": "https://safdafang.github.io/goose-index/p/bhare1985-goose-io-epoll/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-11-25T22:04:39Z",
+   "created": "2026-11-18T15:15:40Z",
+   "stars": 0,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [
+    "linux"
+   ],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": [
+     "python3"
+    ]
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "epoll",
+    "source": "github.com/BHare1985/goose-io-epoll",
+    "ref": "main",
+    "pinned": false,
+    "commit": null,
+    "line": "import epoll from \"github.com/BHare1985/goose-io-epoll@main\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
    "id": "carabistouflette-goose-url",
    "name": "goose-url",
    "kind": "package",
@@ -520,7 +626,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.1.0-alpha.1",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:58:44Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.1.0-alpha.1",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:30Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.1.0-alpha.1",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:27Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "url",
@@ -766,6 +894,64 @@
    }
   },
   {
+   "id": "bsandham-goost",
+   "name": "goost",
+   "kind": "package",
+   "category": "networking",
+   "tags": [
+    "asio",
+    "beast",
+    "websocket",
+    "epoll",
+    "http",
+    "reactor"
+   ],
+   "description": "Goose reimplementations of Boost.Asio and Boost.Beast: an epoll reactor with timers and sockets, plus in-place HTTP/1.1 head parsing and WebSocket handshakes and frames, with no allocator.",
+   "repo": "https://github.com/bsandham/goost",
+   "url": "https://github.com/bsandham/goost",
+   "page": "https://safdafang.github.io/goose-index/p/bsandham-goost/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-11-29T13:48:52Z",
+   "created": "2026-11-03T23:13:51Z",
+   "stars": 1,
+   "license": "BSL-1.0",
+   "license_source": "github",
+   "platforms": [
+    "linux"
+   ],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "goost",
+    "source": "github.com/bsandham/goost",
+    "ref": "main",
+    "pinned": false,
+    "commit": null,
+    "line": "import goost from \"github.com/bsandham/goost@main\";",
+    "modules": [
+     "goost.asio",
+     "goost.beast",
+     "goost.pool"
+    ],
+    "subdir": null
+   }
+  },
+  {
    "id": "korolenkowork-honk",
    "name": "honk",
    "kind": "package",
@@ -879,7 +1065,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v1.3.1",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:58:48Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v1.3.1",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:16Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v1.3.1",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:31Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "honk",
@@ -1251,6 +1459,59 @@
    }
   },
   {
+   "id": "bhare1985-goose-io-tcpproxy",
+   "name": "tcprouter",
+   "kind": "package",
+   "category": "networking",
+   "tags": [
+    "tcp-proxy",
+    "sni",
+    "epoll",
+    "event-loop",
+    "http-server"
+   ],
+   "description": "A TCP proxy and server library that runs an event loop per core, picks backends from the listening port or from a peeked TLS hostname, and offers a handler mode for custom protocols.",
+   "repo": "https://github.com/BHare1985/goose-io-tcpproxy",
+   "url": "https://github.com/BHare1985/goose-io-tcpproxy",
+   "page": "https://safdafang.github.io/goose-index/p/bhare1985-goose-io-tcpproxy/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-11-18T03:30:57Z",
+   "created": "2026-11-18T15:40:51Z",
+   "stars": 0,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [
+    "linux"
+   ],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "tcprouter",
+    "source": "github.com/BHare1985/goose-io-tcpproxy",
+    "ref": "main",
+    "pinned": false,
+    "commit": null,
+    "line": "import tcprouter from \"github.com/BHare1985/goose-io-tcpproxy@main\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
    "id": "carabistouflette-goose-http",
    "name": "goose-http",
    "kind": "binding",
@@ -1294,7 +1555,29 @@
     ]
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:58:41Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:17Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:16Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "http",
@@ -1303,6 +1586,61 @@
     "pinned": true,
     "commit": "bb30d4c893efbf41fc7306d541c332074aa9ea35",
     "line": "import http from \"github.com/carabistouflette/goose-http@v0.1.0\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
+   "id": "bhare1985-goose-io-iouring",
+   "name": "goose-io-iouring",
+   "kind": "binding",
+   "category": "networking",
+   "tags": [
+    "io-uring",
+    "event-loop",
+    "sockets",
+    "liburing",
+    "linux"
+   ],
+   "description": "A Linux event loop on io_uring used as a readiness backend for the goose-io contract, using one-shot poll operations re-armed each wait while socket reads and writes stay non-blocking.",
+   "repo": "https://github.com/BHare1985/goose-io-iouring",
+   "url": "https://github.com/BHare1985/goose-io-iouring",
+   "page": "https://safdafang.github.io/goose-index/p/bhare1985-goose-io-iouring/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-11-26T00:54:33Z",
+   "created": "2026-11-25T20:11:07Z",
+   "stars": 0,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [
+    "linux"
+   ],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [
+      "liburing-dev"
+     ],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "iouring",
+    "source": "github.com/BHare1985/goose-io-iouring",
+    "ref": "main",
+    "pinned": false,
+    "commit": null,
+    "line": "import iouring from \"github.com/BHare1985/goose-io-iouring@main\";",
     "modules": [],
     "subdir": null
    }
@@ -1424,7 +1762,32 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "fail",
+     "ref": "v0.1.0-alpha.1",
+     "stage": "check",
+     "detail": "github.com/carabistouflette/goose-artifact/v0.1.0-alpha.1/artifact.goose:3: error: cannot find the module crypto, looked for",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:58:37Z"
+    },
+    "macos": {
+     "status": "fail",
+     "ref": "v0.1.0-alpha.1",
+     "stage": "check",
+     "detail": "github.com/carabistouflette/goose-artifact/v0.1.0-alpha.1/artifact.goose:3: error: cannot find the module crypto, looked for",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:12Z"
+    },
+    "windows": {
+     "status": "fail",
+     "ref": "v0.1.0-alpha.1",
+     "stage": "check",
+     "detail": "github.com/carabistouflette/goose-artifact/v0.1.0-alpha.1/artifact.goose:3: error: cannot find the module crypto, looked for",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:01Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "artifact",
@@ -2041,7 +2404,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.1.0-alpha.1",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:58:34Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.1.0-alpha.1",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:09Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.1.0-alpha.1",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:20Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "crypto",
@@ -2187,6 +2572,59 @@
    }
   },
   {
+   "id": "bhare1985-goose-postgres-with-io",
+   "name": "goose-postgres",
+   "kind": "package",
+   "category": "databases",
+   "tags": [
+    "postgresql",
+    "client",
+    "pipelining",
+    "scram",
+    "wire-protocol"
+   ],
+   "description": "A PostgreSQL client that exchanges raw protocol bytes with the caller, leaving socket handling to the host program. Pipelined queries are matched to their results, and a blocking facade is also offered.",
+   "repo": "https://github.com/BHare1985/goose-postgres-with-io",
+   "url": "https://github.com/BHare1985/goose-postgres-with-io",
+   "page": "https://safdafang.github.io/goose-index/p/bhare1985-goose-postgres-with-io/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-11-12T20:00:30Z",
+   "created": "2026-11-17T22:58:15Z",
+   "stars": 0,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [
+    "macos"
+   ],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "pg",
+    "source": "github.com/BHare1985/goose-postgres-with-io",
+    "ref": "main",
+    "pinned": false,
+    "commit": null,
+    "line": "import pg from \"github.com/BHare1985/goose-postgres-with-io@main\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
    "id": "kaitk-goose-postgres",
    "name": "goose-postgres",
    "kind": "package",
@@ -2306,7 +2744,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:58:43Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:20Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:20Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "sqlite",
@@ -2952,7 +3412,29 @@
     ]
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:58:33Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:07Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:16Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "archive",
@@ -3021,6 +3503,61 @@
    }
   },
   {
+   "id": "carabistouflette-goose-compress",
+   "name": "goose-compress",
+   "kind": "binding",
+   "category": "compression-and-archives",
+   "tags": [
+    "gzip",
+    "zlib",
+    "deflate",
+    "bounded-decoding",
+    "incremental"
+   ],
+   "description": "Incremental decoder for gzip, zlib and raw DEFLATE streams that enforces cumulative output and input budgets, member counts and named errors, delegating the inflate work to the system zlib library.",
+   "repo": "https://github.com/carabistouflette/goose-compress",
+   "url": "https://github.com/carabistouflette/goose-compress",
+   "page": "https://safdafang.github.io/goose-index/p/carabistouflette-goose-compress/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-11-07T23:30:30Z",
+   "created": "2026-11-07T18:21:46Z",
+   "stars": 0,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [
+    "linux"
+   ],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [
+      "zlib1g-dev"
+     ],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "compress",
+    "source": "github.com/carabistouflette/goose-compress",
+    "ref": "main",
+    "pinned": false,
+    "commit": null,
+    "line": "import compress from \"github.com/carabistouflette/goose-compress@main\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
    "id": "sstadick-goose-deflate",
    "name": "goose-deflate",
    "kind": "binding",
@@ -3067,6 +3604,61 @@
     "pinned": true,
     "commit": "236ec7d905566af690d5f4583dc43f06ae53f2f7",
     "line": "import deflate from \"github.com/sstadick/goose-deflate@v0.1.0\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
+   "id": "bhare1985-goose-igzip",
+   "name": "goose-igzip",
+   "kind": "binding",
+   "category": "compression-and-archives",
+   "tags": [
+    "gzip",
+    "deflate",
+    "isa-l",
+    "igzip",
+    "huffman"
+   ],
+   "description": "Wraps Intel's ISA-L igzip engine for gzip, zlib and raw deflate, offering one-shot and streaming modes plus trained Huffman tables. Every buffer lives in a Goose value, so callers never release C memory manually.",
+   "repo": "https://github.com/BHare1985/goose-igzip",
+   "url": "https://github.com/BHare1985/goose-igzip",
+   "page": "https://safdafang.github.io/goose-index/p/bhare1985-goose-igzip/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.4.1",
+   "tag_count": 4,
+   "default_branch": "main",
+   "last_commit": "2026-11-14T06:04:25Z",
+   "created": "2026-11-13T20:11:04Z",
+   "stars": 0,
+   "license": "BSD-3-Clause",
+   "license_source": "github",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "native": {
+    "c": false,
+    "cmake": true,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "igzip",
+    "source": "github.com/BHare1985/goose-igzip",
+    "ref": "v0.4.1",
+    "pinned": true,
+    "commit": "f0e696d86f036e32c9c9c267caf80c1e97ff729b",
+    "line": "import igzip from \"github.com/BHare1985/goose-igzip@v0.4.1\";",
     "modules": [],
     "subdir": null
    }
@@ -3221,6 +3813,59 @@
    }
   },
   {
+   "id": "carabistouflette-goose-base64",
+   "name": "goose-base64",
+   "kind": "package",
+   "category": "encoding-and-serialization",
+   "tags": [
+    "base64",
+    "base64url",
+    "rfc4648",
+    "strict-decoding",
+    "output-budget"
+   ],
+   "description": "Base64 and Base64url codec with a selectable padding policy, rejection of non-zero trailing bits, and a caller-set cap on bytes appended per call. Written in pure Goose and checked against the standard library's base64.",
+   "repo": "https://github.com/carabistouflette/goose-base64",
+   "url": "https://github.com/carabistouflette/goose-base64",
+   "page": "https://safdafang.github.io/goose-index/p/carabistouflette-goose-base64/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "master",
+   "last_commit": "2026-11-07T18:19:15Z",
+   "created": "2026-11-07T18:10:17Z",
+   "stars": 0,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [
+    "linux"
+   ],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "b64",
+    "source": "github.com/carabistouflette/goose-base64",
+    "ref": "master",
+    "pinned": false,
+    "commit": null,
+    "line": "import b64 from \"github.com/carabistouflette/goose-base64@master\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
    "id": "rekanalar-goose-cbor",
    "name": "goose-cbor",
    "kind": "package",
@@ -3333,7 +3978,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.1.0-alpha.2",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:58:43Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.1.0-alpha.2",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:28Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.1.0-alpha.2",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:24Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "csv",
@@ -3569,6 +4236,57 @@
     "pinned": true,
     "commit": "4cbac4924c9b3ea70c8895ba22eb9ca69e365146",
     "line": "import layout from \"github.com/clintecker/goose-layout@v1\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
+   "id": "carabistouflette-goose-msgpack",
+   "name": "goose-msgpack",
+   "kind": "package",
+   "category": "encoding-and-serialization",
+   "tags": [
+    "messagepack",
+    "bounded-parsing",
+    "token-reader",
+    "streaming",
+    "wire-format"
+   ],
+   "description": "Token-stream MessagePack codec whose reader lets callers cap bytes, nodes and nesting before decoding proceeds, and whose finish call insists the input holds exactly one value.",
+   "repo": "https://github.com/carabistouflette/goose-msgpack",
+   "url": "https://github.com/carabistouflette/goose-msgpack",
+   "page": "https://safdafang.github.io/goose-index/p/carabistouflette-goose-msgpack/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-11-07T22:34:04Z",
+   "created": "2026-11-07T18:19:01Z",
+   "stars": 0,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "msgpack",
+    "source": "github.com/carabistouflette/goose-msgpack",
+    "ref": "main",
+    "pinned": false,
+    "commit": null,
+    "line": "import msgpack from \"github.com/carabistouflette/goose-msgpack@main\";",
     "modules": [],
     "subdir": null
    }
@@ -3963,7 +4681,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.1.0-alpha.6",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:58:37Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.1.0-alpha.6",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:13Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.1.0-alpha.6",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:26Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "toml",
@@ -4086,7 +4826,32 @@
     ]
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "fail",
+     "ref": "v0.1.1",
+     "stage": "check",
+     "detail": "github.com/carabistouflette/goose-toml-edit/v0.1.1/toml_edit.goose:3: error: cannot find the module toml.source.editor, looked for",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:58:44Z"
+    },
+    "macos": {
+     "status": "fail",
+     "ref": "v0.1.1",
+     "stage": "check",
+     "detail": "github.com/carabistouflette/goose-toml-edit/v0.1.1/toml_edit.goose:3: error: cannot find the module toml.source.editor, looked for",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:21Z"
+    },
+    "windows": {
+     "status": "fail",
+     "ref": "v0.1.1",
+     "stage": "check",
+     "detail": "github.com/carabistouflette/goose-toml-edit/v0.1.1/toml_edit.goose:3: error: cannot find the module toml.source.editor, looked for",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:22Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "toml_edit",
@@ -4496,7 +5261,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.2.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:58:35Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.2.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:10Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.2.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:22Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "json_codec",
@@ -4886,7 +5673,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:58:34Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:08Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:18Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "config",
@@ -4898,6 +5707,59 @@
     "modules": [
      "config.toml"
     ],
+    "subdir": null
+   }
+  },
+  {
+   "id": "carabistouflette-goose-diff",
+   "name": "goose-diff",
+   "kind": "package",
+   "category": "text-and-templates",
+   "tags": [
+    "diff",
+    "patch",
+    "unified-diff",
+    "lcs",
+    "sparse"
+   ],
+   "description": "Byte-exact line diff library with explicit resource limits, returning minimal insertion and deletion edits, plus a separate opt-in sparse comparison strategy and unified patch rendering.",
+   "repo": "https://github.com/carabistouflette/goose-diff",
+   "url": "https://github.com/carabistouflette/goose-diff",
+   "page": "https://safdafang.github.io/goose-index/p/carabistouflette-goose-diff/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.1.0",
+   "tag_count": 4,
+   "default_branch": "main",
+   "last_commit": "2026-11-07T15:24:31Z",
+   "created": "2026-11-07T03:23:14Z",
+   "stars": 0,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [
+    "linux"
+   ],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "diff",
+    "source": "github.com/carabistouflette/goose-diff",
+    "ref": "v0.1.0",
+    "pinned": true,
+    "commit": "129dc794b62ad987784db0a1d52ef618c85fccf4",
+    "line": "import diff from \"github.com/carabistouflette/goose-diff@v0.1.0\";",
+    "modules": [],
     "subdir": null
    }
   },
@@ -5019,7 +5881,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.1.3",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:58:41Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.1.3",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:18Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.1.3",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:18Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "logger",
@@ -5289,7 +6173,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.1.1",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:58:36Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.1.1",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:12Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.1.1",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:24Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "semver",
@@ -5341,7 +6247,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:58:43Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:29Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:25Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "text",
@@ -5647,6 +6575,62 @@
     "line": null,
     "modules": [],
     "subdir": "age/impl/goose/sayableage"
+   }
+  },
+  {
+   "id": "carabistouflette-goose-regex",
+   "name": "goose-regex",
+   "kind": "binding",
+   "category": "text-and-templates",
+   "tags": [
+    "regex",
+    "pcre2",
+    "bytes",
+    "bounded"
+   ],
+   "description": "Byte-oriented regular expressions for Goose on the PCRE2 8-bit interpreter, with per-handle memory, work and depth limits and caller-owned capture offsets. Compiled patterns are reused across searches.",
+   "repo": "https://github.com/carabistouflette/goose-regex",
+   "url": "https://github.com/carabistouflette/goose-regex",
+   "page": "https://safdafang.github.io/goose-index/p/carabistouflette-goose-regex/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.1.0-alpha.1",
+   "tag_count": 1,
+   "default_branch": "main",
+   "last_commit": "2026-11-10T09:44:22Z",
+   "created": "2026-11-07T17:55:17Z",
+   "stars": 0,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [
+    "linux"
+   ],
+   "native": {
+    "c": false,
+    "cmake": true,
+    "system_libs": {
+     "linux": [
+      "libpcre2-dev"
+     ],
+     "macos": [],
+     "windows": []
+    },
+    "tools": [
+     "python3"
+    ]
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "regex",
+    "source": "github.com/carabistouflette/goose-regex",
+    "ref": "v0.1.0-alpha.1",
+    "pinned": true,
+    "commit": "eed3c9d11f28fea30d5f43aa72c77076ab85f1b2",
+    "line": "import regex from \"github.com/carabistouflette/goose-regex@v0.1.0-alpha.1\";",
+    "modules": [],
+    "subdir": null
    }
   },
   {
@@ -7527,6 +8511,57 @@
    "import": null
   },
   {
+   "id": "carabistouflette-goose-terminal",
+   "name": "goose-terminal",
+   "kind": "package",
+   "category": "gui-and-terminal",
+   "tags": [
+    "terminal",
+    "ansi",
+    "escaping",
+    "progress-bar",
+    "posix"
+   ],
+   "description": "Pure Goose module that escapes unsafe bytes and draws colored lines, ASCII grids, progress meters and spinners into caller buffers, with an optional POSIX layer for terminal detection and checked writes.",
+   "repo": "https://github.com/carabistouflette/goose-terminal",
+   "url": "https://github.com/carabistouflette/goose-terminal",
+   "page": "https://safdafang.github.io/goose-index/p/carabistouflette-goose-terminal/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.1.0-alpha.1",
+   "tag_count": 1,
+   "default_branch": "main",
+   "last_commit": "2026-11-07T00:13:01Z",
+   "created": "2026-11-06T23:30:44Z",
+   "stars": 0,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "terminal",
+    "source": "github.com/carabistouflette/goose-terminal",
+    "ref": "v0.1.0-alpha.1",
+    "pinned": true,
+    "commit": "9f00a40fc1f66520f723c28dab27861924ab181c",
+    "line": "import terminal from \"github.com/carabistouflette/goose-terminal@v0.1.0-alpha.1\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
    "id": "zhengsy-goose-tui",
    "name": "goose-tui",
    "kind": "package",
@@ -7597,6 +8632,57 @@
     "pinned": true,
     "commit": "7fe12131c2815282cb7d6f64ae7b99eedc5498ae",
     "line": "import tui from \"github.com/ZHENGSY/goose-tui@v0.1.0\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
+   "id": "binji-goose-imgui",
+   "name": "goose_imgui",
+   "kind": "package",
+   "category": "gui-and-terminal",
+   "tags": [
+    "immediate-mode",
+    "gui",
+    "game-ui",
+    "layout",
+    "flexbox"
+   ],
+   "description": "An immediate-mode GUI for game menus, HUDs and dialogs, with flexbox-style layout, themes per widget state, motion, gamepad focus navigation and developer widgets drawn through gfx2d.",
+   "repo": "https://github.com/binji/goose_imgui",
+   "url": "https://github.com/binji/goose_imgui",
+   "page": "https://safdafang.github.io/goose-index/p/binji-goose-imgui/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-11-06T07:26:25Z",
+   "created": "2026-11-06T07:28:21Z",
+   "stars": 1,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "imgui",
+    "source": "github.com/binji/goose_imgui",
+    "ref": "main",
+    "pinned": false,
+    "commit": null,
+    "line": "import imgui from \"github.com/binji/goose_imgui@main\";",
     "modules": [],
     "subdir": null
    }
@@ -8127,6 +9213,60 @@
    }
   },
   {
+   "id": "carabistouflette-goose-glob",
+   "name": "goose-glob",
+   "kind": "package",
+   "category": "os-and-system",
+   "tags": [
+    "glob",
+    "path-matching",
+    "file-collection",
+    "no-follow"
+   ],
+   "description": "Bounded byte-path glob matcher with a small explicit dialect and an optional collector that lists regular files beneath a directory without following symlinks. Work and size limits are enforced by a fuel counter.",
+   "repo": "https://github.com/carabistouflette/goose-glob",
+   "url": "https://github.com/carabistouflette/goose-glob",
+   "page": "https://safdafang.github.io/goose-index/p/carabistouflette-goose-glob/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.1.0",
+   "tag_count": 6,
+   "default_branch": "main",
+   "last_commit": "2026-11-07T15:52:24Z",
+   "created": "2026-11-06T19:30:47Z",
+   "stars": 0,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [
+    "linux"
+   ],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "glob",
+    "source": "github.com/carabistouflette/goose-glob",
+    "ref": "v0.1.0",
+    "pinned": true,
+    "commit": "5543007cc02e324c0fce51919291b40ffb2af922",
+    "line": "import glob from \"github.com/carabistouflette/goose-glob@v0.1.0\";",
+    "modules": [
+     "glob.walk"
+    ],
+    "subdir": null
+   }
+  },
+  {
    "id": "rekanalar-goose-glob",
    "name": "goose-glob",
    "kind": "package",
@@ -8243,7 +9383,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:58:36Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:11Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:23Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "process",
@@ -8252,6 +9414,56 @@
     "pinned": true,
     "commit": "470c23f8244d17ff2597bca3da35f3a98cc3ca50",
     "line": "import process from \"github.com/carabistouflette/goose-process@v0.1.0\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
+   "id": "carabistouflette-goose-task",
+   "name": "goose-task",
+   "kind": "package",
+   "category": "os-and-system",
+   "tags": [
+    "task-scheduler",
+    "dag",
+    "topological-sort",
+    "dependency-graph"
+   ],
+   "description": "A dependency-graph planner and caller-driven scheduler: it validates task DAGs with bounded limits, produces deterministic FIFO topological orders, and tracks success, failure and transitive skipping without doing any I/O.",
+   "repo": "https://github.com/carabistouflette/goose-task",
+   "url": "https://github.com/carabistouflette/goose-task",
+   "page": "https://safdafang.github.io/goose-index/p/carabistouflette-goose-task/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.1.0-alpha.1",
+   "tag_count": 1,
+   "default_branch": "main",
+   "last_commit": "2026-11-07T22:40:03Z",
+   "created": "2026-11-07T13:40:51Z",
+   "stars": 0,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "task",
+    "source": "github.com/carabistouflette/goose-task",
+    "ref": "v0.1.0-alpha.1",
+    "pinned": true,
+    "commit": "166b684ca96403fea94072cc8e0c630321fb832d",
+    "line": "import task from \"github.com/carabistouflette/goose-task@v0.1.0-alpha.1\";",
     "modules": [],
     "subdir": null
    }
@@ -8297,7 +9509,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.1.1",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:58:44Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.1.1",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:20Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.1.1",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:21Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "time",
@@ -8306,6 +9540,59 @@
     "pinned": true,
     "commit": "7c3f93cb8b398476c8ef88afe90204711ee26951",
     "line": "import time from \"github.com/carabistouflette/goose-time@v0.1.1\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
+   "id": "carabistouflette-goose-watch",
+   "name": "goose-watch",
+   "kind": "package",
+   "category": "os-and-system",
+   "tags": [
+    "inotify",
+    "filesystem",
+    "file-watching",
+    "directory-notifications",
+    "linux"
+   ],
+   "description": "Watches one or many nonrecursive directories through a noncopyable owner type, returning owned event names with explicit overflow reporting. Built on a small C layer over inotify.",
+   "repo": "https://github.com/carabistouflette/goose-watch",
+   "url": "https://github.com/carabistouflette/goose-watch",
+   "page": "https://safdafang.github.io/goose-index/p/carabistouflette-goose-watch/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.1.0-alpha.3",
+   "tag_count": 3,
+   "default_branch": "main",
+   "last_commit": "2026-11-07T17:43:52Z",
+   "created": "2026-11-07T02:47:36Z",
+   "stars": 0,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [
+    "linux"
+   ],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "watch",
+    "source": "github.com/carabistouflette/goose-watch",
+    "ref": "v0.1.0-alpha.3",
+    "pinned": true,
+    "commit": "db39c02739bc6e5301e1deedad0caba0e2f11188",
+    "line": "import watch from \"github.com/carabistouflette/goose-watch@v0.1.0-alpha.3\";",
     "modules": [],
     "subdir": null
    }
@@ -8590,7 +9877,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:58:40Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:16Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:15Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "fs",
@@ -8789,7 +10098,32 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.4.0",
+     "stage": "build",
+     "entry": "dap/src/main.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:58:59Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.4.0",
+     "stage": "build",
+     "entry": "dap/src/main.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:31Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.4.0",
+     "stage": "build",
+     "entry": "dap/src/main.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:55Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -9941,6 +11275,51 @@
    }
   },
   {
+   "id": "chrisx101010-flock",
+   "name": "flock",
+   "kind": "app",
+   "category": "domain-specific",
+   "tags": [
+    "blockchain",
+    "bft",
+    "consensus",
+    "state-transition",
+    "devnet",
+    "binary"
+   ],
+   "description": "A blockchain research devnet whose stack includes a Goose reference program for signed transactions, bounded payloads, account state transitions and canonical binary state encoding, alongside a Python four-validator BFT prototype.",
+   "repo": "https://github.com/ChrisX101010/flock",
+   "url": "https://github.com/ChrisX101010/flock",
+   "page": "https://safdafang.github.io/goose-index/p/chrisx101010-flock/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.1.0-devnet",
+   "tag_count": 1,
+   "default_branch": "master",
+   "last_commit": "2026-11-12T04:37:41Z",
+   "created": "2026-11-06T05:51:24Z",
+   "stars": 0,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": [
+     "python3"
+    ]
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
    "id": "aciru4l-barn",
    "name": "barn",
    "kind": "tool",
@@ -10075,6 +11454,55 @@
    "import": null
   },
   {
+   "id": "carabistouflette-goose-nest",
+   "name": "goose-nest",
+   "kind": "tool",
+   "category": "package-management",
+   "tags": [
+    "package-registry",
+    "sparse-index",
+    "honk",
+    "offline-resolution",
+    "cache"
+   ],
+   "description": "A package registry and standalone resolver client for Goose, serving static sparse indexes and checksum-verified source archives with lock-based offline builds. It is written in Goose with a small C layer for HTTP and extraction.",
+   "repo": "https://github.com/carabistouflette/goose-nest",
+   "url": "https://github.com/carabistouflette/goose-nest",
+   "page": "https://safdafang.github.io/goose-index/p/carabistouflette-goose-nest/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.1.0-alpha.1",
+   "tag_count": 1,
+   "default_branch": "main",
+   "last_commit": "2026-11-22T03:17:30Z",
+   "created": "2026-11-16T21:14:15Z",
+   "stars": 0,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": true,
+    "system_libs": {
+     "linux": [
+      "libarchive-dev",
+      "libcurl4-openssl-dev",
+      "libssl-dev",
+      "pkg-config"
+     ],
+     "macos": [],
+     "windows": []
+    },
+    "tools": [
+     "python3"
+    ]
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
    "id": "sstadick-gooseverse",
    "name": "gooseverse",
    "kind": "tool",
@@ -10166,7 +11594,34 @@
     ]
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.4.0",
+     "stage": "build",
+     "entry": "honk.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:58:47Z"
+    },
+    "macos": {
+     "status": "check",
+     "ref": "v0.4.0",
+     "stage": "build",
+     "detail": "/private/carabistouflette-honk/repo/native/platform.c:94:45: error: use of undeclared identifier 'O_NOFOLLOW'",
+     "entry": "honk.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:15Z"
+    },
+    "windows": {
+     "status": "check",
+     "ref": "v0.4.0",
+     "stage": "build",
+     "detail": "/carabistouflette-honk/repo/native/platform.c(9,10): fatal error: 'dirent.h' file not found",
+     "entry": "honk.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:29Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -12411,7 +13866,26 @@
     "tools": []
    },
    "upstream_fork": "Opt-in isolated pure-Goose package instances; feature conditions on package graph declarations; cargo-style package identity.",
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "a fork of the compiler",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:58:44Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "a fork of the compiler",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:21Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "a fork of the compiler",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:22Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -12452,7 +13926,26 @@
     "tools": []
    },
    "upstream_fork": "Goose language server written in Goose (tools/lsp) and Nix packages.",
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "a fork of the compiler",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:58:47Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "a fork of the compiler",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:15Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "a fork of the compiler",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:29Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -12494,7 +13987,26 @@
     "tools": []
    },
    "upstream_fork": "Split C builds with content-hashed object caching, faster typechecking, and the par for parallel loop and racy views with shared atomic words.",
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "a fork of the compiler",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:58:47Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "a fork of the compiler",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:15Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "a fork of the compiler",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:29Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -12535,7 +14047,26 @@
     "tools": []
    },
    "upstream_fork": "Language server hover headers show const initializer values.",
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "a fork of the compiler",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:58:47Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "a fork of the compiler",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:15Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "a fork of the compiler",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:29Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -12576,7 +14107,26 @@
     "tools": []
    },
    "upstream_fork": "Blocking TCP sockets as a stdlib net module, later moved into an opt-in package.",
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "a fork of the compiler",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:58:47Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "a fork of the compiler",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:15Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "a fork of the compiler",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:29Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -12801,7 +14351,26 @@
     "tools": []
    },
    "upstream_fork": "Experimental --m32 mode emitting 32-bit C for MCUs and wasm32; static .bss data stacks with compile-time sizing and software overflow checks.",
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "a fork of the compiler",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:58:47Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "a fork of the compiler",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:15Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "a fork of the compiler",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:29Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -13638,6 +15207,47 @@
    "import": null
   },
   {
+   "id": "allbinary-allbinary-platform-goose",
+   "name": "AllBinary-Platform-Goose",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "generated-code",
+    "java-port",
+    "game-engine",
+    "j2me"
+   ],
+   "description": "Machine-generated Goose translations of the AllBinary Platform's Java and J2ME libraries, covering logging, threads, caches and collections, so developers can skip the code generation step.",
+   "repo": "https://github.com/AllBinary/AllBinary-Platform-Goose",
+   "url": "https://github.com/AllBinary/AllBinary-Platform-Goose",
+   "page": "https://safdafang.github.io/goose-index/p/allbinary-allbinary-platform-goose/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-11-30T12:54:11Z",
+   "created": "2026-11-17T09:00:33Z",
+   "stars": 1,
+   "license": "other",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
    "id": "haseeb-heaven-awesome-goose",
    "name": "awesome-goose",
    "kind": "app",
@@ -13771,6 +15381,56 @@
      "ran_at": "2026-12-02T07:11:11Z"
     }
    },
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "ddawnlll-bar",
+   "name": "bar",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "wayland",
+    "panel",
+    "activity-monitor",
+    "c-interop",
+    "layer-shell"
+   ],
+   "description": "A Wayland panel with launcher, taskbar, tray and audio/network popups, plus an activity monitor and settings window, built as one binary with a thin C bridge over the Wayland and D-Bus libraries.",
+   "repo": "https://github.com/ddawnlll/bar",
+   "url": "https://github.com/ddawnlll/bar",
+   "page": "https://safdafang.github.io/goose-index/p/ddawnlll-bar/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.1.3",
+   "tag_count": 3,
+   "default_branch": "main",
+   "last_commit": "2026-11-28T11:13:26Z",
+   "created": "2026-11-27T20:27:00Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [
+    "linux"
+   ],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [
+      "libdbus-1-dev",
+      "libfreetype-dev",
+      "libpng-dev",
+      "libwayland-dev",
+      "libxkbcommon-dev"
+     ],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
    "requires": [],
    "import": null
   },
@@ -14050,6 +15710,56 @@
    "import": null
   },
   {
+   "id": "ddawnlll-ddesktop",
+   "name": "ddesktop",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "wayland",
+    "wlroots",
+    "compositor",
+    "desktop",
+    "c-abi"
+   ],
+   "description": "A single-process Wayland desktop in which compositor, window manager, bar, launcher and lock screen share one scene. Goose holds the pure state machine while a thin C wlroots layer handles rendering and input.",
+   "repo": "https://github.com/ddawnlll/ddesktop",
+   "url": "https://github.com/ddawnlll/ddesktop",
+   "page": "https://safdafang.github.io/goose-index/p/ddawnlll-ddesktop/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.4.0",
+   "tag_count": 10,
+   "default_branch": "main",
+   "last_commit": "2026-11-30T23:42:38Z",
+   "created": "2026-11-30T22:54:26Z",
+   "stars": 0,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [
+      "libegl-dev",
+      "libfreetype-dev",
+      "libgles2-mesa-dev",
+      "libpng-dev",
+      "libwayland-dev",
+      "libwlroots-0.20-dev",
+      "libxkbcommon-dev"
+     ],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
    "id": "sco3-dom-json",
    "name": "dom-json",
    "kind": "app",
@@ -14304,6 +16014,50 @@
    "import": null
   },
   {
+   "id": "chrisx101010-gander",
+   "name": "gander",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "event-processing",
+    "ndjson",
+    "state-reduction",
+    "streaming",
+    "bounded-memory"
+   ],
+   "description": "A command-line reducer that reads NDJSON event streams and emits deterministic latest-wins state snapshots per window, with fixed per-record and per-window memory limits and a strict validation mode.",
+   "repo": "https://github.com/ChrisX101010/gander",
+   "url": "https://github.com/ChrisX101010/gander",
+   "page": "https://safdafang.github.io/goose-index/p/chrisx101010-gander/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v1.0.0",
+   "tag_count": 2,
+   "default_branch": "master",
+   "last_commit": "2026-11-06T04:57:52Z",
+   "created": "2026-11-05T17:54:29Z",
+   "stars": 0,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": [
+     "python3"
+    ]
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
    "id": "rosaaalfi-genovizaquest",
    "name": "GenovizaQuest",
    "kind": "app",
@@ -14547,7 +16301,34 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "entry": "check.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:58:42Z"
+    },
+    "macos": {
+     "status": "check",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "detail": "/carabistouflette-goose-check/repo/native/caller.c:52:33: error: use of undeclared identifier 'SI_KERNEL'",
+     "entry": "check.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:26Z"
+    },
+    "windows": {
+     "status": "check",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "detail": "/carabistouflette-goose-check/repo/native/caller.c(12,10): fatal error: 'sys/wait.h' file not found",
+     "entry": "check.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:06Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -14687,6 +16468,97 @@
      "ran_at": "2026-12-02T07:00:41Z"
     }
    },
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "bkase-goose-jq",
+   "name": "goose-jq",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "jq",
+    "json",
+    "ndjson",
+    "streaming",
+    "interpreter"
+   ],
+   "description": "A jq-language interpreter that filters JSON, NDJSON and streamed documents from one executable, built for low memory use and compatible with jaq's extended values.",
+   "repo": "https://github.com/bkase/goose-jq",
+   "url": "https://github.com/bkase/goose-jq",
+   "page": "https://safdafang.github.io/goose-index/p/bkase-goose-jq/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-11-09T10:30:39Z",
+   "created": "2026-11-09T12:00:44Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [
+    "linux",
+    "macos"
+   ],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "d12programmer-goose-llama",
+   "name": "goose-llama",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "llama",
+    "inference",
+    "gguf",
+    "cuda",
+    "cpu-inference"
+   ],
+   "description": "A GGUF model inference program for qwen2 and llama models, reimplemented in Goose, running on the CPU with an optional CUDA path using Goose cuda kernels for quantized matrix multiplication.",
+   "repo": "https://github.com/D12PROGRAMMER/goose-llama",
+   "url": "https://github.com/D12PROGRAMMER/goose-llama",
+   "page": "https://safdafang.github.io/goose-index/p/d12programmer-goose-llama/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-11-04T06:55:50Z",
+   "created": "2026-11-04T01:19:47Z",
+   "stars": 0,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [
+    "windows"
+   ],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": [
+     "nvcc"
+    ]
+   },
+   "upstream_fork": null,
+   "compat": null,
    "requires": [],
    "import": null
   },
@@ -14918,7 +16790,32 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "ref": "main",
+     "stage": "entry",
+     "reason": "no single program file with `fn main` was found (a library, a WebAssembly module, or several programs); compat.entry in the entry file can name one",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:58:47Z"
+    },
+    "macos": {
+     "status": "skip",
+     "ref": "main",
+     "stage": "entry",
+     "reason": "no single program file with `fn main` was found (a library, a WebAssembly module, or several programs); compat.entry in the entry file can name one",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:15Z"
+    },
+    "windows": {
+     "status": "skip",
+     "ref": "main",
+     "stage": "entry",
+     "reason": "no single program file with `fn main` was found (a library, a WebAssembly module, or several programs); compat.entry in the entry file can name one",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:57:30Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -14994,6 +16891,55 @@
      "ran_at": "2026-11-30T14:27:17Z"
     }
    },
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "carabistouflette-goose-search",
+   "name": "goose-search",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "regex",
+    "file-search",
+    "glob",
+    "cli",
+    "pcre2"
+   ],
+   "description": "A bounded command-line file search that compiles one byte regex, selects files by path glob, and prints the first match per matching line with escaped output and fixed resource limits.",
+   "repo": "https://github.com/carabistouflette/goose-search",
+   "url": "https://github.com/carabistouflette/goose-search",
+   "page": "https://safdafang.github.io/goose-index/p/carabistouflette-goose-search/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.1.0-alpha.2",
+   "tag_count": 2,
+   "default_branch": "main",
+   "last_commit": "2026-11-10T09:44:28Z",
+   "created": "2026-11-07T19:57:22Z",
+   "stars": 0,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [
+    "linux"
+   ],
+   "native": {
+    "c": true,
+    "cmake": true,
+    "system_libs": {
+     "linux": [
+      "libpcre2-dev",
+      "pkg-config"
+     ],
+     "macos": [],
+     "windows": []
+    },
+    "tools": [
+     "python3"
+    ]
+   },
+   "upstream_fork": null,
+   "compat": null,
    "requires": [],
    "import": null
   },
@@ -15213,6 +17159,91 @@
      "ran_at": "2026-12-02T06:53:41Z"
     }
    },
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "buddy502-goose-game",
+   "name": "goose_game",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "windows-api",
+    "win32",
+    "game",
+    "gui"
+   ],
+   "description": "A small Windows program in Goose that loads a system font with AddFontResourceExW and opens a window, the start of a text-based game built on the Win32 API.",
+   "repo": "https://github.com/buddy502/goose_game",
+   "url": "https://github.com/buddy502/goose_game",
+   "page": "https://safdafang.github.io/goose-index/p/buddy502-goose-game/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-12-01T04:08:38Z",
+   "created": "2026-11-29T04:29:51Z",
+   "stars": 0,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [
+    "windows"
+   ],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "clover1980-goose-llm",
+   "name": "goose_llm",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "llm",
+    "inference",
+    "transformer",
+    "bpe",
+    "llama2"
+   ],
+   "description": "A small Llama-architecture inference program whose frontend loop is in Goose and whose transformer math lives in a C header, loading memory-mapped weights and a BPE tokenizer.",
+   "repo": "https://github.com/clover1980/goose_llm",
+   "url": "https://github.com/clover1980/goose_llm",
+   "page": "https://safdafang.github.io/goose-index/p/clover1980-goose-llm/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-11-21T16:07:51Z",
+   "created": "2026-11-21T12:07:23Z",
+   "stars": 0,
+   "license": "Unlicense",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
    "requires": [],
    "import": null
   },
@@ -16416,6 +18447,48 @@
    "import": null
   },
   {
+   "id": "bluewater0121-mayoi-goose",
+   "name": "Mayoi-Goose",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "editor",
+    "ide",
+    "windows",
+    "vim",
+    "win32"
+   ],
+   "description": "A Windows code editor written in Goose, with a file explorer, tabs, Vim keybindings, syntax highlighting, source control panels and Chinese, English and Japanese interface text.",
+   "repo": "https://github.com/bluewater0121/Mayoi-Goose",
+   "url": "https://github.com/bluewater0121/Mayoi-Goose",
+   "page": "https://safdafang.github.io/goose-index/p/bluewater0121-mayoi-goose/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "master",
+   "last_commit": "2026-11-24T07:00:17Z",
+   "created": "2026-11-24T00:24:07Z",
+   "stars": 0,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
    "id": "mrfentmen-meta-os",
    "name": "meta-os",
    "kind": "app",
@@ -17143,6 +19216,48 @@
      "ran_at": "2026-11-30T14:28:54Z"
     }
    },
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "ddawnlll-sketchdl",
+   "name": "SketchDL",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "youtube",
+    "downloader",
+    "sqlite",
+    "yt-dlp",
+    "http-server"
+   ],
+   "description": "A single-owner web app that queues YouTube video downloads through yt-dlp and verifies H.264/AAC MP4 output with ffprobe. Its server, auth and SQLite layer are written in Goose, with C limited to SQLite and process handling.",
+   "repo": "https://github.com/ddawnlll/SketchDL",
+   "url": "https://github.com/ddawnlll/SketchDL",
+   "page": "https://safdafang.github.io/goose-index/p/ddawnlll-sketchdl/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "master",
+   "last_commit": "2026-11-12T19:09:23Z",
+   "created": "2026-11-12T17:58:05Z",
+   "stars": 0,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
    "requires": [],
    "import": null
   },
@@ -18002,6 +20117,48 @@
      "ran_at": "2026-11-30T14:27:09Z"
     }
    },
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "codynnyt-goose-tutorial-and-benchmarks",
+   "name": "goose-tutorial-and-benchmarks",
+   "kind": "learning-resource",
+   "category": "benchmarks",
+   "tags": [
+    "binary-search-tree",
+    "arena",
+    "rust-comparison",
+    "cpp-comparison",
+    "tutorial"
+   ],
+   "description": "Two small Goose examples, a row-blur filter and a binary search tree in a node pool, plus a timing comparison of the tree against Rust arena and C++ per-node versions.",
+   "repo": "https://github.com/CodynnYT/goose-tutorial-and-benchmarks",
+   "url": "https://github.com/CodynnYT/goose-tutorial-and-benchmarks",
+   "page": "https://safdafang.github.io/goose-index/p/codynnyt-goose-tutorial-and-benchmarks/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-11-18T12:10:55Z",
+   "created": "2026-11-18T12:10:04Z",
+   "stars": 1,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
    "requires": [],
    "import": null
   },
