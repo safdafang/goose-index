@@ -4011,6 +4011,64 @@
     "ran_at": "2026-11-23T13:39:50Z"
    }
   },
+  "projekt-28-10-projekt": {
+   "linux": {
+    "status": "pass",
+    "ref": "main",
+    "entry": "Języki/Goose/sito.goose",
+    "stage": "build",
+    "seconds": 1.6,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:12:44Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "main",
+    "entry": "Języki/Goose/sito.goose",
+    "stage": "build",
+    "seconds": 15.7,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:11:15Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "main",
+    "entry": "Języki/Goose/sito.goose",
+    "stage": "build",
+    "seconds": 2.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:11:24Z"
+   }
+  },
+  "pxblaze-goose-qt": {
+   "linux": {
+    "status": "pass",
+    "ref": "v1.0.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 3.7,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:12:13Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v1.0.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 12.6,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:11:11Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v1.0.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 4.9,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:11:50Z"
+   }
+  },
   "qs-goose-term": {
    "linux": {
     "status": "pass",
@@ -4916,6 +4974,26 @@
     "ran_at": "2026-12-02T06:57:02Z"
    }
   },
+  "robertflorin15-goose-embedded": {
+   "linux": {
+    "status": "skip",
+    "reason": "a patch set for the compiler targeting embedded hardware",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:12:24Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a patch set for the compiler targeting embedded hardware",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:10:57Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a patch set for the compiler targeting embedded hardware",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:11:20Z"
+   }
+  },
   "robtandy-goose": {
    "linux": {
     "status": "skip",
@@ -4956,6 +5034,35 @@
     "ran_at": "2026-11-30T14:27:59Z"
    }
   },
+  "rogpeppe-gooson": {
+   "linux": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:12:45Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:11:16Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.2,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:11:25Z"
+   }
+  },
   "romanpro100-goose-zed-extension": {
    "macos": {
     "status": "skip",
@@ -4974,6 +5081,26 @@
     "reason": "an editor is not built",
     "goose": "v2026.4",
     "ran_at": "2026-11-30T14:27:59Z"
+   }
+  },
+  "rosaaalfi-genovizaquest": {
+   "linux": {
+    "status": "skip",
+    "reason": "a project with a separate Elysia frontend and a vendored C dependency; not a library",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:12:24Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a project with a separate Elysia frontend and a vendored C dependency; not a library",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:10:57Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a project with a separate Elysia frontend and a vendored C dependency; not a library",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:11:20Z"
    }
   },
   "ruslano69-lz78-goose": {
@@ -5064,6 +5191,26 @@
     "ran_at": "2026-11-30T14:32:41Z"
    }
   },
+  "s2lq-awl": {
+   "linux": {
+    "status": "skip",
+    "reason": "a desktop browser needing Windows and the WebView2 runtime",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:12:13Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a desktop browser needing Windows and the WebView2 runtime",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:11:11Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a desktop browser needing Windows and the WebView2 runtime",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:11:50Z"
+   }
+  },
   "salahraja-football-scores": {
    "macos": {
     "status": "skip",
@@ -5082,6 +5229,55 @@
     "reason": "a web site; its Goose part is a build step",
     "goose": "v2026.4",
     "ran_at": "2026-11-30T14:27:59Z"
+   }
+  },
+  "satyaprakashere-homework": {
+   "linux": {
+    "status": "skip",
+    "reason": "a learning resource is not built",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:12:45Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a learning resource is not built",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:11:16Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a learning resource is not built",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:11:25Z"
+   }
+  },
+  "sco3-dom-json": {
+   "linux": {
+    "status": "pass",
+    "ref": "main",
+    "entry": "main.goose",
+    "stage": "build",
+    "seconds": 1.9,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:12:26Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "main",
+    "entry": "main.goose",
+    "stage": "build",
+    "seconds": 12.9,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:11:11Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "main",
+    "entry": "main.goose",
+    "stage": "build",
+    "seconds": 2.5,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:11:24Z"
    }
   },
   "scottc-goose-roc": {
@@ -5108,6 +5304,66 @@
     "stage": "entry",
     "goose": "v2026.4",
     "ran_at": "2026-11-30T14:28:00Z"
+   }
+  },
+  "scriptmaster-dotgoose": {
+   "linux": {
+    "status": "skip",
+    "reason": "a compiler from another language to Goose",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:12:13Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a compiler from another language to Goose",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:11:11Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a compiler from another language to Goose",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:11:50Z"
+   }
+  },
+  "scriptmaster-goose-zed-hiliter": {
+   "linux": {
+    "status": "skip",
+    "reason": "an editor extension",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:12:13Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "an editor extension",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:11:11Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "an editor extension",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:11:50Z"
+   }
+  },
+  "scriptmaster-gooslings": {
+   "linux": {
+    "status": "skip",
+    "reason": "a collection of intentionally broken exercises with no buildable entry point",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:12:26Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a collection of intentionally broken exercises with no buildable entry point",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:11:11Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a collection of intentionally broken exercises with no buildable entry point",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:11:24Z"
    }
   },
   "shetautnetjer-goose-lsp": {
@@ -6372,6 +6628,6 @@
   }
  },
  "goose": "v2026.4",
- "ran_at": "2026-12-02T07:06:09Z",
- "run_url": "https://github.com/safdafang/goose-index/actions/runs/46829520018"
+ "ran_at": "2026-12-02T07:12:56Z",
+ "run_url": "https://github.com/safdafang/goose-index/actions/runs/46830489699"
 }
