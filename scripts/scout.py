@@ -49,7 +49,8 @@ SOURCES = ("repos", "topics", "code", "forks", "tracker")
 SELF = "safdafang/goose-index"  # this repository, which has the Goose topics too; GITHUB_REPOSITORY wins in Actions
 INCIDENTAL_FILES, INCIDENTAL_OF = 3, 300  # up to this many .goose files among at least this many files
 # Reading a repository takes 2-10 REST calls, and the workflow's token has 1,000 an hour. A run reads
-# at most this many and queues the rest for the next run, so a backlog drains over a few weeks.
+# at most this many and queues the rest; the workflow then starts a --queue-only run, which skips the
+# hours of code search, and so on until the queue is empty.
 MAX_INSPECT = 250
 # Sources in the order their finds turn out to be Goose projects; name search is mostly namesakes.
 PRIORITY = ("topic", "code-search", "upstream", "readme-of", "fork-of", "repo-search")
@@ -409,8 +410,10 @@ def main():
     ap.add_argument("--since", help="YYYY-MM-DD; default: two days before the last run, so runs overlap")
     ap.add_argument("--sources", default=",".join(SOURCES), help=f"comma-separated: {','.join(SOURCES)}")
     ap.add_argument("--dry-run", action="store_true", help="do not record anything in discovery/scouted.json")
+    ap.add_argument("--queue-only", action="store_true",
+                    help="search nothing, only read what earlier runs queued; the next full run still looks back to the last one")
     a = ap.parse_args()
-    sources = {s.strip() for s in a.sources.split(",") if s.strip()}
+    sources = set() if a.queue_only else {s.strip() for s in a.sources.split(",") if s.strip()}
     if sources - set(SOURCES):
         sys.exit(f"unknown sources: {sorted(sources - set(SOURCES))}")
     state = load_state()
@@ -473,7 +476,8 @@ def main():
         pathlib.Path(a.report).write_text(report(records, since, failed, rechecked, len(queued)), encoding="utf-8")
     state["pending"] = {k: {"name": found[k]["name"], "sources": found[k]["sources"]} for k in sorted(queued)}
     if not a.dry_run:
-        state["last_run"] = stamp
+        if not a.queue_only:
+            state["last_run"] = stamp
         state["repos"] = dict(sorted(state["repos"].items()))
         STATE.write_text(json.dumps(state, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     for f in failed:
@@ -481,7 +485,8 @@ def main():
     out = os.environ.get("GITHUB_OUTPUT")
     if out:
         with open(out, "a", encoding="utf-8") as f:
-            f.write(f"count={len(records)}\nsince={since}\nfailed={len(failed)}\nqueued={len(queued)}\n")
+            f.write(f"count={len(records)}\nsince={since}\nfailed={len(failed)}\nqueued={len(queued)}\n"
+                    f"read={len(todo)}\n")
 
 
 if __name__ == "__main__":

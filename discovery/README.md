@@ -69,8 +69,10 @@ weeks. Delete a repository's record to have it looked at on the next run.
 
 A run reads at most 250 repositories, because the workflow's token gets 1,000 API calls an hour. Finds
 from topics, code search, the upstream tracker and README links are read before those from name search,
-which are mostly namesakes. The rest wait in `scouted.json` under `pending`, and the next run starts with
-them, so the first runs work through a backlog over a few weeks.
+which are mostly namesakes. The rest wait in `scouted.json` under `pending`, and the run then starts a
+queue-only run (`scout.py --queue-only`), which searches nothing, since code search alone takes hours,
+and reads the next 250. Runs keep starting each other until the queue is empty, about one an hour
+because of the API limit. A run that fails, or reads nothing, stops the chain.
 
 Run it by hand with `--dry-run` to see the report without recording anything, `--since YYYY-MM-DD` to look
 further back, and `--sources` to pick searches. `--json` writes the candidates with what was read about

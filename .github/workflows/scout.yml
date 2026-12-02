@@ -16,6 +16,11 @@ on:
         description: "Look at what changed since this date, YYYY-MM-DD (empty: since the last run)"
         required: false
         default: ""
+      queue_only:
+        description: "Search nothing, only read what earlier runs queued"
+        type: boolean
+        required: false
+        default: false
 
 permissions:
   contents: write
@@ -50,9 +55,10 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           SINCE: ${{ inputs.since }}
+          QUEUE_ONLY: ${{ inputs.queue_only && '1' || '' }}
         run: |
           python scripts/scout.py --report "$RUNNER_TEMP/scout.md" --json "$RUNNER_TEMP/scout.json" \
-            ${SINCE:+--since "$SINCE"}
+            ${SINCE:+--since "$SINCE"} ${QUEUE_ONLY:+--queue-only}
 
       - name: Judge them with a model
         id: judge
@@ -186,3 +192,16 @@ jobs:
           git commit -m "Record the scout's findings"
           git pull --rebase origin main
           git push origin HEAD:main
+
+      # Read the rest of the queue without searching again. The next run waits in the concurrency
+      # group until this one ends, then waits out the hourly API limit itself if it has to.
+      - name: Keep going while the queue lasts
+        if: >-
+          success() && steps.scout.outputs.queued != '0' && steps.scout.outputs.queued != '' &&
+          steps.scout.outputs.read != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          QUEUED: ${{ steps.scout.outputs.queued }}
+        run: |
+          echo "$QUEUED repositories still queued; starting a queue-only run"
+          gh workflow run scout.yml --ref main -f queue_only=true
