@@ -3084,6 +3084,26 @@
     "ran_at": "2026-11-30T14:27:51Z"
    }
   },
+  "letslearnthelondon-gram-goose-extension": {
+   "linux": {
+    "status": "skip",
+    "reason": "an editor extension",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:08:53Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "an editor extension",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:07:23Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "an editor extension",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:07:53Z"
+   }
+  },
   "lightspeedc-20261101-research-goose-language": {
    "linux": {
     "status": "skip",
@@ -3551,6 +3571,35 @@
     "ran_at": "2026-11-23T13:39:29Z"
    }
   },
+  "mariusgxt-zoo-launcher": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.1.1",
+    "entry": "zoo.goose",
+    "stage": "build",
+    "seconds": 8.0,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:19:22Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.1.1",
+    "entry": "zoo.goose",
+    "stage": "build",
+    "seconds": 16.4,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:07:40Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.1.1",
+    "entry": "zoo.goose",
+    "stage": "build",
+    "seconds": 6.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:07:57Z"
+   }
+  },
   "mas-bandwidth-schema": {
    "linux": {
     "status": "skip",
@@ -3642,6 +3691,46 @@
     "ran_at": "2026-11-30T14:27:56Z"
    }
   },
+  "mewhhaha-soyouwannagame-dev": {
+   "linux": {
+    "status": "skip",
+    "reason": "a web site whose Goose demos need a Cloudflare build pipeline, not a standalone buildable program",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:08:53Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a web site whose Goose demos need a Cloudflare build pipeline, not a standalone buildable program",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:07:23Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a web site whose Goose demos need a Cloudflare build pipeline, not a standalone buildable program",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:07:53Z"
+   }
+  },
+  "mewhhaha-squid-lang": {
+   "linux": {
+    "status": "skip",
+    "reason": "a compiler for another language, with the Goose port in a subdirectory",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:08:53Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a compiler for another language, with the Goose port in a subdirectory",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:07:23Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a compiler for another language, with the Goose port in a subdirectory",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:07:53Z"
+   }
+  },
   "mg3994-ideatoapp": {
    "macos": {
     "status": "skip",
@@ -3682,6 +3771,26 @@
     "ran_at": "2026-11-30T14:32:21Z"
    }
   },
+  "mightypancake-aoc-2025": {
+   "linux": {
+    "status": "skip",
+    "reason": "a learning resource is not built",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:08:53Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a learning resource is not built",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:07:23Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a learning resource is not built",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:07:53Z"
+   }
+  },
   "mopsgamer-spacelint": {
    "linux": {
     "status": "pass",
@@ -3709,6 +3818,35 @@
     "seconds": 1.8,
     "goose": "v2026.4",
     "ran_at": "2026-12-02T06:53:40Z"
+   }
+  },
+  "mossajehad-loose-goose": {
+   "linux": {
+    "status": "pass",
+    "ref": "main",
+    "entry": "rock_paper_scissors.goose",
+    "stage": "build",
+    "seconds": 1.7,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:08:52Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "main",
+    "entry": "rock_paper_scissors.goose",
+    "stage": "build",
+    "seconds": 18.2,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:07:45Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "main",
+    "entry": "rock_paper_scissors.goose",
+    "stage": "build",
+    "seconds": 2.2,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:08:07Z"
    }
   },
   "mrewyorg-goose-discord": {
@@ -3761,6 +3899,46 @@
     "reason": "a multi-language platform; its Goose services have no single entry point",
     "goose": "v2026.4",
     "ran_at": "2026-11-30T14:27:56Z"
+   }
+  },
+  "munaalaneme-grain-vibecoded-video-and-audio-editor": {
+   "linux": {
+    "status": "skip",
+    "reason": "a Rust application whose Goose part is optional and built only with a feature flag",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:19:22Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a Rust application whose Goose part is optional and built only with a feature flag",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:07:40Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a Rust application whose Goose part is optional and built only with a feature flag",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:07:57Z"
+   }
+  },
+  "n19htfall-octodot": {
+   "linux": {
+    "status": "skip",
+    "reason": "a macOS input method app with an IME host, which cannot be checked by a headless compile",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:08:52Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a macOS input method app with an IME host, which cannot be checked by a headless compile",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:07:45Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a macOS input method app with an IME host, which cannot be checked by a headless compile",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:08:07Z"
    }
   },
   "nandi-conda-quack": {
@@ -6628,6 +6806,6 @@
   }
  },
  "goose": "v2026.4",
- "ran_at": "2026-12-02T07:12:56Z",
- "run_url": "https://github.com/safdafang/goose-index/actions/runs/46830489699"
+ "ran_at": "2026-12-02T07:19:32Z",
+ "run_url": "https://github.com/safdafang/goose-index/actions/runs/46829993671"
 }
