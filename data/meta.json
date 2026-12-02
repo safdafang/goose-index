@@ -1,6 +1,6 @@
 {
  "version": 1,
- "fetched_at": "2026-12-02T06:58:21Z",
+ "fetched_at": "2026-12-02T07:00:39Z",
  "entries": {
   "a55uka-zed-goose": {
    "exists": true,
@@ -473,6 +473,19 @@
    "upstream_description": null,
    "last_commit": "2026-11-05T20:50:09Z"
   },
+  "cilie23-can-anything-beat-c": {
+   "exists": true,
+   "repo_id": "R_kgDOV3bfNQ",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-11-22T09:41:16Z",
+   "stars": 0,
+   "archived": false,
+   "license": "none",
+   "upstream_description": "can-anything-beat-c",
+   "last_commit": "2026-12-01T20:24:50Z"
+  },
   "clintecker-goose-date": {
    "exists": true,
    "repo_id": "R_kgDOVcUtZw",
@@ -610,6 +623,19 @@
    "upstream_description": "Implementation and benchmarking of the Bybit feed protection component in Goose",
    "last_commit": "2026-10-28T09:53:45Z"
   },
+  "dadyutenga-research": {
+   "exists": true,
+   "repo_id": "R_kgDOVmovHA",
+   "default_branch": "master",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-11-07T22:49:59Z",
+   "stars": 0,
+   "archived": false,
+   "license": "MIT",
+   "upstream_description": null,
+   "last_commit": "2026-11-07T22:55:34Z"
+  },
   "dan-stowell-goose": {
    "exists": true,
    "repo_id": "R_kgDOVWRdQw",
@@ -678,6 +704,20 @@
    "last_commit": "2026-10-25T11:48:33Z",
    "latest_tag_commit": "3a7192e5082c5270f61804b3f0436c4725931fc2"
   },
+  "devjysh-rivet": {
+   "exists": true,
+   "repo_id": "R_kgDOVqLL8g",
+   "default_branch": "main",
+   "latest_tag": "v0.1.0",
+   "tag_count": 1,
+   "created": "2026-11-11T04:15:57Z",
+   "stars": 0,
+   "archived": false,
+   "license": "MIT",
+   "upstream_description": null,
+   "last_commit": "2026-11-21T16:10:59Z",
+   "latest_tag_commit": "ff5ce3a3471627b0c860087bfd76c802d31c4897"
+  },
   "diddy62626-goose-skills": {
    "exists": true,
    "repo_id": "R_kgDOVwLZYw",
@@ -690,6 +730,19 @@
    "license": "MIT",
    "upstream_description": "AI-agent skills for the Goose programming language: 17 categories, 77 skill files covering the memory model, arrays, references, stdlib, tooling, performance and more. Source-grounded in aardappel/goose docs.",
    "last_commit": "2026-11-16T09:58:59Z"
+  },
+  "dnf-sayable": {
+   "exists": true,
+   "repo_id": "R_kgDOVXCsnw",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-10-25T17:20:06Z",
+   "stars": 0,
+   "archived": false,
+   "license": "MIT",
+   "upstream_description": null,
+   "last_commit": "2026-10-28T08:52:32Z"
   },
   "elcharitas-goose-bio": {
    "exists": true,

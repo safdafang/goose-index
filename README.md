@@ -6,7 +6,7 @@
 <p align="center">
   <a href="https://github.com/safdafang/goose-index/actions/workflows/update.yml"><img alt="update" src="https://github.com/safdafang/goose-index/actions/workflows/update.yml/badge.svg"></a>
   <a href="https://github.com/safdafang/goose-index/actions/workflows/compat.yml"><img alt="compat" src="https://github.com/safdafang/goose-index/actions/workflows/compat.yml/badge.svg"></a>
-  <a href="#contents"><img alt="212 entries" src="https://img.shields.io/badge/entries-212-5E8C61"></a>
+  <a href="#contents"><img alt="216 entries" src="https://img.shields.io/badge/entries-216-5E8C61"></a>
   <a href="https://safdafang.github.io/goose-index/compat/"><img alt="tested against Goose v2026.4" src="https://img.shields.io/badge/goose-v2026.4-F28C28"></a>
   <a href="#licence"><img alt="Licence: MIT and CC0" src="https://img.shields.io/badge/licence-MIT%20%2B%20CC0-blue"></a>
 </p>
@@ -20,7 +20,7 @@ Libraries, tools, editor plugins, programs and guides for the [Goose programming
 
 | Packages | Bindings | Tools | Editors | Apps | Forks | Learning | **Total** |
 |--:|--:|--:|--:|--:|--:|--:|--:|
-| 85 | 12 | 22 | 8 | 56 | 11 | 18 | **212** |
+| 86 | 12 | 22 | 8 | 58 | 11 | 19 | **216** |
 
 ## Legend
 
@@ -39,7 +39,7 @@ Libraries, tools, editor plugins, programs and guides for the [Goose programming
 - [Databases](#databases) (3)
 - [Compression and archives](#compression-and-archives) (7)
 - [Encoding and serialization](#encoding-and-serialization) (18)
-- [Text and templates](#text-and-templates) (7)
+- [Text and templates](#text-and-templates) (8)
 - [Math and science](#math-and-science) (11)
 - [Graphics, audio and games](#graphics-audio-and-games) (11)
 - [GUI and terminal UI](#gui-and-terminal-ui) (4)
@@ -53,8 +53,8 @@ Libraries, tools, editor plugins, programs and guides for the [Goose programming
 - [Formatting, linting and analysis](#formatting-linting-and-analysis) (5)
 - [Editor support](#editor-support) (9)
 - [Compilers, forks and runtimes](#compilers-forks-and-runtimes) (19)
-- [Applications](#applications) (43)
-- [Benchmarks](#benchmarks) (10)
+- [Applications](#applications) (45)
+- [Benchmarks](#benchmarks) (11)
 - [Learning](#learning) (12)
 
 ## Networking and web
@@ -193,6 +193,7 @@ _Template engines, string utilities, parsing helpers, logging formats._
   `import gooseneck from "github.com/paulosuzart/gooseneck@main";`
 - **[goostr](https://github.com/sstadick/goose-bstr)** — Byte-string searching, splitting and transforming that works on arbitrary bytes, NUL and broken UTF-8 included, following Rust's bstr; uses goosimd for fast search. 🏷 v0.4.0 · ❌ ❌ ❌
   `import goostr from "github.com/sstadick/goose-bstr@v0.4.0";`
+- **[sayable](https://github.com/dnf/sayable)** — Zero-dependency libraries that phrase ages, dates, durations and clock times the way people speak them, in 51 languages; the Goose versions cover age, date, duration and time with a CLI.
 
 ## Math and science
 
@@ -412,6 +413,7 @@ _Programs written in Goose: tools, games, servers, simulations._
 - **[gffs](https://github.com/felipecruz/gffs)** — A recursive file searcher with ripgrep-style options, ported to Goose from the author's ffs, using PCRE2 for regular expressions. ⚠️ no license · ✅ ✅ 🟡
 - **[glog](https://github.com/badman594/glog)** — A command-line counter and grouper for web server access logs in Common Log Format, written to be faster than the usual shell tools. ✅ ✅ ✅
 - **[goose-edge](https://github.com/Lemon4ksan/goose-edge)** — Edge gateway that proxies TCP and HTTP traffic across several protocol generations, including QUIC-based transport, and provides a management API plus automatic certificate issuance for its listeners. 🏷 v0.1.0 · ✅ ✅ 🟡
+- **[goose-epoll-xeonfx](https://github.com/dadyutenga/research)** — A Conduit-style blog API server written in Goose for the multicore benchmark, speaking Postgres's wire protocol directly and using an epoll event loop with per-thread arenas.
 - **[goose-mini-browser](https://github.com/Grumbash/goose-mini-browser)** — A toy graphical web browser that renders simple HTML in an SDL3 and Nuklear window, fetching pages through a small Rust networking library loaded at run time. ✅ ✅ ✅
 - **[goose-nostr-relay](https://github.com/mattn/goose-nostr-relay)** — A Nostr relay server with its own HTTP/1.1 and WebSocket stack and SHA-256 written in Goose, verifying BIP-340 signatures via libsecp256k1 and storing events in PostgreSQL. ✅ 🟡 🟡
 - **[goose-pong](https://github.com/flakesonnix/goose-pong)** — Two-paddle Pong against a simple computer opponent, drawn with a system-installed raylib. ⚠️ no license · 🟡 🟡 🟡
@@ -437,6 +439,7 @@ _Programs written in Goose: tools, games, servers, simulations._
 - **[pond](https://github.com/yujieteo/pond)** — A signed media and experiment journal: an iOS app in Swift with a save, read and sync server written in Goose for OpenBSD, Linux and macOS. **repository unavailable**
 - **[raytracing-goose](https://github.com/aguspiza/raytracing-goose)** — The Ray Tracing in One Weekend renderer in Goose, carried over from a chain of earlier ports and tuned for auto-vectorized hit tests. ⚠️ no license · ✅ ✅ ✅
 - **[Rewind (goose-physics-lab)](https://github.com/ArneshBanerjee/goose-physics-lab)** — A physics sandbox that records every body each frame so the world can be run backward and resumed from any point, plus a lab of solvers for orbits, gases, fields, mechanics and waves. ★ 5 · ✅ ✅ ✅
+- **[Rivet](https://github.com/DevJysh/Rivet)** — A command-line installer for AppImage applications that places menu entries, pulls out icons and keeps a registry of installs for later listing or deletion. A small C helper handles filesystem and terminal calls. 🏷 v0.1.0
 - **[site](https://github.com/yujieteo/site)** — A personal website whose interactive tools, a beam diagram creator and a wallpaper maker, are Goose programs compiled to WebAssembly. ⚠️ no license
 - **[spacelint](https://github.com/Mopsgamer/spacelint)** — A command-line linter and auto-fixer for trailing spaces, carriage returns and mixed indentation, aware of comments and multiline strings across dozens of file types. ★ 1 · 🏷 v0.2.1 · ⚠️ no license · ✅ ✅ ✅
 - **[weld](https://github.com/dantje/weld)** — A parallel x86-64 ELF linker that accepts GNU ld's command line and links static, PIE and shared outputs, built around worker threads and typed queues. 🏷 v0.1 · ✅ 🟡 🟡
@@ -450,6 +453,7 @@ _Performance comparisons of Goose against other languages._
 - **[goose-poc](https://github.com/ks250206/goose-poc)** — A proof of concept computing crystal structure factors from CIF files on a worker pool, timed against Rust, plain Python and NumPy versions of the same direct sum. ⚠️ no license · ✅ ✅ ✅
 - **[Goose_feedguard](https://github.com/cyberskat/Goose_feedguard)** — A Windows prototype that records exchange order-book data and compares order-book engines written in C++ and in Goose on the same recorded messages. ⚠️ no license
 - **[symidx](https://github.com/artsensiva/symidx)** — A symbol index for Python code bases built three ways to compare Goose with Rust on save and near-instant load of a binary image. ★ 1 · 🏷 v1.2.1 · ✅ ✅ 🟡
+- **[can-anything-beat-c](https://github.com/CIlie23/can-anything-beat-c)** _learning_ — A benchmark suite pitting C implementations against Goose, Rust, Go and Zig on classic workloads such as n-body, hash maps, sorting and binary trees, run on pinned compiler builds. ⚠️ no license
 - **[goose-evaluations](https://github.com/calpeyser/goose-evaluations)** _learning_ — Four parsing workloads (a Ninja build graph, JSON, YAML and a jq core) written in Goose and measured against common and best-in-class C, C++ and Rust programs, with the generated C and harnesses included. ★ 10
 - **[goose-lab](https://github.com/inuverse44/goose-lab)** _learning_ — Small experiments and two benchmarks against idiomatic Rust (order parsing and totals, a lattice heat simulation), with written notes on the language and the results.
 - **[LangArena](https://github.com/kostya/LangArena)** _learning_ — A suite of 50 tasks implemented in 27 languages, Goose among them, comparing run time, memory, compile time and code size, with a published results page. ★ 66 · 🏷 2026-11-28
@@ -487,4 +491,4 @@ Adding a project is one file, `packages/<id>.toml`, in a pull request: see [CONT
 
 The code here (`scripts/`, `web/`, `.github/`) is [MIT](LICENSE); the entry data and descriptions (`packages/`, `data/`, this README and `index.json`) are [CC0 1.0](LICENSE). Listed projects keep their own licenses. Goose is a project of its own authors; this index is not affiliated with it.
 
-<sub>Generated 2026-12-02T06:58:21Z.</sub>
+<sub>Generated 2026-12-02T07:00:39Z.</sub>
