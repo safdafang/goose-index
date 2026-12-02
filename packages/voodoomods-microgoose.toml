@@ -1,0 +1,16 @@
+id = "voodoomods-microgoose"
+name = "microgoose"
+kind = "tool"
+category = "os-and-system"
+tags = ["embedded", "microcontroller", "esp32", "stm32", "firmware"]
+repo = "https://github.com/voodoomods/microgoose"
+description = "An embedded framework that compiles Goose to C and builds firmware for ESP32 and STM32H7 boards, with hardware bindings for GPIO, ADC, PWM, UART, and WiFi/MQTT networking."
+platforms = ["linux", "macos", "windows"]
+
+[native]
+c = false
+cmake = false
+tools = ["platformio", "python3"]
+
+[compat]
+skip = "a toolchain and firmware framework that needs physical boards or emulators to build and run"

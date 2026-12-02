@@ -1,0 +1,16 @@
+id = "sstadick-gooseverse"
+name = "gooseverse"
+kind = "tool"
+category = "package-management"
+tags = ["workspace", "pixi", "multi-repo", "documentation", "test-runner", "api-docs"]
+repo = "https://github.com/sstadick/gooseverse"
+description = "A pixi workspace that clones, syncs and tests a family of independent Goose packages together, builds a searchable documentation site from their guides, and tags the revision combinations that passed."
+platforms = []
+
+[native]
+c = false
+cmake = false
+tools = ["pixi"]
+
+[compat]
+skip = "a multi-repository workspace that clones its packages at setup; it has no buildable Goose project of its own"

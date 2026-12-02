@@ -1,0 +1,15 @@
+id = "sstadick-goose-bitvec"
+name = "goose-bitvec"
+kind = "package"
+category = "databases"
+tags = ["bitvec", "bit-vector", "packed-bits", "sparse-iteration"]
+repo = "https://github.com/sstadick/goose-bitvec"
+description = "Packed bit vectors stored as contiguous u64 words with zero tail padding, offering range set and test operations and sparse iteration over set bits without testing every bit."
+platforms = []
+
+[import]
+name = "bitvec"
+
+[native]
+c = false
+cmake = false

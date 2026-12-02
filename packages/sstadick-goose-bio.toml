@@ -1,0 +1,16 @@
+id = "sstadick-goose-bio"
+name = "goose-bio"
+kind = "package"
+category = "domain-specific"
+tags = ["bioinformatics", "interval-tree", "fasta", "fastq", "radix-sort"]
+repo = "https://github.com/sstadick/goose-bio"
+description = "Genomics toolkit that indexes intervals for overlap queries, streams sequence records from FASTA and FASTQ files, and random-accesses bases from indexed reference files compressed with BGZF."
+platforms = []
+
+[import]
+name = "bio"
+modules = ["iitree", "lapper", "fastx", "faidx", "radix_sort", "bed"]
+
+[native]
+c = true
+cmake = false

@@ -1,0 +1,15 @@
+id = "sstadick-goose-bgzf"
+name = "goose-bgzf"
+kind = "binding"
+category = "compression-and-archives"
+tags = ["bgzf", "gzip", "seekable", "libdeflate", "virtual-offsets"]
+repo = "https://github.com/sstadick/goose-bgzf"
+description = "Seekable BGZF reader and writer with BAM-style virtual offsets; framing and buffering are in Goose while per-block compression and validation go through a separate libdeflate package."
+platforms = ["linux", "macos", "windows"]
+
+[import]
+name = "bgzf"
+
+[native]
+c = true
+cmake = false

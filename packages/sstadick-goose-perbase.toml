@@ -1,0 +1,13 @@
+id = "sstadick-goose-perbase"
+name = "goose-perbase"
+kind = "app"
+category = "applications"
+tags = ["bam", "cram", "sequencing", "depth", "htslib-free"]
+repo = "https://github.com/sstadick/goose-perbase"
+description = "A command-line tool that computes per-base read depth from indexed BAM or CRAM files, with TSV or BGZF output, written in Goose with a small C adapter for BGZF decompression."
+platforms = ["linux"]
+
+[native]
+c = true
+cmake = false
+tools = ["python3"]
