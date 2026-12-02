@@ -873,6 +873,55 @@
     "ran_at": "2026-11-30T14:31:53Z"
    }
   },
+  "carabistouflette-goose": {
+   "linux": {
+    "status": "skip",
+    "reason": "a fork of the compiler",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:58:44Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a fork of the compiler",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:22Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a fork of the compiler",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:21Z"
+   }
+  },
+  "carabistouflette-goose-archive": {
+   "linux": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [],
+    "seconds": 1.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:58:33Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [],
+    "seconds": 12.0,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:16Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [],
+    "seconds": 1.2,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:07Z"
+   }
+  },
   "carabistouflette-goose-argparse": {
    "macos": {
     "status": "pass",
@@ -900,6 +949,558 @@
     "seconds": 0.2,
     "goose": "v2026.4",
     "ran_at": "2026-11-30T14:27:12Z"
+   }
+  },
+  "carabistouflette-goose-artifact": {
+   "linux": {
+    "status": "fail",
+    "ref": "v0.1.0-alpha.1",
+    "detail": "github.com/carabistouflette/goose-artifact/v0.1.0-alpha.1/artifact.goose:3: error: cannot find the module crypto, looked for",
+    "stage": "check",
+    "log": "fetching the package artifact from github.com/carabistouflette/goose-artifact@v0.1.0-alpha.1\ngithub.com/carabistouflette/goose-artifact/v0.1.0-alpha.1/artifact.goose:3: error: cannot find the module crypto, looked for\n    github.com/carabistouflette/goose-artifact/v0.1.0-alpha.1/crypto.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/crypto.goose\ngithub.com/carabistouflette/goose-artifact/v0.1.0-alpha.1/artifact.goose:4: error: cannot find the module http, looked for\n    github.com/carabistouflette/goose-artifact/v0.1.0-alpha.1/http.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/http.goose\ngithub.com/carabistouflette/goose-artifact/v0.1.0-alpha.1/artifact.goose:5: error: cannot find the module fs, looked for\n    github.com/carabistouflette/goose-artifact/v0.1.0-alpha.1/fs.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/fs.goose\ngithub.com/carabistouflette/goose-artifact/v0.1.0-alpha.1/artifact.goose:6: error: cannot find the module json_codec, looked for\n    github.com/carabistouflette/goose-artifact/v0.1.0-alpha.1/json_codec.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/json_codec.goose\n",
+    "requires": [],
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:58:37Z"
+   },
+   "windows": {
+    "status": "fail",
+    "ref": "v0.1.0-alpha.1",
+    "detail": "github.com/carabistouflette/goose-artifact/v0.1.0-alpha.1/artifact.goose:3: error: cannot find the module crypto, looked for",
+    "stage": "check",
+    "log": "fetching the package artifact from github.com/carabistouflette/goose-artifact@v0.1.0-alpha.1\ngithub.com/carabistouflette/goose-artifact/v0.1.0-alpha.1/artifact.goose:3: error: cannot find the module crypto, looked for\n    github.com/carabistouflette/goose-artifact/v0.1.0-alpha.1/crypto.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/crypto.goose\ngithub.com/carabistouflette/goose-artifact/v0.1.0-alpha.1/artifact.goose:4: error: cannot find the module http, looked for\n    github.com/carabistouflette/goose-artifact/v0.1.0-alpha.1/http.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/http.goose\ngithub.com/carabistouflette/goose-artifact/v0.1.0-alpha.1/artifact.goose:5: error: cannot find the module fs, looked for\n    github.com/carabistouflette/goose-artifact/v0.1.0-alpha.1/fs.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/fs.goose\ngithub.com/carabistouflette/goose-artifact/v0.1.0-alpha.1/artifact.goose:6: error: cannot find the module json_codec, looked for\n    github.com/carabistouflette/goose-artifact/v0.1.0-alpha.1/json_codec.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/json_codec.goose\n",
+    "requires": [],
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:01Z"
+   },
+   "macos": {
+    "status": "fail",
+    "ref": "v0.1.0-alpha.1",
+    "detail": "github.com/carabistouflette/goose-artifact/v0.1.0-alpha.1/artifact.goose:3: error: cannot find the module crypto, looked for",
+    "stage": "check",
+    "log": "fetching the package artifact from github.com/carabistouflette/goose-artifact@v0.1.0-alpha.1\ngithub.com/carabistouflette/goose-artifact/v0.1.0-alpha.1/artifact.goose:3: error: cannot find the module crypto, looked for\n    github.com/carabistouflette/goose-artifact/v0.1.0-alpha.1/crypto.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/crypto.goose\ngithub.com/carabistouflette/goose-artifact/v0.1.0-alpha.1/artifact.goose:4: error: cannot find the module http, looked for\n    github.com/carabistouflette/goose-artifact/v0.1.0-alpha.1/http.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/http.goose\ngithub.com/carabistouflette/goose-artifact/v0.1.0-alpha.1/artifact.goose:5: error: cannot find the module fs, looked for\n    github.com/carabistouflette/goose-artifact/v0.1.0-alpha.1/fs.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/fs.goose\ngithub.com/carabistouflette/goose-artifact/v0.1.0-alpha.1/artifact.goose:6: error: cannot find the module json_codec, looked for\n    github.com/carabistouflette/goose-artifact/v0.1.0-alpha.1/json_codec.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/json_codec.goose\n",
+    "requires": [],
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:12Z"
+   }
+  },
+  "carabistouflette-goose-check": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "entry": "check.goose",
+    "stage": "build",
+    "seconds": 5.7,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:58:42Z"
+   },
+   "windows": {
+    "status": "check",
+    "ref": "v0.1.0",
+    "detail": "/carabistouflette-goose-check/repo/native/caller.c(12,10): fatal error: 'sys/wait.h' file not found",
+    "entry": "check.goose",
+    "stage": "build",
+    "log": "building the package check's C\ncompiling /carabistouflette-goose-check/repo/native/caller.c for the package check failed (exit 1):\n    \"C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\Llvm\\x64\\bin\\clang-cl.exe\" /nologo /O2 /I/home/build/prog/check-d94b4b63/native/clang-cl-22.1.3-86879411/include /c /carabistouflette-goose-check/repo/native/caller.c /Fo:/home/build/prog/check-d94b4b63/native/clang-cl-22.1.3-86879411/caller-061413b9.obj\n/carabistouflette-goose-check/repo/native/caller.c(12,10): fatal error: 'sys/wait.h' file not found\n\n   12 | #include <sys/wait.h>\n\n      |          ^~~~~~~~~~~~\n\n1 error generated.\n\n(the output is in /home/build/prog/check-d94b4b63/native/clang-cl-22.1.3-86879411/caller-061413b9.cc.log)\n",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:06Z"
+   },
+   "macos": {
+    "status": "check",
+    "ref": "v0.1.0",
+    "detail": "/carabistouflette-goose-check/repo/native/caller.c:52:33: error: use of undeclared identifier 'SI_KERNEL'",
+    "entry": "check.goose",
+    "stage": "build",
+    "log": "building the package check's C\ncompiling /carabistouflette-goose-check/repo/native/caller.c for the package check failed (exit 1):\n    /usr/bin/cc -O2 -I/home/build/prog/check-d1ca5a42/native/clang-21.0.0-a920ca84/include -std=c11 -Wall -Wextra -Werror -fPIC -c /carabistouflette-goose-check/repo/native/caller.c -o /home/build/prog/check-d1ca5a42/native/clang-21.0.0-a920ca84/caller-5b74320c.o\n/carabistouflette-goose-check/repo/native/caller.c:52:33: error: use of undeclared identifier 'SI_KERNEL'\n   52 |       (info && info->si_code == SI_KERNEL ? 2 : 1);\n      |                                 ^~~~~~~~~\n1 error generated.\n(the output is in /home/build/prog/check-d1ca5a42/native/clang-21.0.0-a920ca84/caller-5b74320c.cc.log)\n",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:26Z"
+   }
+  },
+  "carabistouflette-goose-config": {
+   "linux": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:58:34Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.4,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:18Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:08Z"
+   }
+  },
+  "carabistouflette-goose-crypto": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.1.0-alpha.1",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:58:34Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.1.0-alpha.1",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:20Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.1.0-alpha.1",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:09Z"
+   }
+  },
+  "carabistouflette-goose-csv": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.1.0-alpha.2",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:58:43Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.1.0-alpha.2",
+    "stage": "build",
+    "requires": [],
+    "seconds": 15.8,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:24Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.1.0-alpha.2",
+    "stage": "build",
+    "requires": [],
+    "seconds": 1.0,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:28Z"
+   }
+  },
+  "carabistouflette-goose-fs": {
+   "linux": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [],
+    "seconds": 1.2,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:58:40Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [],
+    "seconds": 11.9,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:15Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [],
+    "seconds": 1.6,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:16Z"
+   }
+  },
+  "carabistouflette-goose-http": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:58:41Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:16Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:17Z"
+   }
+  },
+  "carabistouflette-goose-json": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.2.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:58:35Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.2.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:22Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.2.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:10Z"
+   }
+  },
+  "carabistouflette-goose-log": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.1.3",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:58:41Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.1.3",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.4,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:18Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.1.3",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:18Z"
+   }
+  },
+  "carabistouflette-goose-process": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:58:36Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:23Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:11Z"
+   }
+  },
+  "carabistouflette-goose-semver": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.1.1",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:58:36Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.1.1",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.4,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:24Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.1.1",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:12Z"
+   }
+  },
+  "carabistouflette-goose-sqlite": {
+   "linux": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:58:43Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:20Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:20Z"
+   }
+  },
+  "carabistouflette-goose-text": {
+   "linux": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:58:43Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.2,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:25Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:29Z"
+   }
+  },
+  "carabistouflette-goose-time": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.1.1",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:58:44Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.1.1",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:21Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.1.1",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:20Z"
+   }
+  },
+  "carabistouflette-goose-toml": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.1.0-alpha.6",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:58:37Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.1.0-alpha.6",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.4,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:26Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.1.0-alpha.6",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.2,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:13Z"
+   }
+  },
+  "carabistouflette-goose-toml-edit": {
+   "linux": {
+    "status": "fail",
+    "ref": "v0.1.1",
+    "detail": "github.com/carabistouflette/goose-toml-edit/v0.1.1/toml_edit.goose:3: error: cannot find the module toml.source.editor, looked for",
+    "stage": "check",
+    "log": "fetching the package toml_edit from github.com/carabistouflette/goose-toml-edit@v0.1.1\ngithub.com/carabistouflette/goose-toml-edit/v0.1.1/toml_edit.goose:3: error: cannot find the module toml.source.editor, looked for\n    github.com/carabistouflette/goose-toml-edit/v0.1.1/toml/source/editor.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/toml/source/editor.goose\n",
+    "requires": [],
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:58:44Z"
+   },
+   "windows": {
+    "status": "fail",
+    "ref": "v0.1.1",
+    "detail": "github.com/carabistouflette/goose-toml-edit/v0.1.1/toml_edit.goose:3: error: cannot find the module toml.source.editor, looked for",
+    "stage": "check",
+    "log": "fetching the package toml_edit from github.com/carabistouflette/goose-toml-edit@v0.1.1\ngithub.com/carabistouflette/goose-toml-edit/v0.1.1/toml_edit.goose:3: error: cannot find the module toml.source.editor, looked for\n    github.com/carabistouflette/goose-toml-edit/v0.1.1/toml/source/editor.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/toml/source/editor.goose\n",
+    "requires": [],
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:22Z"
+   },
+   "macos": {
+    "status": "fail",
+    "ref": "v0.1.1",
+    "detail": "github.com/carabistouflette/goose-toml-edit/v0.1.1/toml_edit.goose:3: error: cannot find the module toml.source.editor, looked for",
+    "stage": "check",
+    "log": "fetching the package toml_edit from github.com/carabistouflette/goose-toml-edit@v0.1.1\ngithub.com/carabistouflette/goose-toml-edit/v0.1.1/toml_edit.goose:3: error: cannot find the module toml.source.editor, looked for\n    github.com/carabistouflette/goose-toml-edit/v0.1.1/toml/source/editor.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/toml/source/editor.goose\n",
+    "requires": [],
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:21Z"
+   }
+  },
+  "carabistouflette-goose-url": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.1.0-alpha.1",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:58:44Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.1.0-alpha.1",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.2,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:27Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.1.0-alpha.1",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:30Z"
+   }
+  },
+  "carabistouflette-honk": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.4.0",
+    "entry": "honk.goose",
+    "stage": "build",
+    "seconds": 9.7,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:58:47Z"
+   },
+   "windows": {
+    "status": "check",
+    "ref": "v0.4.0",
+    "detail": "/carabistouflette-honk/repo/native/platform.c(9,10): fatal error: 'dirent.h' file not found",
+    "entry": "honk.goose",
+    "stage": "build",
+    "log": "building the package honk's C\ncompiling /carabistouflette-honk/repo/native/platform.c for the package honk failed (exit 1):\n    \"C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\Llvm\\x64\\bin\\clang-cl.exe\" /nologo /O2 /I/home/build/prog/honk-aefeaae8/native/clang-cl-22.1.3-86879411/include /c /carabistouflette-honk/repo/native/platform.c /Fo:/home/build/prog/honk-aefeaae8/native/clang-cl-22.1.3-86879411/platform-7e5ec203.obj\n/carabistouflette-honk/repo/native/platform.c(9,10): fatal error: 'dirent.h' file not found\n\n    9 | #include <dirent.h>\n\n      |          ^~~~~~~~~~\n\n1 error generated.\n\n(the output is in /home/build/prog/honk-aefeaae8/native/clang-cl-22.1.3-86879411/platform-7e5ec203.cc.log)\n",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:29Z"
+   },
+   "macos": {
+    "status": "check",
+    "ref": "v0.4.0",
+    "detail": "/private/carabistouflette-honk/repo/native/platform.c:94:45: error: use of undeclared identifier 'O_NOFOLLOW'",
+    "entry": "honk.goose",
+    "stage": "build",
+    "log": "d identifier 'SI_KERNEL'\n  348 |       (info && info->si_code == SI_KERNEL ? 2 : 1);\n      |                                 ^~~~~~~~~\n/private/carabistouflette-honk/repo/native/platform.c:429:14: error: call to undeclared function 'sigtimedwait'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  429 |       while (sigtimedwait(&pipe, NULL, &immediate) < 0 && errno == EINTR) {}\n      |              ^\n/private/carabistouflette-honk/repo/native/platform.c:472:39: error: use of undeclared identifier 'O_NOFOLLOW'\n  472 |       openat(srcdir, name, O_RDONLY | O_NOFOLLOW | O_CLOEXEC | O_NONBLOCK);\n      |                                       ^~~~~~~~~~\n/private/carabistouflette-honk/repo/native/platform.c:484:58: error: use of undeclared identifier 'O_NOFOLLOW'\n  484 |       openat(dstdir, name, O_WRONLY | O_CREAT | O_EXCL | O_NOFOLLOW | O_CLOEXEC,\n      |                                                          ^~~~~~~~~~\n/private/carabistouflette-honk/repo/native/platform.c:575:56: error: use of undeclared identifier 'O_NOFOLLOW'\n  575 |         openat(current, part, O_RDONLY | O_DIRECTORY | O_NOFOLLOW | O_CLOEXEC);\n      |                                                        ^~~~~~~~~~\n/private/carabistouflette-honk/repo/native/platform.c:590:47: error: use of undeclared identifier 'O_NOFOLLOW'\n  590 |   int root = open(p, O_RDONLY | O_DIRECTORY | O_NOFOLLOW | O_CLOEXEC);\n      |                                               ^~~~~~~~~~\n/private/carabistouflette-honk/repo/native/platform.c:629:46: error: use of undeclared identifier 'O_NOFOLLOW'\n  629 |   int src = open(p, O_RDONLY | O_DIRECTORY | O_NOFOLLOW | O_CLOEXEC);\n      |                                              ^~~~~~~~~~\n/private/carabistouflette-honk/repo/native/platform.c:630:46: error: use of undeclared identifier 'O_NOFOLLOW'\n  630 |   int dst = open(q, O_RDONLY | O_DIRECTORY | O_NOFOLLOW | O_CLOEXEC);\n      |                                              ^~~~~~~~~~\n/private/carabistouflette-honk/repo/native/platform.c:686:55: error: use of undeclared identifier 'O_NOFOLLOW'\n  686 |       int a = openat(src, n, O_RDONLY | O_DIRECTORY | O_NOFOLLOW | O_CLOEXEC),\n      |                                                       ^~~~~~~~~~\n/private/carabistouflette-honk/repo/native/platform.c:687:55: error: use of undeclared identifier 'O_NOFOLLOW'\n  687 |           b = openat(dst, n, O_RDONLY | O_DIRECTORY | O_NOFOLLOW | O_CLOEXEC);\n      |                                                       ^~~~~~~~~~\n/private/carabistouflette-honk/repo/native/platform.c:705:44: error: use of undeclared identifier 'O_NOFOLLOW'\n  705 |   int a = open(p, O_RDONLY | O_DIRECTORY | O_NOFOLLOW | O_CLOEXEC),\n      |                                            ^~~~~~~~~~\nfatal error: too many errors emitted, stopping now [-ferror-limit=]\n20 errors generated.\n(the output is in /home/build/prog/honk-140069ec/native/clang-21.0.0-a920ca84/platform-b1803622.cc.log)\n",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:15Z"
+   }
+  },
+  "chiefnoah-goose": {
+   "linux": {
+    "status": "skip",
+    "reason": "a fork of the compiler",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:58:47Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a fork of the compiler",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:29Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a fork of the compiler",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:15Z"
    }
   },
   "cilie23-can-anything-beat-c": {
@@ -1275,6 +1876,26 @@
     "ran_at": "2026-11-30T14:27:15Z"
    }
   },
+  "danielborgmann-goose": {
+   "linux": {
+    "status": "skip",
+    "reason": "a fork of the compiler",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:58:47Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a fork of the compiler",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:29Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a fork of the compiler",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:15Z"
+   }
+  },
   "dantje-weld": {
    "linux": {
     "status": "pass",
@@ -1508,6 +2129,26 @@
     "reason": "an editor is not built",
     "goose": "v2026.4",
     "ran_at": "2026-11-30T14:31:59Z"
+   }
+  },
+  "epidemicz-goose": {
+   "linux": {
+    "status": "skip",
+    "reason": "a fork of the compiler",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:58:47Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a fork of the compiler",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:29Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a fork of the compiler",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:15Z"
    }
   },
   "exaroth-coc-goose": {
@@ -1765,6 +2406,26 @@
     "reason": "a multi-language project whose engine is one Goose directory with TypeScript and Python bindings around it",
     "goose": "v2026.4",
     "ran_at": "2026-12-02T07:04:09Z"
+   }
+  },
+  "genc-murat-goose": {
+   "linux": {
+    "status": "skip",
+    "reason": "a fork of the compiler",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:58:47Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a fork of the compiler",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:29Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a fork of the compiler",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:15Z"
    }
   },
   "goose-pond-phonelib": {
@@ -3791,6 +4452,26 @@
     "ran_at": "2026-12-02T07:07:53Z"
    }
   },
+  "mogenson-goose": {
+   "linux": {
+    "status": "skip",
+    "reason": "a fork of the compiler",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:58:47Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a fork of the compiler",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:29Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a fork of the compiler",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:15Z"
+   }
+  },
   "mopsgamer-spacelint": {
    "linux": {
     "status": "pass",
@@ -5750,6 +6431,35 @@
     "ran_at": "2026-11-23T13:40:42Z"
    }
   },
+  "sorins-goose-debugger": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.4.0",
+    "entry": "dap/src/main.goose",
+    "stage": "build",
+    "seconds": 11.2,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:58:59Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.4.0",
+    "entry": "dap/src/main.goose",
+    "stage": "build",
+    "seconds": 20.6,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:55Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.4.0",
+    "entry": "dap/src/main.goose",
+    "stage": "build",
+    "seconds": 6.7,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:31Z"
+   }
+  },
   "sorins-gslib": {
    "linux": {
     "status": "pass",
@@ -6615,6 +7325,32 @@
     "ran_at": "2026-11-30T14:32:48Z"
    }
   },
+  "yarcat-goose-playground": {
+   "linux": {
+    "status": "skip",
+    "ref": "main",
+    "reason": "no single program file with `fn main` was found (a library, a WebAssembly module, or several programs); compat.entry in the entry file can name one",
+    "stage": "entry",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:58:47Z"
+   },
+   "windows": {
+    "status": "skip",
+    "ref": "main",
+    "reason": "no single program file with `fn main` was found (a library, a WebAssembly module, or several programs); compat.entry in the entry file can name one",
+    "stage": "entry",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:30Z"
+   },
+   "macos": {
+    "status": "skip",
+    "ref": "main",
+    "reason": "no single program file with `fn main` was found (a library, a WebAssembly module, or several programs); compat.entry in the entry file can name one",
+    "stage": "entry",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:15Z"
+   }
+  },
   "yujieteo-goosestrike": {
    "linux": {
     "status": "skip",
@@ -6755,6 +7491,35 @@
     "ran_at": "2026-11-30T14:32:48Z"
    }
   },
+  "zedoexter-honk": {
+   "linux": {
+    "status": "pass",
+    "ref": "v1.3.1",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:58:48Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v1.3.1",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:31Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v1.3.1",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:57:16Z"
+   }
+  },
   "zhengsy-goose-tui": {
    "macos": {
     "status": "pass",
@@ -6806,6 +7571,6 @@
   }
  },
  "goose": "v2026.4",
- "ran_at": "2026-12-02T07:19:32Z",
- "run_url": "https://github.com/safdafang/goose-index/actions/runs/46829993671"
+ "ran_at": "2026-12-02T07:59:09Z",
+ "run_url": "https://github.com/safdafang/goose-index/actions/runs/46836821780"
 }
