@@ -3639,6 +3639,26 @@
     "ran_at": "2026-11-30T14:32:08Z"
    }
   },
+  "immutex-goose-language": {
+   "linux": {
+    "status": "skip",
+    "reason": "a guide and agent skill with example programs, no buildable entry point",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:14:20Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a guide and agent skill with example programs, no buildable entry point",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:05:34Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a guide and agent skill with example programs, no buildable entry point",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:06:25Z"
+   }
+  },
   "innomon-goose-sql-p2p": {
    "macos": {
     "status": "check",
@@ -3715,6 +3735,26 @@
     "reason": "a benchmark repository, not a package",
     "goose": "v2026.4",
     "ran_at": "2026-11-23T13:39:19Z"
+   }
+  },
+  "jacedashs-goose-programming-language-playground": {
+   "linux": {
+    "status": "skip",
+    "reason": "a web application with a hosted runner, not a buildable Goose package",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:14:20Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a web application with a hosted runner, not a buildable Goose package",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:05:34Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a web application with a hosted runner, not a buildable Goose package",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:06:25Z"
    }
   },
   "jdrobertso-net": {
@@ -3802,6 +3842,32 @@
     "seconds": 0.6,
     "goose": "v2026.4",
     "ran_at": "2026-11-30T14:27:24Z"
+   }
+  },
+  "jesper-olsen-tm-goose": {
+   "linux": {
+    "status": "skip",
+    "ref": "main",
+    "reason": "no single program file with `fn main` was found (a library, a WebAssembly module, or several programs); compat.entry in the entry file can name one",
+    "stage": "entry",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:07:22Z"
+   },
+   "windows": {
+    "status": "skip",
+    "ref": "main",
+    "reason": "no single program file with `fn main` was found (a library, a WebAssembly module, or several programs); compat.entry in the entry file can name one",
+    "stage": "entry",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:05:33Z"
+   },
+   "macos": {
+    "status": "skip",
+    "ref": "main",
+    "reason": "no single program file with `fn main` was found (a library, a WebAssembly module, or several programs); compat.entry in the entry file can name one",
+    "stage": "entry",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:05:59Z"
    }
   },
   "johmaru-goose-meiryo": {
@@ -3907,6 +3973,35 @@
     "ran_at": "2026-12-02T07:04:16Z"
    }
   },
+  "jon-edward-goose-sqlite": {
+   "linux": {
+    "status": "pass",
+    "ref": "v1.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 4.5,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:14:25Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v1.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 8.8,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:05:44Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v1.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 2.7,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:06:29Z"
+   }
+  },
   "jon49-imagebase": {
    "linux": {
     "status": "pass",
@@ -3936,6 +4031,215 @@
     "log": "building the package imagebase's C\ncompiling /private/jon49-imagebase/repo/server/native/http.c for the package imagebase failed (exit 1):\n    /usr/bin/cc -O2 -I/private/jon49-imagebase/repo/server/native/argon2 -I/home/build/prog/imagebase-c95abf99/native/clang-21.0.0-a920ca84/include -DARGON2_NO_THREADS -O3 -fPIC -c /private/jon49-imagebase/repo/server/native/http.c -o /home/build/prog/imagebase-c95abf99/native/clang-21.0.0-a920ca84/http-ed0d33e7.o\n/private/jon49-imagebase/repo/server/native/http.c:28:10: fatal error: 'sys/epoll.h' file not found\n   28 | #include <sys/epoll.h>\n      |          ^~~~~~~~~~~~~\n1 error generated.\n(the output is in /home/build/prog/imagebase-c95abf99/native/clang-21.0.0-a920ca84/http-ed0d33e7.cc.log)\n",
     "goose": "v2026.4",
     "ran_at": "2026-12-02T07:04:17Z"
+   }
+  },
+  "josephheinz-goose-blob": {
+   "linux": {
+    "status": "fail",
+    "ref": "v0.1.0",
+    "detail": "github.com/josephheinz/goose-blob/v0.1.0/sigv4.goose:7: error: cannot find the module gweb.auth.crypto, looked for",
+    "stage": "check",
+    "log": "fetching the package blob from github.com/josephheinz/goose-blob@v0.1.0\ngithub.com/josephheinz/goose-blob/v0.1.0/sigv4.goose:7: error: cannot find the module gweb.auth.crypto, looked for\n    github.com/josephheinz/goose-blob/v0.1.0/gweb/auth/crypto.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/gweb/auth/crypto.goose\ngithub.com/josephheinz/goose-blob/v0.1.0/disk.goose:6: error: cannot find the module gweb.http.files, looked for\n    github.com/josephheinz/goose-blob/v0.1.0/gweb/http/files.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/gweb/http/files.goose\n",
+    "requires": [],
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:07:22Z"
+   },
+   "windows": {
+    "status": "fail",
+    "ref": "v0.1.0",
+    "detail": "github.com/josephheinz/goose-blob/v0.1.0/sigv4.goose:7: error: cannot find the module gweb.auth.crypto, looked for",
+    "stage": "check",
+    "log": "fetching the package blob from github.com/josephheinz/goose-blob@v0.1.0\ngithub.com/josephheinz/goose-blob/v0.1.0/sigv4.goose:7: error: cannot find the module gweb.auth.crypto, looked for\n    github.com/josephheinz/goose-blob/v0.1.0/gweb/auth/crypto.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/gweb/auth/crypto.goose\ngithub.com/josephheinz/goose-blob/v0.1.0/disk.goose:6: error: cannot find the module gweb.http.files, looked for\n    github.com/josephheinz/goose-blob/v0.1.0/gweb/http/files.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/gweb/http/files.goose\n",
+    "requires": [],
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:05:34Z"
+   },
+   "macos": {
+    "status": "fail",
+    "ref": "v0.1.0",
+    "detail": "github.com/josephheinz/goose-blob/v0.1.0/sigv4.goose:7: error: cannot find the module gweb.auth.crypto, looked for",
+    "stage": "check",
+    "log": "fetching the package blob from github.com/josephheinz/goose-blob@v0.1.0\ngithub.com/josephheinz/goose-blob/v0.1.0/sigv4.goose:7: error: cannot find the module gweb.auth.crypto, looked for\n    github.com/josephheinz/goose-blob/v0.1.0/gweb/auth/crypto.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/gweb/auth/crypto.goose\ngithub.com/josephheinz/goose-blob/v0.1.0/disk.goose:6: error: cannot find the module gweb.http.files, looked for\n    github.com/josephheinz/goose-blob/v0.1.0/gweb/http/files.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/gweb/http/files.goose\n",
+    "requires": [],
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:06:00Z"
+   }
+  },
+  "josephheinz-goose-image": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:14:26Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.4,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:05:46Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:06:30Z"
+   }
+  },
+  "josephheinz-goose-net": {
+   "linux": {
+    "status": "pass",
+    "ref": "v1.8.8",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:14:26Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v1.8.8",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:05:47Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v1.8.8",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.2,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:06:31Z"
+   }
+  },
+  "josephheinz-goose-postgres": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 1.7,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:07:24Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 9.6,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:05:44Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 1.8,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:06:02Z"
+   }
+  },
+  "josephheinz-goose-sqlite": {
+   "linux": {
+    "status": "pass",
+    "ref": "v1.8.8",
+    "stage": "build",
+    "requires": [],
+    "seconds": 1.0,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:06:52Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v1.8.8",
+    "stage": "build",
+    "requires": [],
+    "seconds": 12.0,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:05:50Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v1.8.8",
+    "stage": "build",
+    "requires": [],
+    "seconds": 1.6,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:05:54Z"
+   }
+  },
+  "josephheinz-goose-unicode": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:06:53Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:05:51Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.2,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:05:55Z"
+   }
+  },
+  "josephheinz-gweb": {
+   "linux": {
+    "status": "fail",
+    "ref": "v1.8.8",
+    "detail": "github.com/josephheinz/gweb/v1.8.8/gweb.goose:8: error: cannot find the module net, looked for",
+    "stage": "check",
+    "log": "fetching the package gweb from github.com/josephheinz/gweb@v1.8.8\ngithub.com/josephheinz/gweb/v1.8.8/gweb.goose:8: error: cannot find the module net, looked for\n    github.com/josephheinz/gweb/v1.8.8/net.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/net.goose\ngithub.com/josephheinz/gweb/v1.8.8/gweb.goose:9: error: cannot find the module net.http, looked for\n    github.com/josephheinz/gweb/v1.8.8/net/http.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/net/http.goose\ngithub.com/josephheinz/gweb/v1.8.8/gweb.goose:10: error: cannot find the module net.hub, looked for\n    github.com/josephheinz/gweb/v1.8.8/net/hub.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/net/hub.goose\ngithub.com/josephheinz/gweb/v1.8.8/gweb.goose:11: error: cannot find the module net.lifecycle, looked for\n    github.com/josephheinz/gweb/v1.8.8/net/lifecycle.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/net/lifecycle.goose\n",
+    "requires": [],
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:06:53Z"
+   },
+   "windows": {
+    "status": "fail",
+    "ref": "v1.8.8",
+    "detail": "github.com/josephheinz/gweb/v1.8.8/gweb.goose:8: error: cannot find the module net, looked for",
+    "stage": "check",
+    "log": "fetching the package gweb from github.com/josephheinz/gweb@v1.8.8\ngithub.com/josephheinz/gweb/v1.8.8/gweb.goose:8: error: cannot find the module net, looked for\n    github.com/josephheinz/gweb/v1.8.8/net.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/net.goose\ngithub.com/josephheinz/gweb/v1.8.8/gweb.goose:9: error: cannot find the module net.http, looked for\n    github.com/josephheinz/gweb/v1.8.8/net/http.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/net/http.goose\ngithub.com/josephheinz/gweb/v1.8.8/gweb.goose:10: error: cannot find the module net.hub, looked for\n    github.com/josephheinz/gweb/v1.8.8/net/hub.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/net/hub.goose\ngithub.com/josephheinz/gweb/v1.8.8/gweb.goose:11: error: cannot find the module net.lifecycle, looked for\n    github.com/josephheinz/gweb/v1.8.8/net/lifecycle.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/net/lifecycle.goose\n",
+    "requires": [],
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:05:54Z"
+   },
+   "macos": {
+    "status": "fail",
+    "ref": "v1.8.8",
+    "detail": "github.com/josephheinz/gweb/v1.8.8/gweb.goose:8: error: cannot find the module net, looked for",
+    "stage": "check",
+    "log": "fetching the package gweb from github.com/josephheinz/gweb@v1.8.8\ngithub.com/josephheinz/gweb/v1.8.8/gweb.goose:8: error: cannot find the module net, looked for\n    github.com/josephheinz/gweb/v1.8.8/net.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/net.goose\ngithub.com/josephheinz/gweb/v1.8.8/gweb.goose:9: error: cannot find the module net.http, looked for\n    github.com/josephheinz/gweb/v1.8.8/net/http.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/net/http.goose\ngithub.com/josephheinz/gweb/v1.8.8/gweb.goose:10: error: cannot find the module net.hub, looked for\n    github.com/josephheinz/gweb/v1.8.8/net/hub.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/net/hub.goose\ngithub.com/josephheinz/gweb/v1.8.8/gweb.goose:11: error: cannot find the module net.lifecycle, looked for\n    github.com/josephheinz/gweb/v1.8.8/net/lifecycle.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/net/lifecycle.goose\n",
+    "requires": [],
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:05:56Z"
    }
   },
   "joshuarli-goose": {
@@ -4334,6 +4638,35 @@
     "seconds": 0.5,
     "goose": "v2026.4",
     "ran_at": "2026-11-30T14:27:35Z"
+   }
+  },
+  "kajacx-hyperspace": {
+   "linux": {
+    "status": "pass",
+    "ref": "main",
+    "entry": "main.goose",
+    "stage": "build",
+    "seconds": 0.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:07:25Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "main",
+    "entry": "main.goose",
+    "stage": "build",
+    "seconds": 0.9,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:05:46Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "main",
+    "entry": "main.goose",
+    "stage": "build",
+    "seconds": 0.4,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:06:03Z"
    }
   },
   "kmehltretter82-gdtc": {
@@ -4776,6 +5109,26 @@
     "ran_at": "2026-11-30T14:32:17Z"
    }
   },
+  "llm-guru-stack-goose-vs-rust": {
+   "linux": {
+    "status": "skip",
+    "reason": "a benchmark and demo repository whose goose/lifetime_error.goose is meant to fail compilation, and whose C++ and Rust programs are not Goose builds",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:14:26Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a benchmark and demo repository whose goose/lifetime_error.goose is meant to fail compilation, and whose C++ and Rust programs are not Goose builds",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:05:47Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a benchmark and demo repository whose goose/lifetime_error.goose is meant to fail compilation, and whose C++ and Rust programs are not Goose builds",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:06:31Z"
+   }
+  },
   "loclv-agent-ls": {
    "linux": {
     "status": "pass",
@@ -5087,6 +5440,35 @@
     "ran_at": "2026-11-30T14:32:20Z"
    }
   },
+  "macho0x-goose-quant": {
+   "linux": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:07:26Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:05:47Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:06:04Z"
+   }
+  },
   "macho0x-goose-signature": {
    "linux": {
     "status": "fail",
@@ -5190,6 +5572,96 @@
     "seconds": 0.2,
     "goose": "v2026.4",
     "ran_at": "2026-11-23T13:39:27Z"
+   }
+  },
+  "mackenziebowes-goose-unixd": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:06:54Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:05:55Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.2,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:05:57Z"
+   }
+  },
+  "mackenziebowes-gqmd": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "entry": "gqmd.goose",
+    "stage": "build",
+    "seconds": 1.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:06:55Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "entry": "gqmd.goose",
+    "stage": "build",
+    "seconds": 2.0,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:05:58Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "entry": "gqmd.goose",
+    "stage": "build",
+    "seconds": 1.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:05:58Z"
+   }
+  },
+  "malotho-naati": {
+   "linux": {
+    "status": "fail",
+    "ref": "v0.1.1",
+    "detail": "conf/inet.goose:165: error: no matching overload for call to format_int",
+    "entry": "src/main.goose",
+    "stage": "check",
+    "log": "= ov[4] as i64; pe = ov[5] as i64; }\n                                                    ^~~~~~~~~~~~\nhttp/hdav.goose:177: warning: redundant `as i64`: a u32 converts to i64 implicitly here\n                                   mode: (st.mode & 0x1ff) as i64, mtime: div_euclid(st.mtime_ns, 1000000000) });\n                                          ^~~~~~~~~~~~~~~~~~~~~~~\nhttp/hvar.goose:71: warning: redundant `as i64`: a u8 converts to i64 implicitly here\n    return (s[0] as i64) | ((s[1] as i64) << 8) | ((s[2] as i64) << 16) | ((s[3] as i64) << 24);\n            ^~~~~~~~~~~\nupstream/uresolver.goose:104: warning: redundant `as u64`: a u8 converts to u64 implicitly here\n        return (b[0] as u64) | ((b[1] as u64) << 8) | ((b[2] as u64) << 16) | ((b[3] as u64) << 24)\n                ^~~~~~~~~~~\nupstream/uresolver.goose:448: warning: redundant `as u64`: a u8 converts to u64 implicitly here\n            for b in 8 { hi = (hi << 8) | (rs_a6.items[off + j * 16 + b] as u64); }\n                                           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\nupstream/uresolver.goose:449: warning: redundant `as u64`: a u8 converts to u64 implicitly here\n            for b in 8 { lo = (lo << 8) | (rs_a6.items[off + j * 16 + 8 + b] as u64); }\n                                           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\nupstream/uresolver.goose:794: warning: redundant `as i64`: a u8 converts to i64 implicitly here\n            let ql = ((rs_mem.items[off + pos] as i64) << 8) + (rs_mem.items[off + pos + 1] as i64);\n                                                                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\nupstream/uresolver.goose:854: warning: redundant `as i64`: a u8 converts to i64 implicitly here\nfn rs_be16(b: const u8[:], i: i64) -> i64 { return ((b[i] as i64) << 8) + (b[i + 1] as i64); }\n                                                                           ^~~~~~~~~~~~~~~\nupstream/uresolver.goose:877: warning: redundant `as i64`: a u8 converts to i64 implicitly here\n            let target = ((c & 0x3f) << 8) + (buf[p] as i64);\n                                              ^~~~~~~~~~~~~\nupstream/uresolver.goose:897: warning: redundant `as i64`: a u8 converts to i64 implicitly here\n            s = ((c & 0x3f) << 8) + (buf[s] as i64);\n                                     ^~~~~~~~~~~~~\nupstream/uresolver.goose:1215: warning: redundant `as u32`: a u8 converts to u32 implicitly here\n                        rs_a.items[off + j] = ((buf[i] as u32) << 24) | ((buf[i + 1] as u32) << 16) | ((buf[i + 2] as u32) << 8) | (buf[i + 3] as u32);\n                                                                                                                                    ^~~~~~~~~~~~~~~~~\nconf/http_conf.goose:608: warning: redundant `as i64`: a u32 converts to i64 implicitly here\nfn hc_xa(addr: u32) -> i64 { return if addr >= HC_XADDR { (addr - HC_XADDR) as i64 } else { -1 }; }\n                                                           ^~~~~~~~~~~~~~~~~~~~~~~\n",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:14:27Z"
+   },
+   "windows": {
+    "status": "fail",
+    "ref": "v0.1.1",
+    "detail": "conf/inet.goose:165: error: no matching overload for call to format_int",
+    "entry": "src/main.goose",
+    "stage": "check",
+    "log": "= ov[4] as i64; pe = ov[5] as i64; }\n                                                    ^~~~~~~~~~~~\nhttp/hdav.goose:177: warning: redundant `as i64`: a u32 converts to i64 implicitly here\n                                   mode: (st.mode & 0x1ff) as i64, mtime: div_euclid(st.mtime_ns, 1000000000) });\n                                          ^~~~~~~~~~~~~~~~~~~~~~~\nhttp/hvar.goose:71: warning: redundant `as i64`: a u8 converts to i64 implicitly here\n    return (s[0] as i64) | ((s[1] as i64) << 8) | ((s[2] as i64) << 16) | ((s[3] as i64) << 24);\n            ^~~~~~~~~~~\nupstream/uresolver.goose:104: warning: redundant `as u64`: a u8 converts to u64 implicitly here\n        return (b[0] as u64) | ((b[1] as u64) << 8) | ((b[2] as u64) << 16) | ((b[3] as u64) << 24)\n                ^~~~~~~~~~~\nupstream/uresolver.goose:448: warning: redundant `as u64`: a u8 converts to u64 implicitly here\n            for b in 8 { hi = (hi << 8) | (rs_a6.items[off + j * 16 + b] as u64); }\n                                           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\nupstream/uresolver.goose:449: warning: redundant `as u64`: a u8 converts to u64 implicitly here\n            for b in 8 { lo = (lo << 8) | (rs_a6.items[off + j * 16 + 8 + b] as u64); }\n                                           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\nupstream/uresolver.goose:794: warning: redundant `as i64`: a u8 converts to i64 implicitly here\n            let ql = ((rs_mem.items[off + pos] as i64) << 8) + (rs_mem.items[off + pos + 1] as i64);\n                                                                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\nupstream/uresolver.goose:854: warning: redundant `as i64`: a u8 converts to i64 implicitly here\nfn rs_be16(b: const u8[:], i: i64) -> i64 { return ((b[i] as i64) << 8) + (b[i + 1] as i64); }\n                                                                           ^~~~~~~~~~~~~~~\nupstream/uresolver.goose:877: warning: redundant `as i64`: a u8 converts to i64 implicitly here\n            let target = ((c & 0x3f) << 8) + (buf[p] as i64);\n                                              ^~~~~~~~~~~~~\nupstream/uresolver.goose:897: warning: redundant `as i64`: a u8 converts to i64 implicitly here\n            s = ((c & 0x3f) << 8) + (buf[s] as i64);\n                                     ^~~~~~~~~~~~~\nupstream/uresolver.goose:1215: warning: redundant `as u32`: a u8 converts to u32 implicitly here\n                        rs_a.items[off + j] = ((buf[i] as u32) << 24) | ((buf[i + 1] as u32) << 16) | ((buf[i + 2] as u32) << 8) | (buf[i + 3] as u32);\n                                                                                                                                    ^~~~~~~~~~~~~~~~~\nconf/http_conf.goose:608: warning: redundant `as i64`: a u32 converts to i64 implicitly here\nfn hc_xa(addr: u32) -> i64 { return if addr >= HC_XADDR { (addr - HC_XADDR) as i64 } else { -1 }; }\n                                                           ^~~~~~~~~~~~~~~~~~~~~~~\n",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:05:49Z"
+   },
+   "macos": {
+    "status": "fail",
+    "ref": "v0.1.1",
+    "detail": "conf/inet.goose:165: error: no matching overload for call to format_int",
+    "entry": "src/main.goose",
+    "stage": "check",
+    "log": "= ov[4] as i64; pe = ov[5] as i64; }\n                                                    ^~~~~~~~~~~~\nhttp/hdav.goose:177: warning: redundant `as i64`: a u32 converts to i64 implicitly here\n                                   mode: (st.mode & 0x1ff) as i64, mtime: div_euclid(st.mtime_ns, 1000000000) });\n                                          ^~~~~~~~~~~~~~~~~~~~~~~\nhttp/hvar.goose:71: warning: redundant `as i64`: a u8 converts to i64 implicitly here\n    return (s[0] as i64) | ((s[1] as i64) << 8) | ((s[2] as i64) << 16) | ((s[3] as i64) << 24);\n            ^~~~~~~~~~~\nupstream/uresolver.goose:104: warning: redundant `as u64`: a u8 converts to u64 implicitly here\n        return (b[0] as u64) | ((b[1] as u64) << 8) | ((b[2] as u64) << 16) | ((b[3] as u64) << 24)\n                ^~~~~~~~~~~\nupstream/uresolver.goose:448: warning: redundant `as u64`: a u8 converts to u64 implicitly here\n            for b in 8 { hi = (hi << 8) | (rs_a6.items[off + j * 16 + b] as u64); }\n                                           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\nupstream/uresolver.goose:449: warning: redundant `as u64`: a u8 converts to u64 implicitly here\n            for b in 8 { lo = (lo << 8) | (rs_a6.items[off + j * 16 + 8 + b] as u64); }\n                                           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\nupstream/uresolver.goose:794: warning: redundant `as i64`: a u8 converts to i64 implicitly here\n            let ql = ((rs_mem.items[off + pos] as i64) << 8) + (rs_mem.items[off + pos + 1] as i64);\n                                                                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\nupstream/uresolver.goose:854: warning: redundant `as i64`: a u8 converts to i64 implicitly here\nfn rs_be16(b: const u8[:], i: i64) -> i64 { return ((b[i] as i64) << 8) + (b[i + 1] as i64); }\n                                                                           ^~~~~~~~~~~~~~~\nupstream/uresolver.goose:877: warning: redundant `as i64`: a u8 converts to i64 implicitly here\n            let target = ((c & 0x3f) << 8) + (buf[p] as i64);\n                                              ^~~~~~~~~~~~~\nupstream/uresolver.goose:897: warning: redundant `as i64`: a u8 converts to i64 implicitly here\n            s = ((c & 0x3f) << 8) + (buf[s] as i64);\n                                     ^~~~~~~~~~~~~\nupstream/uresolver.goose:1215: warning: redundant `as u32`: a u8 converts to u32 implicitly here\n                        rs_a.items[off + j] = ((buf[i] as u32) << 24) | ((buf[i + 1] as u32) << 16) | ((buf[i + 2] as u32) << 8) | (buf[i + 3] as u32);\n                                                                                                                                    ^~~~~~~~~~~~~~~~~\nconf/http_conf.goose:608: warning: redundant `as i64`: a u32 converts to i64 implicitly here\nfn hc_xa(addr: u32) -> i64 { return if addr >= HC_XADDR { (addr - HC_XADDR) as i64 } else { -1 }; }\n                                                           ^~~~~~~~~~~~~~~~~~~~~~~\n",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:06:33Z"
    }
   },
   "manymids-goose-sharp-x68000": {
@@ -5323,6 +5795,26 @@
     "ran_at": "2026-12-02T06:55:18Z"
    }
   },
+  "mel0k1-faloya": {
+   "linux": {
+    "status": "skip",
+    "reason": "a fork of the compiler; it compiles .fal, not .goose",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:14:27Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a fork of the compiler; it compiles .fal, not .goose",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:05:50Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a fork of the compiler; it compiles .fal, not .goose",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:06:33Z"
+   }
+  },
   "mewhhaha-goose-to-wasm": {
    "macos": {
     "status": "skip",
@@ -5443,6 +5935,35 @@
     "ran_at": "2026-12-02T07:07:53Z"
    }
   },
+  "mmaxx45-goosulator": {
+   "linux": {
+    "status": "pass",
+    "ref": "v1.0.0",
+    "entry": "rechner.goose",
+    "stage": "build",
+    "seconds": 5.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:14:33Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v1.0.0",
+    "entry": "rechner.goose",
+    "stage": "build",
+    "seconds": 6.6,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:05:57Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v1.0.0",
+    "entry": "rechner.goose",
+    "stage": "build",
+    "seconds": 8.5,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:06:43Z"
+   }
+  },
   "mogenson-goose": {
    "linux": {
     "status": "skip",
@@ -5521,6 +6042,35 @@
     "ran_at": "2026-12-02T07:08:07Z"
    }
   },
+  "mpalondon-goose-raylib": {
+   "linux": {
+    "status": "pass",
+    "ref": "v1",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:14:34Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v1",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:05:59Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v1",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.2,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:06:44Z"
+   }
+  },
   "mrewyorg-goose-discord": {
    "linux": {
     "status": "fail",
@@ -5571,6 +6121,37 @@
     "reason": "a multi-language platform; its Goose services have no single entry point",
     "goose": "v2026.4",
     "ran_at": "2026-11-30T14:27:56Z"
+   }
+  },
+  "mrsamdell-goose": {
+   "linux": {
+    "status": "check",
+    "ref": "main",
+    "detail": "app.c:(.text+0x6f3): undefined reference to `FreeConsole'",
+    "entry": "app.goose",
+    "stage": "build",
+    "log": "app.goose:42: warning: redundant `as f32`: an i32 converts to f32 implicitly here\n        if ui::begin(ctx, \"MainCanvas\", ui::rect(0, 0, size.x as f32, size.y as f32), window_flags) {\n                                                                      ^~~~~~~~~~~~~\nbuilding /mrsamdell-goose/out failed (exit 1):\n    /usr/bin/cc -O2 /home/build/prog/app-5d2a9224/app.c /home/build/runtime/dce889723a23/gcc-15.2.0-a920ca84-release/goose_runtime.o -o /mrsamdell-goose/out @/home/build/builtin/gfx-d5a89c7a/link-cc.rsp -lm -pthread -ldl\n/usr/bin/x86_64-linux-gnu-ld.bfd: /tmp/ccGvGh8r.o: in function `main_g.constprop.0':\napp.c:(.text+0x6f3): undefined reference to `FreeConsole'\ncollect2: error: ld returned 1 exit status\n(the output is in /home/build/prog/app-5d2a9224/cc.log)\n",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:06:56Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "main",
+    "entry": "app.goose",
+    "stage": "build",
+    "seconds": 1.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:06:01Z"
+   },
+   "macos": {
+    "status": "check",
+    "ref": "main",
+    "detail": "clang: error: linker command failed with exit code 1 (use -v to see invocation)",
+    "entry": "app.goose",
+    "stage": "build",
+    "log": "app.goose:42: warning: redundant `as f32`: an i32 converts to f32 implicitly here\n        if ui::begin(ctx, \"MainCanvas\", ui::rect(0, 0, size.x as f32, size.y as f32), window_flags) {\n                                                                      ^~~~~~~~~~~~~\nbuilding /mrsamdell-goose/out failed (exit 1):\n    /usr/bin/cc -O2 /home/build/prog/app-f1296434/app.c /home/build/runtime/dce889723a23/clang-21.0.0-a920ca84-release/goose_runtime.o -o /mrsamdell-goose/out @/home/build/builtin/gfx-eb6b98c3/link-cc.rsp -lm -pthread\nld: warning: ignoring duplicate libraries: '-lm'\nUndefined symbols for architecture arm64:\n  \"_FreeConsole\", referenced from:\n      _main in app-d01b45.o\nld: symbol(s) not found for architecture arm64\nclang: error: linker command failed with exit code 1 (use -v to see invocation)\n(the output is in /home/build/prog/app-f1296434/cc.log)\n",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:06:00Z"
    }
   },
   "munaalaneme-grain-vibecoded-video-and-audio-editor": {
@@ -9228,6 +9809,6 @@
   }
  },
  "goose": "v2026.4",
- "ran_at": "2026-12-02T08:10:31Z",
- "run_url": "https://github.com/safdafang/goose-index/actions/runs/46838485272"
+ "ran_at": "2026-12-02T08:14:45Z",
+ "run_url": "https://github.com/safdafang/goose-index/actions/runs/46838071756"
 }
