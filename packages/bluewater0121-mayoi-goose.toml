@@ -1,0 +1,12 @@
+id = "bluewater0121-mayoi-goose"
+name = "Mayoi-Goose"
+kind = "app"
+category = "applications"
+tags = ["editor", "ide", "windows", "vim", "win32"]
+repo = "https://github.com/bluewater0121/Mayoi-Goose"
+description = "A Windows code editor written in Goose, with a file explorer, tabs, Vim keybindings, syntax highlighting, source control panels and Chinese, English and Japanese interface text."
+platforms = []
+
+[native]
+c = false
+cmake = false

@@ -1,0 +1,15 @@
+id = "bhare1985-goose-io-tcpproxy"
+name = "tcprouter"
+kind = "package"
+category = "networking"
+tags = ["tcp-proxy", "sni", "epoll", "event-loop", "http-server"]
+repo = "https://github.com/BHare1985/goose-io-tcpproxy"
+description = "A TCP proxy and server library that runs an event loop per core, picks backends from the listening port or from a peeked TLS hostname, and offers a handler mode for custom protocols."
+platforms = ["linux"]
+
+[import]
+name = "tcprouter"
+
+[native]
+c = true
+cmake = false

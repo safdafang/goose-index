@@ -1,0 +1,16 @@
+id = "bsandham-goost"
+name = "goost"
+kind = "package"
+category = "networking"
+tags = ["asio", "beast", "websocket", "epoll", "http", "reactor"]
+repo = "https://github.com/bsandham/goost"
+description = "Goose reimplementations of Boost.Asio and Boost.Beast: an epoll reactor with timers and sockets, plus in-place HTTP/1.1 head parsing and WebSocket handshakes and frames, with no allocator."
+platforms = ["linux"]
+
+[import]
+name = "goost"
+modules = ["goost.asio", "goost.beast", "goost.pool"]
+
+[native]
+c = true
+cmake = false

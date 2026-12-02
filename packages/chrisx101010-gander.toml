@@ -1,0 +1,13 @@
+id = "chrisx101010-gander"
+name = "gander"
+kind = "app"
+category = "applications"
+tags = ["event-processing", "ndjson", "state-reduction", "streaming", "bounded-memory"]
+repo = "https://github.com/ChrisX101010/gander"
+description = "A command-line reducer that reads NDJSON event streams and emits deterministic latest-wins state snapshots per window, with fixed per-record and per-window memory limits and a strict validation mode."
+platforms = []
+
+[native]
+c = false
+cmake = false
+tools = ["python3"]

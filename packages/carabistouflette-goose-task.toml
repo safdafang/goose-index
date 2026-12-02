@@ -1,0 +1,15 @@
+id = "carabistouflette-goose-task"
+name = "goose-task"
+kind = "package"
+category = "os-and-system"
+tags = ["task-scheduler", "dag", "topological-sort", "dependency-graph"]
+repo = "https://github.com/carabistouflette/goose-task"
+description = "A dependency-graph planner and caller-driven scheduler: it validates task DAGs with bounded limits, produces deterministic FIFO topological orders, and tracks success, failure and transitive skipping without doing any I/O."
+platforms = []
+
+[import]
+name = "task"
+
+[native]
+c = false
+cmake = false

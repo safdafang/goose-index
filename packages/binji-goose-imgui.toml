@@ -1,0 +1,15 @@
+id = "binji-goose-imgui"
+name = "goose_imgui"
+kind = "package"
+category = "gui-and-terminal"
+tags = ["immediate-mode", "gui", "game-ui", "layout", "flexbox"]
+repo = "https://github.com/binji/goose_imgui"
+description = "An immediate-mode GUI for game menus, HUDs and dialogs, with flexbox-style layout, themes per widget state, motion, gamepad focus navigation and developer widgets drawn through gfx2d."
+platforms = []
+
+[import]
+name = "imgui"
+
+[native]
+c = false
+cmake = false

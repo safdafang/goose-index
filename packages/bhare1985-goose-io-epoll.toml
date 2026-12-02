@@ -1,0 +1,16 @@
+id = "bhare1985-goose-io-epoll"
+name = "goose-io-epoll"
+kind = "package"
+category = "networking"
+tags = ["epoll", "event-loop", "linux", "tcp", "goose-io"]
+repo = "https://github.com/BHare1985/goose-io-epoll"
+description = "A Linux epoll event loop implementing the goose-io contract on real sockets, one loop per thread, with conformance tests and a C layer for socket calls. It omits the unix, relay and peek capabilities."
+platforms = ["linux"]
+
+[import]
+name = "epoll"
+
+[native]
+c = true
+cmake = false
+tools = ["python3"]

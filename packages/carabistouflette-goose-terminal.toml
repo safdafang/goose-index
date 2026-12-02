@@ -1,0 +1,15 @@
+id = "carabistouflette-goose-terminal"
+name = "goose-terminal"
+kind = "package"
+category = "gui-and-terminal"
+tags = ["terminal", "ansi", "escaping", "progress-bar", "posix"]
+repo = "https://github.com/carabistouflette/goose-terminal"
+description = "Pure Goose module that escapes unsafe bytes and draws colored lines, ASCII grids, progress meters and spinners into caller buffers, with an optional POSIX layer for terminal detection and checked writes."
+platforms = []
+
+[import]
+name = "terminal"
+
+[native]
+c = true
+cmake = false

@@ -1,0 +1,13 @@
+id = "ddawnlll-ddesktop"
+name = "ddesktop"
+kind = "app"
+category = "applications"
+tags = ["wayland", "wlroots", "compositor", "desktop", "c-abi"]
+repo = "https://github.com/ddawnlll/ddesktop"
+description = "A single-process Wayland desktop in which compositor, window manager, bar, launcher and lock screen share one scene. Goose holds the pure state machine while a thin C wlroots layer handles rendering and input."
+platforms = []
+
+[native]
+c = true
+cmake = false
+system_libs.linux = ["libegl-dev", "libfreetype-dev", "libgles2-mesa-dev", "libpng-dev", "libwayland-dev", "libwlroots-0.20-dev", "libxkbcommon-dev"]

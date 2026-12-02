@@ -1,0 +1,15 @@
+id = "carabistouflette-goose-msgpack"
+name = "goose-msgpack"
+kind = "package"
+category = "encoding-and-serialization"
+tags = ["messagepack", "bounded-parsing", "token-reader", "streaming", "wire-format"]
+repo = "https://github.com/carabistouflette/goose-msgpack"
+description = "Token-stream MessagePack codec whose reader lets callers cap bytes, nodes and nesting before decoding proceeds, and whose finish call insists the input holds exactly one value."
+platforms = []
+
+[import]
+name = "msgpack"
+
+[native]
+c = false
+cmake = false

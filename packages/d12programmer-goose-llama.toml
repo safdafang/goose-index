@@ -1,0 +1,16 @@
+id = "d12programmer-goose-llama"
+name = "goose-llama"
+kind = "app"
+category = "applications"
+tags = ["llama", "inference", "gguf", "cuda", "cpu-inference"]
+repo = "https://github.com/D12PROGRAMMER/goose-llama"
+description = "A GGUF model inference program for qwen2 and llama models, reimplemented in Goose, running on the CPU with an optional CUDA path using Goose cuda kernels for quantized matrix multiplication."
+platforms = ["windows"]
+
+[native]
+c = false
+cmake = false
+tools = ["nvcc"]
+
+[compat]
+skip = "requires a specific patched Goose compiler commit (goose-llama.patch) and the CUDA toolkit to build, so a plain compile-against-latest test does not apply"

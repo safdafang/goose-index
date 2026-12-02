@@ -1,0 +1,17 @@
+id = "carabistouflette-goose-regex"
+name = "goose-regex"
+kind = "binding"
+category = "text-and-templates"
+tags = ["regex", "pcre2", "bytes", "bounded"]
+repo = "https://github.com/carabistouflette/goose-regex"
+description = "Byte-oriented regular expressions for Goose on the PCRE2 8-bit interpreter, with per-handle memory, work and depth limits and caller-owned capture offsets. Compiled patterns are reused across searches."
+platforms = ["linux"]
+
+[import]
+name = "regex"
+
+[native]
+c = false
+cmake = true
+system_libs.linux = ["libpcre2-dev"]
+tools = ["python3"]

@@ -1,0 +1,15 @@
+id = "clover1980-goose-llm"
+name = "goose_llm"
+kind = "app"
+category = "applications"
+tags = ["llm", "inference", "transformer", "bpe", "llama2"]
+repo = "https://github.com/clover1980/goose_llm"
+description = "A small Llama-architecture inference program whose frontend loop is in Goose and whose transformer math lives in a C header, loading memory-mapped weights and a BPE tokenizer."
+platforms = []
+
+[native]
+c = false
+cmake = false
+
+[compat]
+skip = "an app with a C backend header compiled with gcc and external model weights"

@@ -1,0 +1,14 @@
+id = "carabistouflette-goose-search"
+name = "goose-search"
+kind = "app"
+category = "applications"
+tags = ["regex", "file-search", "glob", "cli", "pcre2"]
+repo = "https://github.com/carabistouflette/goose-search"
+description = "A bounded command-line file search that compiles one byte regex, selects files by path glob, and prints the first match per matching line with escaped output and fixed resource limits."
+platforms = ["linux"]
+
+[native]
+c = true
+cmake = true
+system_libs.linux = ["libpcre2-dev", "pkg-config"]
+tools = ["python3"]
