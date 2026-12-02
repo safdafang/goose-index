@@ -1,6 +1,6 @@
 {
  "version": 1,
- "fetched_at": "2026-12-02T08:05:43Z",
+ "fetched_at": "2026-12-02T08:08:35Z",
  "entries": {
   "a55uka-zed-goose": {
    "exists": true,
@@ -2885,7 +2885,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": null,
-   "last_commit": "2026-12-02T07:19:51Z",
+   "last_commit": "2026-12-02T08:07:41Z",
    "latest_tag_commit": "44383fcdbe70fa3b1eada5dfb16b969b5d11674d"
   },
   "mg3994-ideatoapp": {
@@ -3195,6 +3195,19 @@
    "license": "none",
    "upstream_description": "Praca informatyka 27.10",
    "last_commit": "2026-11-09T23:27:23Z"
+  },
+  "promotezworks-prmtz-autoclicker": {
+   "exists": true,
+   "repo_id": "R_kgDOVzuJEw",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-11-19T01:14:30Z",
+   "stars": 0,
+   "archived": false,
+   "license": "none",
+   "upstream_description": null,
+   "last_commit": "2026-11-19T20:52:14Z"
   },
   "pxblaze-goose-qt": {
    "exists": true,
@@ -3574,6 +3587,19 @@
    "last_commit": "2026-11-16T09:45:47Z",
    "latest_tag_commit": "a1db8d6b85f2e459e2096495c53816bdf14eda7d"
   },
+  "rforcen-goose": {
+   "exists": true,
+   "repo_id": "R_kgDOV3e6TQ",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-11-22T10:56:53Z",
+   "stars": 0,
+   "archived": false,
+   "license": "none",
+   "upstream_description": "goose lang",
+   "last_commit": "2026-11-24T09:54:01Z"
+  },
   "robertflorin15-goose-embedded": {
    "exists": true,
    "repo_id": "R_kgDOVk1xyg",
@@ -3703,6 +3729,33 @@
    "license": "MIT",
    "upstream_description": null,
    "last_commit": "2026-12-02T01:20:23Z"
+  },
+  "safdafang-c2goose": {
+   "exists": true,
+   "repo_id": "R_kgDOWChAXg",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-12-01T08:38:09Z",
+   "stars": 0,
+   "archived": false,
+   "license": "Apache-2.0",
+   "upstream_description": "Generate verified Goose bindings from C headers",
+   "last_commit": "2026-12-01T08:57:24Z"
+  },
+  "sahersec-almap": {
+   "exists": true,
+   "repo_id": "R_kgDOVopIYw",
+   "default_branch": "main",
+   "latest_tag": "v5.1.0",
+   "tag_count": 1,
+   "created": "2026-11-09T21:32:01Z",
+   "stars": 0,
+   "archived": false,
+   "license": "MIT",
+   "upstream_description": "Fast, auditable network scanner for Linux, written in Goose and C",
+   "last_commit": "2026-11-22T20:38:31Z",
+   "latest_tag_commit": "9387ac8c03008b1ae344999e428f51fdecddd8e9"
   },
   "salahraja-football-scores": {
    "exists": true,
@@ -3907,6 +3960,20 @@
    "last_commit": "2026-11-28T23:53:37Z",
    "latest_tag_commit": "5fa62c6577d1df4854e15cdd74c11fedf1a4b251"
   },
+  "sorins-goose-crypto": {
+   "exists": true,
+   "repo_id": "R_kgDOWBgmpg",
+   "default_branch": "main",
+   "latest_tag": "v0.9.8",
+   "tag_count": 4,
+   "created": "2026-11-30T14:32:47Z",
+   "stars": 0,
+   "archived": false,
+   "license": "Apache-2.0",
+   "upstream_description": null,
+   "last_commit": "2026-12-01T15:11:00Z",
+   "latest_tag_commit": "406ebfaa63e465d4ae3239420656a6f1cf80115d"
+  },
   "sorins-goose-debugger": {
    "exists": true,
    "repo_id": "R_kgDOV3dhjg",
@@ -3920,6 +3987,47 @@
    "upstream_description": null,
    "last_commit": "2026-11-29T18:29:26Z",
    "latest_tag_commit": "828a1033e8bc78ec4420c3a70c22e2a694205817"
+  },
+  "sorins-goose-examples": {
+   "exists": true,
+   "repo_id": "R_kgDOWBxdKg",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-11-30T18:12:12Z",
+   "stars": 0,
+   "archived": false,
+   "license": "Apache-2.0",
+   "upstream_description": "Goose Language Examples ",
+   "last_commit": "2026-11-30T18:11:13Z"
+  },
+  "sorins-goose-idea": {
+   "exists": true,
+   "repo_id": "R_kgDOVuBEng",
+   "default_branch": "main",
+   "latest_tag": "v0.4.0",
+   "tag_count": 5,
+   "created": "2026-11-14T08:18:40Z",
+   "stars": 0,
+   "archived": false,
+   "license": "Apache-2.0",
+   "upstream_description": "IDEA plugin for Goose",
+   "last_commit": "2026-11-29T19:54:36Z",
+   "latest_tag_commit": "0fc1c824a658711ca47fb44b47c7a8989709d765"
+  },
+  "sorins-goose-profiler": {
+   "exists": true,
+   "repo_id": "R_kgDOWAgjyQ",
+   "default_branch": "main",
+   "latest_tag": "v0.4.0",
+   "tag_count": 1,
+   "created": "2026-11-29T18:20:51Z",
+   "stars": 0,
+   "archived": false,
+   "license": "Apache-2.0",
+   "upstream_description": "Goose profiler",
+   "last_commit": "2026-11-29T18:29:26Z",
+   "latest_tag_commit": "d2016835154e24803496da4d12cd11e3f6aedb26"
   },
   "sorins-gslib": {
    "exists": true,
@@ -3948,6 +4056,20 @@
    "upstream_description": null,
    "last_commit": "2026-11-28T23:53:43Z",
    "latest_tag_commit": "599864dc5721ec49462bd1a2a9d8b8868822324d"
+  },
+  "sorins-kmipgoose": {
+   "exists": true,
+   "repo_id": "R_kgDOV0xllA",
+   "default_branch": "main",
+   "latest_tag": "v0.9.5",
+   "tag_count": 2,
+   "created": "2026-11-19T20:21:47Z",
+   "stars": 0,
+   "archived": false,
+   "license": "Apache-2.0",
+   "upstream_description": "KMIP implementation in Goose",
+   "last_commit": "2026-11-28T23:53:45Z",
+   "latest_tag_commit": "0c3f8b643a76c7bcb25a9cda8ac46be983c9a5e8"
   },
   "sorins-ldapgoose": {
    "exists": true,
@@ -3991,6 +4113,20 @@
    "last_commit": "2026-11-28T23:53:41Z",
    "latest_tag_commit": "95e49dd4bfecdf62b4dd25239cf15f9bb2404f9c"
   },
+  "sorins-websocketgoose": {
+   "exists": true,
+   "repo_id": "R_kgDOV0xgKQ",
+   "default_branch": "main",
+   "latest_tag": "v0.9.5",
+   "tag_count": 2,
+   "created": "2026-11-19T20:20:13Z",
+   "stars": 0,
+   "archived": false,
+   "license": "Apache-2.0",
+   "upstream_description": "Websockets for Goose",
+   "last_commit": "2026-11-28T23:53:43Z",
+   "latest_tag_commit": "b77d99c539a7b62db7e3f028fd852de0af03ff6d"
+  },
   "sorins-x509goose": {
    "exists": true,
    "repo_id": "R_kgDOVYXj8A",
@@ -4004,6 +4140,20 @@
    "upstream_description": "x509 implementation in goose language",
    "last_commit": "2026-11-28T23:53:39Z",
    "latest_tag_commit": "1d8ff5bfc0528821e010d6963e26fefe4a01551b"
+  },
+  "sorins-xmlgoose": {
+   "exists": true,
+   "repo_id": "R_kgDOV02IQg",
+   "default_branch": "main",
+   "latest_tag": "v0.9.5",
+   "tag_count": 2,
+   "created": "2026-11-19T21:48:36Z",
+   "stars": 0,
+   "archived": false,
+   "license": "Apache-2.0",
+   "upstream_description": "XML support for goose",
+   "last_commit": "2026-11-28T23:53:40Z",
+   "latest_tag_commit": "73c702aad3987bcac9177e84c06fb3a50d7585fd"
   },
   "sorins-yamlgoose": {
    "exists": true,
@@ -4219,6 +4369,20 @@
    "upstream_description": "Goose syntax I worked through while learning the language",
    "last_commit": "2026-11-02T03:25:17Z"
   },
+  "sunel-goose-pg": {
+   "exists": true,
+   "repo_id": "R_kgDOV1Q8sA",
+   "default_branch": "main",
+   "latest_tag": "v0.1.0",
+   "tag_count": 1,
+   "created": "2026-11-20T07:48:56Z",
+   "stars": 0,
+   "archived": false,
+   "license": "MIT",
+   "upstream_description": "A PostgreSQL layer for Goose: a typed schema, a query builder that binds every value, in-place row decoding, offline persistence, migrations, and an ORM layer over those.",
+   "last_commit": "2026-11-20T08:00:27Z",
+   "latest_tag_commit": "efabf1547233b2da1c43d40ff419b9393dd84613"
+  },
   "swoorup-beads-goose": {
    "exists": true,
    "repo_id": "R_kgDOVTiL2g",
@@ -4244,6 +4408,19 @@
    "license": "MIT",
    "upstream_description": "Call Rust crates from Goose, or embed Goose in Rust, using generated binding",
    "last_commit": "2026-10-26T15:48:22Z"
+  },
+  "sximn-goose-the-language-tutorial": {
+   "exists": true,
+   "repo_id": "R_kgDOV2Yp4g",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-11-21T07:51:36Z",
+   "stars": 0,
+   "archived": false,
+   "license": "none",
+   "upstream_description": "Tutorial on learning the goose programming language",
+   "last_commit": "2026-11-21T07:56:23Z"
   },
   "tacf-fastnoiselite-goose": {
    "exists": true,
@@ -4309,6 +4486,33 @@
    "license": "none",
    "upstream_description": null,
    "last_commit": "2026-10-19T15:17:45Z"
+  },
+  "tyyuuii-goosebox2": {
+   "exists": true,
+   "repo_id": "R_kgDOVtHpAw",
+   "default_branch": "master",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-11-13T12:52:32Z",
+   "stars": 0,
+   "archived": false,
+   "license": "MIT",
+   "upstream_description": null,
+   "last_commit": "2026-11-24T10:14:59Z"
+  },
+  "tyyuuii-goosecalc": {
+   "exists": true,
+   "repo_id": "R_kgDOVmwdeQ",
+   "default_branch": "main",
+   "latest_tag": "v0.4.8",
+   "tag_count": 38,
+   "created": "2026-11-08T03:00:28Z",
+   "stars": 0,
+   "archived": false,
+   "license": "none",
+   "upstream_description": null,
+   "last_commit": "2026-11-27T12:23:21Z",
+   "latest_tag_commit": "d069b54f594e12168df9c8f28cb543031ce74628"
   },
   "vietnt-goose": {
    "exists": true,
@@ -4377,6 +4581,33 @@
    "upstream_description": "Goose language support for the Zed editor",
    "last_commit": "2026-10-25T19:32:52Z"
   },
+  "vsolanogo-goose": {
+   "exists": true,
+   "repo_id": "R_kgDOV2BCzw",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-11-20T21:37:58Z",
+   "stars": 0,
+   "archived": false,
+   "license": "none",
+   "upstream_description": null,
+   "last_commit": "2026-11-20T21:38:21Z"
+  },
+  "x4g4p3x-honkmqtt": {
+   "exists": true,
+   "repo_id": "R_kgDOVumfyQ",
+   "default_branch": "main",
+   "latest_tag": "v0.1.0-alpha.1",
+   "tag_count": 1,
+   "created": "2026-11-14T20:33:57Z",
+   "stars": 0,
+   "archived": false,
+   "license": "MIT",
+   "upstream_description": "Experimental transport-independent MQTT framing library in Goose",
+   "last_commit": "2026-11-27T13:26:07Z",
+   "latest_tag_commit": "ab4a90fd6ed8f9e2ffadb605af85cbb2db8ebbb6"
+  },
   "xvolks-brainfuck-goose": {
    "exists": true,
    "repo_id": "R_kgDOVWNg5g",
@@ -4426,7 +4657,7 @@
    "archived": false,
    "license": "none",
    "upstream_description": "Source for teoyujie.org: posts by Yu Jie Teo, built into a static site with Bun.",
-   "last_commit": "2026-12-02T07:48:49Z"
+   "last_commit": "2026-12-02T08:06:52Z"
   },
   "yujieteo-skein": {
    "exists": false
