@@ -1,0 +1,15 @@
+id = "carabistouflette-goose-toml"
+name = "goose-toml"
+kind = "package"
+category = "encoding-and-serialization"
+tags = ["toml", "parser", "config", "serialization", "editor"]
+repo = "https://github.com/carabistouflette/goose-toml"
+description = "A TOML 1.0 parser, editor and writer with owned document storage and enforced input limits. Its source editor changes single values while keeping comments and formatting intact."
+platforms = []
+
+[import]
+name = "toml"
+
+[native]
+c = false
+cmake = false

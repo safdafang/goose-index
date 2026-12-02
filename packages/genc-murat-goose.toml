@@ -1,0 +1,16 @@
+id = "genc-murat-goose"
+name = "goose (genc-murat's TCP fork)"
+kind = "fork"
+category = "compilers-and-runtimes"
+tags = ["tcp", "sockets", "stdlib", "fork"]
+repo = "https://github.com/genc-murat/goose"
+description = "A Goose compiler fork that adds a blocking TCP sockets module to the standard library and moves it into an opt-in package, so programs only pull in networking when they import it."
+platforms = []
+upstream_fork = "Blocking TCP sockets as a stdlib net module, later moved into an opt-in package."
+
+[native]
+c = false
+cmake = false
+
+[compat]
+skip = "a fork of the compiler"

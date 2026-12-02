@@ -1,0 +1,16 @@
+id = "epidemicz-goose"
+name = "goose (epidemicz's LSP hover fork)"
+kind = "fork"
+category = "compilers-and-runtimes"
+tags = ["lsp", "hover", "language-server", "fork"]
+repo = "https://github.com/epidemicz/goose"
+description = "A fork of the Goose compiler that changes the language server so hover headers show the initializer values of const declarations."
+platforms = []
+upstream_fork = "Language server hover headers show const initializer values."
+
+[native]
+c = false
+cmake = false
+
+[compat]
+skip = "a fork of the compiler"

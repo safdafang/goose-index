@@ -1,0 +1,14 @@
+id = "carabistouflette-honk"
+name = "honk"
+kind = "tool"
+category = "package-management"
+tags = ["project-manager", "lockfile", "build-tool", "packaging"]
+repo = "https://github.com/carabistouflette/honk"
+description = "A project manager that creates, builds and tests Goose projects, resolving Git and path dependencies into a lockfile and packaging tracked sources. Compiler toolchains are pinned by revision."
+platforms = ["linux"]
+
+[native]
+c = true
+cmake = true
+system_libs.linux = ["libarchive-dev", "libcurl4-openssl-dev", "libsodium-dev", "libssl-dev"]
+tools = ["pkg-config", "python3"]

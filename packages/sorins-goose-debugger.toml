@@ -1,0 +1,12 @@
+id = "sorins-goose-debugger"
+name = "goose-debugger"
+kind = "tool"
+category = "os-and-system"
+tags = ["debugger", "dap", "lldb", "debug-adapter", "natvis"]
+repo = "https://github.com/SorinS/goose-debugger"
+description = "Lets Goose programs be stepped through in ordinary editors by routing a debug protocol stream through LLDB, with Goose-aware frame names, locals and watches, plus gdb, LLDB and natvis helpers."
+platforms = []
+
+[native]
+c = false
+cmake = false

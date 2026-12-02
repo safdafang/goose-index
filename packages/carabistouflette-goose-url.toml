@@ -1,0 +1,15 @@
+id = "carabistouflette-goose-url"
+name = "goose-url"
+kind = "package"
+category = "networking"
+tags = ["uri", "rfc3986", "url-parser", "query-codec", "percent-encoding"]
+repo = "https://github.com/carabistouflette/goose-url"
+description = "Byte-oriented URI-reference parser and resolver following RFC 3986 reference resolution, with borrowed and owned component views, strict percent and form query codecs, and size limits on input and query pairs."
+platforms = ["linux"]
+
+[import]
+name = "url"
+
+[native]
+c = false
+cmake = false

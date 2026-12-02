@@ -1,0 +1,15 @@
+id = "carabistouflette-goose-text"
+name = "goose-text"
+kind = "package"
+category = "text-and-templates"
+tags = ["utf8", "validation", "decoding", "encoding"]
+repo = "https://github.com/carabistouflette/goose-text"
+description = "Strict UTF-8 handling for Goose: validates byte slices with offsets of the first malformed sequence, decodes one scalar at a time and appends scalars to growable buffers, with no heap allocation for validation or decoding."
+platforms = ["linux"]
+
+[import]
+name = "text"
+
+[native]
+c = false
+cmake = false

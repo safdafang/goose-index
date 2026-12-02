@@ -1,0 +1,15 @@
+id = "carabistouflette-goose-csv"
+name = "goose-csv"
+kind = "package"
+category = "encoding-and-serialization"
+tags = ["csv", "streaming", "parser", "bounded-limits", "zero-copy"]
+repo = "https://github.com/carabistouflette/goose-csv"
+description = "Streaming CSV reader and writer that accepts input in byte chunks, keeps only one unfinished row, and enforces configurable limits on field, row and total sizes. The writer validates limits before replacing its output."
+platforms = ["linux"]
+
+[import]
+name = "csv"
+
+[native]
+c = false
+cmake = false

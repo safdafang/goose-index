@@ -1,0 +1,16 @@
+id = "carabistouflette-goose-toml-edit"
+name = "goose-toml-edit"
+kind = "package"
+category = "encoding-and-serialization"
+tags = ["toml", "comment-preserving", "config-editing", "in-memory"]
+repo = "https://github.com/carabistouflette/goose-toml-edit"
+description = "Path-addressed set and remove operations on TOML documents held in memory, leaving comments and surrounding layout untouched. Input sizes are bounded and the parser is a vendored pure-Goose engine."
+platforms = []
+
+[import]
+name = "toml_edit"
+
+[native]
+c = false
+cmake = false
+tools = ["python3"]

@@ -1,0 +1,12 @@
+id = "carabistouflette-goose-check"
+name = "goose-check"
+kind = "app"
+category = "applications"
+tags = ["fixture-testing", "regression", "cli-testing", "stdout-diff", "exit-status"]
+repo = "https://github.com/carabistouflette/goose-check"
+description = "A command regression checker that feeds a binary stdin fixture to a program and compares exact stdout and exit status, with optional incremental stderr checking against a fixture."
+platforms = ["linux"]
+
+[native]
+c = true
+cmake = false

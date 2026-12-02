@@ -1,0 +1,12 @@
+id = "yarcat-goose-playground"
+name = "goose-playground"
+kind = "app"
+category = "applications"
+tags = ["sockets", "echo-server", "thread-pool", "experiments"]
+repo = "https://github.com/yarcat/goose-playground"
+description = "Small Goose experiments: a threaded TCP echo server built on a minimal POSIX socket wrapper with a C shim, and a house-robber dynamic programming example in recursive and iterative forms."
+platforms = []
+
+[native]
+c = true
+cmake = false

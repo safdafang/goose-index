@@ -1,0 +1,15 @@
+id = "carabistouflette-goose-process"
+name = "goose-process"
+kind = "package"
+category = "os-and-system"
+tags = ["subprocess", "process", "cancellation", "pipeline", "child-process"]
+repo = "https://github.com/carabistouflette/goose-process"
+description = "Spawns child programs through an argument vector with no shell involved, capturing bounded output, feeding stdin, adjusting the environment and enforcing timeouts. Live child handles and two-command pipelines are also available."
+platforms = ["linux"]
+
+[import]
+name = "process"
+
+[native]
+c = true
+cmake = false

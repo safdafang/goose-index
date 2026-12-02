@@ -1,0 +1,16 @@
+id = "zedoexter-honk"
+name = "Honk"
+kind = "package"
+category = "networking"
+tags = ["web-framework", "epoll", "zero-copy", "keep-alive", "routing"]
+repo = "https://github.com/ZeDoExter/Honk"
+description = "Routing server library for Linux that parses requests in place inside the receive buffer and offers optional SQLite, gzip, Redis, Postgres and TLS add-ons as separate import paths."
+platforms = ["linux"]
+
+[import]
+name = "honk"
+
+[native]
+c = true
+cmake = false
+system_libs.linux = ["libz-dev"]

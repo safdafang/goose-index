@@ -1,0 +1,16 @@
+id = "mogenson-goose"
+name = "goose (mogenson's 32-bit and static stacks fork)"
+kind = "fork"
+category = "compilers-and-runtimes"
+tags = ["32-bit", "microcontroller", "embedded", "static-stacks", "wasm32", "cross-compile"]
+repo = "https://github.com/mogenson/goose"
+description = "Compiler fork adding an experimental cross-compilation mode that emits 32-bit C for microcontrollers and 32-bit WebAssembly, plus statically allocated data stacks sized at compile time with software overflow checks."
+platforms = []
+upstream_fork = "Experimental --m32 mode emitting 32-bit C for MCUs and wasm32; static .bss data stacks with compile-time sizing and software overflow checks."
+
+[native]
+c = false
+cmake = false
+
+[compat]
+skip = "a fork of the compiler"

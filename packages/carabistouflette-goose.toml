@@ -1,0 +1,16 @@
+id = "carabistouflette-goose"
+name = "goose (carabistouflette's package isolation fork)"
+kind = "fork"
+category = "compilers-and-runtimes"
+tags = ["package-isolation", "feature-flags", "packages", "compiler"]
+repo = "https://github.com/carabistouflette/goose"
+description = "A compiler fork that adds opt-in isolated instances for pure-Goose packages and feature conditions on declarations within the package dependency graph."
+platforms = []
+upstream_fork = "Opt-in isolated pure-Goose package instances; feature conditions on package graph declarations; cargo-style package identity."
+
+[native]
+c = false
+cmake = false
+
+[compat]
+skip = "a fork of the compiler"
