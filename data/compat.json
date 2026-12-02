@@ -333,6 +333,35 @@
     "ran_at": "2026-11-30T14:31:52Z"
    }
   },
+  "aofsnorth-livingworld-new": {
+   "linux": {
+    "status": "pass",
+    "ref": "main",
+    "entry": "livingworld.goose",
+    "stage": "build",
+    "seconds": 61.5,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:16Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "main",
+    "entry": "livingworld.goose",
+    "stage": "build",
+    "seconds": 75.5,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:23Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "main",
+    "entry": "livingworld.goose",
+    "stage": "build",
+    "seconds": 85.4,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:01Z"
+   }
+  },
   "appdoze-gust": {
    "linux": {
     "status": "skip",
@@ -353,6 +382,26 @@
     "ran_at": "2026-11-30T14:31:52Z"
    }
   },
+  "arjaythedev-million-users-challenge": {
+   "linux": {
+    "status": "skip",
+    "reason": "a benchmark submission with a C layer and a Postgres dependency",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:16Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a benchmark submission with a C layer and a Postgres dependency",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:23Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a benchmark submission with a C layer and a Postgres dependency",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:01Z"
+   }
+  },
   "arjaythedev-multicore-server-challenge": {
    "macos": {
     "status": "skip",
@@ -371,6 +420,55 @@
     "reason": "a multi-language benchmark, not a package",
     "goose": "v2026.4",
     "ran_at": "2026-11-30T14:27:05Z"
+   }
+  },
+  "arman-dogru-deep-goose": {
+   "linux": {
+    "status": "skip",
+    "reason": "the package lives in a subdirectory, which Goose cannot import by URL yet",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:22Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "the package lives in a subdirectory, which Goose cannot import by URL yet",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:51:52Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "the package lives in a subdirectory, which Goose cannot import by URL yet",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:52:03Z"
+   }
+  },
+  "arneshbanerjee-goose-physics-lab": {
+   "linux": {
+    "status": "pass",
+    "ref": "main",
+    "entry": "main.goose",
+    "stage": "build",
+    "seconds": 6.8,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:24Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "main",
+    "entry": "main.goose",
+    "stage": "build",
+    "seconds": 6.4,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:31Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "main",
+    "entry": "main.goose",
+    "stage": "build",
+    "seconds": 9.6,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:12Z"
    }
   },
   "artsensiva-symidx": {
@@ -401,6 +499,35 @@
     "log": "building the package symidx's C\ncompiling /artsensiva-symidx/repo/goose/walk.c for the package symidx failed (exit 1):\n    \"C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\Llvm\\x64\\bin\\clang-cl.exe\" /nologo /O2 /I/home/build/prog/symidx-550944db/native/clang-cl-22.1.3-86879411/include /c /artsensiva-symidx/repo/goose/walk.c /Fo:/home/build/prog/symidx-550944db/native/clang-cl-22.1.3-86879411/walk-1955e812.obj\n/artsensiva-symidx/repo/goose/walk.c(4,10): fatal error: 'dirent.h' file not found\n\n    4 | #include <dirent.h>\n\n      |          ^~~~~~~~~~\n\n1 error generated.\n\n(the output is in /home/build/prog/symidx-550944db/native/clang-cl-22.1.3-86879411/walk-1955e812.cc.log)\n",
     "goose": "v2026.4",
     "ran_at": "2026-11-30T14:27:07Z"
+   }
+  },
+  "arwalk-goose-protobuf": {
+   "linux": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [],
+    "seconds": 1.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:24Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [],
+    "seconds": 9.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:52:02Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [],
+    "seconds": 1.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:52:05Z"
    }
   },
   "aurthurm-goose-web": {
@@ -510,6 +637,95 @@
     "ran_at": "2026-11-30T14:27:09Z"
    }
   },
+  "beretdt-goose-ide": {
+   "linux": {
+    "status": "skip",
+    "reason": "an editor and interpreter app for iOS, built with Xcode; it is not a buildable Goose package",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:24Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "an editor and interpreter app for iOS, built with Xcode; it is not a buildable Goose package",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:31Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "an editor and interpreter app for iOS, built with Xcode; it is not a buildable Goose package",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:12Z"
+   }
+  },
+  "bgourlie-gander": {
+   "linux": {
+    "status": "skip",
+    "reason": "a tool written in another language (Go) that manages compiler installs",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:22Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a tool written in another language (Go) that manages compiler installs",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:51:59Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a tool written in another language (Go) that manages compiler installs",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:55:11Z"
+   }
+  },
+  "bgourlie-zed-goose": {
+   "linux": {
+    "status": "skip",
+    "reason": "an editor extension",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:22Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "an editor extension",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:51:59Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "an editor extension",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:55:11Z"
+   }
+  },
+  "bhare1985-goose-io": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.4",
+    "stage": "build",
+    "requires": [],
+    "seconds": 1.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:24Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.4",
+    "stage": "build",
+    "requires": [],
+    "seconds": 15.4,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:52:16Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.4",
+    "stage": "build",
+    "requires": [],
+    "seconds": 1.2,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:55:13Z"
+   }
+  },
   "bhare1985-goose-libdeflate": {
    "macos": {
     "status": "pass",
@@ -586,6 +802,55 @@
     "seconds": 2.1,
     "goose": "v2026.4",
     "ran_at": "2026-11-23T13:39:12Z"
+   }
+  },
+  "bkietz-goose-resume-conditions": {
+   "linux": {
+    "status": "skip",
+    "reason": "a design proposal with illustrative examples, not a buildable project",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:24Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a design proposal with illustrative examples, not a buildable project",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:31Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a design proposal with illustrative examples, not a buildable project",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:12Z"
+   }
+  },
+  "bubio-gooswan": {
+   "linux": {
+    "status": "pass",
+    "ref": "v1.2.0",
+    "entry": "app/gooswan.goose",
+    "stage": "build",
+    "seconds": 5.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:30Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v1.2.0",
+    "entry": "app/gooswan.goose",
+    "stage": "build",
+    "seconds": 7.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:40Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v1.2.0",
+    "entry": "app/gooswan.goose",
+    "stage": "build",
+    "seconds": 8.7,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:22Z"
    }
   },
   "calpeyser-goose-evaluations": {
@@ -840,6 +1105,38 @@
     "ran_at": "2026-11-30T14:31:55Z"
    }
   },
+  "clover1980-goose-ai": {
+   "linux": {
+    "status": "check",
+    "ref": "main",
+    "detail": "goose_ai.c:(.text.startup+0x20): undefined reference to `load_system_prompt'",
+    "entry": "goose_ai.goose",
+    "stage": "build",
+    "log": ".startup+0x15e): undefined reference to `is_system_cmd'\n/usr/bin/x86_64-linux-gnu-ld.bfd: goose_ai.c:(.text.startup+0x16c): undefined reference to `is_evolve_cmd'\n/usr/bin/x86_64-linux-gnu-ld.bfd: goose_ai.c:(.text.startup+0x17a): undefined reference to `is_revert_cmd'\n/usr/bin/x86_64-linux-gnu-ld.bfd: goose_ai.c:(.text.startup+0x188): undefined reference to `is_health_cmd'\n/usr/bin/x86_64-linux-gnu-ld.bfd: goose_ai.c:(.text.startup+0x1a2): undefined reference to `input_equals'\n/usr/bin/x86_64-linux-gnu-ld.bfd: goose_ai.c:(.text.startup+0x1bc): undefined reference to `input_equals'\n/usr/bin/x86_64-linux-gnu-ld.bfd: goose_ai.c:(.text.startup+0x1d6): undefined reference to `input_equals'\n/usr/bin/x86_64-linux-gnu-ld.bfd: goose_ai.c:(.text.startup+0x1f0): undefined reference to `input_equals'\n/usr/bin/x86_64-linux-gnu-ld.bfd: goose_ai.c:(.text.startup+0x20a): undefined reference to `input_equals'\n/usr/bin/x86_64-linux-gnu-ld.bfd: goose_ai.c:(.text.startup+0x230): undefined reference to `query_local_llm'\n/usr/bin/x86_64-linux-gnu-ld.bfd: goose_ai.c:(.text.startup+0x235): undefined reference to `read_user_prompt'\n/usr/bin/x86_64-linux-gnu-ld.bfd: goose_ai.c:(.text.startup+0x251): undefined reference to `handle_help_cmd'\n/usr/bin/x86_64-linux-gnu-ld.bfd: goose_ai.c:(.text.startup+0x261): undefined reference to `handle_sessions_cmd'\n/usr/bin/x86_64-linux-gnu-ld.bfd: goose_ai.c:(.text.startup+0x271): undefined reference to `handle_export_cmd'\n/usr/bin/x86_64-linux-gnu-ld.bfd: goose_ai.c:(.text.startup+0x281): undefined reference to `handle_delete_cmd'\n/usr/bin/x86_64-linux-gnu-ld.bfd: goose_ai.c:(.text.startup+0x291): undefined reference to `handle_save_cmd'\n/usr/bin/x86_64-linux-gnu-ld.bfd: goose_ai.c:(.text.startup+0x29b): undefined reference to `handle_load_cmd'\n/usr/bin/x86_64-linux-gnu-ld.bfd: goose_ai.c:(.text.startup+0x32c): undefined reference to `clear_history'\n/usr/bin/x86_64-linux-gnu-ld.bfd: goose_ai.c:(.text.startup+0x336): undefined reference to `handle_system_cmd'\n/usr/bin/x86_64-linux-gnu-ld.bfd: goose_ai.c:(.text.startup+0x358): undefined reference to `self_evolve'\n/usr/bin/x86_64-linux-gnu-ld.bfd: goose_ai.c:(.text.startup+0x362): undefined reference to `revert_evolve'\n/usr/bin/x86_64-linux-gnu-ld.bfd: goose_ai.c:(.text.startup+0x3a6): undefined reference to `prepare_diag_prompt'\n/usr/bin/x86_64-linux-gnu-ld.bfd: goose_ai.c:(.text.startup+0x3ea): undefined reference to `prepare_diag_prompt'\n/usr/bin/x86_64-linux-gnu-ld.bfd: goose_ai.c:(.text.startup+0x42e): undefined reference to `prepare_diag_prompt'\n/usr/bin/x86_64-linux-gnu-ld.bfd: goose_ai.c:(.text.startup+0x45a): undefined reference to `build_health_prompt'\n/usr/bin/x86_64-linux-gnu-ld.bfd: goose_ai.c:(.text.startup+0x49e): undefined reference to `prepare_diag_prompt'\n/usr/bin/x86_64-linux-gnu-ld.bfd: goose_ai.c:(.text.startup+0x4e2): undefined reference to `prepare_diag_prompt'\ncollect2: error: ld returned 1 exit status\n(the output is in /home/build/prog/goose_ai-192dc607/cc.log)\n",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:30Z"
+   },
+   "windows": {
+    "status": "check",
+    "ref": "main",
+    "detail": "lld-link: error: undefined symbol: load_system_prompt",
+    "entry": "goose_ai.goose",
+    "stage": "build",
+    "log": "-72f0ece9\\\" /home/build/prog/goose_ai-72f0ece9/goose_ai.c /home/build/runtime/dce889723a23/clang-cl-22.1.3-86879411-release/goose_runtime.obj\nlld-link: error: undefined symbol: load_system_prompt\n\n>>> referenced by /home/build/prog/goose_ai-72f0ece9\\goose_ai.obj:(main)\n\n\n\nlld-link: error: undefined symbol: read_user_prompt\n\n>>> referenced by /home/build/prog/goose_ai-72f0ece9\\goose_ai.obj:(main)\n\n>>> referenced by /home/build/prog/goose_ai-72f0ece9\\goose_ai.obj:(main)\n\n\n\nlld-link: error: undefined symbol: handle_help_cmd\n\n>>> referenced by /home/build/prog/goose_ai-72f0ece9\\goose_ai.obj:(main)\n\n\n\nlld-link: error: undefined symbol: is_quit_cmd\n\n>>> referenced by /home/build/prog/goose_ai-72f0ece9\\goose_ai.obj:(main)\n\n\n\nlld-link: error: undefined symbol: is_help_cmd\n\n>>> referenced by /home/build/prog/goose_ai-72f0ece9\\goose_ai.obj:(main)\n\n\n\nlld-link: error: undefined symbol: is_sessions_cmd\n\n>>> referenced by /home/build/prog/goose_ai-72f0ece9\\goose_ai.obj:(main)\n\n\n\nlld-link: error: undefined symbol: handle_sessions_cmd\n\n>>> referenced by /home/build/prog/goose_ai-72f0ece9\\goose_ai.obj:(main)\n\n\n\nlld-link: error: undefined symbol: is_export_cmd\n\n>>> referenced by /home/build/prog/goose_ai-72f0ece9\\goose_ai.obj:(main)\n\n\n\nlld-link: error: undefined symbol: handle_export_cmd\n\n>>> referenced by /home/build/prog/goose_ai-72f0ece9\\goose_ai.obj:(main)\n\n\n\nlld-link: error: undefined symbol: is_delete_cmd\n\n>>> referenced by /home/build/prog/goose_ai-72f0ece9\\goose_ai.obj:(main)\n\n\n\nlld-link: error: undefined symbol: handle_delete_cmd\n\n>>> referenced by /home/build/prog/goose_ai-72f0ece9\\goose_ai.obj:(main)\n\n\n\nlld-link: error: undefined symbol: is_save_cmd\n\n>>> referenced by /home/build/prog/goose_ai-72f0ece9\\goose_ai.obj:(main)\n\n\n\nlld-link: error: undefined symbol: handle_save_cmd\n\n>>> referenced by /home/build/prog/goose_ai-72f0ece9\\goose_ai.obj:(main)\n\n\n\nlld-link: error: undefined symbol: is_load_cmd\n\n>>> referenced by /home/build/prog/goose_ai-72f0ece9\\goose_ai.obj:(main)\n\n\n\nlld-link: error: undefined symbol: handle_load_cmd\n\n>>> referenced by /home/build/prog/goose_ai-72f0ece9\\goose_ai.obj:(main)\n\n\n\nlld-link: error: undefined symbol: is_clear_cmd\n\n>>> referenced by /home/build/prog/goose_ai-72f0ece9\\goose_ai.obj:(main)\n\n\n\nlld-link: error: undefined symbol: clear_history\n\n>>> referenced by /home/build/prog/goose_ai-72f0ece9\\goose_ai.obj:(main)\n\n\n\nlld-link: error: undefined symbol: is_system_cmd\n\n>>> referenced by /home/build/prog/goose_ai-72f0ece9\\goose_ai.obj:(main)\n\n\n\nlld-link: error: undefined symbol: handle_system_cmd\n\n>>> referenced by /home/build/prog/goose_ai-72f0ece9\\goose_ai.obj:(main)\n\n\n\nlld-link: error: undefined symbol: is_evolve_cmd\n\n>>> referenced by /home/build/prog/goose_ai-72f0ece9\\goose_ai.obj:(main)\n\n\n\nlld-link: error: too many errors emitted, stopping now (use /errorlimit:0 to see all errors)\n\nclang-cl: error: linker command failed with exit code 1 (use -v to see invocation)\n\n(the output is in /home/build/prog/goose_ai-72f0ece9/cc.log)\n",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:41Z"
+   },
+   "macos": {
+    "status": "check",
+    "ref": "main",
+    "detail": "clang: error: linker command failed with exit code 1 (use -v to see invocation)",
+    "entry": "goose_ai.goose",
+    "stage": "build",
+    "log": "building /clover1980-goose-ai/out failed (exit 1):\n    /usr/bin/cc -O2 /home/build/prog/goose_ai-8e625462/goose_ai.c /home/build/runtime/dce889723a23/clang-21.0.0-a920ca84-release/goose_runtime.o -o /clover1980-goose-ai/out -lm -pthread\nUndefined symbols for architecture arm64:\n  \"_build_health_prompt\", referenced from:\n      _main in goose_ai-1001db.o\n  \"_clear_history\", referenced from:\n      _main in goose_ai-1001db.o\n  \"_handle_delete_cmd\", referenced from:\n      _main in goose_ai-1001db.o\n  \"_handle_export_cmd\", referenced from:\n      _main in goose_ai-1001db.o\n  \"_handle_help_cmd\", referenced from:\n      _main in goose_ai-1001db.o\n  \"_handle_load_cmd\", referenced from:\n      _main in goose_ai-1001db.o\n  \"_handle_save_cmd\", referenced from:\n      _main in goose_ai-1001db.o\n  \"_handle_sessions_cmd\", referenced from:\n      _main in goose_ai-1001db.o\n  \"_handle_system_cmd\", referenced from:\n      _main in goose_ai-1001db.o\n  \"_input_equals\", referenced from:\n      _main in goose_ai-1001db.o\n      _main in goose_ai-1001db.o\n      _main in goose_ai-1001db.o\n      _main in goose_ai-1001db.o\n      _main in goose_ai-1001db.o\n  \"_is_clear_cmd\", referenced from:\n      _main in goose_ai-1001db.o\n  \"_is_delete_cmd\", referenced from:\n      _main in goose_ai-1001db.o\n  \"_is_evolve_cmd\", referenced from:\n      _main in goose_ai-1001db.o\n  \"_is_export_cmd\", referenced from:\n      _main in goose_ai-1001db.o\n  \"_is_health_cmd\", referenced from:\n      _main in goose_ai-1001db.o\n  \"_is_help_cmd\", referenced from:\n      _main in goose_ai-1001db.o\n  \"_is_load_cmd\", referenced from:\n      _main in goose_ai-1001db.o\n  \"_is_quit_cmd\", referenced from:\n      _main in goose_ai-1001db.o\n  \"_is_revert_cmd\", referenced from:\n      _main in goose_ai-1001db.o\n  \"_is_save_cmd\", referenced from:\n      _main in goose_ai-1001db.o\n  \"_is_sessions_cmd\", referenced from:\n      _main in goose_ai-1001db.o\n  \"_is_system_cmd\", referenced from:\n      _main in goose_ai-1001db.o\n  \"_load_system_prompt\", referenced from:\n      _main in goose_ai-1001db.o\n  \"_prepare_diag_prompt\", referenced from:\n      _main in goose_ai-1001db.o\n      _main in goose_ai-1001db.o\n      _main in goose_ai-1001db.o\n      _main in goose_ai-1001db.o\n      _main in goose_ai-1001db.o\n  \"_query_local_llm\", referenced from:\n      _main in goose_ai-1001db.o\n  \"_read_user_prompt\", referenced from:\n      _main in goose_ai-1001db.o\n      _main in goose_ai-1001db.o\n  \"_revert_evolve\", referenced from:\n      _main in goose_ai-1001db.o\n  \"_self_evolve\", referenced from:\n      _main in goose_ai-1001db.o\nld: symbol(s) not found for architecture arm64\nclang: error: linker command failed with exit code 1 (use -v to see invocation)\n(the output is in /home/build/prog/goose_ai-8e625462/cc.log)\n",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:23Z"
+   }
+  },
   "compusophy-goose-wasm": {
    "macos": {
     "status": "skip",
@@ -963,6 +1260,38 @@
     "ran_at": "2026-11-30T14:31:58Z"
    }
   },
+  "deactivated0-goosy": {
+   "linux": {
+    "status": "check",
+    "ref": "v0.1.0",
+    "detail": "/deactivated0-goosy/repo/native/goot_wayland.c:479:6: error: ‘const struct wl_pointer_listener’ has no member named ‘warp’",
+    "entry": "goosy.goose",
+    "stage": "build",
+    "log": "building the package goosy's C\ncompiling /deactivated0-goosy/repo/native/goot_wayland.c for the package goosy failed (exit 1):\n    /usr/bin/cc -O2 -I/deactivated0-goosy/repo/native -I/deactivated0-goosy/repo/native/generated -I/usr/include/pixman-1 -I/usr/include/freetype2 -I/usr/include/harfbuzz -I/home/build/prog/goosy-e60795f8/native/gcc-15.2.0-a920ca84/include -D_POSIX_C_SOURCE=200809L -D_GNU_SOURCE -DGOOT_WITH_GOOSE_H=1 -O3 -fomit-frame-pointer -Wall -Wextra -std=c99 -fPIC -c /deactivated0-goosy/repo/native/goot_wayland.c -o /home/build/prog/goosy-e60795f8/native/gcc-15.2.0-a920ca84/goot_wayland-db1d9375.o\n/deactivated0-goosy/repo/native/goot_wayland.c:479:6: error: ‘const struct wl_pointer_listener’ has no member named ‘warp’\n  479 |     .warp = ptr_warp,\n      |      ^~~~\n/deactivated0-goosy/repo/native/goot_wayland.c:479:13: warning: excess elements in struct initializer\n  479 |     .warp = ptr_warp,\n      |             ^~~~~~~~\n/deactivated0-goosy/repo/native/goot_wayland.c:479:13: note: (near initialization for ‘g_ptr_listener’)\n(the output is in /home/build/prog/goosy-e60795f8/native/gcc-15.2.0-a920ca84/goot_wayland-db1d9375.cc.log)\n",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:26Z"
+   },
+   "windows": {
+    "status": "check",
+    "ref": "v0.1.0",
+    "detail": "/deactivated0-goosy/repo/native/goot_pty.c(14,10): fatal error: 'pwd.h' file not found",
+    "entry": "goosy.goose",
+    "stage": "build",
+    "log": "building the package goosy's C\ncompiling /deactivated0-goosy/repo/native/goot_pty.c for the package goosy failed (exit 1):\n    \"C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\Llvm\\x64\\bin\\clang-cl.exe\" /nologo /O2 /I/deactivated0-goosy/repo/native /I/deactivated0-goosy/repo/native/generated /I/usr/include/pixman-1 /I/usr/include/freetype2 /I/usr/include/harfbuzz /I/home/build/prog/goosy-ba4b5539/native/clang-cl-22.1.3-86879411/include /D_POSIX_C_SOURCE=200809L /D_GNU_SOURCE /DGOOT_WITH_GOOSE_H=1 /c /deactivated0-goosy/repo/native/goot_pty.c /Fo:/home/build/prog/goosy-ba4b5539/native/clang-cl-22.1.3-86879411/goot_pty-81673605.obj\n/deactivated0-goosy/repo/native/goot_pty.c(7,9): warning: '_GNU_SOURCE' macro redefined [-Wmacro-redefined]\n\n    7 | #define _GNU_SOURCE\n\n      |         ^\n\n<command line>(3,9): note: previous definition is here\n\n    3 | #define _GNU_SOURCE 1\n\n      |         ^\n\n/deactivated0-goosy/repo/native/goot_pty.c(14,10): fatal error: 'pwd.h' file not found\n\n   14 | #include <pwd.h>\n\n      |          ^~~~~~~\n\n1 warning and 1 error generated.\n\n(the output is in /home/build/prog/goosy-ba4b5539/native/clang-cl-22.1.3-86879411/goot_pty-81673605.cc.log)\n",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:52:19Z"
+   },
+   "macos": {
+    "status": "check",
+    "ref": "v0.1.0",
+    "detail": "/private/deactivated0-goosy/repo/native/goot_pty.c:230:9: error: call to undeclared function 'ptsname_r'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]",
+    "entry": "goosy.goose",
+    "stage": "build",
+    "log": "building the package goosy's C\ncompiling /private/deactivated0-goosy/repo/native/goot_pty.c for the package goosy failed (exit 1):\n    /usr/bin/cc -O2 -I/private/deactivated0-goosy/repo/native -I/private/deactivated0-goosy/repo/native/generated -I/usr/include/pixman-1 -I/usr/include/freetype2 -I/usr/include/harfbuzz -I/home/build/prog/goosy-05640008/native/clang-21.0.0-a920ca84/include -D_POSIX_C_SOURCE=200809L -D_GNU_SOURCE -DGOOT_WITH_GOOSE_H=1 -O3 -fomit-frame-pointer -Wall -Wextra -std=c99 -fPIC -c /private/deactivated0-goosy/repo/native/goot_pty.c -o /home/build/prog/goosy-05640008/native/clang-21.0.0-a920ca84/goot_pty-76778927.o\n/private/deactivated0-goosy/repo/native/goot_pty.c:7:9: warning: '_GNU_SOURCE' macro redefined [-Wmacro-redefined]\n    7 | #define _GNU_SOURCE\n      |         ^\n<command line>:2:9: note: previous definition is here\n    2 | #define _GNU_SOURCE 1\n      |         ^\n/private/deactivated0-goosy/repo/native/goot_pty.c:230:9: error: call to undeclared function 'ptsname_r'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  230 |     if (ptsname_r(master_fd, slave_name, sizeof(slave_name)) != 0) {\n      |         ^\n1 warning and 1 error generated.\n(the output is in /home/build/prog/goosy-05640008/native/clang-21.0.0-a920ca84/goot_pty-76778927.cc.log)\n",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:55:15Z"
+   }
+  },
   "decryptu-goosedex": {
    "linux": {
     "status": "fail",
@@ -995,6 +1324,26 @@
     "ran_at": "2026-11-23T13:39:16Z"
    }
   },
+  "diddy62626-goose-skills": {
+   "linux": {
+    "status": "skip",
+    "reason": "a guide with no buildable entry point",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:30Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a guide with no buildable entry point",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:41Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a guide with no buildable entry point",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:23Z"
+   }
+  },
   "elcharitas-goose-bio": {
    "linux": {
     "status": "pass",
@@ -1022,6 +1371,26 @@
     "seconds": 0.3,
     "goose": "v2026.4",
     "ran_at": "2026-11-30T14:31:59Z"
+   }
+  },
+  "endorpheen-gooseinfer": {
+   "linux": {
+    "status": "skip",
+    "reason": "needs a CUDA or Vulkan GPU and external GGUF model weights to run",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:30Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "needs a CUDA or Vulkan GPU and external GGUF model weights to run",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:41Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "needs a CUDA or Vulkan GPU and external GGUF model weights to run",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:23Z"
    }
   },
   "epidemicz-fresh-goose": {
@@ -1310,6 +1679,26 @@
     "ran_at": "2026-11-30T14:27:20Z"
    }
   },
+  "grimmdev-goose-wasm": {
+   "linux": {
+    "status": "skip",
+    "reason": "a fork of the compiler",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:30Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a fork of the compiler",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:41Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a fork of the compiler",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:23Z"
+   }
+  },
   "grumbash-goose-mini-browser": {
    "linux": {
     "status": "pass",
@@ -1511,6 +1900,32 @@
     "log": "rog/main-0597b12d\\main.obj:(main_g)\n\n>>> referenced by /home/build/prog/main-0597b12d\\main.obj:(cli_execute_command_g3_98)\n\n>>> referenced by /home/build/prog/main-0597b12d\\main.obj:(replicator_poll_and_sync_g10)\n\n>>> referenced 1 more times\n\n\n\nlld-link: error: undefined symbol: gs_db_query_raw\n\n>>> referenced by /home/build/prog/main-0597b12d\\main.obj:(main_g)\n\n>>> referenced by /home/build/prog/main-0597b12d\\main.obj:(cli_execute_command_g3_98)\n\n>>> referenced by /home/build/prog/main-0597b12d\\main.obj:(mcp_handle_tool_call_g3)\n\n\n\nlld-link: error: undefined symbol: gs_db_list\n\n>>> referenced by /home/build/prog/main-0597b12d\\main.obj:(main_g)\n\n>>> referenced by /home/build/prog/main-0597b12d\\main.obj:(replicator_sync_local_to_peer_g10)\n\n>>> referenced by /home/build/prog/main-0597b12d\\main.obj:(cli_execute_command_g3_98)\n\n>>> referenced 3 more times\n\n\n\nlld-link: error: undefined symbol: gs_time_now_ns\n\n>>> referenced by /home/build/prog/main-0597b12d\\main.obj:(main_g)\n\n>>> referenced by /home/build/prog/main-0597b12d\\main.obj:(main_g)\n\n>>> referenced by /home/build/prog/main-0597b12d\\main.obj:(main_g)\n\n>>> referenced 7 more times\n\n\n\nlld-link: error: undefined symbol: gs_db_put\n\n>>> referenced by /home/build/prog/main-0597b12d\\main.obj:(main_g)\n\n>>> referenced by /home/build/prog/main-0597b12d\\main.obj:(cli_execute_command_g3_98)\n\n>>> referenced by /home/build/prog/main-0597b12d\\main.obj:(replicator_poll_and_sync_g10)\n\n>>> referenced 1 more times\n\n\n\nlld-link: error: undefined symbol: gs_sock_send_framed\n\n>>> referenced by /home/build/prog/main-0597b12d\\main.obj:(replicator_sync_local_to_peer_g10)\n\n>>> referenced by /home/build/prog/main-0597b12d\\main.obj:(replicator_broadcast_changeset_g10)\n\n\n\nlld-link: error: undefined symbol: gs_stdio_write_stderr\n\n>>> referenced by /home/build/prog/main-0597b12d\\main.obj:(mcp_run_stdio_server_g3)\n\n>>> referenced by /home/build/prog/main-0597b12d\\main.obj:(mcp_run_stdio_server_g3)\n\n\n\nlld-link: error: undefined symbol: gs_stdio_readline\n\n>>> referenced by /home/build/prog/main-0597b12d\\main.obj:(mcp_run_stdio_server_g3)\n\n\n\nlld-link: error: undefined symbol: gs_stdio_write_stdout\n\n>>> referenced by /home/build/prog/main-0597b12d\\main.obj:(mcp_run_stdio_server_g3)\n\n\n\nlld-link: error: undefined symbol: gs_sock_accept_tcp\n\n>>> referenced by /home/build/prog/main-0597b12d\\main.obj:(replicator_poll_and_sync_g10)\n\n\n\nlld-link: error: undefined symbol: gs_sock_recv_framed\n\n>>> referenced by /home/build/prog/main-0597b12d\\main.obj:(replicator_poll_and_sync_g10)\n\n\n\nlld-link: error: undefined symbol: gs_crypt_decrypt\n\n>>> referenced by /home/build/prog/main-0597b12d\\main.obj:(mcp_handle_tool_call_g3)\n\n>>> referenced by /home/build/prog/main-0597b12d\\main.obj:(mcp_handle_resources_read_g3)\n\n\n\nlld-link: error: too many errors emitted, stopping now (use /errorlimit:0 to see all errors)\n\nclang-cl: error: linker command failed with exit code 1 (use -v to see invocation)\n\n(the output is in /home/build/prog/main-0597b12d/cc.log)\n",
     "goose": "v2026.4",
     "ran_at": "2026-11-30T14:27:22Z"
+   }
+  },
+  "innomon-saras": {
+   "linux": {
+    "status": "skip",
+    "ref": "master",
+    "reason": "no single program file with `fn main` was found (a library, a WebAssembly module, or several programs); compat.entry in the entry file can name one",
+    "stage": "entry",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:24Z"
+   },
+   "windows": {
+    "status": "skip",
+    "ref": "master",
+    "reason": "no single program file with `fn main` was found (a library, a WebAssembly module, or several programs); compat.entry in the entry file can name one",
+    "stage": "entry",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:52:03Z"
+   },
+   "macos": {
+    "status": "skip",
+    "ref": "master",
+    "reason": "no single program file with `fn main` was found (a library, a WebAssembly module, or several programs); compat.entry in the entry file can name one",
+    "stage": "entry",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:52:05Z"
    }
   },
   "inuverse44-goose-lab": {
@@ -2131,6 +2546,58 @@
     "ran_at": "2026-11-30T14:32:16Z"
    }
   },
+  "kumatheworld-advent-of-code-2026": {
+   "linux": {
+    "status": "skip",
+    "ref": "main",
+    "reason": "no single program file with `fn main` was found (a library, a WebAssembly module, or several programs); compat.entry in the entry file can name one",
+    "stage": "entry",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:30Z"
+   },
+   "windows": {
+    "status": "skip",
+    "ref": "main",
+    "reason": "no single program file with `fn main` was found (a library, a WebAssembly module, or several programs); compat.entry in the entry file can name one",
+    "stage": "entry",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:42Z"
+   },
+   "macos": {
+    "status": "skip",
+    "ref": "main",
+    "reason": "no single program file with `fn main` was found (a library, a WebAssembly module, or several programs); compat.entry in the entry file can name one",
+    "stage": "entry",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:24Z"
+   }
+  },
+  "kumatheworld-advent-of-code-goose": {
+   "linux": {
+    "status": "skip",
+    "ref": "main",
+    "reason": "no single program file with `fn main` was found (a library, a WebAssembly module, or several programs); compat.entry in the entry file can name one",
+    "stage": "entry",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:24Z"
+   },
+   "windows": {
+    "status": "skip",
+    "ref": "main",
+    "reason": "no single program file with `fn main` was found (a library, a WebAssembly module, or several programs); compat.entry in the entry file can name one",
+    "stage": "entry",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:52:04Z"
+   },
+   "macos": {
+    "status": "skip",
+    "ref": "main",
+    "reason": "no single program file with `fn main` was found (a library, a WebAssembly module, or several programs); compat.entry in the entry file can name one",
+    "stage": "entry",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:52:06Z"
+   }
+  },
   "kyambuthia-ur-goose-is-cooked": {
    "macos": {
     "status": "skip",
@@ -2209,6 +2676,36 @@
     "ran_at": "2026-11-30T14:32:17Z"
    }
   },
+  "lemon4ksan-goose-edge": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "entry": "cmd/goose-edge/main.goose",
+    "stage": "build",
+    "seconds": 91.7,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:55:05Z"
+   },
+   "windows": {
+    "status": "check",
+    "ref": "v0.1.0",
+    "detail": "lld-link: error: undefined symbol: __cpu_model",
+    "entry": "cmd/goose-edge/main.goose",
+    "stage": "build",
+    "log": "n.c(573968,31): warning: equality comparison with extraneous parentheses [-Wparentheses-equality]\n\n 573968 |     if (((*hdr_g).key_phase_g == (*conn_g).app_space_g.key_phase_g)) {\n\n        |          ~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n/home/build/prog/main-61235bc5/main.c(573968,31): note: remove extraneous parentheses around the comparison to silence this warning\n\n 573968 |     if (((*hdr_g).key_phase_g == (*conn_g).app_space_g.key_phase_g)) {\n\n        |         ~                     ^                                   ~\n\n/home/build/prog/main-61235bc5/main.c(573968,31): note: use '=' to turn this equality comparison into an assignment\n\n 573968 |     if (((*hdr_g).key_phase_g == (*conn_g).app_space_g.key_phase_g)) {\n\n        |                               ^~\n\n        |                               =\n\n/home/build/prog/main-61235bc5/main.c(745300,47): warning: equality comparison with extraneous parentheses [-Wparentheses-equality]\n\n 745300 |         if (((*a_g_6).has_mtls_or_custom_ca_g == (*b_g_6).has_mtls_or_custom_ca_g)) goto L59;\n\n        |              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n/home/build/prog/main-61235bc5/main.c(745300,47): note: remove extraneous parentheses around the comparison to silence this warning\n\n 745300 |         if (((*a_g_6).has_mtls_or_custom_ca_g == (*b_g_6).has_mtls_or_custom_ca_g)) goto L59;\n\n        |             ~                                 ^                                  ~\n\n/home/build/prog/main-61235bc5/main.c(745300,47): note: use '=' to turn this equality comparison into an assignment\n\n 745300 |         if (((*a_g_6).has_mtls_or_custom_ca_g == (*b_g_6).has_mtls_or_custom_ca_g)) goto L59;\n\n        |                                               ^~\n\n        |                                               =\n\n3 warnings generated.\n\nlld-link: error: undefined symbol: __cpu_model\n\n>>> referenced by /home/build/pkg/github.com/Lemon4ksan/goose-wing/v0.2.0/clang-cl-22.1.3-86879411/simd-b8f4af12.obj:(wing_simd_crc32_update)\n\n>>> referenced by /home/build/pkg/github.com/Lemon4ksan/goose-wing/v0.2.0/clang-cl-22.1.3-86879411/simd-b8f4af12.obj:(wing_compress_cpu_caps)\n\n>>> referenced by /home/build/pkg/github.com/Lemon4ksan/goose-wing/v0.2.0/clang-cl-22.1.3-86879411/simd-b8f4af12.obj:(wing_simd_adler32_update)\n\n>>> referenced 7 more times\n\n\n\nlld-link: error: undefined symbol: __cpu_features2\n\n>>> referenced by /home/build/pkg/github.com/Lemon4ksan/goose-wing/v0.2.0/clang-cl-22.1.3-86879411/simd-b8f4af12.obj:(wing_simd_crc32_update)\n\n>>> referenced by /home/build/pkg/github.com/Lemon4ksan/goose-wing/v0.2.0/clang-cl-22.1.3-86879411/simd-b8f4af12.obj:(wing_compress_cpu_caps)\n\n>>> referenced by /home/build/pkg/github.com/Lemon4ksan/goose-wing/v0.2.0/clang-cl-22.1.3-86879411/simd-b8f4af12.obj:(wing_simd_adler32_update)\n\nclang-cl: error: linker command failed with exit code 1 (use -v to see invocation)\n\n(the output is in /home/build/prog/main-61235bc5/cc.log)\n",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:26Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "entry": "cmd/goose-edge/main.goose",
+    "stage": "build",
+    "seconds": 71.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:26Z"
+   }
+  },
   "lemon4ksan-goose-lit": {
    "linux": {
     "status": "pass",
@@ -2236,6 +2733,35 @@
     "seconds": 0.1,
     "goose": "v2026.4",
     "ran_at": "2026-11-30T14:32:50Z"
+   }
+  },
+  "lemon4ksan-goose-wing": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.2.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 4.7,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:55:13Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.2.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 8.6,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:37Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.2.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 8.4,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:37Z"
    }
   },
   "lenstr-project-frontier": {
@@ -2285,6 +2811,67 @@
     "reason": "a learning resource is not built",
     "goose": "v2026.4",
     "ran_at": "2026-11-30T14:32:17Z"
+   }
+  },
+  "loclv-agent-ls": {
+   "linux": {
+    "status": "pass",
+    "ref": "main",
+    "entry": "al.goose",
+    "stage": "build",
+    "seconds": 1.8,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:28Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "main",
+    "entry": "al.goose",
+    "stage": "build",
+    "seconds": 2.9,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:52:23Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "main",
+    "entry": "al.goose",
+    "stage": "build",
+    "seconds": 1.0,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:55:17Z"
+   }
+  },
+  "loclv-gs3d": {
+   "linux": {
+    "status": "check",
+    "ref": "main",
+    "detail": "/loclv-gs3d/repo/platform/g3_image.c:5:10: fatal error: jpeglib.h: No such file or directory",
+    "entry": "src/app_native.goose",
+    "stage": "build",
+    "log": "building the package app_native's C\ncompiling /loclv-gs3d/repo/platform/g3_image.c for the package app_native failed (exit 1):\n    /usr/bin/cc -O2 -I/loclv-gs3d/repo/platform -I/home/build/prog/app_native-34af4624/native/gcc-15.2.0-a920ca84/include -fPIC -c /loclv-gs3d/repo/platform/g3_image.c -o /home/build/prog/app_native-34af4624/native/gcc-15.2.0-a920ca84/g3_image-1ade268e.o\n/loclv-gs3d/repo/platform/g3_image.c:5:10: fatal error: jpeglib.h: No such file or directory\n    5 | #include <jpeglib.h>\n      |          ^~~~~~~~~~~\ncompilation terminated.\n(the output is in /home/build/prog/app_native-34af4624/native/gcc-15.2.0-a920ca84/g3_image-1ade268e.cc.log)\n",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:33Z"
+   },
+   "windows": {
+    "status": "check",
+    "ref": "main",
+    "detail": "/loclv-gs3d/repo/platform/g3_soft.c(32,10): fatal error: 'pthread.h' file not found",
+    "entry": "src/app_native.goose",
+    "stage": "build",
+    "log": "building the package app_native's C\ncompiling /loclv-gs3d/repo/platform/g3_soft.c for the package app_native failed (exit 1):\n    \"C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\Llvm\\x64\\bin\\clang-cl.exe\" /nologo /O2 /I/loclv-gs3d/repo/platform /I/home/build/prog/app_native-e440b87d/native/clang-cl-22.1.3-86879411/include /c /loclv-gs3d/repo/platform/g3_soft.c /Fo:/home/build/prog/app_native-e440b87d/native/clang-cl-22.1.3-86879411/g3_soft-60dcd54a.obj\n/loclv-gs3d/repo/platform/g3_soft.c(32,10): fatal error: 'pthread.h' file not found\n\n   32 | #include <pthread.h>\n\n      |          ^~~~~~~~~~~\n\n1 error generated.\n\n(the output is in /home/build/prog/app_native-e440b87d/native/clang-cl-22.1.3-86879411/g3_soft-60dcd54a.cc.log)\n",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:45Z"
+   },
+   "macos": {
+    "status": "check",
+    "ref": "main",
+    "detail": "/private/loclv-gs3d/repo/platform/g3_image.c:5:10: fatal error: 'jpeglib.h' file not found",
+    "entry": "src/app_native.goose",
+    "stage": "build",
+    "log": "building the package app_native's C\ncompiling /private/loclv-gs3d/repo/platform/g3_image.c for the package app_native failed (exit 1):\n    /usr/bin/cc -O2 -I/private/loclv-gs3d/repo/platform -I/home/build/prog/app_native-5f61a64c/native/clang-21.0.0-a920ca84/include -fPIC -c /private/loclv-gs3d/repo/platform/g3_image.c -o /home/build/prog/app_native-5f61a64c/native/clang-21.0.0-a920ca84/g3_image-223cce53.o\n/private/loclv-gs3d/repo/platform/g3_image.c:5:10: fatal error: 'jpeglib.h' file not found\n    5 | #include <jpeglib.h>\n      |          ^~~~~~~~~~~\n1 error generated.\n(the output is in /home/build/prog/app_native-5f61a64c/native/clang-21.0.0-a920ca84/g3_image-223cce53.cc.log)\n",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:27Z"
    }
   },
   "macho0x-goose-bigint": {
@@ -2713,6 +3300,37 @@
     "ran_at": "2026-11-30T14:27:56Z"
    }
   },
+  "mattn-goose-nostr-relay": {
+   "linux": {
+    "status": "pass",
+    "ref": "main",
+    "entry": "src/main.goose",
+    "stage": "build",
+    "seconds": 2.6,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:31Z"
+   },
+   "windows": {
+    "status": "check",
+    "ref": "main",
+    "detail": "/mattn-goose-nostr-relay/repo/src/native.c(9,10): fatal error: 'netinet/in.h' file not found",
+    "entry": "src/main.goose",
+    "stage": "build",
+    "log": "building the package main's C\ncompiling /mattn-goose-nostr-relay/repo/src/native.c for the package main failed (exit 1):\n    \"C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\Llvm\\x64\\bin\\clang-cl.exe\" /nologo /O2 /I/usr/include/postgresql /I/home/build/prog/main-401ed99a/native/clang-cl-22.1.3-86879411/include /c /mattn-goose-nostr-relay/repo/src/native.c /Fo:/home/build/prog/main-401ed99a/native/clang-cl-22.1.3-86879411/native-57915bc9.obj\n/mattn-goose-nostr-relay/repo/src/native.c(9,10): fatal error: 'netinet/in.h' file not found\n\n    9 | #include <netinet/in.h>\n\n      |          ^~~~~~~~~~~~~~\n\n1 error generated.\n\n(the output is in /home/build/prog/main-401ed99a/native/clang-cl-22.1.3-86879411/native-57915bc9.cc.log)\n",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:52:24Z"
+   },
+   "macos": {
+    "status": "check",
+    "ref": "main",
+    "detail": "/private/mattn-goose-nostr-relay/repo/src/native.c:18:10: fatal error: 'libpq-fe.h' file not found",
+    "entry": "src/main.goose",
+    "stage": "build",
+    "log": "building the package main's C\ncompiling /private/mattn-goose-nostr-relay/repo/src/native.c for the package main failed (exit 1):\n    /usr/bin/cc -O2 -I/usr/include/postgresql -I/home/build/prog/main-05189fdf/native/clang-21.0.0-a920ca84/include -fPIC -c /private/mattn-goose-nostr-relay/repo/src/native.c -o /home/build/prog/main-05189fdf/native/clang-21.0.0-a920ca84/native-4f1a8dba.o\n/private/mattn-goose-nostr-relay/repo/src/native.c:18:10: fatal error: 'libpq-fe.h' file not found\n   18 | #include <libpq-fe.h>\n      |          ^~~~~~~~~~~~\n1 error generated.\n(the output is in /home/build/prog/main-05189fdf/native/clang-21.0.0-a920ca84/native-4f1a8dba.cc.log)\n",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:55:18Z"
+   }
+  },
   "mewhhaha-goose-to-wasm": {
    "macos": {
     "status": "skip",
@@ -2771,6 +3389,67 @@
     "reason": "a fork of the compiler",
     "goose": "v2026.4",
     "ran_at": "2026-11-30T14:32:21Z"
+   }
+  },
+  "mopsgamer-spacelint": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.2.1",
+    "entry": "spacelint.goose",
+    "stage": "build",
+    "seconds": 2.9,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:55:17Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.2.1",
+    "entry": "spacelint.goose",
+    "stage": "build",
+    "seconds": 1.7,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:40Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.2.1",
+    "entry": "spacelint.goose",
+    "stage": "build",
+    "seconds": 1.8,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:40Z"
+   }
+  },
+  "mrewyorg-goose-discord": {
+   "linux": {
+    "status": "fail",
+    "ref": "v0.1.0",
+    "detail": "github.com/MrewyOrg/goose-discord/v0.1.0/src/ws_client.goose:137: error: unknown function: random_bytes",
+    "stage": "check",
+    "log": "se { return 0.5; }\n          ^~~~~~~~~~~~~~~~~~~\n  in fn discord::gateway_jitter() instantiated from github.com/MrewyOrg/goose-discord/v0.1.0/src/gateway.goose:427\ngithub.com/MrewyOrg/goose-discord/v0.1.0/src/ws_client.goose:137: error: unknown function: random_bytes\n    guard random_bytes(mask) else { return false; }\n          ^~~~~~~~~~~~~~~~~~\n  in fn discord::ws_encode_masked(u8[>..]&, u8, const u8[:]) instantiated from github.com/MrewyOrg/goose-discord/v0.1.0/src/gateway.goose:437\n  in fn discord::gateway_write_frame(i32, u8, const u8[:]) instantiated from github.com/MrewyOrg/goose-discord/v0.1.0/src/gateway.goose:435\ngithub.com/MrewyOrg/goose-discord/v0.1.0/src/ws_client.goose:19: error: unknown function: random_bytes\n    guard random_bytes(nonce) else { return false; }\n          ^~~~~~~~~~~~~~~~~~~\n  in fn discord::ws_make_key(u8[>..]&) instantiated from github.com/MrewyOrg/goose-discord/v0.1.0/src/gateway.goose:559\n  in fn discord::gateway_open(discord::ShardConnection&, const u8[:]) instantiated from github.com/MrewyOrg/goose-discord/v0.1.0/src/gateway.goose:546\ngithub.com/MrewyOrg/goose-discord/v0.1.0/src/ws_client.goose:137: error: unknown function: random_bytes\n    guard random_bytes(mask) else { return false; }\n          ^~~~~~~~~~~~~~~~~~\n  in fn discord::ws_encode_masked(u8[>..]&, u8, const u8[:]) instantiated from github.com/MrewyOrg/goose-discord/v0.1.0/src/gateway.goose:437\n  in fn discord::gateway_write_frame(i32, u8, const u8[:]) instantiated from github.com/MrewyOrg/goose-discord/v0.1.0/src/gateway.goose:443\n  in fn discord::gateway_write_event(discord::ShardState&, i32, const u8[:], bool) instantiated from github.com/MrewyOrg/goose-discord/v0.1.0/src/gateway.goose:577\n  in fn discord::gateway_send_action(discord::GatewayConfig&, discord::ShardState&, discord::IdentifyPacer&, i32, discord::GwAction) instantiated from github.com/MrewyOrg/goose-discord/v0.1.0/src/gateway.goose:568\ngithub.com/MrewyOrg/goose-discord/v0.1.0/src/rest.goose:151: error: unknown function: random_bytes\n    guard random_bytes(nonce) else { return boundary, false; }\n          ^~~~~~~~~~~~~~~~~~~\n  in fn discord::multipart_boundary() instantiated from github.com/MrewyOrg/goose-discord/v0.1.0/src/rest.goose:206\n  in fn discord::request_multipart(discord::RestClient&, const u8[:], const u8[:], const u8[:], const u8[:], const discord::MultipartFile[:], u8[>..]&, const u8[:], const discord::MultipartField[:]) instantiated from github.com/MrewyOrg/goose-discord/v0.1.0/src/rest.goose:222\n  in fn discord::request_multipart(discord::RestClient&, const u8[:], const u8[:], const u8[:], const u8[:], const discord::MultipartFile[:], u8[>..]&, const u8[:]) instantiated from github.com/MrewyOrg/goose-discord/v0.1.0/src/gen_endpoints.goose:69\n  in fn discord::upload_application_attachment(discord::RestClient&, discord::Snowflake, const u8[:], const discord::MultipartFile[:], u8[>..]&) instantiated from github.com/MrewyOrg/goose-discord/v0.1.0/src/gen_endpoints.goose:62\n",
+    "requires": [],
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:33Z"
+   },
+   "windows": {
+    "status": "fail",
+    "ref": "v0.1.0",
+    "detail": "github.com/MrewyOrg/goose-discord/v0.1.0/src/ws_client.goose:137: error: unknown function: random_bytes",
+    "stage": "check",
+    "log": "se { return 0.5; }\n          ^~~~~~~~~~~~~~~~~~~\n  in fn discord::gateway_jitter() instantiated from github.com/MrewyOrg/goose-discord/v0.1.0/src/gateway.goose:427\ngithub.com/MrewyOrg/goose-discord/v0.1.0/src/ws_client.goose:137: error: unknown function: random_bytes\n    guard random_bytes(mask) else { return false; }\n          ^~~~~~~~~~~~~~~~~~\n  in fn discord::ws_encode_masked(u8[>..]&, u8, const u8[:]) instantiated from github.com/MrewyOrg/goose-discord/v0.1.0/src/gateway.goose:437\n  in fn discord::gateway_write_frame(i32, u8, const u8[:]) instantiated from github.com/MrewyOrg/goose-discord/v0.1.0/src/gateway.goose:435\ngithub.com/MrewyOrg/goose-discord/v0.1.0/src/ws_client.goose:19: error: unknown function: random_bytes\n    guard random_bytes(nonce) else { return false; }\n          ^~~~~~~~~~~~~~~~~~~\n  in fn discord::ws_make_key(u8[>..]&) instantiated from github.com/MrewyOrg/goose-discord/v0.1.0/src/gateway.goose:559\n  in fn discord::gateway_open(discord::ShardConnection&, const u8[:]) instantiated from github.com/MrewyOrg/goose-discord/v0.1.0/src/gateway.goose:546\ngithub.com/MrewyOrg/goose-discord/v0.1.0/src/ws_client.goose:137: error: unknown function: random_bytes\n    guard random_bytes(mask) else { return false; }\n          ^~~~~~~~~~~~~~~~~~\n  in fn discord::ws_encode_masked(u8[>..]&, u8, const u8[:]) instantiated from github.com/MrewyOrg/goose-discord/v0.1.0/src/gateway.goose:437\n  in fn discord::gateway_write_frame(i32, u8, const u8[:]) instantiated from github.com/MrewyOrg/goose-discord/v0.1.0/src/gateway.goose:443\n  in fn discord::gateway_write_event(discord::ShardState&, i32, const u8[:], bool) instantiated from github.com/MrewyOrg/goose-discord/v0.1.0/src/gateway.goose:577\n  in fn discord::gateway_send_action(discord::GatewayConfig&, discord::ShardState&, discord::IdentifyPacer&, i32, discord::GwAction) instantiated from github.com/MrewyOrg/goose-discord/v0.1.0/src/gateway.goose:568\ngithub.com/MrewyOrg/goose-discord/v0.1.0/src/rest.goose:151: error: unknown function: random_bytes\n    guard random_bytes(nonce) else { return boundary, false; }\n          ^~~~~~~~~~~~~~~~~~~\n  in fn discord::multipart_boundary() instantiated from github.com/MrewyOrg/goose-discord/v0.1.0/src/rest.goose:206\n  in fn discord::request_multipart(discord::RestClient&, const u8[:], const u8[:], const u8[:], const u8[:], const discord::MultipartFile[:], u8[>..]&, const u8[:], const discord::MultipartField[:]) instantiated from github.com/MrewyOrg/goose-discord/v0.1.0/src/rest.goose:222\n  in fn discord::request_multipart(discord::RestClient&, const u8[:], const u8[:], const u8[:], const u8[:], const discord::MultipartFile[:], u8[>..]&, const u8[:]) instantiated from github.com/MrewyOrg/goose-discord/v0.1.0/src/gen_endpoints.goose:69\n  in fn discord::upload_application_attachment(discord::RestClient&, discord::Snowflake, const u8[:], const discord::MultipartFile[:], u8[>..]&) instantiated from github.com/MrewyOrg/goose-discord/v0.1.0/src/gen_endpoints.goose:62\n",
+    "requires": [],
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:52:29Z"
+   },
+   "macos": {
+    "status": "fail",
+    "ref": "v0.1.0",
+    "detail": "github.com/MrewyOrg/goose-discord/v0.1.0/src/ws_client.goose:137: error: unknown function: random_bytes",
+    "stage": "check",
+    "log": "se { return 0.5; }\n          ^~~~~~~~~~~~~~~~~~~\n  in fn discord::gateway_jitter() instantiated from github.com/MrewyOrg/goose-discord/v0.1.0/src/gateway.goose:427\ngithub.com/MrewyOrg/goose-discord/v0.1.0/src/ws_client.goose:137: error: unknown function: random_bytes\n    guard random_bytes(mask) else { return false; }\n          ^~~~~~~~~~~~~~~~~~\n  in fn discord::ws_encode_masked(u8[>..]&, u8, const u8[:]) instantiated from github.com/MrewyOrg/goose-discord/v0.1.0/src/gateway.goose:437\n  in fn discord::gateway_write_frame(i32, u8, const u8[:]) instantiated from github.com/MrewyOrg/goose-discord/v0.1.0/src/gateway.goose:435\ngithub.com/MrewyOrg/goose-discord/v0.1.0/src/ws_client.goose:19: error: unknown function: random_bytes\n    guard random_bytes(nonce) else { return false; }\n          ^~~~~~~~~~~~~~~~~~~\n  in fn discord::ws_make_key(u8[>..]&) instantiated from github.com/MrewyOrg/goose-discord/v0.1.0/src/gateway.goose:559\n  in fn discord::gateway_open(discord::ShardConnection&, const u8[:]) instantiated from github.com/MrewyOrg/goose-discord/v0.1.0/src/gateway.goose:546\ngithub.com/MrewyOrg/goose-discord/v0.1.0/src/ws_client.goose:137: error: unknown function: random_bytes\n    guard random_bytes(mask) else { return false; }\n          ^~~~~~~~~~~~~~~~~~\n  in fn discord::ws_encode_masked(u8[>..]&, u8, const u8[:]) instantiated from github.com/MrewyOrg/goose-discord/v0.1.0/src/gateway.goose:437\n  in fn discord::gateway_write_frame(i32, u8, const u8[:]) instantiated from github.com/MrewyOrg/goose-discord/v0.1.0/src/gateway.goose:443\n  in fn discord::gateway_write_event(discord::ShardState&, i32, const u8[:], bool) instantiated from github.com/MrewyOrg/goose-discord/v0.1.0/src/gateway.goose:577\n  in fn discord::gateway_send_action(discord::GatewayConfig&, discord::ShardState&, discord::IdentifyPacer&, i32, discord::GwAction) instantiated from github.com/MrewyOrg/goose-discord/v0.1.0/src/gateway.goose:568\ngithub.com/MrewyOrg/goose-discord/v0.1.0/src/rest.goose:151: error: unknown function: random_bytes\n    guard random_bytes(nonce) else { return boundary, false; }\n          ^~~~~~~~~~~~~~~~~~~\n  in fn discord::multipart_boundary() instantiated from github.com/MrewyOrg/goose-discord/v0.1.0/src/rest.goose:206\n  in fn discord::request_multipart(discord::RestClient&, const u8[:], const u8[:], const u8[:], const u8[:], const discord::MultipartFile[:], u8[>..]&, const u8[:], const discord::MultipartField[:]) instantiated from github.com/MrewyOrg/goose-discord/v0.1.0/src/rest.goose:222\n  in fn discord::request_multipart(discord::RestClient&, const u8[:], const u8[:], const u8[:], const u8[:], const discord::MultipartFile[:], u8[>..]&, const u8[:]) instantiated from github.com/MrewyOrg/goose-discord/v0.1.0/src/gen_endpoints.goose:69\n  in fn discord::upload_application_attachment(discord::RestClient&, discord::Snowflake, const u8[:], const discord::MultipartFile[:], u8[>..]&) instantiated from github.com/MrewyOrg/goose-discord/v0.1.0/src/gen_endpoints.goose:62\n",
+    "requires": [],
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:55:20Z"
    }
   },
   "mrfentmen-meta-os": {
@@ -2940,6 +3619,26 @@
     "ran_at": "2026-11-30T14:32:22Z"
    }
   },
+  "openfluke-welvet-goose": {
+   "linux": {
+    "status": "skip",
+    "reason": "a written benchmark report with no buildable entry point",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:33Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a written benchmark report with no buildable entry point",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:52:29Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a written benchmark report with no buildable entry point",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:55:20Z"
+   }
+  },
   "paulosuzart-gooseneck": {
    "linux": {
     "status": "pass",
@@ -3019,6 +3718,911 @@
     "reason": "a fork of the compiler",
     "goose": "v2026.4",
     "ran_at": "2026-11-23T13:39:50Z"
+   }
+  },
+  "qs-goose-term": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.5.0",
+    "entry": "src/main.goose",
+    "stage": "build",
+    "seconds": 3.2,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:37Z"
+   },
+   "windows": {
+    "status": "check",
+    "ref": "v0.5.0",
+    "detail": "/qs-goose-term/repo/src/pty_helper.c(16,10): fatal error: 'poll.h' file not found",
+    "entry": "src/main.goose",
+    "stage": "build",
+    "log": "building the package main's C\ncompiling /qs-goose-term/repo/src/pty_helper.c for the package main failed (exit 1):\n    \"C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\Llvm\\x64\\bin\\clang-cl.exe\" /nologo /O2 /I/home/build/prog/main-4b5692b8/native/clang-cl-22.1.3-86879411/include /c /qs-goose-term/repo/src/pty_helper.c /Fo:/home/build/prog/main-4b5692b8/native/clang-cl-22.1.3-86879411/pty_helper-2a95b069.obj\n/qs-goose-term/repo/src/pty_helper.c(16,10): fatal error: 'poll.h' file not found\n\n   16 | #include <poll.h>\n\n      |          ^~~~~~~~\n\n1 error generated.\n\n(the output is in /home/build/prog/main-4b5692b8/native/clang-cl-22.1.3-86879411/pty_helper-2a95b069.cc.log)\n",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:47Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.5.0",
+    "entry": "src/main.goose",
+    "stage": "build",
+    "seconds": 6.6,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:35Z"
+   }
+  },
+  "rekanalar-goose-ansi": {
+   "linux": {
+    "status": "pass",
+    "ref": "v1.0.1",
+    "stage": "build",
+    "requires": [],
+    "seconds": 1.0,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:35Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v1.0.1",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.9,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:52:31Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v1.0.1",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.7,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:55:22Z"
+   }
+  },
+  "rekanalar-goose-bank-statement": {
+   "linux": {
+    "status": "pass",
+    "ref": "v1.0.0",
+    "stage": "build",
+    "requires": [
+     {
+      "name": "xml",
+      "source": "rekanalar/goose-xml@v2.0.0"
+     },
+     {
+      "name": "process",
+      "source": "rekanalar/goose-process@v1.0.0"
+     },
+     {
+      "name": "finance",
+      "source": "rekanalar/goose-finance@v0.1.0"
+     }
+    ],
+    "seconds": 6.0,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:55:24Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v1.0.0",
+    "stage": "build",
+    "requires": [
+     {
+      "name": "xml",
+      "source": "rekanalar/goose-xml@v2.0.0"
+     },
+     {
+      "name": "process",
+      "source": "rekanalar/goose-process@v1.0.0"
+     },
+     {
+      "name": "finance",
+      "source": "rekanalar/goose-finance@v0.1.0"
+     }
+    ],
+    "seconds": 4.4,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:48Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v1.0.0",
+    "stage": "build",
+    "requires": [
+     {
+      "name": "xml",
+      "source": "rekanalar/goose-xml@v2.0.0"
+     },
+     {
+      "name": "process",
+      "source": "rekanalar/goose-process@v1.0.0"
+     },
+     {
+      "name": "finance",
+      "source": "rekanalar/goose-finance@v0.1.0"
+     }
+    ],
+    "seconds": 94.0,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:55:17Z"
+   }
+  },
+  "rekanalar-goose-cbor": {
+   "linux": {
+    "status": "pass",
+    "ref": "v1.0.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:37Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v1.0.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:48Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v1.0.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:36Z"
+   }
+  },
+  "rekanalar-goose-diff": {
+   "linux": {
+    "status": "pass",
+    "ref": "v1.1.0",
+    "stage": "build",
+    "requires": [
+     {
+      "name": "unicode",
+      "source": "rekanalar/goose-unicode@v0.3.0"
+     }
+    ],
+    "seconds": 1.0,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:37Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v1.1.0",
+    "stage": "build",
+    "requires": [
+     {
+      "name": "unicode",
+      "source": "rekanalar/goose-unicode@v0.3.0"
+     }
+    ],
+    "seconds": 1.2,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:52:35Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v1.1.0",
+    "stage": "build",
+    "requires": [
+     {
+      "name": "unicode",
+      "source": "rekanalar/goose-unicode@v0.3.0"
+     }
+    ],
+    "seconds": 0.5,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:55:24Z"
+   }
+  },
+  "rekanalar-goose-encoding": {
+   "linux": {
+    "status": "pass",
+    "ref": "v1.0.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:38Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v1.0.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.4,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:52:37Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v1.0.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:55:25Z"
+   }
+  },
+  "rekanalar-goose-finance": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 2.6,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:40Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 2.4,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:52Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 110.5,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:56:27Z"
+   }
+  },
+  "rekanalar-goose-fix": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:38Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.4,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:52:39Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:55:26Z"
+   }
+  },
+  "rekanalar-goose-fuzz": {
+   "linux": {
+    "status": "pass",
+    "ref": "v1.3.0",
+    "stage": "build",
+    "requires": [
+     {
+      "name": "process",
+      "source": "rekanalar/goose-process@v1.0.0"
+     }
+    ],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:41Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v1.3.0",
+    "stage": "build",
+    "requires": [
+     {
+      "name": "process",
+      "source": "rekanalar/goose-process@v1.0.0"
+     }
+    ],
+    "seconds": 0.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:54Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v1.3.0",
+    "stage": "build",
+    "requires": [
+     {
+      "name": "process",
+      "source": "rekanalar/goose-process@v1.0.0"
+     }
+    ],
+    "seconds": 0.4,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:56:29Z"
+   }
+  },
+  "rekanalar-goose-glob": {
+   "linux": {
+    "status": "pass",
+    "ref": "v1.2.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:39Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v1.2.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:52:40Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v1.2.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:55:27Z"
+   }
+  },
+  "rekanalar-goose-iso8583": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.2.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:42Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.2.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.4,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:55Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.2.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:56:30Z"
+   }
+  },
+  "rekanalar-goose-markdown": {
+   "linux": {
+    "status": "pass",
+    "ref": "v1.1.1",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:42Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v1.1.1",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.4,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:57Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v1.1.1",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.4,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:56:31Z"
+   }
+  },
+  "rekanalar-goose-otp": {
+   "linux": {
+    "status": "pass",
+    "ref": "v1.1.0",
+    "stage": "build",
+    "requires": [
+     {
+      "name": "hash",
+      "source": "github.com/kaitk/goose-hash@v0.0.4"
+     },
+     {
+      "name": "encoding",
+      "source": "rekanalar/goose-encoding@v1.0.0"
+     }
+    ],
+    "seconds": 0.2,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:55:25Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v1.1.0",
+    "stage": "build",
+    "requires": [
+     {
+      "name": "hash",
+      "source": "github.com/kaitk/goose-hash@v0.0.4"
+     },
+     {
+      "name": "encoding",
+      "source": "rekanalar/goose-encoding@v1.0.0"
+     }
+    ],
+    "seconds": 0.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:51Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v1.1.0",
+    "stage": "build",
+    "requires": [
+     {
+      "name": "hash",
+      "source": "github.com/kaitk/goose-hash@v0.0.4"
+     },
+     {
+      "name": "encoding",
+      "source": "rekanalar/goose-encoding@v1.0.0"
+     }
+    ],
+    "seconds": 0.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:55:19Z"
+   }
+  },
+  "rekanalar-goose-payment-file": {
+   "linux": {
+    "status": "pass",
+    "ref": "v1.0.0",
+    "stage": "build",
+    "requires": [
+     {
+      "name": "xml",
+      "source": "rekanalar/goose-xml@v2.0.0"
+     },
+     {
+      "name": "finance",
+      "source": "rekanalar/goose-finance@v0.1.0"
+     },
+     {
+      "name": "payment_identifier",
+      "source": "rekanalar/goose-payment-identifier@v0.1.0"
+     }
+    ],
+    "seconds": 8.4,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:49Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v1.0.0",
+    "stage": "build",
+    "requires": [
+     {
+      "name": "xml",
+      "source": "rekanalar/goose-xml@v2.0.0"
+     },
+     {
+      "name": "finance",
+      "source": "rekanalar/goose-finance@v0.1.0"
+     },
+     {
+      "name": "payment_identifier",
+      "source": "rekanalar/goose-payment-identifier@v0.1.0"
+     }
+    ],
+    "seconds": 28.5,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:14Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v1.0.0",
+    "stage": "build",
+    "requires": [
+     {
+      "name": "xml",
+      "source": "rekanalar/goose-xml@v2.0.0"
+     },
+     {
+      "name": "finance",
+      "source": "rekanalar/goose-finance@v0.1.0"
+     },
+     {
+      "name": "payment_identifier",
+      "source": "rekanalar/goose-payment-identifier@v0.1.0"
+     }
+    ],
+    "seconds": 76.7,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:56:47Z"
+   }
+  },
+  "rekanalar-goose-payment-identifier": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 2.2,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:55:28Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 5.2,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:57Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.6,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:55:20Z"
+   }
+  },
+  "rekanalar-goose-pixel": {
+   "linux": {
+    "status": "pass",
+    "ref": "v2.0.2",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:55:29Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v2.0.2",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:00Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v2.0.2",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:55:21Z"
+   }
+  },
+  "rekanalar-goose-process": {
+   "linux": {
+    "status": "pass",
+    "ref": "v1.0.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:42Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v1.0.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:57Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v1.0.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:56:32Z"
+   }
+  },
+  "rekanalar-goose-sast": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.16.0",
+    "entry": "cmd/sast.goose",
+    "stage": "build",
+    "seconds": 8.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:58Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.16.0",
+    "entry": "cmd/sast.goose",
+    "stage": "build",
+    "seconds": 8.4,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:25Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.16.0",
+    "entry": "cmd/sast.goose",
+    "stage": "build",
+    "seconds": 5.4,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:56:55Z"
+   }
+  },
+  "rekanalar-goose-scientific": {
+   "linux": {
+    "status": "pass",
+    "ref": "v1.0.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.7,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:00Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v1.0.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 1.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:29Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v1.0.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.5,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:56:57Z"
+   }
+  },
+  "rekanalar-goose-semver": {
+   "linux": {
+    "status": "pass",
+    "ref": "v1.0.1",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:00Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v1.0.1",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.4,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:29Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v1.0.1",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:56:57Z"
+   }
+  },
+  "rekanalar-goose-statistics": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.11.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.5,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:02Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.11.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.9,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:33Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.11.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.4,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:56:59Z"
+   }
+  },
+  "rekanalar-goose-testkit": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.6.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:43Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.6.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:58Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.6.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:56:33Z"
+   }
+  },
+  "rekanalar-goose-unicode": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.34.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 3.0,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:55:37Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.34.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 2.8,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:09Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.34.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 1.8,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:55:29Z"
+   }
+  },
+  "rekanalar-goose-url": {
+   "linux": {
+    "status": "pass",
+    "ref": "v2.0.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.2,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:03Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v2.0.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.4,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:35Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v2.0.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.2,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:57:00Z"
+   }
+  },
+  "rekanalar-goose-watch": {
+   "linux": {
+    "status": "pass",
+    "ref": "v1.1.0",
+    "stage": "build",
+    "requires": [
+     {
+      "name": "glob",
+      "source": "rekanalar/goose-glob@v1.2.0"
+     }
+    ],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:55:38Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v1.1.0",
+    "stage": "build",
+    "requires": [
+     {
+      "name": "glob",
+      "source": "rekanalar/goose-glob@v1.2.0"
+     }
+    ],
+    "seconds": 0.2,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:10Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v1.1.0",
+    "stage": "build",
+    "requires": [
+     {
+      "name": "glob",
+      "source": "rekanalar/goose-glob@v1.2.0"
+     }
+    ],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:55:30Z"
+   }
+  },
+  "rekanalar-goose-xml": {
+   "linux": {
+    "status": "pass",
+    "ref": "v2.0.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 3.9,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:07Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v2.0.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 3.8,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:53:39Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v2.0.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 1.6,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:57:02Z"
    }
   },
   "robtandy-goose": {
@@ -3330,6 +4934,35 @@
     "log": "building the package swan's C\ncompiling /shetautnetjer-swan/repo/native/swan_sys.c for the package swan failed (exit 1):\n    /usr/bin/cc -O2 -I/home/build/prog/swan-872eb8c8/native/clang-21.0.0-a920ca84/include -fPIC -c /shetautnetjer-swan/repo/native/swan_sys.c -o /home/build/prog/swan-872eb8c8/native/clang-21.0.0-a920ca84/swan_sys-85927cc5.o\n/shetautnetjer-swan/repo/native/swan_sys.c:29:24: error: no member named 'st_mtim' in 'struct stat'\n   29 |     return (int64_t)st.st_mtim.tv_sec * 1000000000LL + st.st_mtim.tv_nsec;\n      |                     ~~ ^\n/shetautnetjer-swan/repo/native/swan_sys.c:29:59: error: no member named 'st_mtim' in 'struct stat'\n   29 |     return (int64_t)st.st_mtim.tv_sec * 1000000000LL + st.st_mtim.tv_nsec;\n      |                                                        ~~ ^\n2 errors generated.\n(the output is in /home/build/prog/swan-872eb8c8/native/clang-21.0.0-a920ca84/swan_sys-85927cc5.cc.log)\n",
     "goose": "v2026.4",
     "ran_at": "2026-11-23T13:40:41Z"
+   }
+  },
+  "shuklarnav-gander": {
+   "linux": {
+    "status": "pass",
+    "ref": "v1.0.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:43Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v1.0.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:00Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v1.0.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:56:34Z"
    }
   },
   "sorins-asn1goose": {
@@ -4188,6 +5821,26 @@
     "ran_at": "2026-11-30T14:32:47Z"
    }
   },
+  "voidssx1-gosh": {
+   "linux": {
+    "status": "skip",
+    "reason": "a tool written in part in C with a shell-specific build; the C backend is compiled through its .build sidecar",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:43Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a tool written in part in C with a shell-specific build; the C backend is compiled through its .build sidecar",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:54:00Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a tool written in part in C with a shell-specific build; the C backend is compiled through its .build sidecar",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T06:56:34Z"
+   }
+  },
   "vpagani-zed-goose": {
    "linux": {
     "status": "skip",
@@ -4428,6 +6081,6 @@
   }
  },
  "goose": "v2026.4",
- "ran_at": "2026-11-30T14:40:49Z",
- "run_url": "https://github.com/safdafang/goose-index/actions/runs/46438797072"
+ "ran_at": "2026-12-02T06:57:13Z",
+ "run_url": "https://github.com/safdafang/goose-index/actions/runs/46827923977"
 }
