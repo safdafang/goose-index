@@ -1,0 +1,15 @@
+id = "bhare1985-goose-postgres-with-io"
+name = "goose-postgres"
+kind = "package"
+category = "databases"
+tags = ["postgresql", "client", "pipelining", "scram", "wire-protocol"]
+repo = "https://github.com/BHare1985/goose-postgres-with-io"
+description = "A PostgreSQL client that exchanges raw protocol bytes with the caller, leaving socket handling to the host program. Pipelined queries are matched to their results, and a blocking facade is also offered."
+platforms = ["macos"]
+
+[import]
+name = "pg"
+
+[native]
+c = false
+cmake = false

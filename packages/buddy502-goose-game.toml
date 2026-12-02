@@ -1,0 +1,15 @@
+id = "buddy502-goose-game"
+name = "goose_game"
+kind = "app"
+category = "applications"
+tags = ["windows-api", "win32", "game", "gui"]
+repo = "https://github.com/buddy502/goose_game"
+description = "A small Windows program in Goose that loads a system font with AddFontResourceExW and opens a window, the start of a text-based game built on the Win32 API."
+platforms = ["windows"]
+
+[native]
+c = false
+cmake = false
+
+[compat]
+skip = "Windows-only program depending on the Win32 API and system font path"

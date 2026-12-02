@@ -1,0 +1,15 @@
+id = "bhare1985-goose-igzip"
+name = "goose-igzip"
+kind = "binding"
+category = "compression-and-archives"
+tags = ["gzip", "deflate", "isa-l", "igzip", "huffman"]
+repo = "https://github.com/BHare1985/goose-igzip"
+description = "Wraps Intel's ISA-L igzip engine for gzip, zlib and raw deflate, offering one-shot and streaming modes plus trained Huffman tables. Every buffer lives in a Goose value, so callers never release C memory manually."
+platforms = ["linux", "macos", "windows"]
+
+[import]
+name = "igzip"
+
+[native]
+c = false
+cmake = true

@@ -1,0 +1,15 @@
+id = "carabistouflette-goose-diff"
+name = "goose-diff"
+kind = "package"
+category = "text-and-templates"
+tags = ["diff", "patch", "unified-diff", "lcs", "sparse"]
+repo = "https://github.com/carabistouflette/goose-diff"
+description = "Byte-exact line diff library with explicit resource limits, returning minimal insertion and deletion edits, plus a separate opt-in sparse comparison strategy and unified patch rendering."
+platforms = ["linux"]
+
+[import]
+name = "diff"
+
+[native]
+c = false
+cmake = false

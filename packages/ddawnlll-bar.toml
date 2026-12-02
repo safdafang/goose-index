@@ -1,0 +1,13 @@
+id = "ddawnlll-bar"
+name = "bar"
+kind = "app"
+category = "applications"
+tags = ["wayland", "panel", "activity-monitor", "c-interop", "layer-shell"]
+repo = "https://github.com/ddawnlll/bar"
+description = "A Wayland panel with launcher, taskbar, tray and audio/network popups, plus an activity monitor and settings window, built as one binary with a thin C bridge over the Wayland and D-Bus libraries."
+platforms = ["linux"]
+
+[native]
+c = true
+cmake = false
+system_libs.linux = ["libdbus-1-dev", "libfreetype-dev", "libpng-dev", "libwayland-dev", "libxkbcommon-dev"]

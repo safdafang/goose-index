@@ -1,0 +1,12 @@
+id = "bkase-goose-jq"
+name = "goose-jq"
+kind = "app"
+category = "applications"
+tags = ["jq", "json", "ndjson", "streaming", "interpreter"]
+repo = "https://github.com/bkase/goose-jq"
+description = "A jq-language interpreter that filters JSON, NDJSON and streamed documents from one executable, built for low memory use and compatible with jaq's extended values."
+platforms = ["linux", "macos"]
+
+[native]
+c = true
+cmake = false

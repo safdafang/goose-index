@@ -1,0 +1,15 @@
+id = "carabistouflette-goose-base64"
+name = "goose-base64"
+kind = "package"
+category = "encoding-and-serialization"
+tags = ["base64", "base64url", "rfc4648", "strict-decoding", "output-budget"]
+repo = "https://github.com/carabistouflette/goose-base64"
+description = "Base64 and Base64url codec with a selectable padding policy, rejection of non-zero trailing bits, and a caller-set cap on bytes appended per call. Written in pure Goose and checked against the standard library's base64."
+platforms = ["linux"]
+
+[import]
+name = "b64"
+
+[native]
+c = false
+cmake = false

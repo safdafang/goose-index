@@ -1,0 +1,13 @@
+id = "chrisx101010-flock"
+name = "flock"
+kind = "app"
+category = "domain-specific"
+tags = ["blockchain", "bft", "consensus", "state-transition", "devnet", "binary"]
+repo = "https://github.com/ChrisX101010/flock"
+description = "A blockchain research devnet whose stack includes a Goose reference program for signed transactions, bounded payloads, account state transitions and canonical binary state encoding, alongside a Python four-validator BFT prototype."
+platforms = []
+
+[native]
+c = false
+cmake = false
+tools = ["python3"]

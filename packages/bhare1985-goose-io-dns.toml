@@ -1,0 +1,15 @@
+id = "bhare1985-goose-io-dns"
+name = "goose-io-dns"
+kind = "package"
+category = "networking"
+tags = ["dns", "name-resolution", "getaddrinfo", "goose-io", "tcpproxy"]
+repo = "https://github.com/BHare1985/goose-io-dns"
+description = "Adds host-name lookup to a goose-io event loop by wrapping the system resolver in a layer that delivers ip:port strings to dial. Includes standalone parse and lookup helpers for synchronous use."
+platforms = []
+
+[import]
+name = "goose_io_dns"
+
+[native]
+c = false
+cmake = false

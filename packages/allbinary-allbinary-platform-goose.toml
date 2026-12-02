@@ -1,0 +1,15 @@
+id = "allbinary-allbinary-platform-goose"
+name = "AllBinary-Platform-Goose"
+kind = "app"
+category = "applications"
+tags = ["generated-code", "java-port", "game-engine", "j2me"]
+repo = "https://github.com/AllBinary/AllBinary-Platform-Goose"
+description = "Machine-generated Goose translations of the AllBinary Platform's Java and J2ME libraries, covering logging, threads, caches and collections, so developers can skip the code generation step."
+platforms = []
+
+[native]
+c = false
+cmake = false
+
+[compat]
+skip = "generated code translated from Java and J2ME, not a standalone program with an entry point"

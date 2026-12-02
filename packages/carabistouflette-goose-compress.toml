@@ -1,0 +1,16 @@
+id = "carabistouflette-goose-compress"
+name = "goose-compress"
+kind = "binding"
+category = "compression-and-archives"
+tags = ["gzip", "zlib", "deflate", "bounded-decoding", "incremental"]
+repo = "https://github.com/carabistouflette/goose-compress"
+description = "Incremental decoder for gzip, zlib and raw DEFLATE streams that enforces cumulative output and input budgets, member counts and named errors, delegating the inflate work to the system zlib library."
+platforms = ["linux"]
+
+[import]
+name = "compress"
+
+[native]
+c = true
+cmake = false
+system_libs.linux = ["zlib1g-dev"]

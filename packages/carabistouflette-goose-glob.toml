@@ -1,0 +1,16 @@
+id = "carabistouflette-goose-glob"
+name = "goose-glob"
+kind = "package"
+category = "os-and-system"
+tags = ["glob", "path-matching", "file-collection", "no-follow"]
+repo = "https://github.com/carabistouflette/goose-glob"
+description = "Bounded byte-path glob matcher with a small explicit dialect and an optional collector that lists regular files beneath a directory without following symlinks. Work and size limits are enforced by a fuel counter."
+platforms = ["linux"]
+
+[import]
+name = "glob"
+modules = ["glob.walk"]
+
+[native]
+c = false
+cmake = false

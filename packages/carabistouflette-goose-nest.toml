@@ -1,0 +1,14 @@
+id = "carabistouflette-goose-nest"
+name = "goose-nest"
+kind = "tool"
+category = "package-management"
+tags = ["package-registry", "sparse-index", "honk", "offline-resolution", "cache"]
+repo = "https://github.com/carabistouflette/goose-nest"
+description = "A package registry and standalone resolver client for Goose, serving static sparse indexes and checksum-verified source archives with lock-based offline builds. It is written in Goose with a small C layer for HTTP and extraction."
+platforms = []
+
+[native]
+c = false
+cmake = true
+system_libs.linux = ["libarchive-dev", "libcurl4-openssl-dev", "libssl-dev", "pkg-config"]
+tools = ["python3"]

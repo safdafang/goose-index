@@ -1,0 +1,15 @@
+id = "carabistouflette-goose-watch"
+name = "goose-watch"
+kind = "package"
+category = "os-and-system"
+tags = ["inotify", "filesystem", "file-watching", "directory-notifications", "linux"]
+repo = "https://github.com/carabistouflette/goose-watch"
+description = "Watches one or many nonrecursive directories through a noncopyable owner type, returning owned event names with explicit overflow reporting. Built on a small C layer over inotify."
+platforms = ["linux"]
+
+[import]
+name = "watch"
+
+[native]
+c = true
+cmake = false

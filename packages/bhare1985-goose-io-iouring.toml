@@ -1,0 +1,16 @@
+id = "bhare1985-goose-io-iouring"
+name = "goose-io-iouring"
+kind = "binding"
+category = "networking"
+tags = ["io-uring", "event-loop", "sockets", "liburing", "linux"]
+repo = "https://github.com/BHare1985/goose-io-iouring"
+description = "A Linux event loop on io_uring used as a readiness backend for the goose-io contract, using one-shot poll operations re-armed each wait while socket reads and writes stay non-blocking."
+platforms = ["linux"]
+
+[import]
+name = "iouring"
+
+[native]
+c = true
+cmake = false
+system_libs.linux = ["liburing-dev"]

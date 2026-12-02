@@ -1,0 +1,15 @@
+id = "codynnyt-goose-tutorial-and-benchmarks"
+name = "goose-tutorial-and-benchmarks"
+kind = "learning-resource"
+category = "benchmarks"
+tags = ["binary-search-tree", "arena", "rust-comparison", "cpp-comparison", "tutorial"]
+repo = "https://github.com/CodynnYT/goose-tutorial-and-benchmarks"
+description = "Two small Goose examples, a row-blur filter and a binary search tree in a node pool, plus a timing comparison of the tree against Rust arena and C++ per-node versions."
+platforms = []
+
+[native]
+c = false
+cmake = false
+
+[compat]
+skip = "a guide with no buildable library entry point"

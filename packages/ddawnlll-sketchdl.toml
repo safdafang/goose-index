@@ -1,0 +1,12 @@
+id = "ddawnlll-sketchdl"
+name = "SketchDL"
+kind = "app"
+category = "applications"
+tags = ["youtube", "downloader", "sqlite", "yt-dlp", "http-server"]
+repo = "https://github.com/ddawnlll/SketchDL"
+description = "A single-owner web app that queues YouTube video downloads through yt-dlp and verifies H.264/AAC MP4 output with ffprobe. Its server, auth and SQLite layer are written in Goose, with C limited to SQLite and process handling."
+platforms = []
+
+[native]
+c = true
+cmake = false
