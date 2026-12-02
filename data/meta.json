@@ -1,6 +1,6 @@
 {
  "version": 1,
- "fetched_at": "2026-12-02T07:03:51Z",
+ "fetched_at": "2026-12-02T07:07:29Z",
  "entries": {
   "a55uka-zed-goose": {
    "exists": true,
@@ -1530,6 +1530,19 @@
    "upstream_description": "Project Frontier: a playable Goose 3D exploration and automation game and memory-model evaluation",
    "last_commit": "2026-10-28T08:01:19Z"
   },
+  "letslearnthelondon-gram-goose-extension": {
+   "exists": true,
+   "repo_id": "R_kgDOVycm5A",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-11-18T01:41:15Z",
+   "stars": 0,
+   "archived": false,
+   "license": "MIT",
+   "upstream_description": null,
+   "last_commit": "2026-11-24T00:33:06Z"
+  },
   "lightspeedc-20261101-research-goose-language": {
    "exists": true,
    "repo_id": "R_kgDOVfBGzg",
@@ -1736,6 +1749,20 @@
    "upstream_description": "Goose 言語で CPU・メモリ・周辺機器・描画を実装した、Windows 向けの Sharp X68000 エミュレータです。Win32 GUI と、stdio 経由で外部ツールから操作する ARCL MCP に対応します。",
    "last_commit": "2026-11-16T05:29:33Z"
   },
+  "mariusgxt-zoo-launcher": {
+   "exists": true,
+   "repo_id": "R_kgDOVkKu8A",
+   "default_branch": "main",
+   "latest_tag": "v0.1.1",
+   "tag_count": 2,
+   "created": "2026-11-05T16:01:32Z",
+   "stars": 0,
+   "archived": false,
+   "license": "MIT",
+   "upstream_description": null,
+   "last_commit": "2026-11-05T23:35:43Z",
+   "latest_tag_commit": "042ec0944e7bbc8755b4565a0f96e0d7c70e8cea"
+  },
   "mas-bandwidth-schema": {
    "exists": true,
    "repo_id": "R_kgDOTuUIgw",
@@ -1791,6 +1818,33 @@
    "last_commit": "2026-12-01T08:52:07Z",
    "latest_tag_commit": "e8dd2d1d84e040c43d57af9f7a6b6bc5fba9655b"
   },
+  "mewhhaha-soyouwannagame-dev": {
+   "exists": true,
+   "repo_id": "R_kgDOV_Esgg",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-11-28T09:43:40Z",
+   "stars": 0,
+   "archived": false,
+   "license": "none",
+   "upstream_description": null,
+   "last_commit": "2026-11-28T23:52:00Z"
+  },
+  "mewhhaha-squid-lang": {
+   "exists": true,
+   "repo_id": "R_kgDOUp4i-A",
+   "default_branch": "main",
+   "latest_tag": "v0.8.2",
+   "tag_count": 11,
+   "created": "2026-09-24T17:55:57Z",
+   "stars": 0,
+   "archived": false,
+   "license": "MIT",
+   "upstream_description": null,
+   "last_commit": "2026-12-02T06:51:52Z",
+   "latest_tag_commit": "44383fcdbe70fa3b1eada5dfb16b969b5d11674d"
+  },
   "mg3994-ideatoapp": {
    "exists": false
   },
@@ -1807,6 +1861,19 @@
    "upstream_description": "The Goose Programming Language",
    "last_commit": "2026-10-19T19:44:56Z"
   },
+  "mightypancake-aoc-2025": {
+   "exists": true,
+   "repo_id": "R_kgDOVhm1eQ",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-11-03T16:09:46Z",
+   "stars": 0,
+   "archived": false,
+   "license": "none",
+   "upstream_description": null,
+   "last_commit": "2026-11-12T01:41:11Z"
+  },
   "mopsgamer-spacelint": {
    "exists": true,
    "repo_id": "R_kgDOVjQCqQ",
@@ -1820,6 +1887,19 @@
    "upstream_description": "Lint and fix problems with trailing spaces, indentation and carriage returns in your code.",
    "last_commit": "2026-12-01T14:57:06Z",
    "latest_tag_commit": "31dfb0edcda1a16d0f476a1842cba1af637665c8"
+  },
+  "mossajehad-loose-goose": {
+   "exists": true,
+   "repo_id": "R_kgDOV0xQwQ",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-11-19T20:15:51Z",
+   "stars": 0,
+   "archived": false,
+   "license": "none",
+   "upstream_description": null,
+   "last_commit": "2026-11-25T10:10:15Z"
   },
   "mrewyorg-goose-discord": {
    "exists": true,
@@ -1848,6 +1928,33 @@
    "upstream_description": "Meta OS. A platform that never sleeps. Systems that watch, learn, build, and play. Meta Global AI Developer Hackathon 2026.",
    "last_commit": "2026-11-04T22:36:34Z",
    "latest_tag_commit": "25c2825ed30ba9d48a03f86ded3f7eef601eb697"
+  },
+  "munaalaneme-grain-vibecoded-video-and-audio-editor": {
+   "exists": true,
+   "repo_id": "R_kgDOV6aiGw",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-11-24T17:34:11Z",
+   "stars": 0,
+   "archived": false,
+   "license": "none",
+   "upstream_description": "Grain is a completely vibecoded Video and Audio Editor",
+   "last_commit": "2026-11-29T18:40:04Z"
+  },
+  "n19htfall-octodot": {
+   "exists": true,
+   "repo_id": "R_kgDOVn8Xsw",
+   "default_branch": "main",
+   "latest_tag": "v0.3.0",
+   "tag_count": 13,
+   "created": "2026-11-09T09:31:07Z",
+   "stars": 0,
+   "archived": false,
+   "license": "GPL-3.0",
+   "upstream_description": "Privacy-first Chinese input method for macOS",
+   "last_commit": "2026-11-24T13:27:03Z",
+   "latest_tag_commit": "6496690cdfd74542c85f43ebbec7a01e6e33884d"
   },
   "nandi-conda-quack": {
    "exists": true,

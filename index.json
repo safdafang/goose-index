@@ -2,12 +2,12 @@
  "$schema": "https://safdafang.github.io/goose-index/schema/index.schema.json",
  "format": "goose-index",
  "version": 1,
- "generated_at": "2026-12-02T07:03:51Z",
- "meta_fetched_at": "2026-12-02T07:03:51Z",
+ "generated_at": "2026-12-02T07:07:29Z",
+ "meta_fetched_at": "2026-12-02T07:07:29Z",
  "compat": {
   "goose": "v2026.4",
-  "ran_at": "2026-12-02T07:02:53Z",
-  "run_url": "https://github.com/safdafang/goose-index/actions/runs/46829051406"
+  "ran_at": "2026-12-02T07:06:09Z",
+  "run_url": "https://github.com/safdafang/goose-index/actions/runs/46829520018"
  },
  "site": "https://safdafang.github.io/goose-index/",
  "source": "https://github.com/safdafang/goose-index",
@@ -118,7 +118,7 @@
    "id": "editor-support",
    "title": "Editor support",
    "scope": "Editor plugins, syntax grammars, LSP clients.",
-   "count": 9
+   "count": 10
   },
   {
    "id": "compilers-and-runtimes",
@@ -130,7 +130,7 @@
    "id": "applications",
    "title": "Applications",
    "scope": "Programs written in Goose: tools, games, servers, simulations.",
-   "count": 48
+   "count": 54
   },
   {
    "id": "benchmarks",
@@ -142,7 +142,7 @@
    "id": "learning",
    "title": "Learning",
    "scope": "Tutorials, guides, articles, notes, starter templates and example collections.",
-   "count": 12
+   "count": 13
   }
  ],
  "entries": [
@@ -4227,7 +4227,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:05:30Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:04:15Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:04:08Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "meiryo",
@@ -5618,8 +5640,36 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
-   "requires": [],
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:05:59Z"
+    },
+    "macos": {
+     "status": "fail",
+     "ref": "main",
+     "stage": "check",
+     "detail": "probe.goose:2: error: the package win32's source ../../../../../../../..github.com/johmaru/goose_ui/main/win32-goose is not a directory (/private/..github.com/johmaru/goose_ui/main/win32-goose/)",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:04:16Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:04:07Z"
+    }
+   },
+   "requires": [
+    {
+     "name": "win32",
+     "source": "../../../../../../../..github.com/johmaru/goose_ui/main/win32-goose"
+    }
+   ],
    "import": {
     "name": "goose_ui",
     "source": "github.com/johmaru/goose_ui",
@@ -7279,7 +7329,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:05:30Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:04:16Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:04:10Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "win32",
@@ -9683,6 +9755,47 @@
    "import": null
   },
   {
+   "id": "letslearnthelondon-gram-goose-extension",
+   "name": "gram-goose-extension",
+   "kind": "editor",
+   "category": "editor-support",
+   "tags": [
+    "zed",
+    "gram",
+    "tree-sitter",
+    "lsp"
+   ],
+   "description": "An extension for the Zed-based Gram editor that adds Goose highlighting, bracket and indent rules, an outline, and a language server client wired to the compiler's lsp mode.",
+   "repo": "https://github.com/letslearnthelondon/gram-goose-extension",
+   "url": "https://github.com/letslearnthelondon/gram-goose-extension",
+   "page": "https://safdafang.github.io/goose-index/p/letslearnthelondon-gram-goose-extension/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-11-24T00:33:06Z",
+   "created": "2026-11-18T01:41:15Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
    "id": "a55uka-zed-goose",
    "name": "zed-goose",
    "kind": "editor",
@@ -10405,7 +10518,26 @@
     ]
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "a compiler for a different target language (Dew) that is itself written in Goose; the Goose bootstrap build is pinned to v2026.4",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:05:11Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "a compiler for a different target language (Dew) that is itself written in Goose; the Goose bootstrap build is pinned to v2026.4",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:04:09Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "a compiler for a different target language (Dew) that is itself written in Goose; the Goose bootstrap build is pinned to v2026.4",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:03:45Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -11811,7 +11943,26 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "an app that needs special hardware",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:05:59Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "an app that needs special hardware",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:04:16Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "an app that needs special hardware",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:04:07Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -13284,6 +13435,50 @@
    "import": null
   },
   {
+   "id": "munaalaneme-grain-vibecoded-video-and-audio-editor",
+   "name": "Grain NLE",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "video-editor",
+    "audio-editor",
+    "rust-interop",
+    "dsp",
+    "c-abi"
+   ],
+   "description": "A Rust video and audio non-linear editor with an optional Goose-compiled DSP kernel for gain, mixing and clamping, called through the C ABI with a pure-Rust fallback.",
+   "repo": "https://github.com/MunaAlaneme/Grain-Vibecoded-Video-and-Audio-Editor",
+   "url": "https://github.com/MunaAlaneme/Grain-Vibecoded-Video-and-Audio-Editor",
+   "page": "https://safdafang.github.io/goose-index/p/munaalaneme-grain-vibecoded-video-and-audio-editor/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-11-29T18:40:04Z",
+   "created": "2026-11-24T17:34:11Z",
+   "stars": 0,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": [
+     "cargo"
+    ]
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
    "id": "jon49-imagebase",
    "name": "Imagebase",
    "kind": "app",
@@ -13323,7 +13518,34 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "master",
+     "stage": "build",
+     "entry": "server/imagebase.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:05:37Z"
+    },
+    "macos": {
+     "status": "check",
+     "ref": "master",
+     "stage": "build",
+     "detail": "/private/jon49-imagebase/repo/server/native/http.c:28:10: fatal error: 'sys/epoll.h' file not found",
+     "entry": "server/imagebase.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:04:17Z"
+    },
+    "windows": {
+     "status": "check",
+     "ref": "master",
+     "stage": "build",
+     "detail": "/jon49-imagebase/repo/server/native/http.c(18,10): fatal error: 'netdb.h' file not found",
+     "entry": "server/imagebase.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:04:11Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -13368,7 +13590,26 @@
     ]
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "a multi-language project whose engine is one Goose directory with TypeScript and Python bindings around it",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:05:11Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "a multi-language project whose engine is one Goose directory with TypeScript and Python bindings around it",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:04:09Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "a multi-language project whose engine is one Goose directory with TypeScript and Python bindings around it",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:03:45Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -13503,6 +13744,47 @@
      "ran_at": "2026-11-30T14:27:03Z"
     }
    },
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "mossajehad-loose-goose",
+   "name": "Loose-Goose",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "game",
+    "cli",
+    "rock-paper-scissors",
+    "console"
+   ],
+   "description": "A console Rock, Paper, Scissors game that plays against a random computer opponent and keeps a running score of wins, losses and ties until the player quits.",
+   "repo": "https://github.com/MossaJehad/Loose-Goose",
+   "url": "https://github.com/MossaJehad/Loose-Goose",
+   "page": "https://safdafang.github.io/goose-index/p/mossajehad-loose-goose/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-11-25T10:10:15Z",
+   "created": "2026-11-19T20:15:51Z",
+   "stars": 0,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
    "requires": [],
    "import": null
   },
@@ -13817,6 +14099,52 @@
      "ran_at": "2026-11-30T14:29:22Z"
     }
    },
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "n19htfall-octodot",
+   "name": "OctoDot",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "input-method",
+    "chinese-input",
+    "pinyin",
+    "macos",
+    "ime"
+   ],
+   "description": "A macOS Chinese IME that handles pinyin and shuangpin layouts with a language model and a small on-device reranker, while its input-method process has no network permission at all.",
+   "repo": "https://github.com/n19htfall/OctoDot",
+   "url": "https://github.com/n19htfall/OctoDot",
+   "page": "https://safdafang.github.io/goose-index/p/n19htfall-octodot/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.3.0",
+   "tag_count": 13,
+   "default_branch": "main",
+   "last_commit": "2026-11-24T13:27:03Z",
+   "created": "2026-11-09T09:31:07Z",
+   "stars": 0,
+   "license": "GPL-3.0",
+   "license_source": "github",
+   "platforms": [
+    "macos"
+   ],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [
+      "cblas"
+     ],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
    "requires": [],
    "import": null
   },
@@ -14151,6 +14479,51 @@
    "import": null
   },
   {
+   "id": "mewhhaha-soyouwannagame-dev",
+   "name": "soyouwannagame.dev",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "gamedev",
+    "lessons",
+    "wasm",
+    "interactive",
+    "web"
+   ],
+   "description": "An interactive gamedev glossary where each term is a live pixel demo whose Goose source is compiled to WebAssembly and shown beside the code, linked to Godot and Unity docs.",
+   "repo": "https://github.com/mewhhaha/soyouwannagame.dev",
+   "url": "https://github.com/mewhhaha/soyouwannagame.dev",
+   "page": "https://safdafang.github.io/goose-index/p/mewhhaha-soyouwannagame-dev/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-11-28T23:52:00Z",
+   "created": "2026-11-28T09:43:40Z",
+   "stars": 0,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": [
+     "goosew",
+     "pnpm"
+    ]
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
    "id": "mopsgamer-spacelint",
    "name": "spacelint",
    "kind": "app",
@@ -14216,6 +14589,48 @@
      "ran_at": "2026-12-02T06:53:40Z"
     }
    },
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "mewhhaha-squid-lang",
+   "name": "squid-lang",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "compiler",
+    "webassembly",
+    "wasm",
+    "ownership",
+    "effects"
+   ],
+   "description": "A compiler for the Squid language emitting WebAssembly directly, with its compiler source ported to Goose under compiler-goose. Covers ownership checking, effect handlers and packed storage.",
+   "repo": "https://github.com/mewhhaha/squid-lang",
+   "url": "https://github.com/mewhhaha/squid-lang",
+   "page": "https://safdafang.github.io/goose-index/p/mewhhaha-squid-lang/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.8.2",
+   "tag_count": 11,
+   "default_branch": "main",
+   "last_commit": "2026-12-02T06:51:52Z",
+   "created": "2026-09-24T17:55:57Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
    "requires": [],
    "import": null
   },
@@ -14286,6 +14701,56 @@
      "ran_at": "2026-11-30T14:26:45Z"
     }
    },
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "mariusgxt-zoo-launcher",
+   "name": "zoo-launcher",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "minecraft",
+    "launcher",
+    "game-client",
+    "zip",
+    "sha1"
+   ],
+   "description": "A Minecraft: Java Edition launcher and early native client written in Goose. It prepares game textures and models from the user's own jar and draws singleplayer worlds from Anvil region files.",
+   "repo": "https://github.com/mariusgxt/zoo-launcher",
+   "url": "https://github.com/mariusgxt/zoo-launcher",
+   "page": "https://safdafang.github.io/goose-index/p/mariusgxt-zoo-launcher/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.1.1",
+   "tag_count": 2,
+   "default_branch": "main",
+   "last_commit": "2026-11-05T23:35:43Z",
+   "created": "2026-11-05T16:01:32Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [
+      "libcurl4-openssl-dev"
+     ],
+     "macos": [
+      "curl"
+     ],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
    "requires": [],
    "import": null
   },
@@ -15053,6 +15518,46 @@
      "ran_at": "2026-11-30T14:27:41Z"
     }
    },
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "mightypancake-aoc-2025",
+   "name": "AOC-2025",
+   "kind": "learning-resource",
+   "category": "learning",
+   "tags": [
+    "advent-of-code",
+    "example",
+    "nix"
+   ],
+   "description": "Solutions to the 2025 Advent of Code puzzles, one folder per day, each checked against expected outputs with a justfile runner and a Nix dev shell.",
+   "repo": "https://github.com/MightyPancake/AOC-2025",
+   "url": "https://github.com/MightyPancake/AOC-2025",
+   "page": "https://safdafang.github.io/goose-index/p/mightypancake-aoc-2025/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-11-12T01:41:11Z",
+   "created": "2026-11-03T16:09:46Z",
+   "stars": 0,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
    "requires": [],
    "import": null
   },
