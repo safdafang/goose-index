@@ -2,8 +2,8 @@
  "$schema": "https://safdafang.github.io/goose-index/schema/index.schema.json",
  "format": "goose-index",
  "version": 1,
- "generated_at": "2026-12-02T06:51:20Z",
- "meta_fetched_at": "2026-12-02T06:51:20Z",
+ "generated_at": "2026-12-02T06:52:18Z",
+ "meta_fetched_at": "2026-12-02T06:52:18Z",
  "compat": {
   "goose": "v2026.4",
   "ran_at": "2026-11-30T14:40:49Z",
@@ -16,7 +16,7 @@
    "id": "networking",
    "title": "Networking and web",
    "scope": "Sockets, HTTP clients and servers, web frameworks, URLs, ACME.",
-   "count": 8
+   "count": 12
   },
   {
    "id": "crypto-and-security",
@@ -40,25 +40,25 @@
    "id": "encoding-and-serialization",
    "title": "Encoding and serialization",
    "scope": "Data formats: JSON, YAML, ASN.1, binary layouts, bit packing.",
-   "count": 10
+   "count": 18
   },
   {
    "id": "text-and-templates",
    "title": "Text and templates",
    "scope": "Template engines, string utilities, parsing helpers, logging formats.",
-   "count": 3
+   "count": 7
   },
   {
    "id": "math-and-science",
    "title": "Math and science",
    "scope": "Numerics, linear algebra, FFT, random numbers, domain science libraries.",
-   "count": 7
+   "count": 11
   },
   {
    "id": "graphics-and-games",
    "title": "Graphics, audio and games",
    "scope": "Rendering, windowing, game libraries and their bindings, procedural noise.",
-   "count": 10
+   "count": 11
   },
   {
    "id": "gui-and-terminal",
@@ -70,7 +70,7 @@
    "id": "os-and-system",
    "title": "OS, files and time",
    "scope": "Files and streams, processes, dates and times, command-line arguments, logging to the system.",
-   "count": 7
+   "count": 11
   },
   {
    "id": "language-extensions",
@@ -88,19 +88,19 @@
    "id": "domain-specific",
    "title": "Domain-specific",
    "scope": "Libraries for one field that fits no other category: finance, blockchains, telephony.",
-   "count": 4
+   "count": 8
   },
   {
    "id": "package-management",
    "title": "Build and package management",
    "scope": "Package managers, dependency tools and build-system integrations (Bazel, Nix) for Goose.",
-   "count": 3
+   "count": 4
   },
   {
    "id": "testing",
    "title": "Testing",
    "scope": "Test runners, assertion libraries, property testing, fuzzing.",
-   "count": 2
+   "count": 4
   },
   {
    "id": "documentation",
@@ -112,37 +112,37 @@
    "id": "code-quality",
    "title": "Formatting, linting and analysis",
    "scope": "Formatters, linters, static analysis outside the compiler.",
-   "count": 4
+   "count": 5
   },
   {
    "id": "editor-support",
    "title": "Editor support",
    "scope": "Editor plugins, syntax grammars, LSP clients.",
-   "count": 8
+   "count": 9
   },
   {
    "id": "compilers-and-runtimes",
    "title": "Compilers, forks and runtimes",
    "scope": "Forks of the Goose compiler, other backends, languages derived from Goose.",
-   "count": 17
+   "count": 19
   },
   {
    "id": "applications",
    "title": "Applications",
    "scope": "Programs written in Goose: tools, games, servers, simulations.",
-   "count": 28
+   "count": 43
   },
   {
    "id": "benchmarks",
    "title": "Benchmarks",
    "scope": "Performance comparisons of Goose against other languages.",
-   "count": 8
+   "count": 10
   },
   {
    "id": "learning",
    "title": "Learning",
    "scope": "Tutorials, guides, articles, notes, starter templates and example collections.",
-   "count": 10
+   "count": 12
   }
  ],
  "entries": [
@@ -233,6 +233,71 @@
    }
   },
   {
+   "id": "mrewyorg-goose-discord",
+   "name": "goose-discord",
+   "kind": "package",
+   "category": "networking",
+   "tags": [
+    "discord",
+    "gateway",
+    "websocket",
+    "rest",
+    "slash-commands",
+    "openapi"
+   ],
+   "description": "Discord API v10 client covering the Gateway, REST and slash commands, with generated models from the OpenAPI spec, sharding, and a gateway thread separate from the handler thread.",
+   "repo": "https://github.com/MrewyOrg/goose-discord",
+   "url": "https://github.com/MrewyOrg/goose-discord",
+   "page": "https://safdafang.github.io/goose-index/p/mrewyorg-goose-discord/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.1.0",
+   "tag_count": 1,
+   "default_branch": "main",
+   "last_commit": "2026-11-28T14:53:56Z",
+   "created": "2026-11-28T14:31:44Z",
+   "stars": 0,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [
+    "linux",
+    "macos"
+   ],
+   "native": {
+    "c": false,
+    "cmake": true,
+    "system_libs": {
+     "linux": [
+      "libcurl4-openssl-dev",
+      "libssl-dev",
+      "zlib1g-dev"
+     ],
+     "macos": [
+      "curl",
+      "openssl",
+      "zlib"
+     ],
+     "windows": []
+    },
+    "tools": [
+     "python3"
+    ]
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "discord",
+    "source": "github.com/MrewyOrg/goose-discord",
+    "ref": "v0.1.0",
+    "pinned": true,
+    "commit": "971c13b36ef23c56f9061f81a975942c080949d6",
+    "line": "import discord from \"github.com/MrewyOrg/goose-discord@v0.1.0\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
    "id": "kaitk-goose-http",
    "name": "goose-http",
    "kind": "package",
@@ -314,6 +379,112 @@
    }
   },
   {
+   "id": "bhare1985-goose-io",
+   "name": "goose-io",
+   "kind": "package",
+   "category": "networking",
+   "tags": [
+    "stream-io",
+    "event-loop",
+    "contract",
+    "conformance",
+    "in-memory"
+   ],
+   "description": "Defines one set of operations that network protocol libraries and event loops can both target, so either side can be swapped. Includes a test-only in-memory loop and a suite that checks an event loop's conformance.",
+   "repo": "https://github.com/BHare1985/goose-io",
+   "url": "https://github.com/BHare1985/goose-io",
+   "page": "https://safdafang.github.io/goose-index/p/bhare1985-goose-io/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.4",
+   "tag_count": 3,
+   "default_branch": "main",
+   "last_commit": "2026-11-28T23:43:12Z",
+   "created": "2026-11-15T20:15:11Z",
+   "stars": 0,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "goose_io",
+    "source": "github.com/BHare1985/goose-io",
+    "ref": "v0.4",
+    "pinned": true,
+    "commit": "eead9cf844e3e01e1a1ae7e44394da0bf4e77064",
+    "line": "import goose_io from \"github.com/BHare1985/goose-io@v0.4\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
+   "id": "rekanalar-goose-url",
+   "name": "goose-url",
+   "kind": "package",
+   "category": "networking",
+   "tags": [
+    "url",
+    "rfc3986",
+    "whatwg",
+    "punycode",
+    "query-string"
+   ],
+   "description": "Parses, builds and normalizes absolute URLs and resolves references against a base, following RFC 3986 with WHATWG-style normalization as Node applies it. Also covers query editing, form encoding and file: URL conversion.",
+   "repo": "https://github.com/rekanalar/goose-url",
+   "url": "https://github.com/rekanalar/goose-url",
+   "page": "https://safdafang.github.io/goose-index/p/rekanalar-goose-url/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v2.0.0",
+   "tag_count": 7,
+   "default_branch": "main",
+   "last_commit": "2026-11-13T03:52:04Z",
+   "created": "2026-11-06T16:31:17Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "url",
+    "source": "github.com/rekanalar/goose-url",
+    "ref": "v2.0.0",
+    "pinned": true,
+    "commit": "097753144e0694cd0b77d75cc7ccf4005f4c95a3",
+    "line": "import url from \"github.com/rekanalar/goose-url@v2.0.0\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
    "id": "aurthurm-goose-web",
    "name": "goose-web",
    "kind": "package",
@@ -389,6 +560,64 @@
     "modules": [
      "goose_web_db"
     ],
+    "subdir": null
+   }
+  },
+  {
+   "id": "lemon4ksan-goose-wing",
+   "name": "goose-wing",
+   "kind": "package",
+   "category": "networking",
+   "tags": [
+    "http3",
+    "quic",
+    "tls13",
+    "http2",
+    "web-framework"
+   ],
+   "description": "A protocol engine and framework covering the HTTP generations, QUIC and TLS 1.3 in Goose, driven by fixed-capacity buffers and an event loop that can sit on io_uring, epoll, kqueue or RIO.",
+   "repo": "https://github.com/Lemon4ksan/goose-wing",
+   "url": "https://github.com/Lemon4ksan/goose-wing",
+   "page": "https://safdafang.github.io/goose-index/p/lemon4ksan-goose-wing/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.2.0",
+   "tag_count": 2,
+   "default_branch": "main",
+   "last_commit": "2026-12-02T06:35:31Z",
+   "created": "2026-11-27T19:17:29Z",
+   "stars": 4,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": [
+      "mswsock",
+      "ws2_32"
+     ]
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "wing",
+    "source": "github.com/Lemon4ksan/goose-wing",
+    "ref": "v0.2.0",
+    "pinned": true,
+    "commit": "92130d6214b8837d36c8f8da5eedf71bc08c62f4",
+    "line": "import wing from \"github.com/Lemon4ksan/goose-wing@v0.2.0\";",
+    "modules": [],
     "subdir": null
    }
   },
@@ -2358,6 +2587,168 @@
    }
   },
   {
+   "id": "rekanalar-goose-cbor",
+   "name": "goose-cbor",
+   "kind": "package",
+   "category": "encoding-and-serialization",
+   "tags": [
+    "cbor",
+    "rfc8949",
+    "deterministic",
+    "canonical",
+    "decoder"
+   ],
+   "description": "Pure-Goose CBOR codec for RFC 8949 that writes preferred-form heads and orders map keys by their bytes, while decoding into a typed tree or piecemeal, with a nesting limit and length checks against hostile input.",
+   "repo": "https://github.com/rekanalar/goose-cbor",
+   "url": "https://github.com/rekanalar/goose-cbor",
+   "page": "https://safdafang.github.io/goose-index/p/rekanalar-goose-cbor/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v1.0.0",
+   "tag_count": 6,
+   "default_branch": "main",
+   "last_commit": "2026-11-16T09:45:47Z",
+   "created": "2026-11-06T16:34:45Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "cbor",
+    "source": "github.com/rekanalar/goose-cbor",
+    "ref": "v1.0.0",
+    "pinned": true,
+    "commit": "71f4fbc5f12ea02b0af92b5008cc23523479050e",
+    "line": "import cbor from \"github.com/rekanalar/goose-cbor@v1.0.0\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
+   "id": "rekanalar-goose-encoding",
+   "name": "goose-encoding",
+   "kind": "package",
+   "category": "encoding-and-serialization",
+   "tags": [
+    "base32",
+    "hex",
+    "base85",
+    "z85",
+    "ascii85",
+    "crockford"
+   ],
+   "description": "Strict decoders that point to the first bad character for several text encodings, plus chunked streaming variants and a user-supplied 32-symbol alphabet mode, all written as pure Goose modules.",
+   "repo": "https://github.com/rekanalar/goose-encoding",
+   "url": "https://github.com/rekanalar/goose-encoding",
+   "page": "https://safdafang.github.io/goose-index/p/rekanalar-goose-encoding/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v1.0.0",
+   "tag_count": 7,
+   "default_branch": "main",
+   "last_commit": "2026-11-13T02:51:03Z",
+   "created": "2026-11-09T00:44:16Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "encoding",
+    "source": "github.com/rekanalar/goose-encoding",
+    "ref": "v1.0.0",
+    "pinned": true,
+    "commit": "06f6487933373cf53acf8e76a04265940780460b",
+    "line": "import encoding from \"github.com/rekanalar/goose-encoding@v1.0.0\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
+   "id": "rekanalar-goose-fix",
+   "name": "goose-fix",
+   "kind": "package",
+   "category": "encoding-and-serialization",
+   "tags": [
+    "fix",
+    "financial-protocol",
+    "codec",
+    "data-dictionary",
+    "validation"
+   ],
+   "description": "A pure Goose codec for the FIX trading protocol that reads and writes messages, checks body length and checksum, and ships data dictionaries for FIX 4.2, 4.4 and 5.0 SP2 with rule-based validation.",
+   "repo": "https://github.com/rekanalar/goose-fix",
+   "url": "https://github.com/rekanalar/goose-fix",
+   "page": "https://safdafang.github.io/goose-index/p/rekanalar-goose-fix/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.1.0",
+   "tag_count": 1,
+   "default_branch": "main",
+   "last_commit": "2026-11-08T16:27:57Z",
+   "created": "2026-11-08T20:43:55Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "fix",
+    "source": "github.com/rekanalar/goose-fix",
+    "ref": "v0.1.0",
+    "pinned": true,
+    "commit": "ba525ec810aad96fc852cf29c61796253517540e",
+    "line": "import fix from \"github.com/rekanalar/goose-fix@v0.1.0\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
    "id": "clintecker-goose-layout",
    "name": "goose-layout",
    "kind": "package",
@@ -2496,6 +2887,158 @@
     "pinned": true,
     "commit": "ffd8b2555cf5addc38aa8bf3bf8bfbebd157957e",
     "line": "import msgpack from \"github.com/Macho0x/goose-msgpack@v0.2.1\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
+   "id": "rekanalar-goose-otp",
+   "name": "goose-otp",
+   "kind": "package",
+   "category": "encoding-and-serialization",
+   "tags": [
+    "totp",
+    "hotp",
+    "otp",
+    "rfc6238",
+    "qr-code"
+   ],
+   "description": "Computes and checks HOTP and TOTP codes in pure Goose, covering Steam-style codes, otpauth URI parsing and generation, and a built-in QR code and PNG writer.",
+   "repo": "https://github.com/rekanalar/goose-otp",
+   "url": "https://github.com/rekanalar/goose-otp",
+   "page": "https://safdafang.github.io/goose-index/p/rekanalar-goose-otp/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v1.1.0",
+   "tag_count": 8,
+   "default_branch": "main",
+   "last_commit": "2026-11-09T09:14:17Z",
+   "created": "2026-11-09T06:36:58Z",
+   "stars": 1,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "otp",
+    "source": "github.com/rekanalar/goose-otp",
+    "ref": "v1.1.0",
+    "pinned": true,
+    "commit": "f4b4e2d9ee3a119e3780d80a6687a6a384bffd7d",
+    "line": "import otp from \"github.com/rekanalar/goose-otp@v1.1.0\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
+   "id": "arwalk-goose-protobuf",
+   "name": "goose-protobuf",
+   "kind": "package",
+   "category": "encoding-and-serialization",
+   "tags": [
+    "protobuf",
+    "protoc-plugin",
+    "wire-format",
+    "conformance",
+    "codegen"
+   ],
+   "description": "Protocol Buffers reader and writer for Goose, with a protoc plugin that generates record types and encode/decode functions for proto2, proto3 and editions, plus well-known types. The plugin itself is written in Goose.",
+   "repo": "https://github.com/Arwalk/goose-protobuf",
+   "url": "https://github.com/Arwalk/goose-protobuf",
+   "page": "https://safdafang.github.io/goose-index/p/arwalk-goose-protobuf/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-11-06T20:16:20Z",
+   "created": "2026-11-06T11:06:09Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "pb_wire",
+    "source": "github.com/Arwalk/goose-protobuf",
+    "ref": "main",
+    "pinned": false,
+    "commit": null,
+    "line": "import pb_wire from \"github.com/Arwalk/goose-protobuf@main\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
+   "id": "rekanalar-goose-semver",
+   "name": "goose-semver",
+   "kind": "package",
+   "category": "encoding-and-serialization",
+   "tags": [
+    "semver",
+    "versioning",
+    "version-ranges",
+    "sorting"
+   ],
+   "description": "Parses, compares and bumps SemVer 2.0.0 versions, and matches range expressions with a sorting and range-algebra layer that mirrors a JavaScript package's behaviour.",
+   "repo": "https://github.com/rekanalar/goose-semver",
+   "url": "https://github.com/rekanalar/goose-semver",
+   "page": "https://safdafang.github.io/goose-index/p/rekanalar-goose-semver/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v1.0.1",
+   "tag_count": 7,
+   "default_branch": "main",
+   "last_commit": "2026-11-13T03:48:09Z",
+   "created": "2026-11-06T16:29:01Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "semver",
+    "source": "github.com/rekanalar/goose-semver",
+    "ref": "v1.0.1",
+    "pinned": true,
+    "commit": "69cb6046d142e871ba6f3c775c28530308452f6a",
+    "line": "import semver from \"github.com/rekanalar/goose-semver@v1.0.1\";",
     "modules": [],
     "subdir": null
    }
@@ -2643,6 +3186,57 @@
    }
   },
   {
+   "id": "rekanalar-goose-xml",
+   "name": "goose-xml",
+   "kind": "package",
+   "category": "encoding-and-serialization",
+   "tags": [
+    "xml",
+    "parser",
+    "elementtree",
+    "canonicalization",
+    "pull-parser"
+   ],
+   "description": "An XML 1.0 parser and writer modeled on Python's ElementTree API, with an ElementPath-style search language, a pull reader, C14N canonicalization and many text encodings. Written in pure Goose with no C.",
+   "repo": "https://github.com/rekanalar/goose-xml",
+   "url": "https://github.com/rekanalar/goose-xml",
+   "page": "https://safdafang.github.io/goose-index/p/rekanalar-goose-xml/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v2.0.0",
+   "tag_count": 6,
+   "default_branch": "main",
+   "last_commit": "2026-11-16T09:45:47Z",
+   "created": "2026-11-06T16:33:10Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "xml",
+    "source": "github.com/rekanalar/goose-xml",
+    "ref": "v2.0.0",
+    "pinned": true,
+    "commit": "a1db8d6b85f2e459e2096495c53816bdf14eda7d",
+    "line": "import xml from \"github.com/rekanalar/goose-xml@v2.0.0\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
    "id": "mas-bandwidth-serialize-goose",
    "name": "serialize.goose",
    "kind": "package",
@@ -2778,6 +3372,58 @@
     "pinned": true,
     "commit": "0e57591706a5e0c34be6f43d828534a94beca6d5",
     "line": "import yaml from \"github.com/SorinS/yamlgoose@v0.9.5\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
+   "id": "rekanalar-goose-pixel",
+   "name": "goose-pixel",
+   "kind": "binding",
+   "category": "encoding-and-serialization",
+   "tags": [
+    "image",
+    "png",
+    "jpeg",
+    "avif",
+    "webp",
+    "gif"
+   ],
+   "description": "Reads and writes image formats such as PNG, JPEG, GIF, WebP, TIFF and AVIF by wrapping vendored stb, libwebp, dav1d and libaom code, with EXIF and ICC metadata access.",
+   "repo": "https://github.com/rekanalar/goose-pixel",
+   "url": "https://github.com/rekanalar/goose-pixel",
+   "page": "https://safdafang.github.io/goose-index/p/rekanalar-goose-pixel/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v2.0.2",
+   "tag_count": 10,
+   "default_branch": "main",
+   "last_commit": "2026-11-16T04:23:31Z",
+   "created": "2026-11-16T04:04:00Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "pixel",
+    "source": "github.com/rekanalar/goose-pixel",
+    "ref": "v2.0.2",
+    "pinned": true,
+    "commit": "f62e9f7defb1574a052824b7d0513034c5f46f57",
+    "line": "import pixel from \"github.com/rekanalar/goose-pixel@v2.0.2\";",
     "modules": [],
     "subdir": null
    }
@@ -2969,6 +3615,112 @@
    "import": null
   },
   {
+   "id": "rekanalar-goose-ansi",
+   "name": "goose-ansi",
+   "kind": "package",
+   "category": "text-and-templates",
+   "tags": [
+    "ansi",
+    "terminal",
+    "sgr",
+    "colors",
+    "width"
+   ],
+   "description": "Writes SGR styling, 256 and truecolor palettes, OSC 8 hyperlinks and width-aware measuring and wrapping for terminal text, with a small C layer for TTY and size checks.",
+   "repo": "https://github.com/rekanalar/goose-ansi",
+   "url": "https://github.com/rekanalar/goose-ansi",
+   "page": "https://safdafang.github.io/goose-index/p/rekanalar-goose-ansi/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v1.0.1",
+   "tag_count": 7,
+   "default_branch": "main",
+   "last_commit": "2026-11-13T01:22:09Z",
+   "created": "2026-11-06T16:22:50Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "ansi",
+    "source": "github.com/rekanalar/goose-ansi",
+    "ref": "v1.0.1",
+    "pinned": true,
+    "commit": "f20296e64fc5e09708b0392549306d81a317049a",
+    "line": "import ansi from \"github.com/rekanalar/goose-ansi@v1.0.1\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
+   "id": "rekanalar-goose-diff",
+   "name": "goose-diff",
+   "kind": "package",
+   "category": "text-and-templates",
+   "tags": [
+    "diff",
+    "patch",
+    "myers",
+    "unified",
+    "patience-diff"
+   ],
+   "description": "Computes text diffs with several search algorithms, writes unified and context output, and reads and applies multi-file patches. Also offers side-by-side HTML, ndiff hints and JSON/CSS-aware comparison.",
+   "repo": "https://github.com/rekanalar/goose-diff",
+   "url": "https://github.com/rekanalar/goose-diff",
+   "page": "https://safdafang.github.io/goose-index/p/rekanalar-goose-diff/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v1.1.0",
+   "tag_count": 20,
+   "default_branch": "main",
+   "last_commit": "2026-11-13T03:03:43Z",
+   "created": "2026-11-09T14:25:50Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "diff",
+    "source": "github.com/rekanalar/goose-diff",
+    "ref": "v1.1.0",
+    "pinned": true,
+    "commit": "69b848982f9aa7a4fd59759867612f2d2ea2901c",
+    "line": "import diff from \"github.com/rekanalar/goose-diff@v1.1.0\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
    "id": "macho0x-goose-logger",
    "name": "goose-logger",
    "kind": "package",
@@ -3038,6 +3790,107 @@
     "modules": [
      "logger.emit"
     ],
+    "subdir": null
+   }
+  },
+  {
+   "id": "rekanalar-goose-markdown",
+   "name": "goose-markdown",
+   "kind": "package",
+   "category": "text-and-templates",
+   "tags": [
+    "markdown",
+    "commonmark",
+    "html",
+    "gfm-extensions"
+   ],
+   "description": "Renders Markdown to HTML in one pass, covering CommonMark core with opt-in extensions for tables, footnotes, task lists, definition lists and heading attributes. Written in pure Goose with no C code.",
+   "repo": "https://github.com/rekanalar/goose-markdown",
+   "url": "https://github.com/rekanalar/goose-markdown",
+   "page": "https://safdafang.github.io/goose-index/p/rekanalar-goose-markdown/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v1.1.1",
+   "tag_count": 11,
+   "default_branch": "main",
+   "last_commit": "2026-11-13T03:59:59Z",
+   "created": "2026-11-06T16:33:57Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "markdown",
+    "source": "github.com/rekanalar/goose-markdown",
+    "ref": "v1.1.1",
+    "pinned": true,
+    "commit": "a968ec31d68c7f18a1f65759295f64dcbd975fa1",
+    "line": "import markdown from \"github.com/rekanalar/goose-markdown@v1.1.1\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
+   "id": "rekanalar-goose-unicode",
+   "name": "goose-unicode",
+   "kind": "package",
+   "category": "text-and-templates",
+   "tags": [
+    "unicode",
+    "utf-8",
+    "normalization",
+    "grapheme",
+    "bidi"
+   ],
+   "description": "Pure-Goose Unicode library covering UTF-8, UTF-16 and UTF-32 conversion, the four normalization forms, locale-aware case mapping, grapheme, word and sentence segmentation, and the bidirectional algorithm.",
+   "repo": "https://github.com/rekanalar/goose-unicode",
+   "url": "https://github.com/rekanalar/goose-unicode",
+   "page": "https://safdafang.github.io/goose-index/p/rekanalar-goose-unicode/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.34.0",
+   "tag_count": 34,
+   "default_branch": "main",
+   "last_commit": "2026-11-16T09:45:47Z",
+   "created": "2026-11-09T00:37:16Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "unicode",
+    "source": "github.com/rekanalar/goose-unicode",
+    "ref": "v0.34.0",
+    "pinned": true,
+    "commit": "d4e0e5b49ba7339f2ff17bbfbdac9045b654cfa5",
+    "line": "import unicode from \"github.com/rekanalar/goose-unicode@v0.34.0\";",
+    "modules": [],
     "subdir": null
    }
   },
@@ -3191,6 +4044,61 @@
     "line": "import goostr from \"github.com/sstadick/goose-bstr@v0.4.0\";",
     "modules": [],
     "subdir": null
+   }
+  },
+  {
+   "id": "arman-dogru-deep-goose",
+   "name": "deep-goose",
+   "kind": "package",
+   "category": "math-and-science",
+   "tags": [
+    "machine-learning",
+    "reinforcement-learning",
+    "blas",
+    "neural-network",
+    "openblas"
+   ],
+   "description": "Experimental CPU-first neural network and Q-learning library with dense layers, SGD and Adam, cross-entropy classification and versioned checkpoints, using optional OpenBLAS GEMM via a small C adapter.",
+   "repo": "https://github.com/arman-dogru/deep-goose",
+   "url": "https://github.com/arman-dogru/deep-goose",
+   "page": "https://safdafang.github.io/goose-index/p/arman-dogru-deep-goose/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-11-05T18:56:02Z",
+   "created": "2026-11-05T14:55:59Z",
+   "stars": 0,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [
+    "linux"
+   ],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [
+      "libopenblas-dev"
+     ],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "deep_goose",
+    "source": "github.com/arman-dogru/deep-goose",
+    "ref": "main",
+    "pinned": false,
+    "commit": null,
+    "line": null,
+    "modules": [],
+    "subdir": "src"
    }
   },
   {
@@ -3408,6 +4316,61 @@
    }
   },
   {
+   "id": "rekanalar-goose-finance",
+   "name": "goose-finance",
+   "kind": "package",
+   "category": "math-and-science",
+   "tags": [
+    "finance",
+    "money",
+    "time-value-of-money",
+    "currency",
+    "calendar"
+   ],
+   "description": "Money in integer minor units with ISO 4217 currencies, rounding modes, locale formatting, annuity and return functions, day counts, business-day calendars and ISIN, CUSIP, FIGI and LEI checks.",
+   "repo": "https://github.com/rekanalar/goose-finance",
+   "url": "https://github.com/rekanalar/goose-finance",
+   "page": "https://safdafang.github.io/goose-index/p/rekanalar-goose-finance/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.1.0",
+   "tag_count": 1,
+   "default_branch": "main",
+   "last_commit": "2026-11-13T01:25:51Z",
+   "created": "2026-11-08T11:53:35Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "finance",
+    "source": "github.com/rekanalar/goose-finance",
+    "ref": "v0.1.0",
+    "pinned": true,
+    "commit": "3a7ca79396021c666e65c8904513bddb43f1daef",
+    "line": "import finance from \"github.com/rekanalar/goose-finance@v0.1.0\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
    "id": "guillochon-goose-linalg",
    "name": "goose-linalg",
    "kind": "package",
@@ -3552,6 +4515,108 @@
     "pinned": true,
     "commit": "76ec1aa894fe38aee3601005b26258a04db25b66",
     "line": "import random from \"github.com/guillochon/goose-random@v0.1.0\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
+   "id": "rekanalar-goose-scientific",
+   "name": "goose-scientific",
+   "kind": "package",
+   "category": "math-and-science",
+   "tags": [
+    "ndarray",
+    "linear-algebra",
+    "fft",
+    "numpy-compatible",
+    "scipy"
+   ],
+   "description": "A NumPy-style N-dimensional array library with broadcasting, reductions and dense decompositions, plus FFT, polynomials, random sampling and sparse solvers, written in pure Goose on the standard library.",
+   "repo": "https://github.com/rekanalar/goose-scientific",
+   "url": "https://github.com/rekanalar/goose-scientific",
+   "page": "https://safdafang.github.io/goose-index/p/rekanalar-goose-scientific/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v1.0.0",
+   "tag_count": 186,
+   "default_branch": "main",
+   "last_commit": "2026-11-16T09:45:47Z",
+   "created": "2026-11-09T23:35:18Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "scientific",
+    "source": "github.com/rekanalar/goose-scientific",
+    "ref": "v1.0.0",
+    "pinned": true,
+    "commit": "4b31902bcf6fb861334802d42ccb7b59e2436bbe",
+    "line": "import scientific from \"github.com/rekanalar/goose-scientific@v1.0.0\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
+   "id": "rekanalar-goose-statistics",
+   "name": "goose-statistics",
+   "kind": "package",
+   "category": "math-and-science",
+   "tags": [
+    "statistics",
+    "quantile",
+    "descriptive-statistics",
+    "exact-sum",
+    "distributions"
+   ],
+   "description": "A Goose library of descriptive statistics that sums exactly, offers quantiles under nine methods, trimmed and weighted forms, and sixty-seven probability families with their moments.",
+   "repo": "https://github.com/rekanalar/goose-statistics",
+   "url": "https://github.com/rekanalar/goose-statistics",
+   "page": "https://safdafang.github.io/goose-index/p/rekanalar-goose-statistics/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.11.0",
+   "tag_count": 10,
+   "default_branch": "main",
+   "last_commit": "2026-11-15T21:40:10Z",
+   "created": "2026-11-09T12:46:48Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "statistics",
+    "source": "github.com/rekanalar/goose-statistics",
+    "ref": "v0.11.0",
+    "pinned": true,
+    "commit": "01473a9d2bf5d691d51652a0b440e62b747ab97f",
+    "line": "import statistics from \"github.com/rekanalar/goose-statistics@v0.11.0\";",
     "modules": [],
     "subdir": null
    }
@@ -4360,6 +5425,48 @@
    }
   },
   {
+   "id": "loclv-gs3d",
+   "name": "gs3d",
+   "kind": "app",
+   "category": "graphics-and-games",
+   "tags": [
+    "webgpu",
+    "3d-engine",
+    "threejs",
+    "webgl2",
+    "browser"
+   ],
+   "description": "A small 3D engine with a browser build over WebGPU or WebGL2 and a headless CPU reference renderer, plus a Three.js-style JavaScript facade for the supported subset.",
+   "repo": "https://github.com/loclv/gs3d",
+   "url": "https://github.com/loclv/gs3d",
+   "page": "https://safdafang.github.io/goose-index/p/loclv-gs3d/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-11-30T14:16:24Z",
+   "created": "2026-11-14T22:41:56Z",
+   "stars": 0,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
    "id": "lenstr-project-frontier",
    "name": "project-frontier",
    "kind": "app",
@@ -4797,6 +5904,57 @@
    "import": null
   },
   {
+   "id": "shuklarnav-gander",
+   "name": "Gander",
+   "kind": "package",
+   "category": "os-and-system",
+   "tags": [
+    "cli",
+    "command-line",
+    "argument-parsing",
+    "subcommands",
+    "typed-dispatch"
+   ],
+   "description": "Argument parser for command-line programs in which subcommands are declared as enum variants, each handler receiving its parsed values by name, with auto-generated help text.",
+   "repo": "https://github.com/ShuklArnav/Gander",
+   "url": "https://github.com/ShuklArnav/Gander",
+   "page": "https://safdafang.github.io/goose-index/p/shuklarnav-gander/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v1.0.0",
+   "tag_count": 1,
+   "default_branch": "main",
+   "last_commit": "2026-12-01T16:57:52Z",
+   "created": "2026-11-23T13:01:58Z",
+   "stars": 0,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "gander",
+    "source": "github.com/ShuklArnav/Gander",
+    "ref": "v1.0.0",
+    "pinned": true,
+    "commit": "7df62a13e5250c087cc7621268de250f0b9d1196",
+    "line": "import gander from \"github.com/ShuklArnav/Gander@v1.0.0\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
    "id": "carabistouflette-goose-argparse",
    "name": "goose-argparse",
    "kind": "package",
@@ -5017,6 +6175,116 @@
    }
   },
   {
+   "id": "rekanalar-goose-glob",
+   "name": "goose-glob",
+   "kind": "package",
+   "category": "os-and-system",
+   "tags": [
+    "glob",
+    "path",
+    "filesystem",
+    "wildcard",
+    "walk"
+   ],
+   "description": "Glob matching, path helpers and a filtered directory walk for Goose. Offers fnmatch-style single-name checks, capture of wildcard parts, and case-insensitive matching over Unicode letters, with a small C file for symlink detection.",
+   "repo": "https://github.com/rekanalar/goose-glob",
+   "url": "https://github.com/rekanalar/goose-glob",
+   "page": "https://safdafang.github.io/goose-index/p/rekanalar-goose-glob/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v1.2.0",
+   "tag_count": 8,
+   "default_branch": "main",
+   "last_commit": "2026-11-13T01:17:03Z",
+   "created": "2026-11-06T15:52:57Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "glob",
+    "source": "github.com/rekanalar/goose-glob",
+    "ref": "v1.2.0",
+    "pinned": true,
+    "commit": "091479195a3f917d4915bdeffa8d9eedd7ea6ee5",
+    "line": "import glob from \"github.com/rekanalar/goose-glob@v1.2.0\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
+   "id": "rekanalar-goose-watch",
+   "name": "goose-watch",
+   "kind": "package",
+   "category": "os-and-system",
+   "tags": [
+    "filesystem",
+    "file-watcher",
+    "inotify",
+    "polling",
+    "glob"
+   ],
+   "description": "Watches a directory tree and reports each change with its path, kind and directory flag, using inotify on Linux and a polling comparison elsewhere. Includes filters, rename pairing and grouped watchers.",
+   "repo": "https://github.com/rekanalar/goose-watch",
+   "url": "https://github.com/rekanalar/goose-watch",
+   "page": "https://safdafang.github.io/goose-index/p/rekanalar-goose-watch/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v1.1.0",
+   "tag_count": 9,
+   "default_branch": "main",
+   "last_commit": "2026-11-16T09:45:47Z",
+   "created": "2026-11-06T16:36:51Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "watch",
+    "source": "github.com/rekanalar/goose-watch",
+    "ref": "v1.1.0",
+    "pinned": true,
+    "commit": "73a6930eb861920a0a68bc063b19f95dd078eaf2",
+    "line": "import watch from \"github.com/rekanalar/goose-watch@v1.1.0\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
    "id": "sstadick-goosio",
    "name": "goosio",
    "kind": "package",
@@ -5168,6 +6436,57 @@
     "pinned": true,
     "commit": "e2149c4d924caf515a4db18882d75b49b99ffb1a",
     "line": "import goosopt from \"github.com/sstadick/goose-opts@v0.1.0\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
+   "id": "rekanalar-goose-process",
+   "name": "goose-process",
+   "kind": "binding",
+   "category": "os-and-system",
+   "tags": [
+    "subprocess",
+    "process",
+    "pipes",
+    "timeout",
+    "child-process"
+   ],
+   "description": "Starts child programs from Goose with live handles to read stdout and stderr separately as they arrive, feed stdin, set environment and directory, and stop on a timeout.",
+   "repo": "https://github.com/rekanalar/goose-process",
+   "url": "https://github.com/rekanalar/goose-process",
+   "page": "https://safdafang.github.io/goose-index/p/rekanalar-goose-process/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v1.0.0",
+   "tag_count": 4,
+   "default_branch": "main",
+   "last_commit": "2026-11-11T10:23:51Z",
+   "created": "2026-11-07T08:19:06Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "process",
+    "source": "github.com/rekanalar/goose-process",
+    "ref": "v1.0.0",
+    "pinned": true,
+    "commit": "dc65c03aa78f4bf6fef7f63ee344f32c3efc3426",
+    "line": "import process from \"github.com/rekanalar/goose-process@v1.0.0\";",
     "modules": [],
     "subdir": null
    }
@@ -5588,6 +6907,57 @@
    "import": null
   },
   {
+   "id": "rekanalar-goose-bank-statement",
+   "name": "goose-bank-statement",
+   "kind": "package",
+   "category": "domain-specific",
+   "tags": [
+    "bank-statement",
+    "mt940",
+    "camt",
+    "ofx",
+    "qif"
+   ],
+   "description": "Parses and writes bank statement files: SWIFT MT940 and MT942, ISO 20022 camt.052 to camt.054, OFX 1.x and 2.x, and QIF. Uses integer minor units for money and one linear pass per parse.",
+   "repo": "https://github.com/rekanalar/goose-bank-statement",
+   "url": "https://github.com/rekanalar/goose-bank-statement",
+   "page": "https://safdafang.github.io/goose-index/p/rekanalar-goose-bank-statement/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v1.0.0",
+   "tag_count": 33,
+   "default_branch": "main",
+   "last_commit": "2026-11-16T09:45:47Z",
+   "created": "2026-11-08T11:53:32Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "bank_statement",
+    "source": "github.com/rekanalar/goose-bank-statement",
+    "ref": "v1.0.0",
+    "pinned": true,
+    "commit": "8e10c5b79a31f64b0746add197a6d9b03ba324f3",
+    "line": "import bank_statement from \"github.com/rekanalar/goose-bank-statement@v1.0.0\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
    "id": "macho0x-goose-ethereum",
    "name": "goose-ethereum",
    "kind": "package",
@@ -5735,6 +7105,160 @@
     "pinned": true,
     "commit": "782c301a9c7dea3f3c41f5b93e5a3765c19c168a",
     "line": "import hyperliquid from \"github.com/Macho0x/goose-hyperliquid@v0.3.0\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
+   "id": "rekanalar-goose-iso8583",
+   "name": "goose-iso8583",
+   "kind": "package",
+   "category": "domain-specific",
+   "tags": [
+    "iso8583",
+    "card-payments",
+    "ebcdic",
+    "bcd",
+    "tlv"
+   ],
+   "description": "Packs and unpacks ISO 8583 card messages with dialect-driven field tables, BER and tagged composite subfields, magnetic track parsing and masked text output for logs.",
+   "repo": "https://github.com/rekanalar/goose-iso8583",
+   "url": "https://github.com/rekanalar/goose-iso8583",
+   "page": "https://safdafang.github.io/goose-index/p/rekanalar-goose-iso8583/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.2.0",
+   "tag_count": 2,
+   "default_branch": "main",
+   "last_commit": "2026-11-08T17:52:53Z",
+   "created": "2026-11-08T15:24:00Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "iso8583",
+    "source": "github.com/rekanalar/goose-iso8583",
+    "ref": "v0.2.0",
+    "pinned": true,
+    "commit": "3882f383eb2a8b2aaace709956d9af34e595280e",
+    "line": "import iso8583 from \"github.com/rekanalar/goose-iso8583@v0.2.0\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
+   "id": "rekanalar-goose-payment-file",
+   "name": "goose-payment-file",
+   "kind": "package",
+   "category": "domain-specific",
+   "tags": [
+    "bank-transfers",
+    "direct-debit",
+    "ach",
+    "money-minor-units",
+    "pacs008"
+   ],
+   "description": "Builds and parses European credit-transfer, direct-debit and US batch payment XML and fixed-width files, storing amounts as integer minor units and bounding each parse by configurable size limits.",
+   "repo": "https://github.com/rekanalar/goose-payment-file",
+   "url": "https://github.com/rekanalar/goose-payment-file",
+   "page": "https://safdafang.github.io/goose-index/p/rekanalar-goose-payment-file/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v1.0.0",
+   "tag_count": 16,
+   "default_branch": "main",
+   "last_commit": "2026-11-16T09:45:47Z",
+   "created": "2026-11-09T00:52:15Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "payment_file",
+    "source": "github.com/rekanalar/goose-payment-file",
+    "ref": "v1.0.0",
+    "pinned": true,
+    "commit": "e97fdd69a5542f51d69bf2477b23687a2790decb",
+    "line": "import payment_file from \"github.com/rekanalar/goose-payment-file@v1.0.0\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
+   "id": "rekanalar-goose-payment-identifier",
+   "name": "goose-payment-identifier",
+   "kind": "package",
+   "category": "domain-specific",
+   "tags": [
+    "iban",
+    "bic",
+    "payments",
+    "luhn",
+    "credit-card",
+    "check-digits"
+   ],
+   "description": "Checks and composes bank and card identifiers: IBAN with per-country registry rules, BIC, creditor references, US routing numbers and card brand matching, plus generic check-digit calculators.",
+   "repo": "https://github.com/rekanalar/goose-payment-identifier",
+   "url": "https://github.com/rekanalar/goose-payment-identifier",
+   "page": "https://safdafang.github.io/goose-index/p/rekanalar-goose-payment-identifier/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.1.0",
+   "tag_count": 1,
+   "default_branch": "main",
+   "last_commit": "2026-11-08T13:59:22Z",
+   "created": "2026-11-08T11:54:12Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "payment_identifier",
+    "source": "github.com/rekanalar/goose-payment-identifier",
+    "ref": "v0.1.0",
+    "pinned": true,
+    "commit": "a874dd01d80667dde6e27b143fb45a71478494c6",
+    "line": "import payment_identifier from \"github.com/rekanalar/goose-payment-identifier@v0.1.0\";",
     "modules": [],
     "subdir": null
    }
@@ -5964,6 +7488,51 @@
    "import": null
   },
   {
+   "id": "bgourlie-gander",
+   "name": "gander",
+   "kind": "tool",
+   "category": "package-management",
+   "tags": [
+    "version-manager",
+    "toolchain",
+    "installer",
+    "rustup-like"
+   ],
+   "description": "A Go command-line version manager that installs several Goose compiler releases side by side, pins one per folder, and links local builds under custom names.",
+   "repo": "https://github.com/bgourlie/gander",
+   "url": "https://github.com/bgourlie/gander",
+   "page": "https://safdafang.github.io/goose-index/p/bgourlie-gander/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.2.0",
+   "tag_count": 5,
+   "default_branch": "main",
+   "last_commit": "2026-12-01T04:32:42Z",
+   "created": "2026-11-12T13:26:58Z",
+   "stars": 2,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
    "id": "dan-stowell-rules-goose",
    "name": "rules_goose",
    "kind": "tool",
@@ -6091,6 +7660,61 @@
    "import": null
   },
   {
+   "id": "rekanalar-goose-fuzz",
+   "name": "goose-fuzz",
+   "kind": "package",
+   "category": "testing",
+   "tags": [
+    "fuzzing",
+    "coverage",
+    "mutation",
+    "shrinking",
+    "crash-isolation"
+   ],
+   "description": "Fuzzer for Goose functions that runs each mutated input in a contained worker, so an abort becomes a finding rather than ending the run. It adds coverage guidance, replay of saved crashers and input shrinking.",
+   "repo": "https://github.com/rekanalar/goose-fuzz",
+   "url": "https://github.com/rekanalar/goose-fuzz",
+   "page": "https://safdafang.github.io/goose-index/p/rekanalar-goose-fuzz/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v1.3.0",
+   "tag_count": 7,
+   "default_branch": "main",
+   "last_commit": "2026-11-13T04:10:01Z",
+   "created": "2026-11-07T06:45:10Z",
+   "stars": 1,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "fuzz",
+    "source": "github.com/rekanalar/goose-fuzz",
+    "ref": "v1.3.0",
+    "pinned": true,
+    "commit": "3fb3b0efa1a7c8c8394ca1e4557b5749a6ce3196",
+    "line": "import fuzz from \"github.com/rekanalar/goose-fuzz@v1.3.0\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
    "id": "lemon4ksan-goose-lit",
    "name": "goose-lit",
    "kind": "package",
@@ -6166,6 +7790,57 @@
     "pinned": true,
     "commit": "231a5a99d71bfd570ac7aba993a5da456086a233",
     "line": "import lit from \"github.com/Lemon4ksan/goose-lit@v0.1.0\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
+   "id": "rekanalar-goose-testkit",
+   "name": "goose-testkit",
+   "kind": "package",
+   "category": "testing",
+   "tags": [
+    "assert",
+    "test-runner",
+    "fixtures",
+    "sharding",
+    "fuzzing"
+   ],
+   "description": "Test helpers that record failed checks and keep running, with a summary and a non-zero exit on failure. A generator finds test functions and writes the run, shard and retry options.",
+   "repo": "https://github.com/rekanalar/goose-testkit",
+   "url": "https://github.com/rekanalar/goose-testkit",
+   "page": "https://safdafang.github.io/goose-index/p/rekanalar-goose-testkit/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.6.0",
+   "tag_count": 6,
+   "default_branch": "main",
+   "last_commit": "2026-11-13T03:46:51Z",
+   "created": "2026-11-10T16:28:16Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "testkit",
+    "source": "github.com/rekanalar/goose-testkit",
+    "ref": "v0.6.0",
+    "pinned": true,
+    "commit": "3f0bcaf8f4c43f2c58c666e9966a8b37d38130d9",
+    "line": "import testkit from \"github.com/rekanalar/goose-testkit@v0.6.0\";",
     "modules": [],
     "subdir": null
    }
@@ -6447,6 +8122,52 @@
      "ran_at": "2026-11-30T14:27:18Z"
     }
    },
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "rekanalar-goose-sast",
+   "name": "goose-sast",
+   "kind": "tool",
+   "category": "code-quality",
+   "tags": [
+    "security",
+    "sast",
+    "linter",
+    "dependency-audit",
+    "sarif"
+   ],
+   "description": "A static security linter for Goose source that reports findings with rule IDs, CWE numbers and severities, and also checks dependency manifests against ban, licence, source and advisory policies.",
+   "repo": "https://github.com/rekanalar/goose-sast",
+   "url": "https://github.com/rekanalar/goose-sast",
+   "page": "https://safdafang.github.io/goose-index/p/rekanalar-goose-sast/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.16.0",
+   "tag_count": 18,
+   "default_branch": "main",
+   "last_commit": "2026-11-16T09:45:47Z",
+   "created": "2026-11-11T13:19:59Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
    "requires": [],
    "import": null
   },
@@ -7013,6 +8734,47 @@
    "import": null
   },
   {
+   "id": "bgourlie-zed-goose",
+   "name": "zed-goose",
+   "kind": "editor",
+   "category": "editor-support",
+   "tags": [
+    "zed",
+    "tree-sitter",
+    "language-server",
+    "highlighting"
+   ],
+   "description": "A Zed extension that highlights Goose files with a vendored tree-sitter grammar and runs the compiler's own language server for diagnostics, hover, and navigation.",
+   "repo": "https://github.com/bgourlie/zed-goose",
+   "url": "https://github.com/bgourlie/zed-goose",
+   "page": "https://safdafang.github.io/goose-index/p/bgourlie-zed-goose/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-11-12T01:46:50Z",
+   "created": "2026-11-11T21:37:55Z",
+   "stars": 0,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
    "id": "vpagani-zed-goose",
    "name": "zed-goose",
    "kind": "editor",
@@ -7440,6 +9202,50 @@
      "ran_at": "2026-11-30T14:27:59Z"
     }
    },
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "innomon-saras",
+   "name": "saras",
+   "kind": "tool",
+   "category": "compilers-and-runtimes",
+   "tags": [
+    "lean4",
+    "extraction",
+    "aeneas",
+    "verification",
+    "translator"
+   ],
+   "description": "A compiler written in Lean 4 that extracts verified Lean programs, carried through Aeneas, into Goose source with stack-allocated arrays and in-place mutation recovery.",
+   "repo": "https://github.com/innomon/saras",
+   "url": "https://github.com/innomon/saras",
+   "page": "https://safdafang.github.io/goose-index/p/innomon-saras/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "master",
+   "last_commit": "2026-11-22T13:58:13Z",
+   "created": "2026-11-22T14:10:35Z",
+   "stars": 0,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": [
+     "lake"
+    ]
+   },
+   "upstream_fork": null,
+   "compat": null,
    "requires": [],
    "import": null
   },
@@ -8045,6 +9851,55 @@
    "import": null
   },
   {
+   "id": "grimmdev-goose-wasm",
+   "name": "Goose-WASM (grimmdev's WebAssembly fork)",
+   "kind": "fork",
+   "category": "compilers-and-runtimes",
+   "tags": [
+    "wasm",
+    "webassembly",
+    "browser",
+    "webgl",
+    "shader-compiler"
+   ],
+   "description": "Emscripten build of the Goose compiler for the browser, giving JSON diagnostics, a C transpiler and an AST dump, plus packages for a WebGL renderer that turns Goose distance functions into fragment shaders.",
+   "repo": "https://github.com/grimmdev/Goose-WASM",
+   "url": "https://github.com/grimmdev/Goose-WASM",
+   "page": "https://safdafang.github.io/goose-index/p/grimmdev-goose-wasm/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.1.3",
+   "tag_count": 3,
+   "default_branch": "main",
+   "last_commit": "2026-11-11T22:25:21Z",
+   "created": "2026-11-10T00:16:07Z",
+   "stars": 0,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "native": {
+    "c": false,
+    "cmake": true,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": [
+     "emsdk",
+     "node"
+    ]
+   },
+   "upstream_fork": "Emscripten WASM build patch, in-browser linter and AST dump, C transpile output, WebGL shader translator, and extra gfx, ui and physics packages.",
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
    "id": "appdoze-gust",
    "name": "gust",
    "kind": "fork",
@@ -8103,6 +9958,181 @@
      "ran_at": "2026-11-30T14:26:34Z"
     }
    },
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "beretdt-goose-ide",
+   "name": "goose-ide",
+   "kind": "tool",
+   "category": "applications",
+   "tags": [
+    "ios",
+    "editor",
+    "interpreter",
+    "swift",
+    "offline"
+   ],
+   "description": "An offline iPhone editor that runs Goose programs with a Swift interpreter, checking its output against the official compiler, and that can open and commit .goose files through the GitHub API.",
+   "repo": "https://github.com/beretdt/goose-ide",
+   "url": "https://github.com/beretdt/goose-ide",
+   "page": "https://safdafang.github.io/goose-index/p/beretdt-goose-ide/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-11-08T20:30:19Z",
+   "created": "2026-11-07T05:12:58Z",
+   "stars": 1,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [
+    "macos"
+   ],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": [
+     "swift"
+    ]
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "kumatheworld-advent-of-code-2026",
+   "name": "advent-of-code-2026",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "advent-of-code",
+    "puzzles",
+    "scaffolding",
+    "test-runner"
+   ],
+   "description": "Advent of Code 2026 solutions written in Goose, with a driver that scaffolds each day's module, downloads inputs, runs and tests solutions, and submits answers.",
+   "repo": "https://github.com/kumatheworld/advent-of-code-2026",
+   "url": "https://github.com/kumatheworld/advent-of-code-2026",
+   "page": "https://safdafang.github.io/goose-index/p/kumatheworld-advent-of-code-2026/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-12-01T23:27:30Z",
+   "created": "2026-11-30T16:48:07Z",
+   "stars": 0,
+   "license": "other",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "kumatheworld-advent-of-code-goose",
+   "name": "advent-of-code-goose",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "advent-of-code",
+    "template",
+    "puzzles",
+    "scaffolding"
+   ],
+   "description": "A template for Advent of Code solutions with a driver that scaffolds day modules, fetches puzzle inputs, runs and tests them, and guards submissions against answers already known to be wrong.",
+   "repo": "https://github.com/kumatheworld/advent-of-code-goose",
+   "url": "https://github.com/kumatheworld/advent-of-code-goose",
+   "page": "https://safdafang.github.io/goose-index/p/kumatheworld-advent-of-code-goose/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-11-30T20:47:41Z",
+   "created": "2026-11-30T16:31:50Z",
+   "stars": 0,
+   "license": "other",
+   "license_source": "github",
+   "platforms": [
+    "linux",
+    "macos"
+   ],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": [
+     "curl"
+    ]
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "loclv-agent-ls",
+   "name": "al",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "ls-replacement",
+    "agents",
+    "cli",
+    "token-cost",
+    "directory-listing"
+   ],
+   "description": "A directory lister for AI agents that reports size, line count, token estimate and age per entry, with a deterministic table, CSV and JSON output, plus token-saving wrappers for git, grep and ripgrep.",
+   "repo": "https://github.com/loclv/agent-ls",
+   "url": "https://github.com/loclv/agent-ls",
+   "page": "https://safdafang.github.io/goose-index/p/loclv-agent-ls/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-11-14T04:59:40Z",
+   "created": "2026-11-14T00:58:43Z",
+   "stars": 0,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
    "requires": [],
    "import": null
   },
@@ -8793,6 +10823,52 @@
    "import": null
   },
   {
+   "id": "lemon4ksan-goose-edge",
+   "name": "goose-edge",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "reverse-proxy",
+    "load-balancer",
+    "http3",
+    "quic",
+    "websocket"
+   ],
+   "description": "Edge gateway that proxies TCP and HTTP traffic across several protocol generations, including QUIC-based transport, and provides a management API plus automatic certificate issuance for its listeners.",
+   "repo": "https://github.com/Lemon4ksan/goose-edge",
+   "url": "https://github.com/Lemon4ksan/goose-edge",
+   "page": "https://safdafang.github.io/goose-index/p/lemon4ksan-goose-edge/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.1.0",
+   "tag_count": 1,
+   "default_branch": "main",
+   "last_commit": "2026-11-30T09:21:53Z",
+   "created": "2026-11-30T08:11:10Z",
+   "stars": 0,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
    "id": "grumbash-goose-mini-browser",
    "name": "goose-mini-browser",
    "kind": "app",
@@ -8862,6 +10938,51 @@
      "ran_at": "2026-11-30T14:26:51Z"
     }
    },
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "mattn-goose-nostr-relay",
+   "name": "goose-nostr-relay",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "nostr",
+    "nostr-relay",
+    "websocket",
+    "postgresql",
+    "secp256k1"
+   ],
+   "description": "A Nostr relay server with its own HTTP/1.1 and WebSocket stack and SHA-256 written in Goose, verifying BIP-340 signatures via libsecp256k1 and storing events in PostgreSQL.",
+   "repo": "https://github.com/mattn/goose-nostr-relay",
+   "url": "https://github.com/mattn/goose-nostr-relay",
+   "page": "https://safdafang.github.io/goose-index/p/mattn-goose-nostr-relay/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-11-22T16:48:05Z",
+   "created": "2026-11-22T16:48:34Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [
+      "libpq-dev",
+      "libsecp256k1-dev"
+     ],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
    "requires": [],
    "import": null
   },
@@ -9006,6 +11127,102 @@
      "ran_at": "2026-11-30T14:27:22Z"
     }
    },
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "qs-goose-term",
+   "name": "goose-term",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "terminal-emulator",
+    "gpu",
+    "sdl3",
+    "pty",
+    "vt100"
+   ],
+   "description": "A GPU-rendered terminal emulator with tabs, scrollback, kitty-style selection and mouse reporting, built on SDL3 with a small C layer for the PTY.",
+   "repo": "https://github.com/qs/goose_term",
+   "url": "https://github.com/qs/goose_term",
+   "page": "https://safdafang.github.io/goose-index/p/qs-goose-term/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.5.0",
+   "tag_count": 7,
+   "default_branch": "main",
+   "last_commit": "2026-11-28T01:18:31Z",
+   "created": "2026-11-21T01:12:54Z",
+   "stars": 1,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [
+    "linux",
+    "macos"
+   ],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [
+      "build-essential",
+      "libc6-dev",
+      "libx11-dev",
+      "libxcb1-dev",
+      "libxext-dev",
+      "libxi-dev"
+     ],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "clover1980-goose-ai",
+   "name": "goose_ai",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "terminal-assistant",
+    "llama-server",
+    "self-modifying",
+    "c-ffi",
+    "cli"
+   ],
+   "description": "A terminal chat assistant that talks to a local OpenAI-compatible server such as llama-server or Ollama, with saved sessions, Markdown export and GPU and memory diagnostics. Its control flow is in Goose and its HTTP streaming bridge is in C.",
+   "repo": "https://github.com/clover1980/goose_ai",
+   "url": "https://github.com/clover1980/goose_ai",
+   "page": "https://safdafang.github.io/goose-index/p/clover1980-goose-ai/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-11-29T02:39:14Z",
+   "created": "2026-11-21T16:15:22Z",
+   "stars": 0,
+   "license": "Unlicense",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [
+      "libcurl4-openssl-dev"
+     ],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
    "requires": [],
    "import": null
   },
@@ -9295,6 +11512,51 @@
    "import": null
   },
   {
+   "id": "endorpheen-gooseinfer",
+   "name": "GooseInfer",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "llm-inference",
+    "cuda",
+    "vulkan",
+    "gguf",
+    "mixture-of-experts"
+   ],
+   "description": "An LLM inference engine with CUDA and experimental Vulkan backends that streams expert weights so models larger than GPU memory can run on consumer cards. Includes a terminal dashboard and HTTP servers.",
+   "repo": "https://github.com/Endorpheen/GooseInfer",
+   "url": "https://github.com/Endorpheen/GooseInfer",
+   "page": "https://safdafang.github.io/goose-index/p/endorpheen-gooseinfer/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.15.0",
+   "tag_count": 16,
+   "default_branch": "main",
+   "last_commit": "2026-11-27T13:15:45Z",
+   "created": "2026-08-30T19:16:39Z",
+   "stars": 6,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [
+    "linux",
+    "windows"
+   ],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
    "id": "yujieteo-goosestrike",
    "name": "goosestrike",
    "kind": "app",
@@ -9351,6 +11613,192 @@
      "ran_at": "2026-11-30T14:27:44Z"
     }
    },
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "bubio-gooswan",
+   "name": "Gooswan",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "emulator",
+    "wonderswan",
+    "retro-console",
+    "save-states",
+    "link-play"
+   ],
+   "description": "A WonderSwan and WonderSwan Color emulator with a Goose core for CPU, PPU, APU and cartridge banking, a C host layer for audio, paths and link play, and save states.",
+   "repo": "https://github.com/bubio/Gooswan",
+   "url": "https://github.com/bubio/Gooswan",
+   "page": "https://safdafang.github.io/goose-index/p/bubio-gooswan/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v1.2.0",
+   "tag_count": 3,
+   "default_branch": "main",
+   "last_commit": "2026-11-25T13:09:46Z",
+   "created": "2026-11-06T23:58:10Z",
+   "stars": 0,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "deactivated0-goosy",
+   "name": "Goosy",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "wayland",
+    "terminal-emulator",
+    "pixman",
+    "kitty-graphics",
+    "sixel"
+   ],
+   "description": "A native Wayland terminal emulator whose terminal state machine and ANSI parser are in Goose, with a small C99 layer for PTY, epoll and the Wayland protocols. Renders through Vulkan, OpenGL ES or a Pixman software fallback.",
+   "repo": "https://github.com/deactivated0/Goosy",
+   "url": "https://github.com/deactivated0/Goosy",
+   "page": "https://safdafang.github.io/goose-index/p/deactivated0-goosy/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.1.0",
+   "tag_count": 1,
+   "default_branch": "master",
+   "last_commit": "2026-11-24T12:36:42Z",
+   "created": "2026-11-22T14:46:03Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [
+    "linux"
+   ],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [
+      "libegl-dev",
+      "libfontconfig-dev",
+      "libfreetype-dev",
+      "libgles-dev",
+      "libharfbuzz-dev",
+      "libpixman-1-dev",
+      "libvulkan-dev",
+      "libwayland-bin",
+      "libwayland-dev"
+     ],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "voidssx1-gosh",
+   "name": "gosh",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "shell",
+    "posix",
+    "unix",
+    "line-editor",
+    "c-backend"
+   ],
+   "description": "An interactive Unix shell with a Goose parser, expander and line editor, delegating process creation, redirection and terminal control to a C POSIX backend. Supports pipelines, here-documents and job control.",
+   "repo": "https://github.com/voidssx1/gosh",
+   "url": "https://github.com/voidssx1/gosh",
+   "page": "https://safdafang.github.io/goose-index/p/voidssx1-gosh/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-11-24T10:40:00Z",
+   "created": "2026-11-06T09:02:16Z",
+   "stars": 4,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [
+    "linux"
+   ],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "aofsnorth-livingworld-new",
+   "name": "LivingWorld (Goose Edition)",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "minecraft",
+    "server",
+    "cross-play",
+    "bedrock",
+    "native-ffi"
+   ],
+   "description": "A Minecraft Java and Bedrock cross-play server written in Goose, with its own protocol encoders, DEFLATE and zlib code, and a C99 FFI layer for sockets, crypto and the worldgen bridge.",
+   "repo": "https://github.com/Aofsnorth/LivingWorld-New",
+   "url": "https://github.com/Aofsnorth/LivingWorld-New",
+   "page": "https://safdafang.github.io/goose-index/p/aofsnorth-livingworld-new/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-12-01T12:17:50Z",
+   "created": "2026-11-22T17:02:11Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
    "requires": [],
    "import": null
   },
@@ -9868,6 +12316,48 @@
    "import": null
   },
   {
+   "id": "arneshbanerjee-goose-physics-lab",
+   "name": "Rewind (goose-physics-lab)",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "physics",
+    "simulation",
+    "rigid-body",
+    "sandbox",
+    "rewind"
+   ],
+   "description": "A physics sandbox that records every body each frame so the world can be run backward and resumed from any point, plus a lab of solvers for orbits, gases, fields, mechanics and waves.",
+   "repo": "https://github.com/ArneshBanerjee/goose-physics-lab",
+   "url": "https://github.com/ArneshBanerjee/goose-physics-lab",
+   "page": "https://safdafang.github.io/goose-index/p/arneshbanerjee-goose-physics-lab/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-11-14T07:31:56Z",
+   "created": "2026-11-14T07:32:06Z",
+   "stars": 5,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
    "id": "yujieteo-site",
    "name": "site",
    "kind": "app",
@@ -9924,6 +12414,50 @@
      "ran_at": "2026-11-30T14:28:54Z"
     }
    },
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "mopsgamer-spacelint",
+   "name": "spacelint",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "linter",
+    "whitespace",
+    "cli",
+    "formatter",
+    "editor-config"
+   ],
+   "description": "A command-line linter and auto-fixer for trailing spaces, carriage returns and mixed indentation, aware of comments and multiline strings across dozens of file types.",
+   "repo": "https://github.com/Mopsgamer/spacelint",
+   "url": "https://github.com/Mopsgamer/spacelint",
+   "page": "https://safdafang.github.io/goose-index/p/mopsgamer-spacelint/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.2.1",
+   "tag_count": 3,
+   "default_branch": "main",
+   "last_commit": "2026-12-01T14:57:06Z",
+   "created": "2026-11-04T22:06:32Z",
+   "stars": 1,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": [
+     "python3"
+    ]
+   },
+   "upstream_fork": null,
+   "compat": null,
    "requires": [],
    "import": null
   },
@@ -10060,6 +12594,48 @@
      "ran_at": "2026-11-30T14:27:14Z"
     }
    },
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "arjaythedev-million-users-challenge",
+   "name": "goose-epoll-api (Million Users Challenge submission)",
+   "kind": "app",
+   "category": "benchmarks",
+   "tags": [
+    "epoll",
+    "libpq",
+    "postgres",
+    "http-server",
+    "benchmark"
+   ],
+   "description": "A Million Users Challenge entry: an HTTP API server in Goose driving epoll sockets through a C layer and Postgres through libpq pipeline mode, with its own JSON validation and crypto.",
+   "repo": "https://github.com/arjaythedev/million-users-challenge",
+   "url": "https://github.com/arjaythedev/million-users-challenge",
+   "page": "https://safdafang.github.io/goose-index/p/arjaythedev-million-users-challenge/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-11-19T08:41:01Z",
+   "created": "2026-10-21T19:25:26Z",
+   "stars": 79,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
    "requires": [],
    "import": null
   },
@@ -10518,6 +13094,49 @@
      "ran_at": "2026-11-30T14:27:05Z"
     }
    },
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "openfluke-welvet-goose",
+   "name": "welvet.goose",
+   "kind": "learning-resource",
+   "category": "benchmarks",
+   "tags": [
+    "benchmarks",
+    "quantization",
+    "simd",
+    "avx2",
+    "rust-comparison",
+    "cpp-comparison"
+   ],
+   "description": "A measured report pitting Goose against C++ and Rust on Welvet's dense neural-network kernels: forward passes over 34 storage data types and training updates over 12 arithmetic representations, with matching output hashes.",
+   "repo": "https://github.com/openfluke/welvet.goose",
+   "url": "https://github.com/openfluke/welvet.goose",
+   "page": "https://safdafang.github.io/goose-index/p/openfluke-welvet-goose/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-11-26T02:56:39Z",
+   "created": "2026-11-26T02:55:47Z",
+   "stars": 0,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
    "requires": [],
    "import": null
   },
@@ -11054,6 +13673,89 @@
      "ran_at": "2026-11-30T14:26:21Z"
     }
    },
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "bkietz-goose-resume-conditions",
+   "name": "goose-resume-conditions",
+   "kind": "learning-resource",
+   "category": "learning",
+   "tags": [
+    "coroutines",
+    "proposal",
+    "design",
+    "resume-conditions"
+   ],
+   "description": "A design proposal for Goose coroutines that replaces the shared Wait and Event enums with named resume conditions, with echo-server and watchdog examples showing the scheduler side.",
+   "repo": "https://github.com/bkietz/goose-resume-conditions",
+   "url": "https://github.com/bkietz/goose-resume-conditions",
+   "page": "https://safdafang.github.io/goose-index/p/bkietz-goose-resume-conditions/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "trunk",
+   "last_commit": "2026-11-12T16:35:45Z",
+   "created": "2026-11-11T20:08:30Z",
+   "stars": 0,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "diddy62626-goose-skills",
+   "name": "Goose-skills",
+   "kind": "learning-resource",
+   "category": "learning",
+   "tags": [
+    "agent-skills",
+    "skill-md",
+    "ai-agents",
+    "tutorial",
+    "reference"
+   ],
+   "description": "A set of 77 Markdown skill files, organized by topic, that give AI coding agents syntax, idioms and pitfalls for writing Goose. Each entry cites the official docs it condenses, so readers can verify claims against the source.",
+   "repo": "https://github.com/diddy62626/Goose-skills",
+   "url": "https://github.com/diddy62626/Goose-skills",
+   "page": "https://safdafang.github.io/goose-index/p/diddy62626-goose-skills/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-11-16T09:58:59Z",
+   "created": "2026-11-16T09:30:06Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
    "requires": [],
    "import": null
   },
