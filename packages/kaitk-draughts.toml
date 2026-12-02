@@ -1,0 +1,15 @@
+id = "kaitk-draughts"
+name = "draughts"
+kind = "app"
+category = "applications"
+tags = ["draughts", "checkers", "android", "3d", "vulkan"]
+repo = "https://github.com/kaitk/draughts"
+description = "Checkers-style board game app with a flat or stone-textured 3D board, a computer opponent at several strengths, two-player local play and a set of tactical puzzles, all offline."
+platforms = ["linux", "macos", "windows"]
+
+[native]
+c = true
+cmake = false
+
+[compat]
+skip = "an app that needs special hardware"

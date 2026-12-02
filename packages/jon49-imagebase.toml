@@ -1,0 +1,13 @@
+id = "jon49-imagebase"
+name = "Imagebase"
+kind = "app"
+category = "applications"
+tags = ["sync-server", "offline-first", "crdt", "sqlite", "http-server"]
+repo = "https://github.com/jon49/Imagebase"
+description = "A backend server for offline-first apps providing last-write-wins CRDT sync, shared spaces, accounts and published pages, with an epoll HTTP front end and SQLite access written in C beneath the Goose code."
+platforms = []
+
+[native]
+c = true
+cmake = false
+system_libs.linux = ["libsqlite3-dev"]

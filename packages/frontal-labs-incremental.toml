@@ -1,0 +1,16 @@
+id = "frontal-labs-incremental"
+name = "incremental"
+kind = "app"
+category = "applications"
+tags = ["incremental-computation", "build-system", "dependency-graph", "monorepo", "caching"]
+repo = "https://github.com/frontal-labs/incremental"
+description = "A command-line engine that logs each task's file reads and writes as hashed records, then names the stale tasks and the reason for each after a diff. Bindings for TypeScript and Python sit around it."
+platforms = []
+
+[native]
+c = true
+cmake = false
+tools = ["node", "pnpm"]
+
+[compat]
+skip = "a multi-language project whose engine is one Goose directory with TypeScript and Python bindings around it"

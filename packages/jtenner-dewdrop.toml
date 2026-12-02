@@ -1,0 +1,16 @@
+id = "jtenner-dewdrop"
+name = "dewdrop"
+kind = "app"
+category = "compilers-and-runtimes"
+tags = ["compiler", "wasm", "wasm-gc", "ahead-of-time", "x86-64"]
+repo = "https://github.com/jtenner/dewdrop"
+description = "An ahead-of-time compiler for the Dew language, written in Goose, emitting Linux ELF objects for x86-64, AArch64 and RV64 or multi-memory WebAssembly modules."
+platforms = []
+
+[native]
+c = true
+cmake = false
+tools = ["binaryen", "just", "lld", "wabt"]
+
+[compat]
+skip = "a compiler for a different target language (Dew) that is itself written in Goose; the Goose bootstrap build is pinned to v2026.4"

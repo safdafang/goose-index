@@ -1,0 +1,15 @@
+id = "johmaru-goose-meiryo"
+name = "goose-meiryo"
+kind = "package"
+category = "text-and-templates"
+tags = ["command-line", "argument-parsing", "cli", "parser"]
+repo = "https://github.com/johmaru/goose-meiryo"
+description = "Reads options described in a help-style text block into a record with a field per option, or streams each option and positional token to a callback as views into the argument vector without copying."
+platforms = []
+
+[import]
+name = "meiryo"
+
+[native]
+c = false
+cmake = false
