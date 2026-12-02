@@ -5890,6 +5890,26 @@
     "ran_at": "2026-12-02T07:11:24Z"
    }
   },
+  "promotezworks-prmtz-autoclicker": {
+   "linux": {
+    "status": "skip",
+    "reason": "an app that needs special hardware",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:10:04Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "an app that needs special hardware",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:08:20Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "an app that needs special hardware",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:09:07Z"
+   }
+  },
   "pxblaze-goose-qt": {
    "linux": {
     "status": "pass",
@@ -6824,6 +6844,32 @@
     "ran_at": "2026-12-02T06:57:02Z"
    }
   },
+  "rforcen-goose": {
+   "linux": {
+    "status": "skip",
+    "ref": "main",
+    "reason": "no single program file with `fn main` was found (a library, a WebAssembly module, or several programs); compat.entry in the entry file can name one",
+    "stage": "entry",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:10:10Z"
+   },
+   "windows": {
+    "status": "skip",
+    "ref": "main",
+    "reason": "no single program file with `fn main` was found (a library, a WebAssembly module, or several programs); compat.entry in the entry file can name one",
+    "stage": "entry",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:08:21Z"
+   },
+   "macos": {
+    "status": "skip",
+    "ref": "main",
+    "reason": "no single program file with `fn main` was found (a library, a WebAssembly module, or several programs); compat.entry in the entry file can name one",
+    "stage": "entry",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:08:55Z"
+   }
+  },
   "robertflorin15-goose-embedded": {
    "linux": {
     "status": "skip",
@@ -7059,6 +7105,57 @@
     "reason": "a desktop browser needing Windows and the WebView2 runtime",
     "goose": "v2026.4",
     "ran_at": "2026-12-02T07:11:50Z"
+   }
+  },
+  "safdafang-c2goose": {
+   "linux": {
+    "status": "skip",
+    "reason": "a tool written in another language (Python)",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:10:04Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a tool written in another language (Python)",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:08:20Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a tool written in another language (Python)",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:09:07Z"
+   }
+  },
+  "sahersec-almap": {
+   "linux": {
+    "status": "pass",
+    "ref": "v5.1.0",
+    "entry": "almap/almap.goose",
+    "stage": "build",
+    "seconds": 6.5,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:10:11Z"
+   },
+   "windows": {
+    "status": "check",
+    "ref": "v5.1.0",
+    "detail": "/sahersec-almap/repo/almap/c/net.c(10,10): fatal error: 'arpa/inet.h' file not found",
+    "entry": "almap/almap.goose",
+    "stage": "build",
+    "log": "building the package almap's C\ncompiling /sahersec-almap/repo/almap/c/net.c for the package almap failed (exit 1):\n    \"C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\Llvm\\x64\\bin\\clang-cl.exe\" /nologo /O2 /I/home/build/prog/almap-f1e8af97/native/clang-cl-22.1.3-86879411/include /c /sahersec-almap/repo/almap/c/net.c /Fo:/home/build/prog/almap-f1e8af97/native/clang-cl-22.1.3-86879411/net-9ec8cd5a.obj\n/sahersec-almap/repo/almap/c/net.c(10,10): fatal error: 'arpa/inet.h' file not found\n\n   10 | #include <arpa/inet.h>\n\n      |          ^~~~~~~~~~~~~\n\n1 error generated.\n\n(the output is in /home/build/prog/almap-f1e8af97/native/clang-cl-22.1.3-86879411/net-9ec8cd5a.cc.log)\n",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:08:25Z"
+   },
+   "macos": {
+    "status": "check",
+    "ref": "v5.1.0",
+    "detail": "/Applications/Xcode_26.6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/net/ethernet.h:86:2: error: unknown type name 'u_char'; did you mean 'char'?",
+    "entry": "almap/almap.goose",
+    "stage": "build",
+    "log": "building the package almap's C\ncompiling /sahersec-almap/repo/almap/c/raw.c for the package almap failed (exit 1):\n    /usr/bin/cc -O2 -I/home/build/prog/almap-38a3d694/native/clang-21.0.0-a920ca84/include -fPIC -c /sahersec-almap/repo/almap/c/raw.c -o /home/build/prog/almap-38a3d694/native/clang-21.0.0-a920ca84/raw-35147178.o\nIn file included from /sahersec-almap/repo/almap/c/raw.c:11:\n/Applications/Xcode_26.6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/net/ethernet.h:86:2: error: unknown type name 'u_char'; did you mean 'char'?\n   86 |         u_char  ether_dhost[ETHER_ADDR_LEN];\n      |         ^\n/Applications/Xcode_26.6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/net/ethernet.h:87:2: error: unknown type name 'u_char'; did you mean 'char'?\n   87 |         u_char  ether_shost[ETHER_ADDR_LEN];\n      |         ^\n/Applications/Xcode_26.6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/net/ethernet.h:88:2: error: unknown type name 'u_short'; did you mean 'short'?\n   88 |         u_short ether_type;\n      |         ^\n/Applications/Xcode_26.6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/net/ethernet.h:95:2: error: unknown type name 'u_char'; did you mean 'char'?\n   95 |         u_char octet[ETHER_ADDR_LEN];\n      |         ^\n/sahersec-almap/repo/almap/c/raw.c:17:10: fatal error: 'linux/if_packet.h' file not found\n   17 | #include <linux/if_packet.h>\n      |          ^~~~~~~~~~~~~~~~~~~\n5 errors generated.\n(the output is in /home/build/prog/almap-38a3d694/native/clang-21.0.0-a920ca84/raw-35147178.cc.log)\n",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:09:10Z"
    }
   },
   "salahraja-football-scores": {
@@ -7422,6 +7519,35 @@
     "ran_at": "2026-11-23T13:40:42Z"
    }
   },
+  "sorins-goose-crypto": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.9.8",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.6,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:10:12Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.9.8",
+    "stage": "build",
+    "requires": [],
+    "seconds": 7.4,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:08:34Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.9.8",
+    "stage": "build",
+    "requires": [],
+    "seconds": 1.5,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:09:13Z"
+   }
+  },
   "sorins-goose-debugger": {
    "linux": {
     "status": "pass",
@@ -7449,6 +7575,66 @@
     "seconds": 6.7,
     "goose": "v2026.4",
     "ran_at": "2026-12-02T07:57:31Z"
+   }
+  },
+  "sorins-goose-examples": {
+   "linux": {
+    "status": "skip",
+    "reason": "a guide with no buildable entry point",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:09:52Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a guide with no buildable entry point",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:08:23Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a guide with no buildable entry point",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:09:01Z"
+   }
+  },
+  "sorins-goose-idea": {
+   "linux": {
+    "status": "skip",
+    "reason": "an editor extension",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:10:12Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "an editor extension",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:08:34Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "an editor extension",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:09:13Z"
+   }
+  },
+  "sorins-goose-profiler": {
+   "linux": {
+    "status": "skip",
+    "reason": "a tool written in Goose that builds and runs other Goose programs with a C toolchain; not a library to compile against",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:10:12Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a tool written in Goose that builds and runs other Goose programs with a C toolchain; not a library to compile against",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:08:34Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a tool written in Goose that builds and runs other Goose programs with a C toolchain; not a library to compile against",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:09:13Z"
    }
   },
   "sorins-gslib": {
@@ -7585,6 +7771,137 @@
     ],
     "goose": "v2026.4",
     "ran_at": "2026-11-23T13:40:49Z"
+   }
+  },
+  "sorins-kmipgoose": {
+   "linux": {
+    "status": "fail",
+    "ref": "v0.9.5",
+    "detail": "github.com/SorinS/bigmongoose/v0.9.5/dsa.goose:23: error: cannot find the module entropy, looked for",
+    "stage": "check",
+    "log": "fetching the package ntlm from SorinS/ntlmgoose@v0.9.5\ngithub.com/SorinS/bigmongoose/v0.9.5/dsa.goose:23: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/slhdsa.goose:27: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/mldsa.goose:20: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/ed448.goose:21: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/x448.goose:16: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/ed25519.goose:27: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/x25519.goose:25: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/ec.goose:40: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/rsa.goose:33: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/entropy.goose\n",
+    "requires": [
+     {
+      "name": "net",
+      "source": "SorinS/netgoose@v0.9.5"
+     },
+     {
+      "name": "bignum",
+      "source": "SorinS/bigmongoose@v0.9.5"
+     },
+     {
+      "name": "asn1",
+      "source": "SorinS/asn1goose@v0.9.5"
+     },
+     {
+      "name": "x509",
+      "source": "SorinS/x509goose@v0.9.5"
+     },
+     {
+      "name": "xml",
+      "source": "SorinS/xmlgoose@v0.9.5"
+     },
+     {
+      "name": "tls",
+      "source": "SorinS/tlsgoose@v0.9.5"
+     },
+     {
+      "name": "http",
+      "source": "SorinS/httpgoose@v0.9.5"
+     },
+     {
+      "name": "ntlm",
+      "source": "SorinS/ntlmgoose@v0.9.5"
+     }
+    ],
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:10:12Z"
+   },
+   "windows": {
+    "status": "fail",
+    "ref": "v0.9.5",
+    "detail": "github.com/SorinS/bigmongoose/v0.9.5/dsa.goose:23: error: cannot find the module entropy, looked for",
+    "stage": "check",
+    "log": "fetching the package ntlm from SorinS/ntlmgoose@v0.9.5\ngithub.com/SorinS/bigmongoose/v0.9.5/dsa.goose:23: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/slhdsa.goose:27: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/mldsa.goose:20: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/ed448.goose:21: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/x448.goose:16: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/ed25519.goose:27: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/x25519.goose:25: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/ec.goose:40: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/rsa.goose:33: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/entropy.goose\n",
+    "requires": [
+     {
+      "name": "net",
+      "source": "SorinS/netgoose@v0.9.5"
+     },
+     {
+      "name": "bignum",
+      "source": "SorinS/bigmongoose@v0.9.5"
+     },
+     {
+      "name": "asn1",
+      "source": "SorinS/asn1goose@v0.9.5"
+     },
+     {
+      "name": "x509",
+      "source": "SorinS/x509goose@v0.9.5"
+     },
+     {
+      "name": "xml",
+      "source": "SorinS/xmlgoose@v0.9.5"
+     },
+     {
+      "name": "tls",
+      "source": "SorinS/tlsgoose@v0.9.5"
+     },
+     {
+      "name": "http",
+      "source": "SorinS/httpgoose@v0.9.5"
+     },
+     {
+      "name": "ntlm",
+      "source": "SorinS/ntlmgoose@v0.9.5"
+     }
+    ],
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:08:30Z"
+   },
+   "macos": {
+    "status": "fail",
+    "ref": "v0.9.5",
+    "detail": "github.com/SorinS/bigmongoose/v0.9.5/dsa.goose:23: error: cannot find the module entropy, looked for",
+    "stage": "check",
+    "log": "fetching the package ntlm from SorinS/ntlmgoose@v0.9.5\ngithub.com/SorinS/bigmongoose/v0.9.5/dsa.goose:23: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/slhdsa.goose:27: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/mldsa.goose:20: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/ed448.goose:21: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/x448.goose:16: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/ed25519.goose:27: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/x25519.goose:25: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/ec.goose:40: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/rsa.goose:33: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/entropy.goose\n",
+    "requires": [
+     {
+      "name": "net",
+      "source": "SorinS/netgoose@v0.9.5"
+     },
+     {
+      "name": "bignum",
+      "source": "SorinS/bigmongoose@v0.9.5"
+     },
+     {
+      "name": "asn1",
+      "source": "SorinS/asn1goose@v0.9.5"
+     },
+     {
+      "name": "x509",
+      "source": "SorinS/x509goose@v0.9.5"
+     },
+     {
+      "name": "xml",
+      "source": "SorinS/xmlgoose@v0.9.5"
+     },
+     {
+      "name": "tls",
+      "source": "SorinS/tlsgoose@v0.9.5"
+     },
+     {
+      "name": "http",
+      "source": "SorinS/httpgoose@v0.9.5"
+     },
+     {
+      "name": "ntlm",
+      "source": "SorinS/ntlmgoose@v0.9.5"
+     }
+    ],
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:09:03Z"
    }
   },
   "sorins-ldapgoose": {
@@ -7800,6 +8117,137 @@
     "ran_at": "2026-11-30T14:28:50Z"
    }
   },
+  "sorins-websocketgoose": {
+   "linux": {
+    "status": "fail",
+    "ref": "v0.9.5",
+    "detail": "github.com/SorinS/bigmongoose/v0.9.5/dsa.goose:23: error: cannot find the module entropy, looked for",
+    "stage": "check",
+    "log": "fetching the package ntlm from SorinS/ntlmgoose@v0.9.5\nfetching the package asn1 from SorinS/asn1goose@v0.9.5\nfetching the package x509 from SorinS/x509goose@v0.9.5\ngithub.com/SorinS/bigmongoose/v0.9.5/dsa.goose:23: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/slhdsa.goose:27: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/mldsa.goose:20: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/ed448.goose:21: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/x448.goose:16: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/ed25519.goose:27: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/x25519.goose:25: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/ec.goose:40: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/rsa.goose:33: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/entropy.goose\n",
+    "requires": [
+     {
+      "name": "net",
+      "source": "SorinS/netgoose@v0.9.5"
+     },
+     {
+      "name": "bignum",
+      "source": "SorinS/bigmongoose@v0.9.5"
+     },
+     {
+      "name": "compress",
+      "source": "SorinS/compressgoose@v0.9.5"
+     },
+     {
+      "name": "tls",
+      "source": "SorinS/tlsgoose@v0.9.5"
+     },
+     {
+      "name": "http",
+      "source": "SorinS/httpgoose@v0.9.5"
+     },
+     {
+      "name": "ntlm",
+      "source": "SorinS/ntlmgoose@v0.9.5"
+     },
+     {
+      "name": "asn1",
+      "source": "SorinS/asn1goose@v0.9.5"
+     },
+     {
+      "name": "x509",
+      "source": "SorinS/x509goose@v0.9.5"
+     }
+    ],
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:10:15Z"
+   },
+   "windows": {
+    "status": "fail",
+    "ref": "v0.9.5",
+    "detail": "github.com/SorinS/bigmongoose/v0.9.5/dsa.goose:23: error: cannot find the module entropy, looked for",
+    "stage": "check",
+    "log": "fetching the package ntlm from SorinS/ntlmgoose@v0.9.5\nfetching the package asn1 from SorinS/asn1goose@v0.9.5\nfetching the package x509 from SorinS/x509goose@v0.9.5\ngithub.com/SorinS/bigmongoose/v0.9.5/dsa.goose:23: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/slhdsa.goose:27: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/mldsa.goose:20: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/ed448.goose:21: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/x448.goose:16: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/ed25519.goose:27: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/x25519.goose:25: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/ec.goose:40: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/rsa.goose:33: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/entropy.goose\n",
+    "requires": [
+     {
+      "name": "net",
+      "source": "SorinS/netgoose@v0.9.5"
+     },
+     {
+      "name": "bignum",
+      "source": "SorinS/bigmongoose@v0.9.5"
+     },
+     {
+      "name": "compress",
+      "source": "SorinS/compressgoose@v0.9.5"
+     },
+     {
+      "name": "tls",
+      "source": "SorinS/tlsgoose@v0.9.5"
+     },
+     {
+      "name": "http",
+      "source": "SorinS/httpgoose@v0.9.5"
+     },
+     {
+      "name": "ntlm",
+      "source": "SorinS/ntlmgoose@v0.9.5"
+     },
+     {
+      "name": "asn1",
+      "source": "SorinS/asn1goose@v0.9.5"
+     },
+     {
+      "name": "x509",
+      "source": "SorinS/x509goose@v0.9.5"
+     }
+    ],
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:08:43Z"
+   },
+   "macos": {
+    "status": "fail",
+    "ref": "v0.9.5",
+    "detail": "github.com/SorinS/bigmongoose/v0.9.5/dsa.goose:23: error: cannot find the module entropy, looked for",
+    "stage": "check",
+    "log": "fetching the package ntlm from SorinS/ntlmgoose@v0.9.5\nfetching the package asn1 from SorinS/asn1goose@v0.9.5\nfetching the package x509 from SorinS/x509goose@v0.9.5\ngithub.com/SorinS/bigmongoose/v0.9.5/dsa.goose:23: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/slhdsa.goose:27: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/mldsa.goose:20: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/ed448.goose:21: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/x448.goose:16: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/ed25519.goose:27: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/x25519.goose:25: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/ec.goose:40: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/rsa.goose:33: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/entropy.goose\n",
+    "requires": [
+     {
+      "name": "net",
+      "source": "SorinS/netgoose@v0.9.5"
+     },
+     {
+      "name": "bignum",
+      "source": "SorinS/bigmongoose@v0.9.5"
+     },
+     {
+      "name": "compress",
+      "source": "SorinS/compressgoose@v0.9.5"
+     },
+     {
+      "name": "tls",
+      "source": "SorinS/tlsgoose@v0.9.5"
+     },
+     {
+      "name": "http",
+      "source": "SorinS/httpgoose@v0.9.5"
+     },
+     {
+      "name": "ntlm",
+      "source": "SorinS/ntlmgoose@v0.9.5"
+     },
+     {
+      "name": "asn1",
+      "source": "SorinS/asn1goose@v0.9.5"
+     },
+     {
+      "name": "x509",
+      "source": "SorinS/x509goose@v0.9.5"
+     }
+    ],
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:09:24Z"
+   }
+  },
   "sorins-x509goose": {
    "linux": {
     "status": "fail",
@@ -7857,6 +8305,77 @@
     ],
     "goose": "v2026.4",
     "ran_at": "2026-11-30T14:32:45Z"
+   }
+  },
+  "sorins-xmlgoose": {
+   "linux": {
+    "status": "fail",
+    "ref": "v0.9.5",
+    "detail": "github.com/SorinS/bigmongoose/v0.9.5/dsa.goose:23: error: cannot find the module entropy, looked for",
+    "stage": "check",
+    "log": "fetching the package asn1 from SorinS/asn1goose@v0.9.5\ngithub.com/SorinS/bigmongoose/v0.9.5/dsa.goose:23: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/slhdsa.goose:27: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/mldsa.goose:20: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/ed448.goose:21: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/x448.goose:16: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/ed25519.goose:27: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/x25519.goose:25: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/ec.goose:40: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/rsa.goose:33: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/entropy.goose\n",
+    "requires": [
+     {
+      "name": "bignum",
+      "source": "SorinS/bigmongoose@v0.9.5"
+     },
+     {
+      "name": "x509",
+      "source": "SorinS/x509goose@v0.9.5"
+     },
+     {
+      "name": "asn1",
+      "source": "SorinS/asn1goose@v0.9.5"
+     }
+    ],
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:09:54Z"
+   },
+   "windows": {
+    "status": "fail",
+    "ref": "v0.9.5",
+    "detail": "github.com/SorinS/bigmongoose/v0.9.5/dsa.goose:23: error: cannot find the module entropy, looked for",
+    "stage": "check",
+    "log": "fetching the package asn1 from SorinS/asn1goose@v0.9.5\ngithub.com/SorinS/bigmongoose/v0.9.5/dsa.goose:23: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/slhdsa.goose:27: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/mldsa.goose:20: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/ed448.goose:21: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/x448.goose:16: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/ed25519.goose:27: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/x25519.goose:25: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/ec.goose:40: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/rsa.goose:33: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/entropy.goose\n",
+    "requires": [
+     {
+      "name": "bignum",
+      "source": "SorinS/bigmongoose@v0.9.5"
+     },
+     {
+      "name": "x509",
+      "source": "SorinS/x509goose@v0.9.5"
+     },
+     {
+      "name": "asn1",
+      "source": "SorinS/asn1goose@v0.9.5"
+     }
+    ],
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:08:30Z"
+   },
+   "macos": {
+    "status": "fail",
+    "ref": "v0.9.5",
+    "detail": "github.com/SorinS/bigmongoose/v0.9.5/dsa.goose:23: error: cannot find the module entropy, looked for",
+    "stage": "check",
+    "log": "fetching the package asn1 from SorinS/asn1goose@v0.9.5\ngithub.com/SorinS/bigmongoose/v0.9.5/dsa.goose:23: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/slhdsa.goose:27: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/mldsa.goose:20: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/ed448.goose:21: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/x448.goose:16: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/ed25519.goose:27: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/x25519.goose:25: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/ec.goose:40: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/rsa.goose:33: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/entropy.goose\n",
+    "requires": [
+     {
+      "name": "bignum",
+      "source": "SorinS/bigmongoose@v0.9.5"
+     },
+     {
+      "name": "x509",
+      "source": "SorinS/x509goose@v0.9.5"
+     },
+     {
+      "name": "asn1",
+      "source": "SorinS/asn1goose@v0.9.5"
+     }
+    ],
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:09:04Z"
    }
   },
   "sorins-yamlgoose": {
@@ -8065,6 +8584,35 @@
     "ran_at": "2026-11-30T14:32:46Z"
    }
   },
+  "sunel-goose-pg": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 1.4,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:09:56Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 18.5,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:08:49Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 2.7,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:09:08Z"
+   }
+  },
   "swoorup-beads-goose": {
    "linux": {
     "status": "fail",
@@ -8121,6 +8669,26 @@
     "stage": "entry",
     "goose": "v2026.4",
     "ran_at": "2026-11-30T14:28:53Z"
+   }
+  },
+  "sximn-goose-the-language-tutorial": {
+   "linux": {
+    "status": "skip",
+    "reason": "a guide with no buildable entry point",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:10:15Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a guide with no buildable entry point",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:08:43Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a guide with no buildable entry point",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:09:24Z"
    }
   },
   "tacf-fastnoiselite-goose": {
@@ -8227,6 +8795,55 @@
     "ran_at": "2026-11-30T14:32:47Z"
    }
   },
+  "tyyuuii-goosebox2": {
+   "linux": {
+    "status": "pass",
+    "ref": "master",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.2,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:09:57Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "master",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:08:51Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "master",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.6,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:09:09Z"
+   }
+  },
+  "tyyuuii-goosecalc": {
+   "linux": {
+    "status": "skip",
+    "reason": "an Android app that needs the NDK and an arm64 device",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:10:15Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "an Android app that needs the NDK and an arm64 device",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:08:44Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "an Android app that needs the NDK and an arm64 device",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:09:24Z"
+   }
+  },
   "vietnt-goose": {
    "linux": {
     "status": "skip",
@@ -8285,6 +8902,55 @@
     "reason": "an editor is not built",
     "goose": "v2026.4",
     "ran_at": "2026-11-30T14:32:47Z"
+   }
+  },
+  "vsolanogo-goose": {
+   "linux": {
+    "status": "skip",
+    "reason": "a learning resource is not built",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:10:15Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a learning resource is not built",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:08:44Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a learning resource is not built",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:09:24Z"
+   }
+  },
+  "x4g4p3x-honkmqtt": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.1.0-alpha.1",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:09:57Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.1.0-alpha.1",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.2,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:08:52Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.1.0-alpha.1",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:09:10Z"
    }
   },
   "xvolks-brainfuck-goose": {
@@ -8562,6 +9228,6 @@
   }
  },
  "goose": "v2026.4",
- "ran_at": "2026-12-02T08:04:45Z",
- "run_url": "https://github.com/safdafang/goose-index/actions/runs/46837649094"
+ "ran_at": "2026-12-02T08:10:31Z",
+ "run_url": "https://github.com/safdafang/goose-index/actions/runs/46838485272"
 }
