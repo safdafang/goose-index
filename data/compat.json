@@ -313,6 +313,26 @@
     "ran_at": "2026-11-30T14:31:52Z"
    }
   },
+  "allbinary-allbinary-platform-goose": {
+   "linux": {
+    "status": "skip",
+    "reason": "generated code translated from Java and J2ME, not a standalone program with an entry point",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:02:20Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "generated code translated from Java and J2ME, not a standalone program with an entry point",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:00:20Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "generated code translated from Java and J2ME, not a standalone program with an entry point",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:01:16Z"
+   }
+  },
   "anugunjnaman-gander": {
    "linux": {
     "status": "skip",
@@ -697,6 +717,35 @@
     "ran_at": "2026-12-02T06:55:11Z"
    }
   },
+  "bhare1985-goose-igzip": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.4.1",
+    "stage": "build",
+    "requires": [],
+    "seconds": 1.5,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:02:05Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.4.1",
+    "stage": "build",
+    "requires": [],
+    "seconds": 11.2,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:00:29Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.4.1",
+    "stage": "build",
+    "requires": [],
+    "seconds": 2.2,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:01:18Z"
+   }
+  },
   "bhare1985-goose-io": {
    "linux": {
     "status": "pass",
@@ -726,6 +775,131 @@
     "ran_at": "2026-12-02T06:55:13Z"
    }
   },
+  "bhare1985-goose-io-dns": {
+   "linux": {
+    "status": "fail",
+    "ref": "main",
+    "detail": "github.com/BHare1985/goose-io-dns/main/goose_io_dns.goose:11: error: cannot find the module goose_io, looked for",
+    "stage": "check",
+    "log": "fetching the package goose_io_dns from github.com/BHare1985/goose-io-dns@main\ngithub.com/BHare1985/goose-io-dns/main/goose_io_dns.goose:11: error: cannot find the module goose_io, looked for\n    github.com/BHare1985/goose-io-dns/main/goose_io.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/goose_io.goose\ngithub.com/BHare1985/goose-io-dns/main/goose_io_dns.goose:12: error: cannot find the module gslib.net, looked for\n    github.com/BHare1985/goose-io-dns/main/gslib/net.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/gslib/net.goose\n",
+    "requires": [],
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:02:21Z"
+   },
+   "windows": {
+    "status": "fail",
+    "ref": "main",
+    "detail": "github.com/BHare1985/goose-io-dns/main/goose_io_dns.goose:11: error: cannot find the module goose_io, looked for",
+    "stage": "check",
+    "log": "fetching the package goose_io_dns from github.com/BHare1985/goose-io-dns@main\ngithub.com/BHare1985/goose-io-dns/main/goose_io_dns.goose:11: error: cannot find the module goose_io, looked for\n    github.com/BHare1985/goose-io-dns/main/goose_io.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/goose_io.goose\ngithub.com/BHare1985/goose-io-dns/main/goose_io_dns.goose:12: error: cannot find the module gslib.net, looked for\n    github.com/BHare1985/goose-io-dns/main/gslib/net.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/gslib/net.goose\n",
+    "requires": [],
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:00:21Z"
+   },
+   "macos": {
+    "status": "fail",
+    "ref": "main",
+    "detail": "github.com/BHare1985/goose-io-dns/main/goose_io_dns.goose:11: error: cannot find the module goose_io, looked for",
+    "stage": "check",
+    "log": "fetching the package goose_io_dns from github.com/BHare1985/goose-io-dns@main\ngithub.com/BHare1985/goose-io-dns/main/goose_io_dns.goose:11: error: cannot find the module goose_io, looked for\n    github.com/BHare1985/goose-io-dns/main/goose_io.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/goose_io.goose\ngithub.com/BHare1985/goose-io-dns/main/goose_io_dns.goose:12: error: cannot find the module gslib.net, looked for\n    github.com/BHare1985/goose-io-dns/main/gslib/net.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/gslib/net.goose\n",
+    "requires": [],
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:01:17Z"
+   }
+  },
+  "bhare1985-goose-io-epoll": {
+   "linux": {
+    "status": "fail",
+    "ref": "main",
+    "detail": "github.com/BHare1985/goose-io-epoll/main/engine.goose:26: error: cannot find the module goose_io, looked for",
+    "stage": "check",
+    "log": "fetching the package epoll from github.com/BHare1985/goose-io-epoll@main\ngithub.com/BHare1985/goose-io-epoll/main/engine.goose:26: error: cannot find the module goose_io, looked for\n    github.com/BHare1985/goose-io-epoll/main/goose_io.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/goose_io.goose\ngithub.com/BHare1985/goose-io-epoll/main/address.goose:7: error: cannot find the module goose_io, looked for\n    github.com/BHare1985/goose-io-epoll/main/goose_io.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/goose_io.goose\n",
+    "requires": [],
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:02:05Z"
+   },
+   "windows": {
+    "status": "fail",
+    "ref": "main",
+    "detail": "github.com/BHare1985/goose-io-epoll/main/engine.goose:26: error: cannot find the module goose_io, looked for",
+    "stage": "check",
+    "log": "fetching the package epoll from github.com/BHare1985/goose-io-epoll@main\ngithub.com/BHare1985/goose-io-epoll/main/engine.goose:26: error: cannot find the module goose_io, looked for\n    github.com/BHare1985/goose-io-epoll/main/goose_io.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/goose_io.goose\ngithub.com/BHare1985/goose-io-epoll/main/address.goose:7: error: cannot find the module goose_io, looked for\n    github.com/BHare1985/goose-io-epoll/main/goose_io.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/goose_io.goose\n",
+    "requires": [],
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:00:30Z"
+   },
+   "macos": {
+    "status": "fail",
+    "ref": "main",
+    "detail": "github.com/BHare1985/goose-io-epoll/main/engine.goose:26: error: cannot find the module goose_io, looked for",
+    "stage": "check",
+    "log": "fetching the package epoll from github.com/BHare1985/goose-io-epoll@main\ngithub.com/BHare1985/goose-io-epoll/main/engine.goose:26: error: cannot find the module goose_io, looked for\n    github.com/BHare1985/goose-io-epoll/main/goose_io.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/goose_io.goose\ngithub.com/BHare1985/goose-io-epoll/main/address.goose:7: error: cannot find the module goose_io, looked for\n    github.com/BHare1985/goose-io-epoll/main/goose_io.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/goose_io.goose\n",
+    "requires": [],
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:01:19Z"
+   }
+  },
+  "bhare1985-goose-io-iouring": {
+   "linux": {
+    "status": "fail",
+    "ref": "main",
+    "detail": "github.com/BHare1985/goose-io-iouring/main/engine.goose:26: error: cannot find the module goose_io, looked for",
+    "stage": "check",
+    "log": "fetching the package iouring from github.com/BHare1985/goose-io-iouring@main\ngithub.com/BHare1985/goose-io-iouring/main/engine.goose:26: error: cannot find the module goose_io, looked for\n    github.com/BHare1985/goose-io-iouring/main/goose_io.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/goose_io.goose\ngithub.com/BHare1985/goose-io-iouring/main/address.goose:7: error: cannot find the module goose_io, looked for\n    github.com/BHare1985/goose-io-iouring/main/goose_io.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/goose_io.goose\n",
+    "requires": [],
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:02:06Z"
+   },
+   "windows": {
+    "status": "fail",
+    "ref": "main",
+    "detail": "github.com/BHare1985/goose-io-iouring/main/engine.goose:26: error: cannot find the module goose_io, looked for",
+    "stage": "check",
+    "log": "fetching the package iouring from github.com/BHare1985/goose-io-iouring@main\ngithub.com/BHare1985/goose-io-iouring/main/engine.goose:26: error: cannot find the module goose_io, looked for\n    github.com/BHare1985/goose-io-iouring/main/goose_io.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/goose_io.goose\ngithub.com/BHare1985/goose-io-iouring/main/address.goose:7: error: cannot find the module goose_io, looked for\n    github.com/BHare1985/goose-io-iouring/main/goose_io.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/goose_io.goose\n",
+    "requires": [],
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:00:31Z"
+   },
+   "macos": {
+    "status": "fail",
+    "ref": "main",
+    "detail": "github.com/BHare1985/goose-io-iouring/main/engine.goose:26: error: cannot find the module goose_io, looked for",
+    "stage": "check",
+    "log": "fetching the package iouring from github.com/BHare1985/goose-io-iouring@main\ngithub.com/BHare1985/goose-io-iouring/main/engine.goose:26: error: cannot find the module goose_io, looked for\n    github.com/BHare1985/goose-io-iouring/main/goose_io.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/goose_io.goose\ngithub.com/BHare1985/goose-io-iouring/main/address.goose:7: error: cannot find the module goose_io, looked for\n    github.com/BHare1985/goose-io-iouring/main/goose_io.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/goose_io.goose\n",
+    "requires": [],
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:01:20Z"
+   }
+  },
+  "bhare1985-goose-io-tcpproxy": {
+   "linux": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:02:06Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.2,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:00:32Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:01:21Z"
+   }
+  },
   "bhare1985-goose-libdeflate": {
    "macos": {
     "status": "pass",
@@ -753,6 +927,50 @@
     "seconds": 0.2,
     "goose": "v2026.4",
     "ran_at": "2026-11-30T14:27:11Z"
+   }
+  },
+  "bhare1985-goose-postgres-with-io": {
+   "linux": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [
+     {
+      "name": "hash",
+      "source": "github.com/kaitk/goose-hash@v0.0.4"
+     }
+    ],
+    "seconds": 1.2,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:01:37Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [
+     {
+      "name": "hash",
+      "source": "github.com/kaitk/goose-hash@v0.0.4"
+     }
+    ],
+    "seconds": 12.4,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:00:33Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [
+     {
+      "name": "hash",
+      "source": "github.com/kaitk/goose-hash@v0.0.4"
+     }
+    ],
+    "seconds": 1.5,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:00:54Z"
    }
   },
   "binji-goose": {
@@ -804,6 +1022,64 @@
     "ran_at": "2026-11-23T13:39:12Z"
    }
   },
+  "binji-goose-imgui": {
+   "linux": {
+    "status": "fail",
+    "ref": "main",
+    "detail": "github.com/binji/goose_imgui/main/imgui.goose:34: error: cannot find the module gfx2d, looked for",
+    "stage": "check",
+    "log": "/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/gfx2d.goose\ngithub.com/binji/goose_imgui/main/text_input.goose:18: error: cannot find the module gfx2d, looked for\n    github.com/binji/goose_imgui/main/gfx2d.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/gfx2d.goose\ngithub.com/binji/goose_imgui/main/scroll.goose:16: error: cannot find the module gfx2d, looked for\n    github.com/binji/goose_imgui/main/gfx2d.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/gfx2d.goose\ngithub.com/binji/goose_imgui/main/widgets.goose:19: error: cannot find the module gfx2d, looked for\n    github.com/binji/goose_imgui/main/gfx2d.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/gfx2d.goose\ngithub.com/binji/goose_imgui/main/draw.goose:14: error: cannot find the module gfx2d, looked for\n    github.com/binji/goose_imgui/main/gfx2d.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/gfx2d.goose\ngithub.com/binji/goose_imgui/main/popup.goose:18: error: cannot find the module gfx2d, looked for\n    github.com/binji/goose_imgui/main/gfx2d.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/gfx2d.goose\ngithub.com/binji/goose_imgui/main/nav.goose:19: error: cannot find the module gfx2d, looked for\n    github.com/binji/goose_imgui/main/gfx2d.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/gfx2d.goose\ngithub.com/binji/goose_imgui/main/input.goose:16: error: cannot find the module gfx2d, looked for\n    github.com/binji/goose_imgui/main/gfx2d.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/gfx2d.goose\ngithub.com/binji/goose_imgui/main/layout.goose:25: error: cannot find the module gfx2d, looked for\n    github.com/binji/goose_imgui/main/gfx2d.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/gfx2d.goose\ngithub.com/binji/goose_imgui/main/tree.goose:17: error: cannot find the module gfx2d, looked for\n    github.com/binji/goose_imgui/main/gfx2d.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/gfx2d.goose\ngithub.com/binji/goose_imgui/main/style.goose:23: error: cannot find the module gfx2d, looked for\n    github.com/binji/goose_imgui/main/gfx2d.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/gfx2d.goose\ngithub.com/binji/goose_imgui/main/motion.goose:21: error: cannot find the module gfx2d, looked for\n    github.com/binji/goose_imgui/main/gfx2d.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/gfx2d.goose\ngithub.com/binji/goose_imgui/main/desc.goose:17: error: cannot find the module gfx2d, looked for\n    github.com/binji/goose_imgui/main/gfx2d.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/gfx2d.goose\ngithub.com/binji/goose_imgui/main/context.goose:12: error: cannot find the module gfx2d, looked for\n    github.com/binji/goose_imgui/main/gfx2d.goose\n    /home/runner/work/_temp/goose/goose-v2026.4-linux-x64/stdlib/gfx2d.goose\n",
+    "requires": [],
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:02:07Z"
+   },
+   "windows": {
+    "status": "fail",
+    "ref": "main",
+    "detail": "github.com/binji/goose_imgui/main/imgui.goose:34: error: cannot find the module gfx2d, looked for",
+    "stage": "check",
+    "log": "ub.com/binji/goose_imgui/main/canvas.goose:26: error: cannot find the module gfx2d, looked for\n    github.com/binji/goose_imgui/main/gfx2d.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/gfx2d.goose\ngithub.com/binji/goose_imgui/main/text_input.goose:18: error: cannot find the module gfx2d, looked for\n    github.com/binji/goose_imgui/main/gfx2d.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/gfx2d.goose\ngithub.com/binji/goose_imgui/main/scroll.goose:16: error: cannot find the module gfx2d, looked for\n    github.com/binji/goose_imgui/main/gfx2d.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/gfx2d.goose\ngithub.com/binji/goose_imgui/main/widgets.goose:19: error: cannot find the module gfx2d, looked for\n    github.com/binji/goose_imgui/main/gfx2d.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/gfx2d.goose\ngithub.com/binji/goose_imgui/main/draw.goose:14: error: cannot find the module gfx2d, looked for\n    github.com/binji/goose_imgui/main/gfx2d.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/gfx2d.goose\ngithub.com/binji/goose_imgui/main/popup.goose:18: error: cannot find the module gfx2d, looked for\n    github.com/binji/goose_imgui/main/gfx2d.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/gfx2d.goose\ngithub.com/binji/goose_imgui/main/nav.goose:19: error: cannot find the module gfx2d, looked for\n    github.com/binji/goose_imgui/main/gfx2d.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/gfx2d.goose\ngithub.com/binji/goose_imgui/main/input.goose:16: error: cannot find the module gfx2d, looked for\n    github.com/binji/goose_imgui/main/gfx2d.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/gfx2d.goose\ngithub.com/binji/goose_imgui/main/layout.goose:25: error: cannot find the module gfx2d, looked for\n    github.com/binji/goose_imgui/main/gfx2d.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/gfx2d.goose\ngithub.com/binji/goose_imgui/main/tree.goose:17: error: cannot find the module gfx2d, looked for\n    github.com/binji/goose_imgui/main/gfx2d.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/gfx2d.goose\ngithub.com/binji/goose_imgui/main/style.goose:23: error: cannot find the module gfx2d, looked for\n    github.com/binji/goose_imgui/main/gfx2d.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/gfx2d.goose\ngithub.com/binji/goose_imgui/main/motion.goose:21: error: cannot find the module gfx2d, looked for\n    github.com/binji/goose_imgui/main/gfx2d.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/gfx2d.goose\ngithub.com/binji/goose_imgui/main/desc.goose:17: error: cannot find the module gfx2d, looked for\n    github.com/binji/goose_imgui/main/gfx2d.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/gfx2d.goose\ngithub.com/binji/goose_imgui/main/context.goose:12: error: cannot find the module gfx2d, looked for\n    github.com/binji/goose_imgui/main/gfx2d.goose\n    D:/a/_temp/goose/goose-v2026.4-windows-x64/stdlib/gfx2d.goose\n",
+    "requires": [],
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:00:34Z"
+   },
+   "macos": {
+    "status": "fail",
+    "ref": "main",
+    "detail": "github.com/binji/goose_imgui/main/imgui.goose:34: error: cannot find the module gfx2d, looked for",
+    "stage": "check",
+    "log": "cos-arm64/stdlib/gfx2d.goose\ngithub.com/binji/goose_imgui/main/text_input.goose:18: error: cannot find the module gfx2d, looked for\n    github.com/binji/goose_imgui/main/gfx2d.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/gfx2d.goose\ngithub.com/binji/goose_imgui/main/scroll.goose:16: error: cannot find the module gfx2d, looked for\n    github.com/binji/goose_imgui/main/gfx2d.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/gfx2d.goose\ngithub.com/binji/goose_imgui/main/widgets.goose:19: error: cannot find the module gfx2d, looked for\n    github.com/binji/goose_imgui/main/gfx2d.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/gfx2d.goose\ngithub.com/binji/goose_imgui/main/draw.goose:14: error: cannot find the module gfx2d, looked for\n    github.com/binji/goose_imgui/main/gfx2d.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/gfx2d.goose\ngithub.com/binji/goose_imgui/main/popup.goose:18: error: cannot find the module gfx2d, looked for\n    github.com/binji/goose_imgui/main/gfx2d.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/gfx2d.goose\ngithub.com/binji/goose_imgui/main/nav.goose:19: error: cannot find the module gfx2d, looked for\n    github.com/binji/goose_imgui/main/gfx2d.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/gfx2d.goose\ngithub.com/binji/goose_imgui/main/input.goose:16: error: cannot find the module gfx2d, looked for\n    github.com/binji/goose_imgui/main/gfx2d.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/gfx2d.goose\ngithub.com/binji/goose_imgui/main/layout.goose:25: error: cannot find the module gfx2d, looked for\n    github.com/binji/goose_imgui/main/gfx2d.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/gfx2d.goose\ngithub.com/binji/goose_imgui/main/tree.goose:17: error: cannot find the module gfx2d, looked for\n    github.com/binji/goose_imgui/main/gfx2d.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/gfx2d.goose\ngithub.com/binji/goose_imgui/main/style.goose:23: error: cannot find the module gfx2d, looked for\n    github.com/binji/goose_imgui/main/gfx2d.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/gfx2d.goose\ngithub.com/binji/goose_imgui/main/motion.goose:21: error: cannot find the module gfx2d, looked for\n    github.com/binji/goose_imgui/main/gfx2d.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/gfx2d.goose\ngithub.com/binji/goose_imgui/main/desc.goose:17: error: cannot find the module gfx2d, looked for\n    github.com/binji/goose_imgui/main/gfx2d.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/gfx2d.goose\ngithub.com/binji/goose_imgui/main/context.goose:12: error: cannot find the module gfx2d, looked for\n    github.com/binji/goose_imgui/main/gfx2d.goose\n    /Users/runner/work/_temp/goose/goose-v2026.4-macos-arm64/stdlib/gfx2d.goose\n",
+    "requires": [],
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:01:21Z"
+   }
+  },
+  "bkase-goose-jq": {
+   "linux": {
+    "status": "skip",
+    "ref": "main",
+    "reason": "no single program file with `fn main` was found (a library, a WebAssembly module, or several programs); compat.entry in the entry file can name one",
+    "stage": "entry",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:02:22Z"
+   },
+   "windows": {
+    "status": "skip",
+    "ref": "main",
+    "reason": "no single program file with `fn main` was found (a library, a WebAssembly module, or several programs); compat.entry in the entry file can name one",
+    "stage": "entry",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:00:24Z"
+   },
+   "macos": {
+    "status": "skip",
+    "ref": "main",
+    "reason": "no single program file with `fn main` was found (a library, a WebAssembly module, or several programs); compat.entry in the entry file can name one",
+    "stage": "entry",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:01:20Z"
+   }
+  },
   "bkietz-goose-resume-conditions": {
    "linux": {
     "status": "skip",
@@ -822,6 +1098,67 @@
     "reason": "a design proposal with illustrative examples, not a buildable project",
     "goose": "v2026.4",
     "ran_at": "2026-12-02T06:54:12Z"
+   }
+  },
+  "bluewater0121-mayoi-goose": {
+   "linux": {
+    "status": "check",
+    "ref": "master",
+    "detail": "/home/build/prog/main-bb9169d4/main.c:5274:6: error: conflicting types for ‘gs_memmove’; have ‘void(uint8_t *, uint8_t *, gs_i64)’ {aka ‘void(unsigned char *, unsigned char *, long int)’}",
+    "entry": "mayoi/main.goose",
+    "stage": "build",
+    "log": "en as i64, buf[0], 65536, cwd[0], cwd.len as i64);\n                                     ^~~~~~~~~~~~~~~\napp/view.goose:84: warning: redundant `as i64`: cwd.len is already i64\n    let n = win::gs_run_cmd(line[0], line.len as i64, buf[0], 65536, cwd[0], cwd.len as i64);\n                                                                             ^~~~~~~~~~~~~~\napp/view.goose:122: warning: redundant `as i64`: an i32 converts to i64 implicitly here\n                state::add_hit(state::HIT_PANEL_TAB, x, y0, tw, state::panel_head, i as i64);\n                                                                                   ^~~~~~~~\napp/preview/preview.goose:356: warning: redundant `as i64`: path.len is already i64\n        pv_img = win::gs_img_load(path[0], path.len as i64);\n                                           ^~~~~~~~~~~~~~~\napp/layout.goose:51: warning: redundant `as i32`: a u8 converts to i32 implicitly here\n        n = n * 10 + (v[k] - '0') as i32;\n                      ^~~~~~~~~~~~~~~~~~\napp/layout.goose:175: warning: redundant `as i32`: a u8 converts to i32 implicitly here\n    if v.len == 1 && v[0] >= '0' && v[0] <= '2' { return (v[0] - '0') as i32; }\n                                                          ^~~~~~~~~~~~~~~~~~\napp/layout.goose:285: warning: redundant `as i64`: an i32 converts to i64 implicitly here\n    return state::pbuf[a..a + proj_len(i) as i64];\n                              ^~~~~~~~~~~~~~~~~~\nui/win.goose:182: warning: redundant `as u32`: a u8 converts to u32 implicitly here\n            out.push((((b & 0x0F) as u32) << 12 | ((s[i+1] & 0x3F) as u32) << 6 | ((s[i+2] & 0x3F) as u32)) as u16); i += 3;\n                                                                                    ^~~~~~~~~~~~~~~~~~~~~\nui/win.goose:185: warning: redundant `as u32`: a u8 converts to u32 implicitly here\n                     ((s[i+2] & 0x3F) as u32) << 6 | ((s[i+3] & 0x3F) as u32);\n                                                       ^~~~~~~~~~~~~~~~~~~~~\nui/win.goose:399: warning: redundant `as i32`: a u16 converts to i32 implicitly here\n        let u: i32 = b[i] as i32;\n                     ^~~~~~~~~~~\nbuilding /bluewater0121-mayoi-goose/out failed (exit 1):\n    /usr/bin/cc -O2 /home/build/prog/main-bb9169d4/main.c /home/build/runtime/dce889723a23/gcc-15.2.0-a920ca84-release/goose_runtime.o -o /bluewater0121-mayoi-goose/out -lm -pthread -ldl\n/home/build/prog/main-bb9169d4/main.c:5274:6: error: conflicting types for ‘gs_memmove’; have ‘void(uint8_t *, uint8_t *, gs_i64)’ {aka ‘void(unsigned char *, unsigned char *, long int)’}\n 5274 | void gs_memmove(r_u8, r_u8, gs_i64);\n      |      ^~~~~~~~~~\n/home/build/prog/main-bb9169d4/main.c:489:13: note: previous definition of ‘gs_memmove’ with type ‘void(void *, const void *, size_t)’ {aka ‘void(void *, const void *, long unsigned int)’}\n  489 | static void gs_memmove(void *dst, const void *src, size_t n) {\n      |             ^~~~~~~~~~\n(the output is in /home/build/prog/main-bb9169d4/cc.log)\n",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:01:39Z"
+   },
+   "windows": {
+    "status": "check",
+    "ref": "master",
+    "detail": "/home/build/prog/main-44f36673/main.c(5274,6): error: conflicting types for 'gs_memmove'",
+    "entry": "mayoi/main.goose",
+    "stage": "build",
+    "log": " as i64, buf[0], 65536, cwd[0], cwd.len as i64);\n                                                                             ^~~~~~~~~~~~~~\napp/view.goose:122: warning: redundant `as i64`: an i32 converts to i64 implicitly here\n                state::add_hit(state::HIT_PANEL_TAB, x, y0, tw, state::panel_head, i as i64);\n                                                                                   ^~~~~~~~\napp/preview/preview.goose:356: warning: redundant `as i64`: path.len is already i64\n        pv_img = win::gs_img_load(path[0], path.len as i64);\n                                           ^~~~~~~~~~~~~~~\napp/layout.goose:51: warning: redundant `as i32`: a u8 converts to i32 implicitly here\n        n = n * 10 + (v[k] - '0') as i32;\n                      ^~~~~~~~~~~~~~~~~~\napp/layout.goose:175: warning: redundant `as i32`: a u8 converts to i32 implicitly here\n    if v.len == 1 && v[0] >= '0' && v[0] <= '2' { return (v[0] - '0') as i32; }\n                                                          ^~~~~~~~~~~~~~~~~~\napp/layout.goose:285: warning: redundant `as i64`: an i32 converts to i64 implicitly here\n    return state::pbuf[a..a + proj_len(i) as i64];\n                              ^~~~~~~~~~~~~~~~~~\nui/win.goose:182: warning: redundant `as u32`: a u8 converts to u32 implicitly here\n            out.push((((b & 0x0F) as u32) << 12 | ((s[i+1] & 0x3F) as u32) << 6 | ((s[i+2] & 0x3F) as u32)) as u16); i += 3;\n                                                                                    ^~~~~~~~~~~~~~~~~~~~~\nui/win.goose:185: warning: redundant `as u32`: a u8 converts to u32 implicitly here\n                     ((s[i+2] & 0x3F) as u32) << 6 | ((s[i+3] & 0x3F) as u32);\n                                                       ^~~~~~~~~~~~~~~~~~~~~\nui/win.goose:399: warning: redundant `as i32`: a u16 converts to i32 implicitly here\n        let u: i32 = b[i] as i32;\n                     ^~~~~~~~~~~\nbuilding \\bluewater0121-mayoi-goose\\out.exe failed (exit 1):\n    \"C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\Llvm\\x64\\bin\\clang-cl.exe\" /nologo /O2 \"/Fe:\\bluewater0121-mayoi-goose\\out.exe\" \"/Fo:/home/build/prog/main-44f36673\\\" /home/build/prog/main-44f36673/main.c /home/build/runtime/dce889723a23/clang-cl-22.1.3-86879411-release/goose_runtime.obj\n/home/build/prog/main-44f36673/main.c(5274,6): error: conflicting types for 'gs_memmove'\n\n 5274 | void gs_memmove(r_u8, r_u8, gs_i64);\n\n      |      ^\n\n/home/build/prog/main-44f36673/main.c(489,13): note: previous definition is here\n\n  489 | static void gs_memmove(void *dst, const void *src, size_t n) {\n\n      |             ^\n\n/home/build/prog/main-44f36673/main.c(51914,30): warning: passing 1-byte aligned argument to 4-byte aligned parameter 2 of 'frexp' may result in an unaligned pointer access [-Walign-mismatch]\n\n 51914 |             t16 = frexp(t14, t15);\n\n       |                              ^\n\n1 warning and 1 error generated.\n\n(the output is in /home/build/prog/main-44f36673/cc.log)\n",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:00:37Z"
+   },
+   "macos": {
+    "status": "check",
+    "ref": "master",
+    "detail": "/home/build/prog/main-823b71c9/main.c:5274:6: error: conflicting types for 'gs_memmove'",
+    "entry": "mayoi/main.goose",
+    "stage": "build",
+    "log": "          ^~~~~~~~~~~~~~~\napp/view.goose:84: warning: redundant `as i64`: cwd.len is already i64\n    let n = win::gs_run_cmd(line[0], line.len as i64, buf[0], 65536, cwd[0], cwd.len as i64);\n                                                                             ^~~~~~~~~~~~~~\napp/view.goose:122: warning: redundant `as i64`: an i32 converts to i64 implicitly here\n                state::add_hit(state::HIT_PANEL_TAB, x, y0, tw, state::panel_head, i as i64);\n                                                                                   ^~~~~~~~\napp/preview/preview.goose:356: warning: redundant `as i64`: path.len is already i64\n        pv_img = win::gs_img_load(path[0], path.len as i64);\n                                           ^~~~~~~~~~~~~~~\napp/layout.goose:51: warning: redundant `as i32`: a u8 converts to i32 implicitly here\n        n = n * 10 + (v[k] - '0') as i32;\n                      ^~~~~~~~~~~~~~~~~~\napp/layout.goose:175: warning: redundant `as i32`: a u8 converts to i32 implicitly here\n    if v.len == 1 && v[0] >= '0' && v[0] <= '2' { return (v[0] - '0') as i32; }\n                                                          ^~~~~~~~~~~~~~~~~~\napp/layout.goose:285: warning: redundant `as i64`: an i32 converts to i64 implicitly here\n    return state::pbuf[a..a + proj_len(i) as i64];\n                              ^~~~~~~~~~~~~~~~~~\nui/win.goose:182: warning: redundant `as u32`: a u8 converts to u32 implicitly here\n            out.push((((b & 0x0F) as u32) << 12 | ((s[i+1] & 0x3F) as u32) << 6 | ((s[i+2] & 0x3F) as u32)) as u16); i += 3;\n                                                                                    ^~~~~~~~~~~~~~~~~~~~~\nui/win.goose:185: warning: redundant `as u32`: a u8 converts to u32 implicitly here\n                     ((s[i+2] & 0x3F) as u32) << 6 | ((s[i+3] & 0x3F) as u32);\n                                                       ^~~~~~~~~~~~~~~~~~~~~\nui/win.goose:399: warning: redundant `as i32`: a u16 converts to i32 implicitly here\n        let u: i32 = b[i] as i32;\n                     ^~~~~~~~~~~\nbuilding /bluewater0121-mayoi-goose/out failed (exit 1):\n    /usr/bin/cc -O2 /home/build/prog/main-823b71c9/main.c /home/build/runtime/dce889723a23/clang-21.0.0-a920ca84-release/goose_runtime.o -o /bluewater0121-mayoi-goose/out -lm -pthread\n/home/build/prog/main-823b71c9/main.c:5274:6: error: conflicting types for 'gs_memmove'\n 5274 | void gs_memmove(r_u8, r_u8, gs_i64);\n      |      ^\n/home/build/prog/main-823b71c9/main.c:489:13: note: previous definition is here\n  489 | static void gs_memmove(void *dst, const void *src, size_t n) {\n      |             ^\n/home/build/prog/main-823b71c9/main.c:51914:30: warning: passing 1-byte aligned argument to 4-byte aligned parameter 2 of 'frexp' may result in an unaligned pointer access [-Walign-mismatch]\n 51914 |             t16 = frexp(t14, t15);\n       |                              ^\n1 warning and 1 error generated.\n(the output is in /home/build/prog/main-823b71c9/cc.log)\n",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:00:57Z"
+   }
+  },
+  "bsandham-goost": {
+   "linux": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:01:39Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:00:38Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.2,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:00:58Z"
    }
   },
   "bubio-gooswan": {
@@ -851,6 +1188,26 @@
     "seconds": 8.7,
     "goose": "v2026.4",
     "ran_at": "2026-12-02T06:54:22Z"
+   }
+  },
+  "buddy502-goose-game": {
+   "linux": {
+    "status": "skip",
+    "reason": "Windows-only program depending on the Win32 API and system font path",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:02:07Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "Windows-only program depending on the Win32 API and system font path",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:00:34Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "Windows-only program depending on the Win32 API and system font path",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:01:21Z"
    }
   },
   "calpeyser-goose-evaluations": {
@@ -983,6 +1340,35 @@
     "ran_at": "2026-12-02T07:57:12Z"
    }
   },
+  "carabistouflette-goose-base64": {
+   "linux": {
+    "status": "pass",
+    "ref": "master",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:02:07Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "master",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.2,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:00:35Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "master",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.2,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:01:22Z"
+   }
+  },
   "carabistouflette-goose-check": {
    "linux": {
     "status": "pass",
@@ -1012,6 +1398,35 @@
     "log": "building the package check's C\ncompiling /carabistouflette-goose-check/repo/native/caller.c for the package check failed (exit 1):\n    /usr/bin/cc -O2 -I/home/build/prog/check-d1ca5a42/native/clang-21.0.0-a920ca84/include -std=c11 -Wall -Wextra -Werror -fPIC -c /carabistouflette-goose-check/repo/native/caller.c -o /home/build/prog/check-d1ca5a42/native/clang-21.0.0-a920ca84/caller-5b74320c.o\n/carabistouflette-goose-check/repo/native/caller.c:52:33: error: use of undeclared identifier 'SI_KERNEL'\n   52 |       (info && info->si_code == SI_KERNEL ? 2 : 1);\n      |                                 ^~~~~~~~~\n1 error generated.\n(the output is in /home/build/prog/check-d1ca5a42/native/clang-21.0.0-a920ca84/caller-5b74320c.cc.log)\n",
     "goose": "v2026.4",
     "ran_at": "2026-12-02T07:57:26Z"
+   }
+  },
+  "carabistouflette-goose-compress": {
+   "linux": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:02:08Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.2,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:00:36Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.2,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:01:23Z"
    }
   },
   "carabistouflette-goose-config": {
@@ -1101,6 +1516,35 @@
     "ran_at": "2026-12-02T07:57:28Z"
    }
   },
+  "carabistouflette-goose-diff": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 1.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:02:24Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 15.0,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:00:40Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 2.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:01:23Z"
+   }
+  },
   "carabistouflette-goose-fs": {
    "linux": {
     "status": "pass",
@@ -1128,6 +1572,35 @@
     "seconds": 1.6,
     "goose": "v2026.4",
     "ran_at": "2026-12-02T07:57:16Z"
+   }
+  },
+  "carabistouflette-goose-glob": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:02:09Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:00:37Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:01:24Z"
    }
   },
   "carabistouflette-goose-http": {
@@ -1217,6 +1690,66 @@
     "ran_at": "2026-12-02T07:57:18Z"
    }
   },
+  "carabistouflette-goose-msgpack": {
+   "linux": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:01:40Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:00:40Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.2,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:00:58Z"
+   }
+  },
+  "carabistouflette-goose-nest": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.1.0-alpha.1",
+    "entry": "cli.goose",
+    "stage": "build",
+    "seconds": 11.4,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:02:21Z"
+   },
+   "windows": {
+    "status": "check",
+    "ref": "v0.1.0-alpha.1",
+    "detail": "CMake Error at C:/Program Files/CMake/share/cmake-4.5/Modules/FindPackageHandleStandardArgs.cmake:290 (message):",
+    "entry": "cli.goose",
+    "stage": "build",
+    "log": "building the package nest's C with CMake\nconfiguring the package nest with CMake failed (exit 1):\n    \"C:\\Program Files\\CMake\\bin\\cmake.exe\" -S /home/build/pkg/local/42e268eb/clang-cl-22.1.3-86879411/wrapper -B /home/build/pkg/local/42e268eb/clang-cl-22.1.3-86879411/cmake -DCMAKE_BUILD_TYPE=Release -G Ninja \"-DCMAKE_MAKE_PROGRAM=C:\\ProgramData\\Chocolatey\\bin\\ninja.exe\" \"-DCMAKE_C_COMPILER=C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\Llvm\\x64\\bin\\clang-cl.exe\" \"-DCMAKE_CXX_COMPILER=C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\Llvm\\x64\\bin\\clang-cl.exe\"\n-- The C compiler identification is Clang 22.1.3 with MSVC-like command-line\n-- Detecting C compiler ABI info\n-- Detecting C compiler ABI info - done\n-- Check for working C compiler: C:/Program Files/Microsoft Visual Studio/18/Enterprise/VC/Tools/Llvm/x64/bin/clang-cl.exe - skipped\n-- Detecting C compile features\n-- Detecting C compile features - done\n-- The CXX compiler identification is Clang 22.1.3 with MSVC-like command-line\n-- Detecting CXX compiler ABI info\n-- Detecting CXX compiler ABI info - done\n-- Check for working CXX compiler: C:/Program Files/Microsoft Visual Studio/18/Enterprise/VC/Tools/Llvm/x64/bin/clang-cl.exe - skipped\n-- Detecting CXX compile features\n-- Detecting CXX compile features - done\nCMake Error at C:/Program Files/CMake/share/cmake-4.5/Modules/FindPackageHandleStandardArgs.cmake:290 (message):\n  Could NOT find CURL (missing: CURL_LIBRARY CURL_INCLUDE_DIR) (Required is\n  at least version \"7.85\")\nCall Stack (most recent call first):\n  C:/Program Files/CMake/share/cmake-4.5/Modules/FindPackageHandleStandardArgs.cmake:654 (_FPHSA_FAILURE_MESSAGE)\n  C:/Program Files/CMake/share/cmake-4.5/Modules/FindCURL.cmake:291 (find_package_handle_standard_args)\n  /carabistouflette-goose-nest/repo/CMakeLists.txt:3 (find_package)\n\n\n-- Configuring incomplete, errors occurred!\n(the output is in /home/build/pkg/local/42e268eb/clang-cl-22.1.3-86879411/cmake-configure.log)\n",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:00:49Z"
+   },
+   "macos": {
+    "status": "check",
+    "ref": "v0.1.0-alpha.1",
+    "detail": "CMake Error at /opt/homebrew/share/cmake/Modules/FindPackageHandleStandardArgs.cmake:290 (message):",
+    "entry": "cli.goose",
+    "stage": "build",
+    "log": "building the package nest's C with CMake\nconfiguring the package nest with CMake failed (exit 1):\n    /opt/homebrew/bin/cmake -S /home/build/pkg/local/7a68499f/clang-21.0.0-a920ca84/wrapper -B /home/build/pkg/local/7a68499f/clang-21.0.0-a920ca84/cmake -DCMAKE_BUILD_TYPE=Release -G Ninja -DCMAKE_MAKE_PROGRAM=/opt/homebrew/bin/ninja -DCMAKE_C_COMPILER=/usr/bin/cc -DCMAKE_CXX_COMPILER=/usr/bin/clang++\n-- The C compiler identification is AppleClang 21.0.0.21000101\n-- Detecting C compiler ABI info\n-- Detecting C compiler ABI info - done\n-- Check for working C compiler: /usr/bin/cc - skipped\n-- Detecting C compile features\n-- Detecting C compile features - done\n-- The CXX compiler identification is AppleClang 21.0.0.21000101\n-- Detecting CXX compiler ABI info\n-- Detecting CXX compiler ABI info - done\n-- Check for working CXX compiler: /usr/bin/clang++ - skipped\n-- Detecting CXX compile features\n-- Detecting CXX compile features - done\n-- Looking for a OBJC compiler\n-- Looking for a OBJC compiler - /usr/bin/cc\n-- The OBJC compiler identification is AppleClang 21.0.0.21000101\n-- Detecting OBJC compiler ABI info\n-- Detecting OBJC compiler ABI info - done\n-- Check for working OBJC compiler: /usr/bin/cc - skipped\n-- Looking for a OBJCXX compiler\n-- Looking for a OBJCXX compiler - /usr/bin/clang++\n-- The OBJCXX compiler identification is AppleClang 21.0.0.21000101\n-- Detecting OBJCXX compiler ABI info\n-- Detecting OBJCXX compiler ABI info - done\n-- Check for working OBJCXX compiler: /usr/bin/clang++ - skipped\n-- Found CURL: /Applications/Xcode_26.6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/lib/libcurl.tbd (found suitable version \"8.7.1\", minimum required is \"7.85\")\n-- Found OpenSSL: /opt/homebrew/Cellar/openssl@4/4.1.0/lib/libcrypto.dylib (found version \"4.1.0\") found components: Crypto\nCMake Error at /opt/homebrew/share/cmake/Modules/FindPackageHandleStandardArgs.cmake:290 (message):\n  Could NOT find LibArchive (missing: LibArchive_INCLUDE_DIR)\nCall Stack (most recent call first):\n  /opt/homebrew/share/cmake/Modules/FindPackageHandleStandardArgs.cmake:654 (_FPHSA_FAILURE_MESSAGE)\n  /opt/homebrew/share/cmake/Modules/FindLibArchive.cmake:99 (find_package_handle_standard_args)\n  /private/carabistouflette-goose-nest/repo/CMakeLists.txt:5 (find_package)\n\n\n-- Configuring incomplete, errors occurred!\n(the output is in /home/build/pkg/local/7a68499f/clang-21.0.0-a920ca84/cmake-configure.log)\n",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:01:33Z"
+   }
+  },
   "carabistouflette-goose-process": {
    "linux": {
     "status": "pass",
@@ -1244,6 +1777,66 @@
     "seconds": 0.1,
     "goose": "v2026.4",
     "ran_at": "2026-12-02T07:57:11Z"
+   }
+  },
+  "carabistouflette-goose-regex": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.1.0-alpha.1",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:01:40Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.1.0-alpha.1",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:00:41Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.1.0-alpha.1",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.2,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:00:59Z"
+   }
+  },
+  "carabistouflette-goose-search": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.1.0-alpha.2",
+    "entry": "search.goose",
+    "stage": "build",
+    "seconds": 3.7,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:01:44Z"
+   },
+   "windows": {
+    "status": "check",
+    "ref": "v0.1.0-alpha.2",
+    "detail": "/carabistouflette-goose-search/repo/native/output.c(5,10): fatal error: 'unistd.h' file not found",
+    "entry": "search.goose",
+    "stage": "build",
+    "log": "building the package search's C\ncompiling /carabistouflette-goose-search/repo/native/output.c for the package search failed (exit 1):\n    \"C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\Llvm\\x64\\bin\\clang-cl.exe\" /nologo /O2 /I/home/build/prog/search-45de1f5a/native/clang-cl-22.1.3-86879411/include /c /carabistouflette-goose-search/repo/native/output.c /Fo:/home/build/prog/search-45de1f5a/native/clang-cl-22.1.3-86879411/output-4a9ab819.obj\n/carabistouflette-goose-search/repo/native/output.c(5,10): fatal error: 'unistd.h' file not found\n\n    5 | #include <unistd.h>\n\n      |          ^~~~~~~~~~\n\n1 error generated.\n\n(the output is in /home/build/prog/search-45de1f5a/native/clang-cl-22.1.3-86879411/output-4a9ab819.cc.log)\n",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:00:42Z"
+   },
+   "macos": {
+    "status": "check",
+    "ref": "v0.1.0-alpha.2",
+    "detail": "/private/carabistouflette-goose-search/repo/vendor/goose-fs/native/fs_internal.h:8:2: error: \"goose-fs currently requires 64-bit Linux\"",
+    "entry": "search.goose",
+    "stage": "build",
+    "log": "building the package search's C\nbuilding the package regex's C with CMake\nbuilding the package fs's C\ncompiling /private/carabistouflette-goose-search/repo/vendor/goose-fs/native/fs.c for the package fs failed (exit 1):\n    /usr/bin/cc -O2 -I/home/build/pkg/local/eb430eb2/clang-21.0.0-a920ca84/include -std=c11 -Wall -Wextra -Werror -pthread -fPIC -c /private/carabistouflette-goose-search/repo/vendor/goose-fs/native/fs.c -o /home/build/pkg/local/eb430eb2/clang-21.0.0-a920ca84/fs-c98719e5.o\nIn file included from /private/carabistouflette-goose-search/repo/vendor/goose-fs/native/fs.c:3:\n/private/carabistouflette-goose-search/repo/vendor/goose-fs/native/fs_internal.h:8:2: error: \"goose-fs currently requires 64-bit Linux\"\n    8 | #error \"goose-fs currently requires 64-bit Linux\"\n      |  ^\n/private/carabistouflette-goose-search/repo/vendor/goose-fs/native/fs.c:5:2: error: \"goose-fs currently requires 64-bit Linux\"\n    5 | #error \"goose-fs currently requires 64-bit Linux\"\n      |  ^\n/private/carabistouflette-goose-search/repo/vendor/goose-fs/native/fs.c:10:10: fatal error: 'linux/openat2.h' file not found\n   10 | #include <linux/openat2.h>\n      |          ^~~~~~~~~~~~~~~~~\n3 errors generated.\n(the output is in /home/build/pkg/local/eb430eb2/clang-21.0.0-a920ca84/fs-c98719e5.cc.log)\n",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:01:07Z"
    }
   },
   "carabistouflette-goose-semver": {
@@ -1302,6 +1895,64 @@
     "seconds": 0.1,
     "goose": "v2026.4",
     "ran_at": "2026-12-02T07:57:20Z"
+   }
+  },
+  "carabistouflette-goose-task": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.1.0-alpha.1",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:01:45Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.1.0-alpha.1",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:00:44Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.1.0-alpha.1",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:01:08Z"
+   }
+  },
+  "carabistouflette-goose-terminal": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.1.0-alpha.1",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:02:21Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.1.0-alpha.1",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.2,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:00:50Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.1.0-alpha.1",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.2,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:01:34Z"
    }
   },
   "carabistouflette-goose-text": {
@@ -1452,6 +2103,35 @@
     "ran_at": "2026-12-02T07:57:30Z"
    }
   },
+  "carabistouflette-goose-watch": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.1.0-alpha.3",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:02:24Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.1.0-alpha.3",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.2,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:00:41Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.1.0-alpha.3",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.2,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:01:24Z"
+   }
+  },
   "carabistouflette-honk": {
    "linux": {
     "status": "pass",
@@ -1501,6 +2181,64 @@
     "reason": "a fork of the compiler",
     "goose": "v2026.4",
     "ran_at": "2026-12-02T07:57:15Z"
+   }
+  },
+  "chrisx101010-flock": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.1.0-devnet",
+    "entry": "src/flock_phase1.goose",
+    "stage": "build",
+    "seconds": 0.1,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:02:25Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.1.0-devnet",
+    "entry": "src/flock_phase1.goose",
+    "stage": "build",
+    "seconds": 0.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:00:42Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.1.0-devnet",
+    "entry": "src/flock_phase1.goose",
+    "stage": "build",
+    "seconds": 0.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:01:25Z"
+   }
+  },
+  "chrisx101010-gander": {
+   "linux": {
+    "status": "pass",
+    "ref": "v1.0.0",
+    "entry": "src/main.goose",
+    "stage": "build",
+    "seconds": 1.4,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:02:27Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v1.0.0",
+    "entry": "src/main.goose",
+    "stage": "build",
+    "seconds": 1.2,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:00:44Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v1.0.0",
+    "entry": "src/main.goose",
+    "stage": "build",
+    "seconds": 1.6,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:01:28Z"
    }
   },
   "cilie23-can-anything-beat-c": {
@@ -1758,6 +2496,46 @@
     "ran_at": "2026-12-02T06:54:23Z"
    }
   },
+  "clover1980-goose-llm": {
+   "linux": {
+    "status": "skip",
+    "reason": "an app with a C backend header compiled with gcc and external model weights",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:01:45Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "an app with a C backend header compiled with gcc and external model weights",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:00:44Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "an app with a C backend header compiled with gcc and external model weights",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:01:08Z"
+   }
+  },
+  "codynnyt-goose-tutorial-and-benchmarks": {
+   "linux": {
+    "status": "skip",
+    "reason": "a guide with no buildable library entry point",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:01:45Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a guide with no buildable library entry point",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:00:44Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a guide with no buildable library entry point",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:01:08Z"
+   }
+  },
   "compusophy-goose-wasm": {
    "macos": {
     "status": "skip",
@@ -1802,6 +2580,26 @@
     "stage": "entry",
     "goose": "v2026.4",
     "ran_at": "2026-11-30T14:27:14Z"
+   }
+  },
+  "d12programmer-goose-llama": {
+   "linux": {
+    "status": "skip",
+    "reason": "requires a specific patched Goose compiler commit (goose-llama.patch) and the CUDA toolkit to build, so a plain compile-against-latest test does not apply",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:02:27Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "requires a specific patched Goose compiler commit (goose-llama.patch) and the CUDA toolkit to build, so a plain compile-against-latest test does not apply",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:00:44Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "requires a specific patched Goose compiler commit (goose-llama.patch) and the CUDA toolkit to build, so a plain compile-against-latest test does not apply",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:01:28Z"
    }
   },
   "dadyutenga-research": {
@@ -1925,6 +2723,101 @@
     "log": "building the package weld's C\ncompiling /private/dantje-weld/repo/src/io.c for the package weld failed (exit 1):\n    /usr/bin/cc -O2 -I/home/build/prog/weld-3b82d208/native/clang-21.0.0-a920ca84/include -fPIC -c /private/dantje-weld/repo/src/io.c -o /home/build/prog/weld-3b82d208/native/clang-21.0.0-a920ca84/io-779f178d.o\n/private/dantje-weld/repo/src/io.c:8:10: fatal error: 'malloc.h' file not found\n    8 | #include <malloc.h>\n      |          ^~~~~~~~~~\n1 error generated.\n(the output is in /home/build/prog/weld-3b82d208/native/clang-21.0.0-a920ca84/io-779f178d.cc.log)\n",
     "goose": "v2026.4",
     "ran_at": "2026-11-30T14:31:58Z"
+   }
+  },
+  "ddawnlll-bar": {
+   "linux": {
+    "status": "check",
+    "ref": "v0.1.3",
+    "detail": "/usr/include/dbus-1.0/dbus/dbus.h:31:10: fatal error: dbus/dbus-arch-deps.h: No such file or directory",
+    "entry": "bar.goose",
+    "stage": "build",
+    "log": "building the package bar's C\ncompiling /ddawnlll-bar/repo/c/sys_bridge.c for the package bar failed (exit 1):\n    /usr/bin/cc -O2 -I/ddawnlll-bar/repo/c -I/ddawnlll-bar/repo/c/proto -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -I/home/build/prog/bar-535b0027/native/gcc-15.2.0-a920ca84/include -fPIC -c /ddawnlll-bar/repo/c/sys_bridge.c -o /home/build/prog/bar-535b0027/native/gcc-15.2.0-a920ca84/sys_bridge-63349943.o\nIn file included from /ddawnlll-bar/repo/c/sys_bridge.c:21:\n/usr/include/dbus-1.0/dbus/dbus.h:31:10: fatal error: dbus/dbus-arch-deps.h: No such file or directory\n   31 | #include <dbus/dbus-arch-deps.h>\n      |          ^~~~~~~~~~~~~~~~~~~~~~~\ncompilation terminated.\n(the output is in /home/build/prog/bar-535b0027/native/gcc-15.2.0-a920ca84/sys_bridge-63349943.cc.log)\n",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:01:46Z"
+   },
+   "windows": {
+    "status": "check",
+    "ref": "v0.1.3",
+    "detail": "/ddawnlll-bar/repo/c/wl_bridge.c(7,10): fatal error: 'poll.h' file not found",
+    "entry": "bar.goose",
+    "stage": "build",
+    "log": "building the package bar's C\ncompiling /ddawnlll-bar/repo/c/wl_bridge.c for the package bar failed (exit 1):\n    \"C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\Llvm\\x64\\bin\\clang-cl.exe\" /nologo /O2 /I/ddawnlll-bar/repo/c /I/ddawnlll-bar/repo/c/proto /I/usr/include/freetype2 /I/usr/include/libpng16 /I/usr/include/dbus-1.0 /I/usr/lib/dbus-1.0/include /I/home/build/prog/bar-4398981f/native/clang-cl-22.1.3-86879411/include /c /ddawnlll-bar/repo/c/wl_bridge.c /Fo:/home/build/prog/bar-4398981f/native/clang-cl-22.1.3-86879411/wl_bridge-c6c1bf95.obj\n/ddawnlll-bar/repo/c/wl_bridge.c(7,10): fatal error: 'poll.h' file not found\n\n    7 | #include <poll.h>\n\n      |          ^~~~~~~~\n\n1 error generated.\n\n(the output is in /home/build/prog/bar-4398981f/native/clang-cl-22.1.3-86879411/wl_bridge-c6c1bf95.cc.log)\n",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:00:45Z"
+   },
+   "macos": {
+    "status": "check",
+    "ref": "v0.1.3",
+    "detail": "/private/ddawnlll-bar/repo/c/wl_bridge.c:17:10: fatal error: 'wayland-client.h' file not found",
+    "entry": "bar.goose",
+    "stage": "build",
+    "log": "building the package bar's C\ncompiling /private/ddawnlll-bar/repo/c/wl_bridge.c for the package bar failed (exit 1):\n    /usr/bin/cc -O2 -I/private/ddawnlll-bar/repo/c -I/private/ddawnlll-bar/repo/c/proto -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -I/home/build/prog/bar-3ef76562/native/clang-21.0.0-a920ca84/include -fPIC -c /private/ddawnlll-bar/repo/c/wl_bridge.c -o /home/build/prog/bar-3ef76562/native/clang-21.0.0-a920ca84/wl_bridge-fa00ad36.o\n/private/ddawnlll-bar/repo/c/wl_bridge.c:17:10: fatal error: 'wayland-client.h' file not found\n   17 | #include <wayland-client.h>\n      |          ^~~~~~~~~~~~~~~~~~\n1 error generated.\n(the output is in /home/build/prog/bar-3ef76562/native/clang-21.0.0-a920ca84/wl_bridge-fa00ad36.cc.log)\n",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:01:09Z"
+   }
+  },
+  "ddawnlll-ddesktop": {
+   "linux": {
+    "status": "check",
+    "ref": "v0.4.0",
+    "detail": "/ddawnlll-ddesktop/repo/c/dd_gl.h:12:10: fatal error: wlr/render/pass.h: No such file or directory",
+    "entry": "ddesktop.goose",
+    "stage": "build",
+    "log": "building the package ddesktop's C\ncompiling /ddawnlll-ddesktop/repo/c/dd_gl.c for the package ddesktop failed (exit 1):\n    /usr/bin/cc -O2 -I/ddawnlll-ddesktop/repo/c -I/usr/include/wlroots-0.20 -I/usr/include/pixman-1 -I/usr/include/libdrm -I/usr/include/freetype2 -I/usr/include/libpng16 -I/home/build/prog/ddesktop-abe3245b/native/gcc-15.2.0-a920ca84/include -fPIC -c /ddawnlll-ddesktop/repo/c/dd_gl.c -o /home/build/prog/ddesktop-abe3245b/native/gcc-15.2.0-a920ca84/dd_gl-681ad240.o\nIn file included from /ddawnlll-ddesktop/repo/c/dd_gl.c:11:\n/ddawnlll-ddesktop/repo/c/dd_gl.h:12:10: fatal error: wlr/render/pass.h: No such file or directory\n   12 | #include <wlr/render/pass.h>\n      |          ^~~~~~~~~~~~~~~~~~~\ncompilation terminated.\n(the output is in /home/build/prog/ddesktop-abe3245b/native/gcc-15.2.0-a920ca84/dd_gl-681ad240.cc.log)\n",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:01:47Z"
+   },
+   "windows": {
+    "status": "check",
+    "ref": "v0.4.0",
+    "detail": "/ddawnlll-ddesktop/repo/c/dd_text.c(9,10): fatal error: 'GLES2/gl2.h' file not found",
+    "entry": "ddesktop.goose",
+    "stage": "build",
+    "log": "building the package ddesktop's C\ncompiling /ddawnlll-ddesktop/repo/c/dd_text.c for the package ddesktop failed (exit 1):\n    \"C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\Llvm\\x64\\bin\\clang-cl.exe\" /nologo /O2 /I/ddawnlll-ddesktop/repo/c /I/usr/include/wlroots-0.20 /I/usr/include/pixman-1 /I/usr/include/libdrm /I/usr/include/freetype2 /I/usr/include/libpng16 /I/home/build/prog/ddesktop-33a496b8/native/clang-cl-22.1.3-86879411/include /c /ddawnlll-ddesktop/repo/c/dd_text.c /Fo:/home/build/prog/ddesktop-33a496b8/native/clang-cl-22.1.3-86879411/dd_text-df88a1a1.obj\n/ddawnlll-ddesktop/repo/c/dd_text.c(9,10): fatal error: 'GLES2/gl2.h' file not found\n\n    9 | #include <GLES2/gl2.h>\n\n      |          ^~~~~~~~~~~~~\n\n1 error generated.\n\n(the output is in /home/build/prog/ddesktop-33a496b8/native/clang-cl-22.1.3-86879411/dd_text-df88a1a1.cc.log)\n",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:00:47Z"
+   },
+   "macos": {
+    "status": "check",
+    "ref": "v0.4.0",
+    "detail": "/private/ddawnlll-ddesktop/repo/c/dd_text.c:9:10: fatal error: 'GLES2/gl2.h' file not found",
+    "entry": "ddesktop.goose",
+    "stage": "build",
+    "log": "building the package ddesktop's C\ncompiling /private/ddawnlll-ddesktop/repo/c/dd_text.c for the package ddesktop failed (exit 1):\n    /usr/bin/cc -O2 -I/private/ddawnlll-ddesktop/repo/c -I/usr/include/wlroots-0.20 -I/usr/include/pixman-1 -I/usr/include/libdrm -I/usr/include/freetype2 -I/usr/include/libpng16 -I/home/build/prog/ddesktop-a1f3d9b8/native/clang-21.0.0-a920ca84/include -fPIC -c /private/ddawnlll-ddesktop/repo/c/dd_text.c -o /home/build/prog/ddesktop-a1f3d9b8/native/clang-21.0.0-a920ca84/dd_text-85473d64.o\n/private/ddawnlll-ddesktop/repo/c/dd_text.c:9:10: fatal error: 'GLES2/gl2.h' file not found\n    9 | #include <GLES2/gl2.h>\n      |          ^~~~~~~~~~~~~\n1 error generated.\n(the output is in /home/build/prog/ddesktop-a1f3d9b8/native/clang-21.0.0-a920ca84/dd_text-85473d64.cc.log)\n",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:01:10Z"
+   }
+  },
+  "ddawnlll-sketchdl": {
+   "linux": {
+    "status": "pass",
+    "ref": "master",
+    "entry": "sketchdl.goose",
+    "stage": "build",
+    "seconds": 25.3,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:02:13Z"
+   },
+   "windows": {
+    "status": "check",
+    "ref": "master",
+    "detail": "/ddawnlll-sketchdl/repo/vendor/proc.c(17,10): fatal error: 'poll.h' file not found",
+    "entry": "sketchdl.goose",
+    "stage": "build",
+    "log": "crypto.goose:95: warning: redundant `as u32`: a u8 converts to u32 implicitly here\n            w[t] = (((msg[p] as u32) << 24) | ((msg[p + 1] as u32) << 16) | ((msg[p + 2] as u32) << 8) | (msg[p + 3] as u32));\n                                                                                                          ^~~~~~~~~~~~~~~~~\nytdlp.goose:43: warning: redundant `as i64`: a u8 converts to i64 implicitly here\n    for i in n { if a[i] != b[i] { return a[i] as i64 - b[i] as i64; } }\n                                                        ^~~~~~~~~~~\nbuilding the package sketchdl's C\ncompiling /ddawnlll-sketchdl/repo/vendor/proc.c for the package sketchdl failed (exit 1):\n    \"C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\Llvm\\x64\\bin\\clang-cl.exe\" /nologo /O2 /I/home/build/prog/sketchdl-779ddb13/native/clang-cl-22.1.3-86879411/include /DSQLITE_THREADSAFE=1 /DSQLITE_DEFAULT_MEMSTATUS=0 /DSQLITE_DEFAULT_FOREIGN_KEYS=1 /DSQLITE_DQS=0 /DSQLITE_OMIT_LOAD_EXTENSION /DSQLITE_OMIT_DEPRECATED /DSQLITE_USE_URI=0 /DSQLITE_ENABLE_FTS5 /c /ddawnlll-sketchdl/repo/vendor/proc.c /Fo:/home/build/prog/sketchdl-779ddb13/native/clang-cl-22.1.3-86879411/proc-9e440e47.obj\n/ddawnlll-sketchdl/repo/vendor/proc.c(17,10): fatal error: 'poll.h' file not found\n\n   17 | #include <poll.h>\n\n      |          ^~~~~~~~\n\n1 error generated.\n\n(the output is in /home/build/prog/sketchdl-779ddb13/native/clang-cl-22.1.3-86879411/proc-9e440e47.cc.log)\n",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:01:10Z"
+   },
+   "macos": {
+    "status": "check",
+    "ref": "master",
+    "detail": "/private/ddawnlll-sketchdl/repo/vendor/proc.c:21:10: fatal error: 'sys/sendfile.h' file not found",
+    "entry": "sketchdl.goose",
+    "stage": "build",
+    "log": "crypto.goose:95: warning: redundant `as u32`: a u8 converts to u32 implicitly here\n            w[t] = (((msg[p] as u32) << 24) | ((msg[p + 1] as u32) << 16) | ((msg[p + 2] as u32) << 8) | (msg[p + 3] as u32));\n                                                                                                          ^~~~~~~~~~~~~~~~~\nytdlp.goose:43: warning: redundant `as i64`: a u8 converts to i64 implicitly here\n    for i in n { if a[i] != b[i] { return a[i] as i64 - b[i] as i64; } }\n                                                        ^~~~~~~~~~~\nbuilding the package sketchdl's C\ncompiling /private/ddawnlll-sketchdl/repo/vendor/proc.c for the package sketchdl failed (exit 1):\n    /usr/bin/cc -O2 -I/home/build/prog/sketchdl-711380e7/native/clang-21.0.0-a920ca84/include -DSQLITE_THREADSAFE=1 -DSQLITE_DEFAULT_MEMSTATUS=0 -DSQLITE_DEFAULT_FOREIGN_KEYS=1 -DSQLITE_DQS=0 -DSQLITE_OMIT_LOAD_EXTENSION -DSQLITE_OMIT_DEPRECATED -DSQLITE_USE_URI=0 -DSQLITE_ENABLE_FTS5 -O2 -fPIC -c /private/ddawnlll-sketchdl/repo/vendor/proc.c -o /home/build/prog/sketchdl-711380e7/native/clang-21.0.0-a920ca84/proc-d7444a88.o\n/private/ddawnlll-sketchdl/repo/vendor/proc.c:21:10: fatal error: 'sys/sendfile.h' file not found\n   21 | #include <sys/sendfile.h>\n      |          ^~~~~~~~~~~~~~~~\n1 error generated.\n(the output is in /home/build/prog/sketchdl-711380e7/native/clang-21.0.0-a920ca84/proc-d7444a88.cc.log)\n",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:01:33Z"
    }
   },
   "deactivated0-goosy": {
@@ -7571,6 +8464,6 @@
   }
  },
  "goose": "v2026.4",
- "ran_at": "2026-12-02T07:59:09Z",
- "run_url": "https://github.com/safdafang/goose-index/actions/runs/46836821780"
+ "ran_at": "2026-12-02T08:02:38Z",
+ "run_url": "https://github.com/safdafang/goose-index/actions/runs/46837286383"
 }
