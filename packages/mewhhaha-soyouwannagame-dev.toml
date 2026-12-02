@@ -1,0 +1,16 @@
+id = "mewhhaha-soyouwannagame-dev"
+name = "soyouwannagame.dev"
+kind = "app"
+category = "applications"
+tags = ["gamedev", "lessons", "wasm", "interactive", "web"]
+repo = "https://github.com/mewhhaha/soyouwannagame.dev"
+description = "An interactive gamedev glossary where each term is a live pixel demo whose Goose source is compiled to WebAssembly and shown beside the code, linked to Godot and Unity docs."
+platforms = []
+
+[native]
+c = false
+cmake = false
+tools = ["goosew", "pnpm"]
+
+[compat]
+skip = "a web site whose Goose demos need a Cloudflare build pipeline, not a standalone buildable program"

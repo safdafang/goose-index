@@ -1,0 +1,14 @@
+id = "mariusgxt-zoo-launcher"
+name = "zoo-launcher"
+kind = "app"
+category = "applications"
+tags = ["minecraft", "launcher", "game-client", "zip", "sha1"]
+repo = "https://github.com/mariusgxt/zoo-launcher"
+description = "A Minecraft: Java Edition launcher and early native client written in Goose. It prepares game textures and models from the user's own jar and draws singleplayer worlds from Anvil region files."
+platforms = ["linux", "macos", "windows"]
+
+[native]
+c = true
+cmake = false
+system_libs.linux = ["libcurl4-openssl-dev"]
+system_libs.macos = ["curl"]

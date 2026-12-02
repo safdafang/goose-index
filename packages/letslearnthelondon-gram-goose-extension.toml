@@ -1,0 +1,15 @@
+id = "letslearnthelondon-gram-goose-extension"
+name = "gram-goose-extension"
+kind = "editor"
+category = "editor-support"
+tags = ["zed", "gram", "tree-sitter", "lsp"]
+repo = "https://github.com/letslearnthelondon/gram-goose-extension"
+description = "An extension for the Zed-based Gram editor that adds Goose highlighting, bracket and indent rules, an outline, and a language server client wired to the compiler's lsp mode."
+platforms = []
+
+[native]
+c = false
+cmake = false
+
+[compat]
+skip = "an editor extension"

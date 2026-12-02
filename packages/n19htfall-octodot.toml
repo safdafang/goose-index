@@ -1,0 +1,16 @@
+id = "n19htfall-octodot"
+name = "OctoDot"
+kind = "app"
+category = "applications"
+tags = ["input-method", "chinese-input", "pinyin", "macos", "ime"]
+repo = "https://github.com/n19htfall/OctoDot"
+description = "A macOS Chinese IME that handles pinyin and shuangpin layouts with a language model and a small on-device reranker, while its input-method process has no network permission at all."
+platforms = ["macos"]
+
+[native]
+c = true
+cmake = false
+system_libs.macos = ["cblas"]
+
+[compat]
+skip = "a macOS input method app with an IME host, which cannot be checked by a headless compile"

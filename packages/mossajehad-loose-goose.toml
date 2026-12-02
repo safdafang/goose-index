@@ -1,0 +1,12 @@
+id = "mossajehad-loose-goose"
+name = "Loose-Goose"
+kind = "app"
+category = "applications"
+tags = ["game", "cli", "rock-paper-scissors", "console"]
+repo = "https://github.com/MossaJehad/Loose-Goose"
+description = "A console Rock, Paper, Scissors game that plays against a random computer opponent and keeps a running score of wins, losses and ties until the player quits."
+platforms = []
+
+[native]
+c = false
+cmake = false
