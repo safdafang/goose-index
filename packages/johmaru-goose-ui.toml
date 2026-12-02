@@ -1,0 +1,15 @@
+id = "johmaru-goose-ui"
+name = "goose_ui"
+kind = "package"
+category = "graphics-and-games"
+tags = ["gui", "windows", "direct2d", "retained-mode", "widgets"]
+repo = "https://github.com/johmaru/goose_ui"
+description = "A retained-mode widget toolkit for Windows with a Qt-like layout engine, scoped nested UI blocks, and a choice of GDI or Direct2D rendering backends. Widgets include an embedded WebView2 browser."
+platforms = ["windows"]
+
+[import]
+name = "goose_ui"
+
+[native]
+c = false
+cmake = false

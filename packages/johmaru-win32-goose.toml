@@ -1,0 +1,15 @@
+id = "johmaru-win32-goose"
+name = "win32-goose"
+kind = "binding"
+category = "os-and-system"
+tags = ["win32", "windows", "winapi", "direct3d11", "opengl"]
+repo = "https://github.com/johmaru/win32-goose"
+description = "Goose bindings to 64-bit Windows Win32 APIs, calling kernel32, user32 and gdi32 directly through dynamic externs, with a thin C shim for WndProc callbacks, UTF-16 wrappers and painting."
+platforms = ["windows"]
+
+[import]
+name = "win32"
+
+[native]
+c = true
+cmake = false
