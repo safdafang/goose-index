@@ -1,0 +1,12 @@
+id = "y6ui3i-g64m"
+name = "g64m"
+kind = "app"
+category = "applications"
+tags = ["x86", "emulator", "x86-64", "linux", "jit"]
+repo = "https://github.com/y6ui3i/g64m"
+description = "An x86 emulator in Goose that boots 32-bit and 64-bit Linux kernels to a shell, with a JIT for hot code and C helpers for the disk, network and terminal."
+platforms = []
+
+[native]
+c = true
+cmake = false
