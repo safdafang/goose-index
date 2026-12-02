@@ -9563,6 +9563,36 @@
     "ran_at": "2026-11-30T14:32:48Z"
    }
   },
+  "y6ui3i-g64m": {
+   "linux": {
+    "status": "pass",
+    "ref": "main",
+    "entry": "src/g64m.goose",
+    "stage": "build",
+    "seconds": 8.9,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:11:34Z"
+   },
+   "windows": {
+    "status": "check",
+    "ref": "main",
+    "detail": "/y6ui3i-g64m/repo/src/disk.c(9,10): fatal error: 'sys/mman.h' file not found",
+    "entry": "src/g64m.goose",
+    "stage": "build",
+    "log": "building the package g64m's C\ncompiling /y6ui3i-g64m/repo/src/disk.c for the package g64m failed (exit 1):\n    \"C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\Llvm\\x64\\bin\\clang-cl.exe\" /nologo /O2 /I/home/build/prog/g64m-7f9087b7/native/clang-cl-22.1.3-86879411/include /c /y6ui3i-g64m/repo/src/disk.c /Fo:/home/build/prog/g64m-7f9087b7/native/clang-cl-22.1.3-86879411/disk-39bf61ad.obj\n/y6ui3i-g64m/repo/src/disk.c(9,10): fatal error: 'sys/mman.h' file not found\n\n    9 | #include <sys/mman.h>\n\n      |          ^~~~~~~~~~~~\n\n1 error generated.\n\n(the output is in /home/build/prog/g64m-7f9087b7/native/clang-cl-22.1.3-86879411/disk-39bf61ad.cc.log)\n",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:09:34Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "main",
+    "entry": "src/g64m.goose",
+    "stage": "build",
+    "seconds": 6.0,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T08:20:11Z"
+   }
+  },
   "yarcat-goose-playground": {
    "linux": {
     "status": "skip",
@@ -9809,6 +9839,6 @@
   }
  },
  "goose": "v2026.4",
- "ran_at": "2026-12-02T08:14:45Z",
- "run_url": "https://github.com/safdafang/goose-index/actions/runs/46838071756"
+ "ran_at": "2026-12-02T08:20:29Z",
+ "run_url": "https://github.com/safdafang/goose-index/actions/runs/46838641644"
 }
