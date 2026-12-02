@@ -1,0 +1,12 @@
+id = "jesper-olsen-tm-goose"
+name = "tm-goose"
+kind = "app"
+category = "math-and-science"
+tags = ["tsetlin-machine", "mnist", "machine-learning", "bit-packing", "checkpoints"]
+repo = "https://github.com/jesper-olsen/tm-goose"
+description = "A multiclass Tsetlin machine with an MNIST IDX loader and training driver, packing inputs into u64 words and offering checkpoint save/resume and a boosting option."
+platforms = []
+
+[native]
+c = false
+cmake = false

@@ -1,0 +1,15 @@
+id = "jacedashs-goose-programming-language-playground"
+name = "goose-programming-language-playground"
+kind = "tool"
+category = "applications"
+tags = ["playground", "web", "browser", "mcp", "samples"]
+repo = "https://github.com/JaceDashS/goose-programming-language-playground"
+description = "A browser playground that compiles and runs Goose programs on a hosted runner, with sample programs covering data structures, algorithms and a bytecode VM, plus MCP access for AI assistants."
+platforms = []
+
+[native]
+c = false
+cmake = false
+
+[compat]
+skip = "a web application with a hosted runner, not a buildable Goose package"

@@ -1,0 +1,12 @@
+id = "mmaxx45-goosulator"
+name = "goosulator"
+kind = "app"
+category = "applications"
+tags = ["calculator", "windows", "nuklear", "sdl3", "currency-converter"]
+repo = "https://github.com/mmaxx45/goosulator"
+description = "A Windows calculator app with scientific, programmer, date and unit-converter modes, drawn with the Nuklear immediate-mode GUI over SDL3, with cached ECB exchange rates for offline use."
+platforms = ["windows"]
+
+[native]
+c = false
+cmake = false

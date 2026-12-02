@@ -1,0 +1,17 @@
+id = "josephheinz-goose-sqlite"
+name = "goose-sqlite"
+kind = "binding"
+category = "databases"
+tags = ["sqlite", "sql", "c-binding", "fts5", "wal"]
+repo = "https://github.com/josephheinz/goose-sqlite"
+description = "Binds the system libsqlite3 with per-thread cached connections, a single-writer claim per path, and a query builder that binds every value instead of splicing text."
+platforms = ["linux", "macos"]
+
+[import]
+name = "sqlite"
+modules = ["sqlite.query"]
+
+[native]
+c = true
+cmake = false
+system_libs.linux = ["libsqlite3-dev"]

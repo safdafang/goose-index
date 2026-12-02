@@ -1,0 +1,15 @@
+id = "josephheinz-gweb"
+name = "gweb"
+kind = "package"
+category = "networking"
+tags = ["web-framework", "http-server", "routing", "fragments"]
+repo = "https://github.com/josephheinz/gweb"
+description = "File-based web framework for Goose: folders under app/ define routes, with middleware, pages and server fragments, and the project builds to a single executable that handles requests on many worker threads."
+platforms = []
+
+[import]
+name = "gweb"
+
+[native]
+c = true
+cmake = false

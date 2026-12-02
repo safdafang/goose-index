@@ -1,0 +1,16 @@
+id = "llm-guru-stack-goose-vs-rust"
+name = "goose-vs-rust"
+kind = "learning-resource"
+category = "benchmarks"
+tags = ["rust-comparison", "cpp-comparison", "benchmark", "references"]
+repo = "https://github.com/llm-guru-stack/goose-vs-rust"
+description = "Side-by-side Goose, Rust and C++ programs covering an order-record parser, a growable-array reference that survives reallocation, and a float workload, with timings measured on one machine."
+platforms = ["macos"]
+
+[native]
+c = false
+cmake = false
+tools = ["cargo", "clang++"]
+
+[compat]
+skip = "a benchmark and demo repository whose goose/lifetime_error.goose is meant to fail compilation, and whose C++ and Rust programs are not Goose builds"

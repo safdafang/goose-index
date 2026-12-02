@@ -1,0 +1,17 @@
+id = "mel0k1-faloya"
+name = "faloya"
+kind = "fork"
+category = "compilers-and-runtimes"
+tags = ["fork", "string-interpolation", "pipeline-operator", "compiler", "self-hosted", "cpp"]
+repo = "https://github.com/mel0k1/faloya"
+description = "A language derived from Goose with its own C++ compiler: adds ${} string interpolation, a |> pipeline operator and extra binary-buffer primitives, plus a self-hosted lexer and parser, emitting readable C."
+platforms = ["linux", "macos", "windows"]
+upstream_fork = "String interpolation, a |> pipeline operator, extra stdlib binary primitives, a lexer/parser written in the language, and enforced ownership/lifetime checks."
+
+[native]
+c = false
+cmake = false
+tools = ["python3"]
+
+[compat]
+skip = "a fork of the compiler; it compiles .fal, not .goose"

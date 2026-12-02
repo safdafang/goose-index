@@ -1,0 +1,17 @@
+id = "josephheinz-goose-postgres"
+name = "goose-postgres"
+kind = "binding"
+category = "databases"
+tags = ["postgresql", "libpq", "sql", "prepared-statements", "connection-pool"]
+repo = "https://github.com/josephheinz/goose-postgres"
+description = "PostgreSQL client over the system libpq, with a per-thread connection cache, a statement cache keyed by SQL text, and typed binds and reads. A query builder sits on top of the prepared statements."
+platforms = ["linux", "macos"]
+
+[import]
+name = "pg"
+
+[native]
+c = true
+cmake = false
+system_libs.linux = ["libpq-dev"]
+system_libs.macos = ["libpq"]

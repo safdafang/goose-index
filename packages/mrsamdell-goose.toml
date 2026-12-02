@@ -1,0 +1,12 @@
+id = "mrsamdell-goose"
+name = "mrsamdell/goose"
+kind = "app"
+category = "applications"
+tags = ["gui", "immediate-mode", "windows", "counter-app", "example"]
+repo = "https://github.com/mrsamdell/goose"
+description = "A small Windows counter app with an immediate-mode interface and an embedded Roboto font. It detaches its console window at startup and closes on the Escape key."
+platforms = []
+
+[native]
+c = false
+cmake = false

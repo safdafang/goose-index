@@ -1,0 +1,13 @@
+id = "mackenziebowes-gqmd"
+name = "gqmd"
+kind = "app"
+category = "applications"
+tags = ["sqlite", "qmd", "markdown-index", "search-tool", "port"]
+repo = "https://github.com/mackenziebowes/gqmd"
+description = "Reimplements a subset of a markdown search indexer in the Goose language, operating on an existing SQLite database file and trading some features for a much smaller memory footprint."
+platforms = ["linux"]
+
+[native]
+c = false
+cmake = false
+system_libs.linux = ["libsqlite3-dev", "libssl-dev"]

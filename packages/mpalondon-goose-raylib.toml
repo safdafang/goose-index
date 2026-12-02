@@ -1,0 +1,16 @@
+id = "mpalondon-goose-raylib"
+name = "goose-raylib"
+kind = "binding"
+category = "graphics-and-games"
+tags = ["raylib", "graphics", "window", "cmake"]
+repo = "https://github.com/MPALONDON/goose-raylib"
+description = "Goose bindings for the raylib graphics library, with raylib fetched and built from source through CMake. Covers windowing, drawing, shapes, text and textures, and is still in early development."
+platforms = ["linux"]
+
+[import]
+name = "raylib"
+
+[native]
+c = false
+cmake = true
+tools = ["g++", "ninja"]

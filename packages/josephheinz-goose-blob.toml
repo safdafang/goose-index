@@ -1,0 +1,16 @@
+id = "josephheinz-goose-blob"
+name = "goose-blob"
+kind = "binding"
+category = "networking"
+tags = ["object-storage", "s3", "libcurl", "sigv4", "disk"]
+repo = "https://github.com/josephheinz/goose-blob"
+description = "Storage library offering a local filesystem store and a remote bucket store that speaks the S3 API through libcurl, with request signing and checks that keep keys inside their root."
+platforms = []
+
+[import]
+name = "blob"
+
+[native]
+c = true
+cmake = false
+system_libs.linux = ["libcurl4-openssl-dev"]

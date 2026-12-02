@@ -1,0 +1,12 @@
+id = "malotho-naati"
+name = "naati"
+kind = "app"
+category = "applications"
+tags = ["nginx-compatible", "reverse-proxy", "http2", "http3", "web-server"]
+repo = "https://github.com/malotho/naati"
+description = "An NGINX 1.x drop-in replacement server that reads existing nginx.conf files and CLI flags, with io_uring networking and HTTP/1.1, HTTP/2, HTTP/3 and TLS support."
+platforms = []
+
+[native]
+c = false
+cmake = false

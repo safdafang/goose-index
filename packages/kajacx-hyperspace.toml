@@ -1,0 +1,12 @@
+id = "kajacx-hyperspace"
+name = "hyperspace"
+kind = "app"
+category = "graphics-and-games"
+tags = ["experiment", "graphics", "line-rendering", "shaders"]
+repo = "https://github.com/kajacx/hyperspace"
+description = "A small experiment that draws moving line-segment squares in a window through a graphics layer, with its code split into engine, render and shapes modules."
+platforms = []
+
+[native]
+c = false
+cmake = false
