@@ -1,0 +1,16 @@
+id = "munaalaneme-grain-vibecoded-video-and-audio-editor"
+name = "Grain NLE"
+kind = "app"
+category = "applications"
+tags = ["video-editor", "audio-editor", "rust-interop", "dsp", "c-abi"]
+repo = "https://github.com/MunaAlaneme/Grain-Vibecoded-Video-and-Audio-Editor"
+description = "A Rust video and audio non-linear editor with an optional Goose-compiled DSP kernel for gain, mixing and clamping, called through the C ABI with a pure-Rust fallback."
+platforms = []
+
+[native]
+c = false
+cmake = false
+tools = ["cargo"]
+
+[compat]
+skip = "a Rust application whose Goose part is optional and built only with a feature flag"

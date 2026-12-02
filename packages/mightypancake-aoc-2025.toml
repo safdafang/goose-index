@@ -1,0 +1,12 @@
+id = "mightypancake-aoc-2025"
+name = "AOC-2025"
+kind = "learning-resource"
+category = "learning"
+tags = ["advent-of-code", "example", "nix"]
+repo = "https://github.com/MightyPancake/AOC-2025"
+description = "Solutions to the 2025 Advent of Code puzzles, one folder per day, each checked against expected outputs with a justfile runner and a Nix dev shell."
+platforms = []
+
+[native]
+c = false
+cmake = false

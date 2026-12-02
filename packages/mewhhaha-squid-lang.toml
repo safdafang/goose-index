@@ -1,0 +1,15 @@
+id = "mewhhaha-squid-lang"
+name = "squid-lang"
+kind = "app"
+category = "applications"
+tags = ["compiler", "webassembly", "wasm", "ownership", "effects"]
+repo = "https://github.com/mewhhaha/squid-lang"
+description = "A compiler for the Squid language emitting WebAssembly directly, with its compiler source ported to Goose under compiler-goose. Covers ownership checking, effect handlers and packed storage."
+platforms = []
+
+[native]
+c = false
+cmake = false
+
+[compat]
+skip = "a compiler for another language, with the Goose port in a subdirectory"
