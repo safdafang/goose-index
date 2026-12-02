@@ -1,0 +1,12 @@
+id = "vlad-ioan0306-simple-goose-encryption"
+name = "simple-goose-encryption"
+kind = "app"
+category = "applications"
+tags = ["file-encryption", "xor", "stream-cipher", "cli", "base64"]
+repo = "https://github.com/Vlad-Ioan0306/simple-goose-encryption"
+description = "A command-line file encryptor that XORs data with a keystream seeded from a 128-bit random pair plus a per-file nonce, emitting base64 text. Explicitly a teaching demo, not secure for real secrets."
+platforms = []
+
+[native]
+c = false
+cmake = false

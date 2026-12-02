@@ -1,0 +1,13 @@
+id = "sjdsjadjajdjsa-gosling"
+name = "gosling"
+kind = "app"
+category = "applications"
+tags = ["music-player", "raylib", "mpv", "yt-dlp", "native-ui"]
+repo = "https://github.com/sjdsjadjajdjsa/gosling"
+description = "A desktop music player with search, local files and streaming links, drawing its UI through raylib on Linux and Core Graphics on macOS while mpv handles playback."
+platforms = ["linux", "macos"]
+
+[native]
+c = false
+cmake = false
+tools = ["mpv", "yt-dlp"]

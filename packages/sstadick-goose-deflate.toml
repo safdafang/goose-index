@@ -1,0 +1,15 @@
+id = "sstadick-goose-deflate"
+name = "goose-deflate"
+kind = "binding"
+category = "compression-and-archives"
+tags = ["deflate", "gzip", "zlib", "libdeflate", "checksums"]
+repo = "https://github.com/sstadick/goose-deflate"
+description = "Reusable-handle DEFLATE, zlib and gzip compression for Goose, built on vendored libdeflate, with caller-supplied buffers and no per-call allocations. Includes CRC-32 and Adler-32 checksums."
+platforms = []
+
+[import]
+name = "deflate"
+
+[native]
+c = false
+cmake = true

@@ -1,0 +1,17 @@
+id = "sstadick-goose-raylib"
+name = "goose-raylib"
+kind = "binding"
+category = "graphics-and-games"
+tags = ["raylib", "graphics", "games", "raymath", "c-headers"]
+repo = "https://github.com/sstadick/goose-raylib"
+description = "Goose bindings for the raylib graphics library and its raymath helpers, generated from the C headers; value types are packed Goose structs converted to raylib's layout by adapters, with _raw variants for native addresses."
+platforms = []
+
+[import]
+name = "raylib"
+
+[native]
+c = false
+cmake = true
+system_libs.linux = ["libgl1-mesa-dev", "libx11-dev", "libxcursor-dev", "libxi-dev", "libxinerama-dev", "libxrandr-dev"]
+tools = ["python3"]

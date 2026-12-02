@@ -1,0 +1,16 @@
+id = "sstadick-goose-seqair"
+name = "goose-seqair"
+kind = "package"
+category = "encoding-and-serialization"
+tags = ["bam", "sam", "cram", "pileup", "bgzf", "sequencing"]
+repo = "https://github.com/sstadick/goose-seqair"
+description = "Reader and writer for BAM, SAM and CRAM alignment files plus raw pileup columns, with BAI/CSI indexed region queries. Parsing is in Goose, with small C kernels for base packing and rANS decoding."
+platforms = []
+
+[import]
+name = "seqair"
+
+[native]
+c = true
+cmake = false
+tools = ["python3"]

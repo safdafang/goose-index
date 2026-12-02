@@ -1,0 +1,12 @@
+id = "tomberek-nixgoose"
+name = "nixgoose"
+kind = "app"
+category = "applications"
+tags = ["nix", "evaluator", "bytecode-vm", "interpreter", "nix-language"]
+repo = "https://github.com/tomberek/nixgoose"
+description = "A Nix expression evaluator written in Goose, with a bytecode VM, a mark-sweep collector over pooled heaps, and C shims for hashing, TOML and daemon access."
+platforms = []
+
+[native]
+c = false
+cmake = false
