@@ -1,0 +1,15 @@
+id = "rekanalar-goose-semver"
+name = "goose-semver"
+kind = "package"
+category = "encoding-and-serialization"
+tags = ["semver", "versioning", "version-ranges", "sorting"]
+repo = "https://github.com/rekanalar/goose-semver"
+description = "Parses, compares and bumps SemVer 2.0.0 versions, and matches range expressions with a sorting and range-algebra layer that mirrors a JavaScript package's behaviour."
+platforms = []
+
+[import]
+name = "semver"
+
+[native]
+c = false
+cmake = false

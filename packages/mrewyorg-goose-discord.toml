@@ -1,0 +1,18 @@
+id = "mrewyorg-goose-discord"
+name = "goose-discord"
+kind = "package"
+category = "networking"
+tags = ["discord", "gateway", "websocket", "rest", "slash-commands", "openapi"]
+repo = "https://github.com/MrewyOrg/goose-discord"
+description = "Discord API v10 client covering the Gateway, REST and slash commands, with generated models from the OpenAPI spec, sharding, and a gateway thread separate from the handler thread."
+platforms = ["linux", "macos"]
+
+[import]
+name = "discord"
+
+[native]
+c = false
+cmake = true
+system_libs.linux = ["libcurl4-openssl-dev", "libssl-dev", "zlib1g-dev"]
+system_libs.macos = ["curl", "openssl", "zlib"]
+tools = ["python3"]

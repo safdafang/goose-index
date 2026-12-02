@@ -1,0 +1,12 @@
+id = "loclv-agent-ls"
+name = "al"
+kind = "app"
+category = "applications"
+tags = ["ls-replacement", "agents", "cli", "token-cost", "directory-listing"]
+repo = "https://github.com/loclv/agent-ls"
+description = "A directory lister for AI agents that reports size, line count, token estimate and age per entry, with a deterministic table, CSV and JSON output, plus token-saving wrappers for git, grep and ripgrep."
+platforms = []
+
+[native]
+c = true
+cmake = false

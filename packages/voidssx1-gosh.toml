@@ -1,0 +1,15 @@
+id = "voidssx1-gosh"
+name = "gosh"
+kind = "app"
+category = "applications"
+tags = ["shell", "posix", "unix", "line-editor", "c-backend"]
+repo = "https://github.com/voidssx1/gosh"
+description = "An interactive Unix shell with a Goose parser, expander and line editor, delegating process creation, redirection and terminal control to a C POSIX backend. Supports pipelines, here-documents and job control."
+platforms = ["linux"]
+
+[native]
+c = true
+cmake = false
+
+[compat]
+skip = "a tool written in part in C with a shell-specific build; the C backend is compiled through its .build sidecar"

@@ -1,0 +1,13 @@
+id = "mattn-goose-nostr-relay"
+name = "goose-nostr-relay"
+kind = "app"
+category = "applications"
+tags = ["nostr", "nostr-relay", "websocket", "postgresql", "secp256k1"]
+repo = "https://github.com/mattn/goose-nostr-relay"
+description = "A Nostr relay server with its own HTTP/1.1 and WebSocket stack and SHA-256 written in Goose, verifying BIP-340 signatures via libsecp256k1 and storing events in PostgreSQL."
+platforms = []
+
+[native]
+c = true
+cmake = false
+system_libs.linux = ["libpq-dev", "libsecp256k1-dev"]

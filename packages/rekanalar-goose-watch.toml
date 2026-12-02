@@ -1,0 +1,15 @@
+id = "rekanalar-goose-watch"
+name = "goose-watch"
+kind = "package"
+category = "os-and-system"
+tags = ["filesystem", "file-watcher", "inotify", "polling", "glob"]
+repo = "https://github.com/rekanalar/goose-watch"
+description = "Watches a directory tree and reports each change with its path, kind and directory flag, using inotify on Linux and a polling comparison elsewhere. Includes filters, rename pairing and grouped watchers."
+platforms = ["linux", "macos", "windows"]
+
+[import]
+name = "watch"
+
+[native]
+c = true
+cmake = false

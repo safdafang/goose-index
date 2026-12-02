@@ -1,0 +1,15 @@
+id = "rekanalar-goose-pixel"
+name = "goose-pixel"
+kind = "binding"
+category = "encoding-and-serialization"
+tags = ["image", "png", "jpeg", "avif", "webp", "gif"]
+repo = "https://github.com/rekanalar/goose-pixel"
+description = "Reads and writes image formats such as PNG, JPEG, GIF, WebP, TIFF and AVIF by wrapping vendored stb, libwebp, dav1d and libaom code, with EXIF and ICC metadata access."
+platforms = []
+
+[import]
+name = "pixel"
+
+[native]
+c = true
+cmake = false

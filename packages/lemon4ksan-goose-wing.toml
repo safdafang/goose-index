@@ -1,0 +1,16 @@
+id = "lemon4ksan-goose-wing"
+name = "goose-wing"
+kind = "package"
+category = "networking"
+tags = ["http3", "quic", "tls13", "http2", "web-framework"]
+repo = "https://github.com/Lemon4ksan/goose-wing"
+description = "A protocol engine and framework covering the HTTP generations, QUIC and TLS 1.3 in Goose, driven by fixed-capacity buffers and an event loop that can sit on io_uring, epoll, kqueue or RIO."
+platforms = ["linux", "macos", "windows"]
+
+[import]
+name = "wing"
+
+[native]
+c = true
+cmake = false
+system_libs.windows = ["mswsock", "ws2_32"]

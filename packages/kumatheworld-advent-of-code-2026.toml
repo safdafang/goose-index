@@ -1,0 +1,12 @@
+id = "kumatheworld-advent-of-code-2026"
+name = "advent-of-code-2026"
+kind = "app"
+category = "applications"
+tags = ["advent-of-code", "puzzles", "scaffolding", "test-runner"]
+repo = "https://github.com/kumatheworld/advent-of-code-2026"
+description = "Advent of Code 2026 solutions written in Goose, with a driver that scaffolds each day's module, downloads inputs, runs and tests solutions, and submits answers."
+platforms = []
+
+[native]
+c = false
+cmake = false

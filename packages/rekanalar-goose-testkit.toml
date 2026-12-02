@@ -1,0 +1,15 @@
+id = "rekanalar-goose-testkit"
+name = "goose-testkit"
+kind = "package"
+category = "testing"
+tags = ["assert", "test-runner", "fixtures", "sharding", "fuzzing"]
+repo = "https://github.com/rekanalar/goose-testkit"
+description = "Test helpers that record failed checks and keep running, with a summary and a non-zero exit on failure. A generator finds test functions and writes the run, shard and retry options."
+platforms = []
+
+[import]
+name = "testkit"
+
+[native]
+c = false
+cmake = false

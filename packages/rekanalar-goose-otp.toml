@@ -1,0 +1,15 @@
+id = "rekanalar-goose-otp"
+name = "goose-otp"
+kind = "package"
+category = "encoding-and-serialization"
+tags = ["totp", "hotp", "otp", "rfc6238", "qr-code"]
+repo = "https://github.com/rekanalar/goose-otp"
+description = "Computes and checks HOTP and TOTP codes in pure Goose, covering Steam-style codes, otpauth URI parsing and generation, and a built-in QR code and PNG writer."
+platforms = []
+
+[import]
+name = "otp"
+
+[native]
+c = false
+cmake = false

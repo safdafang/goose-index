@@ -1,0 +1,15 @@
+id = "bhare1985-goose-io"
+name = "goose-io"
+kind = "package"
+category = "networking"
+tags = ["stream-io", "event-loop", "contract", "conformance", "in-memory"]
+repo = "https://github.com/BHare1985/goose-io"
+description = "Defines one set of operations that network protocol libraries and event loops can both target, so either side can be swapped. Includes a test-only in-memory loop and a suite that checks an event loop's conformance."
+platforms = ["linux", "macos", "windows"]
+
+[import]
+name = "goose_io"
+
+[native]
+c = false
+cmake = false

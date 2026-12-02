@@ -1,0 +1,12 @@
+id = "arneshbanerjee-goose-physics-lab"
+name = "Rewind (goose-physics-lab)"
+kind = "app"
+category = "applications"
+tags = ["physics", "simulation", "rigid-body", "sandbox", "rewind"]
+repo = "https://github.com/ArneshBanerjee/goose-physics-lab"
+description = "A physics sandbox that records every body each frame so the world can be run backward and resumed from any point, plus a lab of solvers for orbits, gases, fields, mechanics and waves."
+platforms = []
+
+[native]
+c = false
+cmake = false

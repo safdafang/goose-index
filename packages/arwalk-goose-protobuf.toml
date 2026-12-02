@@ -1,0 +1,15 @@
+id = "arwalk-goose-protobuf"
+name = "goose-protobuf"
+kind = "package"
+category = "encoding-and-serialization"
+tags = ["protobuf", "protoc-plugin", "wire-format", "conformance", "codegen"]
+repo = "https://github.com/Arwalk/goose-protobuf"
+description = "Protocol Buffers reader and writer for Goose, with a protoc plugin that generates record types and encode/decode functions for proto2, proto3 and editions, plus well-known types. The plugin itself is written in Goose."
+platforms = []
+
+[import]
+name = "pb_wire"
+
+[native]
+c = true
+cmake = false

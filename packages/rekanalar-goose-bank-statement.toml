@@ -1,0 +1,15 @@
+id = "rekanalar-goose-bank-statement"
+name = "goose-bank-statement"
+kind = "package"
+category = "domain-specific"
+tags = ["bank-statement", "mt940", "camt", "ofx", "qif"]
+repo = "https://github.com/rekanalar/goose-bank-statement"
+description = "Parses and writes bank statement files: SWIFT MT940 and MT942, ISO 20022 camt.052 to camt.054, OFX 1.x and 2.x, and QIF. Uses integer minor units for money and one linear pass per parse."
+platforms = []
+
+[import]
+name = "bank_statement"
+
+[native]
+c = false
+cmake = false

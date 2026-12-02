@@ -1,0 +1,15 @@
+id = "shuklarnav-gander"
+name = "Gander"
+kind = "package"
+category = "os-and-system"
+tags = ["cli", "command-line", "argument-parsing", "subcommands", "typed-dispatch"]
+repo = "https://github.com/ShuklArnav/Gander"
+description = "Argument parser for command-line programs in which subcommands are declared as enum variants, each handler receiving its parsed values by name, with auto-generated help text."
+platforms = []
+
+[import]
+name = "gander"
+
+[native]
+c = false
+cmake = false

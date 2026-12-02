@@ -1,0 +1,13 @@
+id = "innomon-saras"
+name = "saras"
+kind = "tool"
+category = "compilers-and-runtimes"
+tags = ["lean4", "extraction", "aeneas", "verification", "translator"]
+repo = "https://github.com/innomon/saras"
+description = "A compiler written in Lean 4 that extracts verified Lean programs, carried through Aeneas, into Goose source with stack-allocated arrays and in-place mutation recovery."
+platforms = []
+
+[native]
+c = false
+cmake = false
+tools = ["lake"]

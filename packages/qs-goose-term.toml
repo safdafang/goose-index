@@ -1,0 +1,13 @@
+id = "qs-goose-term"
+name = "goose-term"
+kind = "app"
+category = "applications"
+tags = ["terminal-emulator", "gpu", "sdl3", "pty", "vt100"]
+repo = "https://github.com/qs/goose_term"
+description = "A GPU-rendered terminal emulator with tabs, scrollback, kitty-style selection and mouse reporting, built on SDL3 with a small C layer for the PTY."
+platforms = ["linux", "macos"]
+
+[native]
+c = true
+cmake = false
+system_libs.linux = ["build-essential", "libc6-dev", "libx11-dev", "libxcb1-dev", "libxext-dev", "libxi-dev"]

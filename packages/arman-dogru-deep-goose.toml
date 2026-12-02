@@ -1,0 +1,17 @@
+id = "arman-dogru-deep-goose"
+name = "deep-goose"
+kind = "package"
+category = "math-and-science"
+tags = ["machine-learning", "reinforcement-learning", "blas", "neural-network", "openblas"]
+repo = "https://github.com/arman-dogru/deep-goose"
+description = "Experimental CPU-first neural network and Q-learning library with dense layers, SGD and Adam, cross-entropy classification and versioned checkpoints, using optional OpenBLAS GEMM via a small C adapter."
+platforms = ["linux"]
+
+[import]
+name = "deep_goose"
+subdir = "src"
+
+[native]
+c = true
+cmake = false
+system_libs.linux = ["libopenblas-dev"]

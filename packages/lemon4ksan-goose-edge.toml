@@ -1,0 +1,12 @@
+id = "lemon4ksan-goose-edge"
+name = "goose-edge"
+kind = "app"
+category = "applications"
+tags = ["reverse-proxy", "load-balancer", "http3", "quic", "websocket"]
+repo = "https://github.com/Lemon4ksan/goose-edge"
+description = "Edge gateway that proxies TCP and HTTP traffic across several protocol generations, including QUIC-based transport, and provides a management API plus automatic certificate issuance for its listeners."
+platforms = ["linux", "macos", "windows"]
+
+[native]
+c = true
+cmake = false

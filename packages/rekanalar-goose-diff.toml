@@ -1,0 +1,15 @@
+id = "rekanalar-goose-diff"
+name = "goose-diff"
+kind = "package"
+category = "text-and-templates"
+tags = ["diff", "patch", "myers", "unified", "patience-diff"]
+repo = "https://github.com/rekanalar/goose-diff"
+description = "Computes text diffs with several search algorithms, writes unified and context output, and reads and applies multi-file patches. Also offers side-by-side HTML, ndiff hints and JSON/CSS-aware comparison."
+platforms = []
+
+[import]
+name = "diff"
+
+[native]
+c = false
+cmake = false

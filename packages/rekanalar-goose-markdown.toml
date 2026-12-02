@@ -1,0 +1,15 @@
+id = "rekanalar-goose-markdown"
+name = "goose-markdown"
+kind = "package"
+category = "text-and-templates"
+tags = ["markdown", "commonmark", "html", "gfm-extensions"]
+repo = "https://github.com/rekanalar/goose-markdown"
+description = "Renders Markdown to HTML in one pass, covering CommonMark core with opt-in extensions for tables, footnotes, task lists, definition lists and heading attributes. Written in pure Goose with no C code."
+platforms = []
+
+[import]
+name = "markdown"
+
+[native]
+c = false
+cmake = false

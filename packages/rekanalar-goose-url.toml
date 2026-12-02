@@ -1,0 +1,15 @@
+id = "rekanalar-goose-url"
+name = "goose-url"
+kind = "package"
+category = "networking"
+tags = ["url", "rfc3986", "whatwg", "punycode", "query-string"]
+repo = "https://github.com/rekanalar/goose-url"
+description = "Parses, builds and normalizes absolute URLs and resolves references against a base, following RFC 3986 with WHATWG-style normalization as Node applies it. Also covers query editing, form encoding and file: URL conversion."
+platforms = []
+
+[import]
+name = "url"
+
+[native]
+c = false
+cmake = false

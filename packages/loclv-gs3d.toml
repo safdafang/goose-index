@@ -1,0 +1,12 @@
+id = "loclv-gs3d"
+name = "gs3d"
+kind = "app"
+category = "graphics-and-games"
+tags = ["webgpu", "3d-engine", "threejs", "webgl2", "browser"]
+repo = "https://github.com/loclv/gs3d"
+description = "A small 3D engine with a browser build over WebGPU or WebGL2 and a headless CPU reference renderer, plus a Three.js-style JavaScript facade for the supported subset."
+platforms = []
+
+[native]
+c = true
+cmake = false

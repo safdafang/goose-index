@@ -1,0 +1,15 @@
+id = "openfluke-welvet-goose"
+name = "welvet.goose"
+kind = "learning-resource"
+category = "benchmarks"
+tags = ["benchmarks", "quantization", "simd", "avx2", "rust-comparison", "cpp-comparison"]
+repo = "https://github.com/openfluke/welvet.goose"
+description = "A measured report pitting Goose against C++ and Rust on Welvet's dense neural-network kernels: forward passes over 34 storage data types and training updates over 12 arithmetic representations, with matching output hashes."
+platforms = []
+
+[native]
+c = false
+cmake = false
+
+[compat]
+skip = "a written benchmark report with no buildable entry point"

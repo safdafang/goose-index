@@ -1,0 +1,15 @@
+id = "rekanalar-goose-cbor"
+name = "goose-cbor"
+kind = "package"
+category = "encoding-and-serialization"
+tags = ["cbor", "rfc8949", "deterministic", "canonical", "decoder"]
+repo = "https://github.com/rekanalar/goose-cbor"
+description = "Pure-Goose CBOR codec for RFC 8949 that writes preferred-form heads and orders map keys by their bytes, while decoding into a typed tree or piecemeal, with a nesting limit and length checks against hostile input."
+platforms = []
+
+[import]
+name = "cbor"
+
+[native]
+c = false
+cmake = false
