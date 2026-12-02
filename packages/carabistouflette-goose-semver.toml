@@ -1,0 +1,15 @@
+id = "carabistouflette-goose-semver"
+name = "goose-semver"
+kind = "package"
+category = "text-and-templates"
+tags = ["semver", "version", "parser", "requirements", "bounded"]
+repo = "https://github.com/carabistouflette/goose-semver"
+description = "Strict, bounded parser for SemVer 2.0 versions with precedence comparison and caret, tilde and comparator requirement matching. Versions and requirements are length-limited and return owned fields."
+platforms = ["linux"]
+
+[import]
+name = "semver"
+
+[native]
+c = false
+cmake = false

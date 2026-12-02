@@ -1,0 +1,16 @@
+id = "carabistouflette-goose-json"
+name = "goose-json"
+kind = "binding"
+category = "encoding-and-serialization"
+tags = ["json", "serialization", "struct-codec", "reflection", "cmake"]
+repo = "https://github.com/carabistouflette/goose-json"
+description = "Reads JSON into Goose structs and writes them back using compile-time field reflection, with strict required-field checks and input limits. A C native backend handles the heavy parsing and number conversion."
+platforms = ["linux"]
+
+[import]
+name = "json_codec"
+modules = ["json_codec.protocol"]
+
+[native]
+c = false
+cmake = true

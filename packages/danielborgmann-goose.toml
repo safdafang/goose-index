@@ -1,0 +1,16 @@
+id = "danielborgmann-goose"
+name = "goose (danielborgmann's faster-build fork)"
+kind = "fork"
+category = "compilers-and-runtimes"
+tags = ["fork", "parallel-for", "split-build", "compiler", "threads"]
+repo = "https://github.com/danielborgmann/goose"
+description = "A compiler fork that cuts generated C into content-hashed units for faster incremental builds and adds a par for loop with compile-time checked parallel writes."
+platforms = []
+upstream_fork = "Split C builds with content-hashed object caching, faster typechecking, and the par for parallel loop and racy views with shared atomic words."
+
+[native]
+c = false
+cmake = false
+
+[compat]
+skip = "a fork of the compiler"

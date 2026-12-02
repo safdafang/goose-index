@@ -1,0 +1,15 @@
+id = "carabistouflette-goose-time"
+name = "goose-time"
+kind = "package"
+category = "os-and-system"
+tags = ["time", "duration", "rfc3339", "calendar", "timestamp"]
+repo = "https://github.com/carabistouflette/goose-time"
+description = "Pure-Goose durations, Unix timestamps and Gregorian UTC calendar conversion, with checked integer arithmetic and strict timestamp text handling that rejects leap seconds and trailing characters."
+platforms = ["linux", "macos"]
+
+[import]
+name = "time"
+
+[native]
+c = false
+cmake = false

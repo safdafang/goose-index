@@ -1,0 +1,16 @@
+id = "carabistouflette-goose-crypto"
+name = "goose-crypto"
+kind = "binding"
+category = "crypto-and-security"
+tags = ["sha256", "ed25519", "libsodium", "hex", "signatures"]
+repo = "https://github.com/carabistouflette/goose-crypto"
+description = "Bounded SHA-256 with caller-owned streaming state, strict hex encoding and decoding, and detached Ed25519 verification, backed by the system libsodium through a small C layer."
+platforms = ["linux"]
+
+[import]
+name = "crypto"
+
+[native]
+c = false
+cmake = true
+system_libs.linux = ["libsodium-dev", "pkg-config"]

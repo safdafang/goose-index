@@ -1,0 +1,17 @@
+id = "carabistouflette-goose-archive"
+name = "goose-archive"
+kind = "binding"
+category = "compression-and-archives"
+tags = ["tar", "gzip", "libarchive", "zlib", "extraction", "inspection"]
+repo = "https://github.com/carabistouflette/goose-archive"
+description = "Validates and lists or extracts tar.gz archives by calling system libarchive and zlib through a private C adapter, rejecting unsafe paths, links and special files before writing anything."
+platforms = ["linux"]
+
+[import]
+name = "archive"
+
+[native]
+c = false
+cmake = true
+system_libs.linux = ["libarchive-dev", "zlib1g-dev"]
+tools = ["python3"]

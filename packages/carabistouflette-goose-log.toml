@@ -1,0 +1,15 @@
+id = "carabistouflette-goose-log"
+name = "goose-log"
+kind = "package"
+category = "text-and-templates"
+tags = ["logging", "sink", "severity", "escaping"]
+repo = "https://github.com/carabistouflette/goose-log"
+description = "Severity-filtered logger that escapes non-printable bytes into a single output line and passes each finished line to a caller-supplied sink, leaving configuration, buffers and output to the caller."
+platforms = ["linux", "macos"]
+
+[import]
+name = "logger"
+
+[native]
+c = true
+cmake = false

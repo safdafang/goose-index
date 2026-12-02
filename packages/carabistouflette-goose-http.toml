@@ -1,0 +1,17 @@
+id = "carabistouflette-goose-http"
+name = "goose-http"
+kind = "binding"
+category = "networking"
+tags = ["http-client", "libcurl", "tls", "bounded-buffers", "synchronous"]
+repo = "https://github.com/carabistouflette/goose-http"
+description = "A synchronous HTTP client that uses system libcurl through a C adapter, with caller-owned output buffers, body and header limits, and HTTPS required unless explicitly allowed."
+platforms = ["linux"]
+
+[import]
+name = "http"
+
+[native]
+c = false
+cmake = true
+system_libs.linux = ["libcurl4-openssl-dev"]
+tools = ["python3"]

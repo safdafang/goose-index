@@ -1,0 +1,16 @@
+id = "chiefnoah-goose"
+name = "goose (chiefnoah's language server and Nix fork)"
+kind = "fork"
+category = "compilers-and-runtimes"
+tags = ["lsp", "nix", "language-server", "fork"]
+repo = "https://github.com/chiefnoah/goose"
+description = "A fork of the Goose compiler that adds a language server written in Goose along with Nix packages for building the compiler."
+platforms = []
+upstream_fork = "Goose language server written in Goose (tools/lsp) and Nix packages."
+
+[native]
+c = false
+cmake = false
+
+[compat]
+skip = "a fork of the compiler"

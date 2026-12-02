@@ -1,0 +1,15 @@
+id = "carabistouflette-goose-artifact"
+name = "goose-artifact"
+kind = "package"
+category = "crypto-and-security"
+tags = ["signed-download", "ed25519", "staging", "file-publication", "https"]
+repo = "https://github.com/carabistouflette/goose-artifact"
+description = "Verifies an Ed25519-signed metadata file, streams an HTTPS download into private staging with hash checks, and publishes it without overwriting, reporting uncertain rename outcomes separately."
+platforms = ["linux"]
+
+[import]
+name = "artifact"
+
+[native]
+c = false
+cmake = true

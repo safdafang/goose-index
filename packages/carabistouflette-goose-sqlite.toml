@@ -1,0 +1,16 @@
+id = "carabistouflette-goose-sqlite"
+name = "goose-sqlite"
+kind = "binding"
+category = "databases"
+tags = ["sqlite", "prepared-statements", "amalgamation", "c-binding"]
+repo = "https://github.com/carabistouflette/goose-sqlite"
+description = "A SQLite wrapper that links the host's SQLite install; it hands back copies of text and blob columns and tracks handle validity so stale statements are caught rather than reused."
+platforms = ["linux"]
+
+[import]
+name = "sqlite"
+
+[native]
+c = false
+cmake = true
+system_libs.linux = ["libsqlite3-dev"]

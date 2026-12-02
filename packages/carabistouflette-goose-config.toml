@@ -1,0 +1,16 @@
+id = "carabistouflette-goose-config"
+name = "goose-config"
+kind = "package"
+category = "text-and-templates"
+tags = ["config", "settings", "toml", "json", "env-bindings"]
+repo = "https://github.com/carabistouflette/goose-config"
+description = "Typed settings library that parses JSON and TOML into layered stores with range checks and source labels. Reads no files itself; the host application supplies the layers, triggers reloads and decides precedence."
+platforms = []
+
+[import]
+name = "config"
+modules = ["config.toml"]
+
+[native]
+c = false
+cmake = false

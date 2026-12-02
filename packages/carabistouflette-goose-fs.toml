@@ -1,0 +1,16 @@
+id = "carabistouflette-goose-fs"
+name = "goose-fs"
+kind = "binding"
+category = "os-and-system"
+tags = ["filesystem", "files", "linux", "openat2", "bytes"]
+repo = "https://github.com/carabistouflette/goose-fs"
+description = "Lets programs read whole files, list and inspect directories, stream through handles and rename entries, with paths and contents kept as raw bytes and every limit enforced explicitly. It wraps a small C layer for the system calls."
+platforms = ["linux"]
+
+[import]
+name = "fs"
+
+[native]
+c = true
+cmake = false
+system_libs.linux = ["linux-libc-dev"]
