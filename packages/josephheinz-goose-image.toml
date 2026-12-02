@@ -1,0 +1,15 @@
+id = "josephheinz-goose-image"
+name = "goose-image"
+kind = "package"
+category = "encoding-and-serialization"
+tags = ["image", "png", "jpeg", "gif", "codec"]
+repo = "https://github.com/josephheinz/goose-image"
+description = "Decoders for PNG, JPEG and GIF plus JPEG and PNG encoders, a resampler and crop/orientation transforms, with malformed inputs returned as errors rather than crashes."
+platforms = []
+
+[import]
+name = "img"
+
+[native]
+c = false
+cmake = false

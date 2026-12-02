@@ -1,0 +1,15 @@
+id = "immutex-goose-language"
+name = "goose-language"
+kind = "learning-resource"
+category = "learning"
+tags = ["agent-skills", "llm", "examples", "reference", "systems-programming"]
+repo = "https://github.com/immutex/goose-language"
+description = "An agent skill that gives coding models Goose's memory model, syntax and compiler diagnostics, backed by nine example programs checked against the compiler."
+platforms = []
+
+[native]
+c = false
+cmake = false
+
+[compat]
+skip = "a guide and agent skill with example programs, no buildable entry point"

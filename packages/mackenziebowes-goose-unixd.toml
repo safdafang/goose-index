@@ -1,0 +1,16 @@
+id = "mackenziebowes-goose-unixd"
+name = "goose-unixd"
+kind = "package"
+category = "os-and-system"
+tags = ["unix-socket", "systemd", "signalfd", "child-process", "fsync"]
+repo = "https://github.com/mackenziebowes/goose-unixd"
+description = "Libraries for Unix stream listeners, systemd-passed sockets, and signal-driven shutdown, plus child process launching with group-wide kill timeouts and durable journal file writes."
+platforms = ["linux"]
+
+[import]
+name = "unixd"
+modules = ["unixd.spawn", "unixd.journal"]
+
+[native]
+c = false
+cmake = false

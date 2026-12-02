@@ -1,0 +1,15 @@
+id = "josephheinz-goose-unicode"
+name = "goose-unicode"
+kind = "package"
+category = "text-and-templates"
+tags = ["unicode", "utf8proc", "confusables", "percent-encoding", "script-detection"]
+repo = "https://github.com/josephheinz/goose-unicode"
+description = "Bundles the utf8proc C library behind Goose wrappers for code point properties, folding and skeleton keys, plus native UTF-8 checks and URL escaping written in Goose itself."
+platforms = []
+
+[import]
+name = "uni"
+
+[native]
+c = true
+cmake = false

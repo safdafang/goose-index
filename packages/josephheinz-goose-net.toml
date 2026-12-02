@@ -1,0 +1,16 @@
+id = "josephheinz-goose-net"
+name = "goose-net"
+kind = "binding"
+category = "networking"
+tags = ["tcp", "http1", "event-loop", "sockets", "keep-alive"]
+repo = "https://github.com/josephheinz/goose-net"
+description = "Goose library covering raw TCP sockets, a single-threaded poll loop juggling many persistent client links, and a compact request-response web server and client, backed by a C layer for socket calls."
+platforms = ["linux", "macos"]
+
+[import]
+name = "net"
+modules = ["net.http", "net.lifecycle"]
+
+[native]
+c = true
+cmake = false

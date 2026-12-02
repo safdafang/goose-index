@@ -1,0 +1,16 @@
+id = "jon-edward-goose-sqlite"
+name = "goose-sqlite"
+kind = "binding"
+category = "databases"
+tags = ["sqlite", "sql", "amalgamation", "struct-mapping", "compile-time"]
+repo = "https://github.com/jon-edward/goose-sqlite"
+description = "Binds SQLite into Goose with a builder-style statement API, struct-to-row mapping resolved at build time, and helpers for schema creation. Can compile a bundled SQLite copy or use one already installed on the machine."
+platforms = []
+
+[import]
+name = "sqlite"
+
+[native]
+c = true
+cmake = false
+system_libs.linux = ["libsqlite3-dev"]

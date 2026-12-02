@@ -1,0 +1,15 @@
+id = "macho0x-goose-quant"
+name = "goose-quant"
+kind = "package"
+category = "domain-specific"
+tags = ["quantlib", "finance", "derivatives", "pricing", "option-pricing"]
+repo = "https://github.com/Macho0x/goose-quant"
+description = "Finance library that ports QuantLib's date handling, day-count conventions, bond and curve tools and option pricers to Goose, leaving market inputs to the calling program."
+platforms = []
+
+[import]
+name = "quant"
+
+[native]
+c = false
+cmake = false
