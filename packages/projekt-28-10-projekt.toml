@@ -1,0 +1,12 @@
+id = "projekt-28-10-projekt"
+name = "Projekt"
+kind = "app"
+category = "applications"
+tags = ["sieve", "primes", "stdin", "interactive"]
+repo = "https://github.com/Projekt-28-10/Projekt"
+description = "An interactive Goose program that reads a range from standard input, checks each typed number character by character, and lists the primes in the range using a sieve of Eratosthenes."
+platforms = []
+
+[native]
+c = false
+cmake = false

@@ -1,0 +1,16 @@
+id = "robertflorin15-goose-embedded"
+name = "goose-embedded"
+kind = "fork"
+category = "compilers-and-runtimes"
+tags = ["esp32-s3", "embedded", "c-abi", "microcontroller", "esp-idf"]
+repo = "https://github.com/RobertFlorin15/goose-embedded"
+description = "Research into running Goose on ESP32-S3 microcontrollers: a scalar C-ABI subset with a patched runtime, host probes and ESP-IDF build checks. Hardware execution is still unverified."
+platforms = ["linux"]
+upstream_fork = "Scalar C-ABI runtime and ESP32-S3 embedding patches on top of the compiler, with host probes and an ESP-IDF build."
+
+[native]
+c = false
+cmake = false
+
+[compat]
+skip = "a patch set for the compiler targeting embedded hardware"

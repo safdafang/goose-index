@@ -1,0 +1,12 @@
+id = "sco3-dom-json"
+name = "dom-json"
+kind = "app"
+category = "applications"
+tags = ["json", "benchmark", "parser", "streaming", "dom"]
+repo = "https://github.com/sco3/dom-json"
+description = "A benchmark program that parses the same small JSON payload a million times, comparing a dynamic DOM tree against a token-by-token streaming reader, with matching Rust and Go versions."
+platforms = []
+
+[native]
+c = false
+cmake = false

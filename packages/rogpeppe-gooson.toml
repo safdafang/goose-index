@@ -1,0 +1,15 @@
+id = "rogpeppe-gooson"
+name = "gooson"
+kind = "package"
+category = "encoding-and-serialization"
+tags = ["json", "serialization", "binary-format", "index", "zero-copy"]
+repo = "https://github.com/rogpeppe/gooson"
+description = "A JSON value stored as a flat array of tagged items that doubles as its own binary serialization, with repeated keys shared through back-references and an optional index for random access."
+platforms = []
+
+[import]
+name = "gooson"
+
+[native]
+c = false
+cmake = false

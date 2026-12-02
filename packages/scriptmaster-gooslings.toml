@@ -1,0 +1,16 @@
+id = "scriptmaster-gooslings"
+name = "gooslings"
+kind = "learning-resource"
+category = "learning"
+tags = ["exercises", "rustlings", "beginner", "tutorial"]
+repo = "https://github.com/scriptmaster/gooslings"
+description = "A set of broken Goose programs to fix, grouped into 40 topics, with a Python runner that verifies each solution against the compiler and includes reference solutions."
+platforms = ["linux", "macos", "windows"]
+
+[native]
+c = false
+cmake = false
+tools = ["python3"]
+
+[compat]
+skip = "a collection of intentionally broken exercises with no buildable entry point"

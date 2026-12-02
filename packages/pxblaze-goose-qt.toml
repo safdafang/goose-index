@@ -1,0 +1,15 @@
+id = "pxblaze-goose-qt"
+name = "goose-qt"
+kind = "binding"
+category = "graphics-and-games"
+tags = ["qt", "qt6", "gui", "qml", "qtc"]
+repo = "https://github.com/PXblaZe/goose-qt"
+description = "Wraps the qtc C library so Goose programs can drive Qt 6 GUIs, QML front ends, GPU drawing and sockets through opaque handles that turn misuse into error codes rather than faults."
+platforms = []
+
+[import]
+name = "qt"
+
+[native]
+c = false
+cmake = false
