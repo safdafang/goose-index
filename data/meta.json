@@ -1,6 +1,6 @@
 {
  "version": 1,
- "fetched_at": "2026-12-02T07:10:57Z",
+ "fetched_at": "2026-12-02T07:54:17Z",
  "entries": {
   "a55uka-zed-goose": {
    "exists": true,
@@ -22,7 +22,7 @@
    "latest_tag": "v2026.4",
    "tag_count": 5,
    "created": "2026-08-30T21:10:01Z",
-   "stars": 3995,
+   "stars": 3996,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "The Goose Programming Language",
@@ -1183,7 +1183,7 @@
    "archived": false,
    "license": "other",
    "upstream_description": "The Dew programming language and deterministic WasmGC compiler",
-   "last_commit": "2026-12-02T06:04:21Z"
+   "last_commit": "2026-12-02T07:45:31Z"
   },
   "jtenner-goose": {
    "exists": true,
@@ -1514,7 +1514,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Zero-allocation HTTP/1.1, HTTP/2, HTTP/3, QUIC, and TLS 1.3 protocol engine and web framework for the Goose language",
-   "last_commit": "2026-12-02T06:35:31Z",
+   "last_commit": "2026-12-02T07:53:04Z",
    "latest_tag_commit": "92130d6214b8837d36c8f8da5eedf71bc08c62f4"
   },
   "lenstr-project-frontier": {
@@ -1842,7 +1842,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": null,
-   "last_commit": "2026-12-02T06:51:52Z",
+   "last_commit": "2026-12-02T07:19:51Z",
    "latest_tag_commit": "44383fcdbe70fa3b1eada5dfb16b969b5d11674d"
   },
   "mg3994-ideatoapp": {
@@ -2768,6 +2768,20 @@
    "last_commit": "2026-12-01T16:57:52Z",
    "latest_tag_commit": "7df62a13e5250c087cc7621268de250f0b9d1196"
   },
+  "sjdsjadjajdjsa-gosling": {
+   "exists": true,
+   "repo_id": "R_kgDOVox6Og",
+   "default_branch": "main",
+   "latest_tag": "v0.4.1",
+   "tag_count": 5,
+   "created": "2026-11-10T00:50:20Z",
+   "stars": 0,
+   "archived": false,
+   "license": "other",
+   "upstream_description": "A tiny music player that gets out of the way. Goose, raylib and mpv.",
+   "last_commit": "2026-11-10T07:50:40Z",
+   "latest_tag_commit": "1676a5b806b2a1b0253eb52803adcca3289bb8c5"
+  },
   "sorins-asn1goose": {
    "exists": true,
    "repo_id": "R_kgDOVYXKQw",
@@ -2908,6 +2922,118 @@
    "last_commit": "2026-11-29T10:47:39Z",
    "latest_tag_commit": "bb399143866c0c42268f23c8dfda7a447173f93d",
    "canonical_repo": "https://github.com/sstadick/goose-doc"
+  },
+  "sstadick-goose-bgzf": {
+   "exists": true,
+   "repo_id": "R_kgDOVsIl6w",
+   "default_branch": "main",
+   "latest_tag": "v0.1.2",
+   "tag_count": 3,
+   "created": "2026-11-12T16:37:41Z",
+   "stars": 0,
+   "archived": false,
+   "license": "other",
+   "upstream_description": "Seekable BGZF reading and writing for Goose, backed by libdeflate",
+   "last_commit": "2026-11-29T10:47:33Z",
+   "latest_tag_commit": "c5741cbad753a13b4069a882bb772f8dd07e78d7"
+  },
+  "sstadick-goose-bio": {
+   "exists": true,
+   "repo_id": "R_kgDOVpgUIA",
+   "default_branch": "main",
+   "latest_tag": "v0.4.1",
+   "tag_count": 6,
+   "created": "2026-11-10T14:58:22Z",
+   "stars": 0,
+   "archived": false,
+   "license": "other",
+   "upstream_description": "Bioinformatics data structures and parsers for Goose: implicit interval tree, FASTA/FASTQ reader, radix sort",
+   "last_commit": "2026-11-29T10:47:35Z",
+   "latest_tag_commit": "2ba5a65e3d5c840d69b15cbd9019478bdc379b64"
+  },
+  "sstadick-goose-bitvec": {
+   "exists": true,
+   "repo_id": "R_kgDOVsQUyw",
+   "default_branch": "main",
+   "latest_tag": "v0.1.0",
+   "tag_count": 1,
+   "created": "2026-11-12T18:37:01Z",
+   "stars": 0,
+   "archived": false,
+   "license": "other",
+   "upstream_description": "Packed CPU-local bit vectors for Goose",
+   "last_commit": "2026-11-29T10:47:36Z",
+   "latest_tag_commit": "0768d02b3965662efa80e66c9bb43b9bf258bad6"
+  },
+  "sstadick-goose-deflate": {
+   "exists": true,
+   "repo_id": "R_kgDOVq07RA",
+   "default_branch": "main",
+   "latest_tag": "v0.1.0",
+   "tag_count": 1,
+   "created": "2026-11-11T16:03:12Z",
+   "stars": 0,
+   "archived": false,
+   "license": "MIT",
+   "upstream_description": "Fast whole-buffer DEFLATE, zlib, gzip, and checksums for Goose, backed by libdeflate",
+   "last_commit": "2026-11-29T10:47:38Z",
+   "latest_tag_commit": "236ec7d905566af690d5f4583dc43f06ae53f2f7"
+  },
+  "sstadick-goose-perbase": {
+   "exists": true,
+   "repo_id": "R_kgDOVsXlNw",
+   "default_branch": "main",
+   "latest_tag": "v0.1.4",
+   "tag_count": 5,
+   "created": "2026-11-12T20:42:53Z",
+   "stars": 0,
+   "archived": false,
+   "license": "MIT",
+   "upstream_description": "Experimental Goose port of Perbase: parallel base-depth, only-depth and merge-adjacent for indexed BAM/CRAM",
+   "last_commit": "2026-11-29T10:47:46Z",
+   "latest_tag_commit": "e84cc768234f3332237c609fe934178eaf46ebb6"
+  },
+  "sstadick-goose-raylib": {
+   "exists": true,
+   "repo_id": "R_kgDOVrF20Q",
+   "default_branch": "main",
+   "latest_tag": "v0.1.0",
+   "tag_count": 1,
+   "created": "2026-11-11T20:34:35Z",
+   "stars": 0,
+   "archived": false,
+   "license": "MIT",
+   "upstream_description": "Goose bindings for raylib and raymath, with generated c_headers adapters",
+   "last_commit": "2026-11-29T10:47:43Z",
+   "latest_tag_commit": "b6989e4f32bcb6fa35c5b7a0b29354d7dc85458f"
+  },
+  "sstadick-goose-seqair": {
+   "exists": true,
+   "repo_id": "R_kgDOVsIP8Q",
+   "default_branch": "main",
+   "latest_tag": "v0.4.0",
+   "tag_count": 7,
+   "created": "2026-11-12T16:32:55Z",
+   "stars": 0,
+   "archived": false,
+   "license": "other",
+   "upstream_description": "Seqair-style BAM, SAM and CRAM readers, writers and pileups in Goose",
+   "last_commit": "2026-11-29T10:47:44Z",
+   "latest_tag_commit": "f4baea82bed484f2debb7dbcb30b99e87d65e51e"
+  },
+  "sstadick-gooseverse": {
+   "exists": true,
+   "repo_id": "R_kgDOVmhpkQ",
+   "default_branch": "main",
+   "latest_tag": "nightly-2026-11-29-060f03a",
+   "tag_count": 2,
+   "created": "2026-11-07T19:41:37Z",
+   "stars": 0,
+   "archived": false,
+   "license": "MIT",
+   "upstream_description": "Goose packages, runnable examples, and shared development practices",
+   "last_commit": "2026-11-29T10:51:05Z",
+   "latest_tag_commit": "060f03af82f00334969fe7b5effb62e0057cd582"
   },
   "sstadick-goosimd": {
    "exists": true,
@@ -3060,6 +3186,19 @@
    "upstream_description": "A terminal emulator core in Goose, benchmarked against alacritty_terminal and libvterm",
    "last_commit": "2026-10-20T19:09:43Z"
   },
+  "tomberek-nixgoose": {
+   "exists": true,
+   "repo_id": "R_kgDOVjkbDQ",
+   "default_branch": "master",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-11-05T05:38:52Z",
+   "stars": 2,
+   "archived": false,
+   "license": "none",
+   "upstream_description": null,
+   "last_commit": "2026-10-19T15:17:45Z"
+  },
   "vietnt-goose": {
    "exists": true,
    "repo_id": "R_kgDOVLoNBw",
@@ -3074,6 +3213,19 @@
    "last_commit": "2026-10-23T11:35:08Z",
    "latest_tag_commit": "44afc11281b211439113346c6fa064dd7adc0592"
   },
+  "vlad-ioan0306-simple-goose-encryption": {
+   "exists": true,
+   "repo_id": "R_kgDOVySbuQ",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-11-17T21:57:54Z",
+   "stars": 0,
+   "archived": false,
+   "license": "none",
+   "upstream_description": null,
+   "last_commit": "2026-11-18T14:57:19Z"
+  },
   "voidssx1-gosh": {
    "exists": true,
    "repo_id": "R_kgDOVk9m_Q",
@@ -3086,6 +3238,20 @@
    "license": "MIT",
    "upstream_description": "A native Unix shell written in Goose, combining modern interactive features with a POSIX C execution backend.",
    "last_commit": "2026-11-24T10:40:00Z"
+  },
+  "voodoomods-microgoose": {
+   "exists": true,
+   "repo_id": "R_kgDOV_ZrHA",
+   "default_branch": "main",
+   "latest_tag": "v0.1.1",
+   "tag_count": 3,
+   "created": "2026-11-28T16:18:49Z",
+   "stars": 0,
+   "archived": false,
+   "license": "Apache-2.0",
+   "upstream_description": "The embedded development framework for Goose. Native compilation, hardware abstraction, networking, emulation, and firmware deployment for microcontrollers.",
+   "last_commit": "2026-12-02T05:24:40Z",
+   "latest_tag_commit": "69549d771dbfa19c743bb1244b21c6e5504825ff"
   },
   "vpagani-zed-goose": {
    "exists": true,
@@ -3136,7 +3302,7 @@
    "archived": false,
    "license": "none",
    "upstream_description": "Source for teoyujie.org: posts by Yu Jie Teo, built into a static site with Bun.",
-   "last_commit": "2026-12-02T07:02:00Z"
+   "last_commit": "2026-12-02T07:48:49Z"
   },
   "yujieteo-skein": {
    "exists": false

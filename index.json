@@ -2,12 +2,12 @@
  "$schema": "https://safdafang.github.io/goose-index/schema/index.schema.json",
  "format": "goose-index",
  "version": 1,
- "generated_at": "2026-12-02T07:10:57Z",
- "meta_fetched_at": "2026-12-02T07:10:57Z",
+ "generated_at": "2026-12-02T07:54:17Z",
+ "meta_fetched_at": "2026-12-02T07:54:17Z",
  "compat": {
   "goose": "v2026.4",
-  "ran_at": "2026-12-02T07:06:09Z",
-  "run_url": "https://github.com/safdafang/goose-index/actions/runs/46829520018"
+  "ran_at": "2026-12-02T07:19:32Z",
+  "run_url": "https://github.com/safdafang/goose-index/actions/runs/46829993671"
  },
  "site": "https://safdafang.github.io/goose-index/",
  "source": "https://github.com/safdafang/goose-index",
@@ -28,19 +28,19 @@
    "id": "databases",
    "title": "Databases",
    "scope": "Database bindings, drivers and engines.",
-   "count": 3
+   "count": 4
   },
   {
    "id": "compression-and-archives",
    "title": "Compression and archives",
    "scope": "DEFLATE, gzip, zstd and friends; tar and zip.",
-   "count": 7
+   "count": 9
   },
   {
    "id": "encoding-and-serialization",
    "title": "Encoding and serialization",
    "scope": "Data formats: JSON, YAML, ASN.1, binary layouts, bit packing.",
-   "count": 19
+   "count": 20
   },
   {
    "id": "text-and-templates",
@@ -58,7 +58,7 @@
    "id": "graphics-and-games",
    "title": "Graphics, audio and games",
    "scope": "Rendering, windowing, game libraries and their bindings, procedural noise.",
-   "count": 13
+   "count": 14
   },
   {
    "id": "gui-and-terminal",
@@ -70,7 +70,7 @@
    "id": "os-and-system",
    "title": "OS, files and time",
    "scope": "Files and streams, processes, dates and times, command-line arguments, logging to the system.",
-   "count": 12
+   "count": 13
   },
   {
    "id": "language-extensions",
@@ -88,13 +88,13 @@
    "id": "domain-specific",
    "title": "Domain-specific",
    "scope": "Libraries for one field that fits no other category: finance, blockchains, telephony.",
-   "count": 8
+   "count": 9
   },
   {
    "id": "package-management",
    "title": "Build and package management",
    "scope": "Package managers, dependency tools and build-system integrations (Bazel, Nix) for Goose.",
-   "count": 4
+   "count": 5
   },
   {
    "id": "testing",
@@ -130,7 +130,7 @@
    "id": "applications",
    "title": "Applications",
    "scope": "Programs written in Goose: tools, games, servers, simulations.",
-   "count": 58
+   "count": 62
   },
   {
    "id": "benchmarks",
@@ -653,7 +653,7 @@
    "latest_tag": "v0.2.0",
    "tag_count": 2,
    "default_branch": "main",
-   "last_commit": "2026-12-02T06:35:31Z",
+   "last_commit": "2026-12-02T07:53:04Z",
    "created": "2026-11-27T19:17:29Z",
    "stars": 4,
    "license": "Apache-2.0",
@@ -1863,6 +1863,56 @@
    }
   },
   {
+   "id": "sstadick-goose-bitvec",
+   "name": "goose-bitvec",
+   "kind": "package",
+   "category": "databases",
+   "tags": [
+    "bitvec",
+    "bit-vector",
+    "packed-bits",
+    "sparse-iteration"
+   ],
+   "description": "Packed bit vectors stored as contiguous u64 words with zero tail padding, offering range set and test operations and sparse iteration over set bits without testing every bit.",
+   "repo": "https://github.com/sstadick/goose-bitvec",
+   "url": "https://github.com/sstadick/goose-bitvec",
+   "page": "https://safdafang.github.io/goose-index/p/sstadick-goose-bitvec/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.1.0",
+   "tag_count": 1,
+   "default_branch": "main",
+   "last_commit": "2026-11-29T10:47:36Z",
+   "created": "2026-11-12T18:37:01Z",
+   "stars": 0,
+   "license": "other",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "bitvec",
+    "source": "github.com/sstadick/goose-bitvec",
+    "ref": "v0.1.0",
+    "pinned": true,
+    "commit": "0768d02b3965662efa80e66c9bb43b9bf258bad6",
+    "line": "import bitvec from \"github.com/sstadick/goose-bitvec@v0.1.0\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
    "id": "kaitk-goose-postgres",
    "name": "goose-postgres",
    "kind": "package",
@@ -2524,6 +2574,112 @@
     "pinned": false,
     "commit": null,
     "line": "import lz78 from \"github.com/ruslano69/lz78-goose@main\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
+   "id": "sstadick-goose-bgzf",
+   "name": "goose-bgzf",
+   "kind": "binding",
+   "category": "compression-and-archives",
+   "tags": [
+    "bgzf",
+    "gzip",
+    "seekable",
+    "libdeflate",
+    "virtual-offsets"
+   ],
+   "description": "Seekable BGZF reader and writer with BAM-style virtual offsets; framing and buffering are in Goose while per-block compression and validation go through a separate libdeflate package.",
+   "repo": "https://github.com/sstadick/goose-bgzf",
+   "url": "https://github.com/sstadick/goose-bgzf",
+   "page": "https://safdafang.github.io/goose-index/p/sstadick-goose-bgzf/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.1.2",
+   "tag_count": 3,
+   "default_branch": "main",
+   "last_commit": "2026-11-29T10:47:33Z",
+   "created": "2026-11-12T16:37:41Z",
+   "stars": 0,
+   "license": "other",
+   "license_source": "github",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "bgzf",
+    "source": "github.com/sstadick/goose-bgzf",
+    "ref": "v0.1.2",
+    "pinned": true,
+    "commit": "c5741cbad753a13b4069a882bb772f8dd07e78d7",
+    "line": "import bgzf from \"github.com/sstadick/goose-bgzf@v0.1.2\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
+   "id": "sstadick-goose-deflate",
+   "name": "goose-deflate",
+   "kind": "binding",
+   "category": "compression-and-archives",
+   "tags": [
+    "deflate",
+    "gzip",
+    "zlib",
+    "libdeflate",
+    "checksums"
+   ],
+   "description": "Reusable-handle DEFLATE, zlib and gzip compression for Goose, built on vendored libdeflate, with caller-supplied buffers and no per-call allocations. Includes CRC-32 and Adler-32 checksums.",
+   "repo": "https://github.com/sstadick/goose-deflate",
+   "url": "https://github.com/sstadick/goose-deflate",
+   "page": "https://safdafang.github.io/goose-index/p/sstadick-goose-deflate/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.1.0",
+   "tag_count": 1,
+   "default_branch": "main",
+   "last_commit": "2026-11-29T10:47:38Z",
+   "created": "2026-11-11T16:03:12Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": true,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "deflate",
+    "source": "github.com/sstadick/goose-deflate",
+    "ref": "v0.1.0",
+    "pinned": true,
+    "commit": "236ec7d905566af690d5f4583dc43f06ae53f2f7",
+    "line": "import deflate from \"github.com/sstadick/goose-deflate@v0.1.0\";",
     "modules": [],
     "subdir": null
    }
@@ -3276,6 +3432,60 @@
    }
   },
   {
+   "id": "sstadick-goose-seqair",
+   "name": "goose-seqair",
+   "kind": "package",
+   "category": "encoding-and-serialization",
+   "tags": [
+    "bam",
+    "sam",
+    "cram",
+    "pileup",
+    "bgzf",
+    "sequencing"
+   ],
+   "description": "Reader and writer for BAM, SAM and CRAM alignment files plus raw pileup columns, with BAI/CSI indexed region queries. Parsing is in Goose, with small C kernels for base packing and rANS decoding.",
+   "repo": "https://github.com/sstadick/goose-seqair",
+   "url": "https://github.com/sstadick/goose-seqair",
+   "page": "https://safdafang.github.io/goose-index/p/sstadick-goose-seqair/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.4.0",
+   "tag_count": 7,
+   "default_branch": "main",
+   "last_commit": "2026-11-29T10:47:44Z",
+   "created": "2026-11-12T16:32:55Z",
+   "stars": 0,
+   "license": "other",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": [
+     "python3"
+    ]
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "seqair",
+    "source": "github.com/sstadick/goose-seqair",
+    "ref": "v0.4.0",
+    "pinned": true,
+    "commit": "f4baea82bed484f2debb7dbcb30b99e87d65e51e",
+    "line": "import seqair from \"github.com/sstadick/goose-seqair@v0.4.0\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
    "id": "macho0x-goose-toml",
    "name": "goose-toml",
    "kind": "package",
@@ -3528,7 +3738,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:12:45Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:11:25Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:11:16Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "gooson",
@@ -5770,7 +6002,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v1.0.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:12:13Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v1.0.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:11:50Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v1.0.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:11:11Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "qt",
@@ -5862,6 +6116,66 @@
     "pinned": false,
     "commit": null,
     "line": "import raylib from \"github.com/flakesonnix/goose-raylib@main\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
+   "id": "sstadick-goose-raylib",
+   "name": "goose-raylib",
+   "kind": "binding",
+   "category": "graphics-and-games",
+   "tags": [
+    "raylib",
+    "graphics",
+    "games",
+    "raymath",
+    "c-headers"
+   ],
+   "description": "Goose bindings for the raylib graphics library and its raymath helpers, generated from the C headers; value types are packed Goose structs converted to raylib's layout by adapters, with _raw variants for native addresses.",
+   "repo": "https://github.com/sstadick/goose-raylib",
+   "url": "https://github.com/sstadick/goose-raylib",
+   "page": "https://safdafang.github.io/goose-index/p/sstadick-goose-raylib/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.1.0",
+   "tag_count": 1,
+   "default_branch": "main",
+   "last_commit": "2026-11-29T10:47:43Z",
+   "created": "2026-11-11T20:34:35Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": true,
+    "system_libs": {
+     "linux": [
+      "libgl1-mesa-dev",
+      "libx11-dev",
+      "libxcursor-dev",
+      "libxi-dev",
+      "libxinerama-dev",
+      "libxrandr-dev"
+     ],
+     "macos": [],
+     "windows": []
+    },
+    "tools": [
+     "python3"
+    ]
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "raylib",
+    "source": "github.com/sstadick/goose-raylib",
+    "ref": "v0.1.0",
+    "pinned": true,
+    "commit": "b6989e4f32bcb6fa35c5b7a0b29354d7dc85458f",
+    "line": "import raylib from \"github.com/sstadick/goose-raylib@v0.1.0\";",
     "modules": [],
     "subdir": null
    }
@@ -7467,6 +7781,55 @@
    }
   },
   {
+   "id": "voodoomods-microgoose",
+   "name": "microgoose",
+   "kind": "tool",
+   "category": "os-and-system",
+   "tags": [
+    "embedded",
+    "microcontroller",
+    "esp32",
+    "stm32",
+    "firmware"
+   ],
+   "description": "An embedded framework that compiles Goose to C and builds firmware for ESP32 and STM32H7 boards, with hardware bindings for GPIO, ADC, PWM, UART, and WiFi/MQTT networking.",
+   "repo": "https://github.com/voodoomods/microgoose",
+   "url": "https://github.com/voodoomods/microgoose",
+   "page": "https://safdafang.github.io/goose-index/p/voodoomods-microgoose/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.1.1",
+   "tag_count": 3,
+   "default_branch": "main",
+   "last_commit": "2026-12-02T05:24:40Z",
+   "created": "2026-11-28T16:18:49Z",
+   "stars": 0,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": [
+     "platformio",
+     "python3"
+    ]
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
    "id": "kmehltretter82-gdtc",
    "name": "gdtc",
    "kind": "app",
@@ -7964,6 +8327,64 @@
     "commit": "8e10c5b79a31f64b0746add197a6d9b03ba324f3",
     "line": "import bank_statement from \"github.com/rekanalar/goose-bank-statement@v1.0.0\";",
     "modules": [],
+    "subdir": null
+   }
+  },
+  {
+   "id": "sstadick-goose-bio",
+   "name": "goose-bio",
+   "kind": "package",
+   "category": "domain-specific",
+   "tags": [
+    "bioinformatics",
+    "interval-tree",
+    "fasta",
+    "fastq",
+    "radix-sort"
+   ],
+   "description": "Genomics toolkit that indexes intervals for overlap queries, streams sequence records from FASTA and FASTQ files, and random-accesses bases from indexed reference files compressed with BGZF.",
+   "repo": "https://github.com/sstadick/goose-bio",
+   "url": "https://github.com/sstadick/goose-bio",
+   "page": "https://safdafang.github.io/goose-index/p/sstadick-goose-bio/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.4.1",
+   "tag_count": 6,
+   "default_branch": "main",
+   "last_commit": "2026-11-29T10:47:35Z",
+   "created": "2026-11-10T14:58:22Z",
+   "stars": 0,
+   "license": "other",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "bio",
+    "source": "github.com/sstadick/goose-bio",
+    "ref": "v0.4.1",
+    "pinned": true,
+    "commit": "2ba5a65e3d5c840d69b15cbd9019478bdc379b64",
+    "line": "import bio from \"github.com/sstadick/goose-bio@v0.4.1\";",
+    "modules": [
+     "iitree",
+     "lapper",
+     "fastx",
+     "faidx",
+     "radix_sort",
+     "bed"
+    ],
     "subdir": null
    }
   },
@@ -8637,6 +9058,51 @@
      "ran_at": "2026-12-02T06:51:59Z"
     }
    },
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "sstadick-gooseverse",
+   "name": "gooseverse",
+   "kind": "tool",
+   "category": "package-management",
+   "tags": [
+    "workspace",
+    "pixi",
+    "multi-repo",
+    "documentation",
+    "test-runner",
+    "api-docs"
+   ],
+   "description": "A pixi workspace that clones, syncs and tests a family of independent Goose packages together, builds a searchable documentation site from their guides, and tags the revision combinations that passed.",
+   "repo": "https://github.com/sstadick/gooseverse",
+   "url": "https://github.com/sstadick/gooseverse",
+   "page": "https://safdafang.github.io/goose-index/p/sstadick-gooseverse/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "nightly-2026-11-29-060f03a",
+   "tag_count": 2,
+   "default_branch": "main",
+   "last_commit": "2026-11-29T10:51:05Z",
+   "created": "2026-11-07T19:41:37Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": [
+     "pixi"
+    ]
+   },
+   "upstream_fork": null,
+   "compat": null,
    "requires": [],
    "import": null
   },
@@ -9893,7 +10359,26 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "an editor extension",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:12:13Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "an editor extension",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:11:50Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "an editor extension",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:11:11Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -9934,7 +10419,26 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "an editor extension",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:08:53Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "an editor extension",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:07:53Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "an editor extension",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:07:23Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -10219,7 +10723,26 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "a compiler from another language to Goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:12:13Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "a compiler from another language to Goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:11:50Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "a compiler from another language to Goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:11:11Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -10245,7 +10768,7 @@
    "default_branch": "master",
    "last_commit": "2026-12-02T06:42:30Z",
    "created": "2026-08-30T21:10:01Z",
-   "stars": 3995,
+   "stars": 3996,
    "license": "Apache-2.0",
    "license_source": "github",
    "platforms": [
@@ -10682,7 +11205,7 @@
    "latest_tag": null,
    "tag_count": 0,
    "default_branch": "master",
-   "last_commit": "2026-12-02T06:04:21Z",
+   "last_commit": "2026-12-02T07:45:31Z",
    "created": "2025-02-20T12:21:30Z",
    "stars": 0,
    "license": "other",
@@ -11247,7 +11770,26 @@
     "tools": []
    },
    "upstream_fork": "Scalar C-ABI runtime and ESP32-S3 embedding patches on top of the compiler, with host probes and an ESP-IDF build.",
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "a patch set for the compiler targeting embedded hardware",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:12:24Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "a patch set for the compiler targeting embedded hardware",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:11:20Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "a patch set for the compiler targeting embedded hardware",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:10:57Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -11896,7 +12438,26 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "a desktop browser needing Windows and the WebView2 runtime",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:12:13Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "a desktop browser needing Windows and the WebView2 runtime",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:11:50Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "a desktop browser needing Windows and the WebView2 runtime",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:11:11Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -12213,7 +12774,32 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "entry": "main.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:12:26Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "entry": "main.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:11:24Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "entry": "main.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:11:11Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -12442,7 +13028,26 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "a project with a separate Elysia frontend and a vendored C dependency; not a library",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:12:24Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "a project with a separate Elysia frontend and a vendored C dependency; not a library",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:11:20Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "a project with a separate Elysia frontend and a vendored C dependency; not a library",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:10:57Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -12870,6 +13475,52 @@
      "ran_at": "2026-12-02T06:52:24Z"
     }
    },
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "sstadick-goose-perbase",
+   "name": "goose-perbase",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "bam",
+    "cram",
+    "sequencing",
+    "depth",
+    "htslib-free"
+   ],
+   "description": "A command-line tool that computes per-base read depth from indexed BAM or CRAM files, with TSV or BGZF output, written in Goose with a small C adapter for BGZF decompression.",
+   "repo": "https://github.com/sstadick/goose-perbase",
+   "url": "https://github.com/sstadick/goose-perbase",
+   "page": "https://safdafang.github.io/goose-index/p/sstadick-goose-perbase/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.1.4",
+   "tag_count": 5,
+   "default_branch": "main",
+   "last_commit": "2026-11-29T10:47:46Z",
+   "created": "2026-11-12T20:42:53Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [
+    "linux"
+   ],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": [
+     "python3"
+    ]
+   },
+   "upstream_fork": null,
+   "compat": null,
    "requires": [],
    "import": null
   },
@@ -13793,6 +14444,54 @@
    "import": null
   },
   {
+   "id": "sjdsjadjajdjsa-gosling",
+   "name": "gosling",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "music-player",
+    "raylib",
+    "mpv",
+    "yt-dlp",
+    "native-ui"
+   ],
+   "description": "A desktop music player with search, local files and streaming links, drawing its UI through raylib on Linux and Core Graphics on macOS while mpv handles playback.",
+   "repo": "https://github.com/sjdsjadjajdjsa/gosling",
+   "url": "https://github.com/sjdsjadjajdjsa/gosling",
+   "page": "https://safdafang.github.io/goose-index/p/sjdsjadjajdjsa-gosling/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.4.1",
+   "tag_count": 5,
+   "default_branch": "main",
+   "last_commit": "2026-11-10T07:50:40Z",
+   "created": "2026-11-10T00:50:20Z",
+   "stars": 0,
+   "license": "other",
+   "license_source": "github",
+   "platforms": [
+    "linux",
+    "macos"
+   ],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": [
+     "mpv",
+     "yt-dlp"
+    ]
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
    "id": "munaalaneme-grain-vibecoded-video-and-audio-editor",
    "name": "Grain NLE",
    "kind": "app",
@@ -13832,7 +14531,26 @@
     ]
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "a Rust application whose Goose part is optional and built only with a feature flag",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:19:22Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "a Rust application whose Goose part is optional and built only with a feature flag",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:07:57Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "a Rust application whose Goose part is optional and built only with a feature flag",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:07:40Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -14142,7 +14860,32 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "entry": "rock_paper_scissors.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:08:52Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "entry": "rock_paper_scissors.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:08:07Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "entry": "rock_paper_scissors.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:07:45Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -14461,6 +15204,48 @@
    "import": null
   },
   {
+   "id": "tomberek-nixgoose",
+   "name": "nixgoose",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "nix",
+    "evaluator",
+    "bytecode-vm",
+    "interpreter",
+    "nix-language"
+   ],
+   "description": "A Nix expression evaluator written in Goose, with a bytecode VM, a mark-sweep collector over pooled heaps, and C shims for hashing, TOML and daemon access.",
+   "repo": "https://github.com/tomberek/nixgoose",
+   "url": "https://github.com/tomberek/nixgoose",
+   "page": "https://safdafang.github.io/goose-index/p/tomberek-nixgoose/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "master",
+   "last_commit": "2026-10-19T15:17:45Z",
+   "created": "2026-11-05T05:38:52Z",
+   "stars": 2,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
    "id": "n19htfall-octodot",
    "name": "OctoDot",
    "kind": "app",
@@ -14502,7 +15287,26 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "a macOS input method app with an IME host, which cannot be checked by a headless compile",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:08:52Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "a macOS input method app with an IME host, which cannot be checked by a headless compile",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:08:07Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "a macOS input method app with an IME host, which cannot be checked by a headless compile",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:07:45Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -14607,7 +15411,32 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "entry": "Języki/Goose/sito.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:12:44Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "entry": "Języki/Goose/sito.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:11:24Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "entry": "Języki/Goose/sito.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:11:15Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -14818,6 +15647,48 @@
    "import": null
   },
   {
+   "id": "vlad-ioan0306-simple-goose-encryption",
+   "name": "simple-goose-encryption",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "file-encryption",
+    "xor",
+    "stream-cipher",
+    "cli",
+    "base64"
+   ],
+   "description": "A command-line file encryptor that XORs data with a keystream seeded from a 128-bit random pair plus a per-file nonce, emitting base64 text. Explicitly a teaching demo, not secure for real secrets.",
+   "repo": "https://github.com/Vlad-Ioan0306/simple-goose-encryption",
+   "url": "https://github.com/Vlad-Ioan0306/simple-goose-encryption",
+   "page": "https://safdafang.github.io/goose-index/p/vlad-ioan0306-simple-goose-encryption/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-11-18T14:57:19Z",
+   "created": "2026-11-17T21:57:54Z",
+   "stars": 0,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
    "id": "yujieteo-site",
    "name": "site",
    "kind": "app",
@@ -14837,7 +15708,7 @@
    "latest_tag": null,
    "tag_count": 0,
    "default_branch": "main",
-   "last_commit": "2026-12-02T07:02:00Z",
+   "last_commit": "2026-12-02T07:48:49Z",
    "created": "2026-11-08T09:17:48Z",
    "stars": 0,
    "license": "none",
@@ -14918,7 +15789,26 @@
     ]
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "a web site whose Goose demos need a Cloudflare build pipeline, not a standalone buildable program",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:08:53Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "a web site whose Goose demos need a Cloudflare build pipeline, not a standalone buildable program",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:07:53Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "a web site whose Goose demos need a Cloudflare build pipeline, not a standalone buildable program",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:07:23Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -15012,7 +15902,7 @@
    "latest_tag": "v0.8.2",
    "tag_count": 11,
    "default_branch": "main",
-   "last_commit": "2026-12-02T06:51:52Z",
+   "last_commit": "2026-12-02T07:19:51Z",
    "created": "2026-09-24T17:55:57Z",
    "stars": 0,
    "license": "MIT",
@@ -15029,7 +15919,26 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "a compiler for another language, with the Goose port in a subdirectory",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:08:53Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "a compiler for another language, with the Goose port in a subdirectory",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:07:53Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "a compiler for another language, with the Goose port in a subdirectory",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:07:23Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -15149,7 +16058,32 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.1.1",
+     "stage": "build",
+     "entry": "zoo.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:19:22Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.1.1",
+     "stage": "build",
+     "entry": "zoo.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:07:57Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.1.1",
+     "stage": "build",
+     "entry": "zoo.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:07:40Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -15956,7 +16890,26 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "a learning resource is not built",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:08:53Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "a learning resource is not built",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:07:53Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "a learning resource is not built",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:07:23Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -16601,7 +17554,26 @@
     ]
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "a collection of intentionally broken exercises with no buildable entry point",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:12:26Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "a collection of intentionally broken exercises with no buildable entry point",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:11:24Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "a collection of intentionally broken exercises with no buildable entry point",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:11:11Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -16643,7 +17615,26 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "a learning resource is not built",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:12:45Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "a learning resource is not built",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:11:25Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "a learning resource is not built",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T07:11:16Z"
+    }
+   },
    "requires": [],
    "import": null
   },
