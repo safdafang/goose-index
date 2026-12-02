@@ -1,0 +1,15 @@
+id = "cilie23-can-anything-beat-c"
+name = "can-anything-beat-c"
+kind = "learning-resource"
+category = "benchmarks"
+tags = ["benchmark", "nbody", "hashmap", "quicksort", "c-comparison"]
+repo = "https://github.com/CIlie23/can-anything-beat-c"
+description = "A benchmark suite pitting C implementations against Goose, Rust, Go and Zig on classic workloads such as n-body, hash maps, sorting and binary trees, run on pinned compiler builds."
+platforms = []
+
+[native]
+c = false
+cmake = false
+
+[compat]
+skip = "a benchmark comparison with multiple languages and scripts, not a single buildable Goose package"

@@ -1,0 +1,12 @@
+id = "dadyutenga-research"
+name = "goose-epoll-xeonfx"
+kind = "app"
+category = "applications"
+tags = ["http-server", "postgres", "epoll", "benchmark", "realworld"]
+repo = "https://github.com/dadyutenga/research"
+description = "A Conduit-style blog API server written in Goose for the multicore benchmark, speaking Postgres's wire protocol directly and using an epoll event loop with per-thread arenas."
+platforms = []
+
+[native]
+c = false
+cmake = false
