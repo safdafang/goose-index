@@ -1,0 +1,15 @@
+id = "scriptmaster-goose-zed-hiliter"
+name = "goose-zed-hiliter"
+kind = "editor"
+category = "editor-support"
+tags = ["zed", "tree-sitter", "highlighting", "themes"]
+repo = "https://github.com/scriptmaster/goose-zed-hiliter"
+description = "A Zed extension that adds Goose syntax highlighting, built from a tree-sitter grammar, plus an optional pair of light and dark color themes."
+platforms = []
+
+[native]
+c = false
+cmake = false
+
+[compat]
+skip = "an editor extension"

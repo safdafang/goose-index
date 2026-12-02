@@ -1,0 +1,15 @@
+id = "scriptmaster-dotgoose"
+name = "dotgoose"
+kind = "tool"
+category = "compilers-and-runtimes"
+tags = ["csharp", "translator", "transpiler", "aspnet"]
+repo = "https://github.com/scriptmaster/dotgoose"
+description = "A translator that converts single C# files into readable Goose source, with a spec defining the mapping and a small Goose library for .NET-compatible integer and string behavior."
+platforms = ["linux"]
+
+[native]
+c = false
+cmake = false
+
+[compat]
+skip = "a compiler from another language to Goose"

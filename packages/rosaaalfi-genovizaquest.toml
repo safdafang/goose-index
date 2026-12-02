@@ -1,0 +1,15 @@
+id = "rosaaalfi-genovizaquest"
+name = "GenovizaQuest"
+kind = "app"
+category = "applications"
+tags = ["http-server", "argon2", "top-up", "sockets", "libc"]
+repo = "https://github.com/Rosaaalfi/GenovizaQuest"
+description = "A top-up service backend in Goose: a single-threaded HTTP/1.1 server over libc sockets with a JSON-snapshot store, argon2 password hashing compiled from vendored C, and an Elysia frontend proxying to it."
+platforms = []
+
+[native]
+c = true
+cmake = false
+
+[compat]
+skip = "a project with a separate Elysia frontend and a vendored C dependency; not a library"

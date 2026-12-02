@@ -1,0 +1,12 @@
+id = "satyaprakashere-homework"
+name = "homework (goose examples)"
+kind = "learning-resource"
+category = "learning"
+tags = ["examples", "tutorial", "data-structures", "interpreter", "games"]
+repo = "https://github.com/satyaprakashere/homework"
+description = "A set of 33 example programs in the goose directory of a multi-language study repo, covering a bytecode VM, a binary search tree, a calculator, sorting, and a few small games and renderers."
+platforms = []
+
+[native]
+c = false
+cmake = false

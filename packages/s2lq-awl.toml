@@ -1,0 +1,15 @@
+id = "s2lq-awl"
+name = "Awl"
+kind = "app"
+category = "applications"
+tags = ["browser", "windows", "webview2", "keyboard", "tui"]
+repo = "https://github.com/s2lq/Awl"
+description = "A keyboard-driven web browser for Windows whose tab, pane and key logic is written in Goose, with the rendering delegated to WebView2 through a small C platform layer."
+platforms = ["windows"]
+
+[native]
+c = false
+cmake = false
+
+[compat]
+skip = "a desktop browser needing Windows and the WebView2 runtime"
