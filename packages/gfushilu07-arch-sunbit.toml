@@ -1,0 +1,16 @@
+id = "gfushilu07-arch-sunbit"
+name = "sunbit (Goose-derived language)"
+kind = "fork"
+category = "compilers-and-runtimes"
+tags = ["compiler", "fork", "cmake", "package-manager", "stdlib"]
+repo = "https://github.com/gfushilu07-arch/sunbit"
+description = "A compiler derived from Goose that ships as the `bit` command, still accepts `.goose` sources and keeps a `goose` compatibility command. It adds its own package manager, toolchain releases and standard-library layout."
+platforms = ["linux", "macos", "windows"]
+upstream_fork = "Renames the Goose compiler to `bit`, adds a Sunbit source-package system, and ships its own toolchain releases with a `goose` compatibility command."
+
+[native]
+c = true
+cmake = true
+
+[compat]
+skip = "a fork of the compiler"
