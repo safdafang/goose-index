@@ -49,8 +49,10 @@ GitHub description or the README fail it) and sends problems back once.
   produce a valid entry, `deepseek/deepseek-v4.1-flash-1017` judges it again. Both were picked on
   2026-12-01 by judging 86 repositories whose answer was known; a run costs a few cents.
 - The entries it is sure of go into one pull request labelled `scout`, after `validate.py` and a site build
-  pass, and the build test is started on its branch. Nothing is published until a person merges it: fix or
-  delete any file first.
+  pass, and the scout merges it itself, then starts the build test and the site build on main. A failed
+  build does not hold an entry back: the index lists it, marked as failing. Set the repository variable
+  `SCOUT_REVIEW` to `true` to leave the pull request open for a person instead. To fix a description or
+  drop an entry after the merge, edit or delete its file on main.
 - The rest go into an issue labelled `scout`: the doubtful ones with the model's reasoning and a draft
   entry, and the ones it excluded, folded away, in case it got one wrong.
 

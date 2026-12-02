@@ -2,7 +2,9 @@ name: scout
 
 # Once a week: look for Goose projects that appeared since the last look, have a model judge them
 # (scripts/judge.py), open a pull request with the entries it is sure of and an issue with the rest.
-# Nothing reaches the index until a person merges the pull request. Without the OPENROUTER_API_KEY
+# Once validate.py passes, the scout merges that pull request itself; set the repository variable
+# SCOUT_REVIEW to true to leave it open for a person instead. The build test does not gate the merge:
+# an entry that fails to build is still listed, marked as failing. Without the OPENROUTER_API_KEY
 # secret, the issue lists every candidate with a draft, as before.
 
 on:
@@ -91,6 +93,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           IDS: ${{ steps.judge.outputs.included }}
           N: ${{ steps.judge.outputs.n_included }}
+          AUTO: ${{ vars.SCOUT_REVIEW != 'true' }}
         run: |
           gh label create scout --color 5E8C61 --description "New projects found by the weekly scout" 2>/dev/null || true
           branch="scout/$(date -u +%F)-$GITHUB_RUN_ID"
@@ -101,17 +104,42 @@ jobs:
           git push origin "$branch"
           git switch main
           echo "branch=$branch" >> "$GITHUB_OUTPUT"
+          merged=
           if url=$(gh pr create --base main --head "$branch" --label scout --body-file "$RUNNER_TEMP/pr.md" \
                      --title "Scout: $N new $noun"); then
             echo "url=$url" >> "$GITHUB_OUTPUT"
+            if [ "$AUTO" = true ]; then
+              if gh pr merge "$url" --squash --delete-branch; then merged=1
+              else echo "::warning::could not merge $url; merge it by hand"; fi
+            fi
           else
             # Settings > Actions > General > "Allow GitHub Actions to create and approve pull requests" is off
             url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/compare/main...$branch?expand=1"
-            echo "::warning::could not open the pull request; open it from $url"
-            echo "compare=$url" >> "$GITHUB_OUTPUT"
+            if [ "$AUTO" = true ]; then
+              # no pull request to merge: put the commit on main directly
+              git fetch -q origin main
+              if git rebase -q origin/main "$branch" && git push origin "$branch:main"; then
+                merged=1
+                git push -q origin --delete "$branch" || true
+              else
+                git rebase --abort 2>/dev/null || true
+                echo "::warning::could not add the entries to main; open the pull request from $url"
+                echo "compare=$url" >> "$GITHUB_OUTPUT"
+              fi
+              git switch -q main
+            else
+              echo "::warning::could not open the pull request; open it from $url"
+              echo "compare=$url" >> "$GITHUB_OUTPUT"
+            fi
           fi
-          # a pull request opened with this token starts no workflow, so start the build test here
-          gh workflow run compat.yml --ref "$branch" -f only="$IDS" || echo "::warning::could not start the build test"
+          echo "merged=$merged" >> "$GITHUB_OUTPUT"
+          # a merge or pull request made with this token starts no workflow, so start them here
+          if [ -n "$merged" ]; then
+            gh workflow run compat.yml --ref main -f only="$IDS" || echo "::warning::could not start the build test"
+            gh workflow run update.yml --ref main || echo "::warning::could not start the site build"
+          else
+            gh workflow run compat.yml --ref "$branch" -f only="$IDS" || echo "::warning::could not start the build test"
+          fi
 
       - name: Open an issue
         id: issue
@@ -127,6 +155,7 @@ jobs:
           ISSUE: ${{ steps.judge.outputs.issue }}
           PR_URL: ${{ steps.pr.outputs.url }}
           COMPARE: ${{ steps.pr.outputs.compare }}
+          MERGED: ${{ steps.pr.outputs.merged }}
           N: ${{ steps.judge.outputs.n_included }}
         run: |
           gh label create scout --color 5E8C61 --description "New projects found by the weekly scout" 2>/dev/null || true
@@ -136,7 +165,8 @@ jobs:
           elif [ -n "$ISSUE" ]; then
             body="$RUNNER_TEMP/issue-full.md"
             {
-              if [ -n "$PR_URL" ]; then echo "Pull request with the $N entries the model is sure of: $PR_URL"; echo; fi
+              if [ -n "$MERGED" ]; then echo "The $N entries the model is sure of were added: ${PR_URL:-see main}"; echo
+              elif [ -n "$PR_URL" ]; then echo "Pull request with the $N entries the model is sure of: $PR_URL"; echo; fi
               if [ -n "$COMPARE" ]; then echo "The $N entries the model is sure of are on a branch: [open the pull request]($COMPARE)"; echo; fi
               cat "$RUNNER_TEMP/issue.md"
             } > "$body"

@@ -498,56 +498,88 @@ def plain(text, limit=600):
     return re.sub(r"#(?=\d)", "#​", text)
 
 
+# GitHub refuses a pull request or issue body over 65536 characters; the workflow adds a line or two
+BODY_LIMIT = 60000
+
+
+def fit(parts, budget):
+    """The leading parts that fit in budget characters, and how many did not."""
+    kept, used = [], 0
+    for i, part in enumerate(parts):
+        if used + len(part) + 1 > budget:
+            return kept, len(parts) - i
+        kept.append(part)
+        used += len(part) + 1
+    return kept, 0
+
+
 def pr_body(results, run_url):
     inc = [r for r in results if r["decision"] == "include"]
     cost = sum(r["usd"] for r in results)
-    out = [f"{len(inc)} {'entry' if len(inc) == 1 else 'entries'} found by the weekly scout and judged to be Goose "
-           f"projects by `{MODEL}`" + (f" (doubtful cases re-judged by `{ESCALATE}`)" if ESCALATE else "") + ".",
-           "",
-           "Read each file: fix a description or a category you disagree with, delete a file that does not belong, "
-           "then merge. `validate.py` passed in the scout run; the build test is started on this branch "
-           "and shows up in the checks.",
-           "", f"Cost of this run: ${cost:.3f}." + (f" [Run]({run_url})" if run_url else ""), "",
-           "| Entry | Kind | Category | Confidence | Model |", "|---|---|---|---|---|"]
+    head = [f"{len(inc)} {'entry' if len(inc) == 1 else 'entries'} found by the weekly scout and judged to be Goose "
+            f"projects by `{MODEL}`" + (f" (doubtful cases re-judged by `{ESCALATE}`)" if ESCALATE else "") + ".",
+            "",
+            "`validate.py` passed in the scout run. The scout merges this itself unless the repository variable "
+            "`SCOUT_REVIEW` is `true`; to fix a description or a category, or to drop an entry, edit or delete "
+            "`packages/<id>.toml` on main. The build test runs after the merge.",
+            "", f"Cost of this run: ${cost:.3f}." + (f" [Run]({run_url})" if run_url else ""), "",
+            "| Entry | Kind | Category | Confidence | Model |", "|---|---|---|---|---|"]
     for r in inc:
         e = r["entry"]
-        out.append(f"| [{r['repo']}](https://github.com/{r['repo']}) | {e['kind']} | {e['category']} | "
-                   f"{r['confidence']} | `{r['model']}` |")
-    for r in inc:
-        out += ["", f"### {r['repo']}", "", f"**Evidence:** {plain(r.get('evidence_summary'))}", "",
-                f"**Reasoning:** {plain(r.get('reasoning'))}"]
-    return "\n".join(out) + "\n"
+        head.append(f"| [{r['repo']}](https://github.com/{r['repo']}) | {e['kind']} | {e['category']} | "
+                    f"{r['confidence']} | `{r['model']}` |")
+    text = "\n".join(head)
+    notes = [f"\n### {r['repo']}\n\n**Evidence:** {plain(r.get('evidence_summary'))}\n\n"
+             f"**Reasoning:** {plain(r.get('reasoning'))}" for r in inc]
+    kept, dropped = fit(notes, BODY_LIMIT - len(text) - 300)
+    out = [text] + kept
+    if dropped:
+        out.append(f"\n_{dropped} more left out to stay under GitHub's size limit: every model's reasoning is in "
+                   f"`judged.json` in the run's artifacts._")
+    return "\n".join(out)[:BODY_LIMIT] + "\n"
 
 
 def issue_body(results, records, run_url, since):
     review = [r for r in results if r["decision"] == "review"]
     excl = [r for r in results if r["decision"] == "exclude"]
     inc = [r for r in results if r["decision"] == "include"]
-    out = [f"The scout found {len(results)} candidates since {since}. A model judged them: "
-           f"{len(inc)} proposed in a pull request, {len(review)} left for a person below, "
-           f"{len(excl)} excluded (listed at the end, in case it got one wrong).", ""]
+    head = [f"The scout found {len(results)} candidates since {since}. A model judged them: "
+            f"{len(inc)} added through a pull request, {len(review)} left for a person below, "
+            f"{len(excl)} excluded (listed at the end, in case it got one wrong).", ""]
+    tail = [f"[Run]({run_url}) · cost ${sum(r['usd'] for r in results):.3f}"] if run_url else []
+    budget = BODY_LIMIT - len("\n".join(head + tail)) - 600
+    out = list(head)
     if review:
         out += ["## To judge", "",
                 "For each one that belongs, add the draft as `packages/<id>.toml` (check every field) in a pull "
                 "request. Do nothing for one that does not: it will not be reported again.", ""]
+        blocks = []
         for r in review:
             rec = records.get(r["repo"].lower(), {})
-            stars = rec.get("stars")
-            out.append(f"- [ ] **[{r['repo']}](https://github.com/{r['repo']})** · ★{stars} · "
-                       f"model: {r.get('verdict')} ({r.get('confidence')})")
-            out.append(f"  {plain(r.get('reasoning'), 400)}")
+            lines = [f"- [ ] **[{r['repo']}](https://github.com/{r['repo']})** · ★{rec.get('stars')} · "
+                     f"model: {r.get('verdict')} ({r.get('confidence')})",
+                     f"  {plain(r.get('reasoning'), 400)}"]
             if r.get("entry"):
-                out += ["  <details><summary>Draft entry</summary>", "", "~~~~toml",
-                        toml_entry(r["entry"]).replace("~~~~", "~ ~ ~ ~").strip(), "~~~~", "", "  </details>"]
+                lines += ["  <details><summary>Draft entry</summary>", "", "~~~~toml",
+                          toml_entry(r["entry"]).replace("~~~~", "~ ~ ~ ~").strip(), "~~~~", "", "  </details>"]
+            blocks.append("\n".join(lines))
+        kept, dropped = fit(blocks, budget)
+        budget -= sum(len(b) + 1 for b in kept)
+        out += kept
+        if dropped:
+            out += ["", f"_{dropped} more to judge did not fit here: they are in `judged.json` in the run's "
+                        f"artifacts, with decision `review`._"]
     if excl:
-        out += ["", f"<details><summary>Excluded by the model ({len(excl)})</summary>", ""]
-        for r in excl:
-            out.append(f"- [{r['repo']}](https://github.com/{r['repo']}) · {r.get('exclude_kind')} · "
-                       f"{plain(r.get('reasoning'), 220)}")
+        lines = [f"- [{r['repo']}](https://github.com/{r['repo']}) · {r.get('exclude_kind')} · "
+                 f"{plain(r.get('reasoning'), 220)}" for r in excl]
+        kept, dropped = fit(lines, max(budget, 0))
+        out += ["", f"<details><summary>Excluded by the model ({len(excl)})</summary>", ""] + kept
+        if dropped:
+            out.append(f"- _and {dropped} more, in `judged.json` in the run's artifacts_")
         out += ["", "</details>"]
-    if run_url:
-        out += ["", f"[Run]({run_url}) · cost ${sum(r['usd'] for r in results):.3f}"]
-    return "\n".join(out)[:60000] + "\n"
+    if tail:
+        out += [""] + tail
+    return "\n".join(out)[:BODY_LIMIT] + "\n"
 
 
 # ---- main ----------------------------------------------------------------------------------------
