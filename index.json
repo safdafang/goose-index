@@ -2,8 +2,8 @@
  "$schema": "https://safdafang.github.io/goose-index/schema/index.schema.json",
  "format": "goose-index",
  "version": 1,
- "generated_at": "2026-12-02T08:08:35Z",
- "meta_fetched_at": "2026-12-02T08:08:35Z",
+ "generated_at": "2026-12-02T08:09:35Z",
+ "meta_fetched_at": "2026-12-02T08:09:35Z",
  "compat": {
   "goose": "v2026.4",
   "ran_at": "2026-12-02T08:04:45Z",
@@ -130,7 +130,7 @@
    "id": "applications",
    "title": "Applications",
    "scope": "Programs written in Goose: tools, games, servers, simulations.",
-   "count": 85
+   "count": 86
   },
   {
    "id": "benchmarks",
@@ -17994,6 +17994,48 @@
      "ran_at": "2026-11-30T14:27:59Z"
     }
    },
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "y6ui3i-g64m",
+   "name": "g64m",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "x86",
+    "emulator",
+    "x86-64",
+    "linux",
+    "jit"
+   ],
+   "description": "An x86 emulator in Goose that boots 32-bit and 64-bit Linux kernels to a shell, with a JIT for hot code and C helpers for the disk, network and terminal.",
+   "repo": "https://github.com/y6ui3i/g64m",
+   "url": "https://github.com/y6ui3i/g64m",
+   "page": "https://safdafang.github.io/goose-index/p/y6ui3i-g64m/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-11-24T08:24:51Z",
+   "created": "2026-11-12T02:15:57Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
    "requires": [],
    "import": null
   },

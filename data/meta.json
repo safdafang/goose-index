@@ -1,6 +1,6 @@
 {
  "version": 1,
- "fetched_at": "2026-12-02T08:08:35Z",
+ "fetched_at": "2026-12-02T08:09:35Z",
  "entries": {
   "a55uka-zed-goose": {
    "exists": true,
@@ -4620,6 +4620,19 @@
    "license": "none",
    "upstream_description": "A brainfuck interpreter written in Goose",
    "last_commit": "2026-10-25T16:51:44Z"
+  },
+  "y6ui3i-g64m": {
+   "exists": true,
+   "repo_id": "R_kgDOVrVh8A",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-11-12T02:15:57Z",
+   "stars": 0,
+   "archived": false,
+   "license": "MIT",
+   "upstream_description": "An x86 emulator written in Goose: a from-scratch rewrite of rustx86",
+   "last_commit": "2026-11-24T08:24:51Z"
   },
   "yarcat-goose-playground": {
    "exists": true,
