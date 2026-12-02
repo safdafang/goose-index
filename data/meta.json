@@ -1,6 +1,6 @@
 {
  "version": 1,
- "fetched_at": "2026-12-01T23:55:48Z",
+ "fetched_at": "2026-12-02T06:51:20Z",
  "entries": {
   "a55uka-zed-goose": {
    "exists": true,
@@ -22,11 +22,11 @@
    "latest_tag": "v2026.4",
    "tag_count": 5,
    "created": "2026-08-30T21:10:01Z",
-   "stars": 3993,
+   "stars": 3995,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "The Goose Programming Language",
-   "last_commit": "2026-12-01T00:20:30Z",
+   "last_commit": "2026-12-02T06:42:30Z",
    "latest_tag_commit": "6c1fbc788f6eb1f17db4cab998353d7540ed825d"
   },
   "aardappel-goose-gfx": {
@@ -1024,11 +1024,11 @@
    "latest_tag": "2026-11-28",
    "tag_count": 19,
    "created": "2026-01-25T17:56:43Z",
-   "stars": 65,
+   "stars": 66,
    "archived": false,
    "license": "MIT",
    "upstream_description": "LangArena: Programming Language Evaluation Suite",
-   "last_commit": "2026-11-29T18:15:15Z",
+   "last_commit": "2026-12-02T00:45:55Z",
    "latest_tag_commit": "0188321272cb9788580be7888d40e4bf76e25040"
   },
   "ks250206-goose-poc": {
@@ -1986,7 +1986,7 @@
    "archived": false,
    "license": "none",
    "upstream_description": "Source for teoyujie.org: posts by Yu Jie Teo, built into a static site with Bun.",
-   "last_commit": "2026-12-01T22:36:12Z"
+   "last_commit": "2026-12-02T06:47:40Z"
   },
   "yujieteo-skein": {
    "exists": false
