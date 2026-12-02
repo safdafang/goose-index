@@ -902,6 +902,26 @@
     "ran_at": "2026-11-30T14:27:12Z"
    }
   },
+  "cilie23-can-anything-beat-c": {
+   "linux": {
+    "status": "skip",
+    "reason": "a benchmark comparison with multiple languages and scripts, not a single buildable Goose package",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:01:58Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a benchmark comparison with multiple languages and scripts, not a single buildable Goose package",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:00:31Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a benchmark comparison with multiple languages and scripts, not a single buildable Goose package",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:00:38Z"
+   }
+  },
   "clintecker-goose-date": {
    "linux": {
     "status": "pass",
@@ -1183,6 +1203,32 @@
     "ran_at": "2026-11-30T14:27:14Z"
    }
   },
+  "dadyutenga-research": {
+   "linux": {
+    "status": "skip",
+    "ref": "master",
+    "reason": "no single program file with `fn main` was found (a library, a WebAssembly module, or several programs); compat.entry in the entry file can name one",
+    "stage": "entry",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:01:59Z"
+   },
+   "windows": {
+    "status": "skip",
+    "ref": "master",
+    "reason": "no single program file with `fn main` was found (a library, a WebAssembly module, or several programs); compat.entry in the entry file can name one",
+    "stage": "entry",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:00:41Z"
+   },
+   "macos": {
+    "status": "skip",
+    "ref": "master",
+    "reason": "no single program file with `fn main` was found (a library, a WebAssembly module, or several programs); compat.entry in the entry file can name one",
+    "stage": "entry",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:00:40Z"
+   }
+  },
   "dan-stowell-goose": {
    "linux": {
     "status": "skip",
@@ -1324,6 +1370,37 @@
     "ran_at": "2026-11-23T13:39:16Z"
    }
   },
+  "devjysh-rivet": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "entry": "rivet.goose",
+    "stage": "build",
+    "seconds": 4.4,
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:02:34Z"
+   },
+   "windows": {
+    "status": "check",
+    "ref": "v0.1.0",
+    "detail": "/devjysh-rivet/repo/rivet_sys.c(9,10): fatal error: 'dirent.h' file not found",
+    "entry": "rivet.goose",
+    "stage": "build",
+    "log": "building the package rivet's C\ncompiling /devjysh-rivet/repo/rivet_sys.c for the package rivet failed (exit 1):\n    \"C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\Llvm\\x64\\bin\\clang-cl.exe\" /nologo /O2 /I/home/build/prog/rivet-2aea649c/native/clang-cl-22.1.3-86879411/include /c /devjysh-rivet/repo/rivet_sys.c /Fo:/home/build/prog/rivet-2aea649c/native/clang-cl-22.1.3-86879411/rivet_sys-dff803f4.obj\n/devjysh-rivet/repo/rivet_sys.c(9,10): fatal error: 'dirent.h' file not found\n\n    9 | #include <dirent.h>\n\n      |          ^~~~~~~~~~\n\n1 error generated.\n\n(the output is in /home/build/prog/rivet-2aea649c/native/clang-cl-22.1.3-86879411/rivet_sys-dff803f4.cc.log)\n",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:00:34Z"
+   },
+   "macos": {
+    "status": "check",
+    "ref": "v0.1.0",
+    "detail": "/private/devjysh-rivet/repo/rivet_sys.c:10:10: fatal error: 'linux/fs.h' file not found",
+    "entry": "rivet.goose",
+    "stage": "build",
+    "log": "building the package rivet's C\ncompiling /private/devjysh-rivet/repo/rivet_sys.c for the package rivet failed (exit 1):\n    /usr/bin/cc -O2 -I/home/build/prog/rivet-edf72bef/native/clang-21.0.0-a920ca84/include -fPIC -c /private/devjysh-rivet/repo/rivet_sys.c -o /home/build/prog/rivet-edf72bef/native/clang-21.0.0-a920ca84/rivet_sys-3dc4e116.o\n/private/devjysh-rivet/repo/rivet_sys.c:10:10: fatal error: 'linux/fs.h' file not found\n   10 | #include <linux/fs.h>\n      |          ^~~~~~~~~~~~\n1 error generated.\n(the output is in /home/build/prog/rivet-edf72bef/native/clang-21.0.0-a920ca84/rivet_sys-3dc4e116.cc.log)\n",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:00:39Z"
+   }
+  },
   "diddy62626-goose-skills": {
    "linux": {
     "status": "skip",
@@ -1342,6 +1419,26 @@
     "reason": "a guide with no buildable entry point",
     "goose": "v2026.4",
     "ran_at": "2026-12-02T06:54:23Z"
+   }
+  },
+  "dnf-sayable": {
+   "linux": {
+    "status": "skip",
+    "reason": "the package lives in a subdirectory, which Goose cannot import by URL yet",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:02:02Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "the package lives in a subdirectory, which Goose cannot import by URL yet",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:00:38Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "the package lives in a subdirectory, which Goose cannot import by URL yet",
+    "goose": "v2026.4",
+    "ran_at": "2026-12-02T07:00:49Z"
    }
   },
   "elcharitas-goose-bio": {
@@ -6081,6 +6178,6 @@
   }
  },
  "goose": "v2026.4",
- "ran_at": "2026-12-02T06:57:13Z",
- "run_url": "https://github.com/safdafang/goose-index/actions/runs/46827923977"
+ "ran_at": "2026-12-02T07:02:53Z",
+ "run_url": "https://github.com/safdafang/goose-index/actions/runs/46829051406"
 }
