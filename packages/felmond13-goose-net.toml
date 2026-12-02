@@ -1,0 +1,15 @@
+id = "felmond13-goose-net"
+name = "goose-net"
+kind = "package"
+category = "networking"
+tags = ["sockets", "tcp", "udp", "tls", "dns", "ipv6"]
+repo = "https://github.com/Felmond13/goose-net"
+description = "Nonblocking TCP, UDP and Unix sockets for Goose with poll-based timeouts, DNS caching and RFC 8305 dialing across families. POSIX calls are declared to libc, so the stack itself stays in Goose, with crypto and a TLS 1.3 client."
+platforms = ["linux", "macos"]
+
+[import]
+name = "net"
+
+[native]
+c = false
+cmake = false

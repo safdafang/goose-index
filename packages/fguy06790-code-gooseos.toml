@@ -1,0 +1,16 @@
+id = "fguy06790-code-gooseos"
+name = "GooseOS"
+kind = "app"
+category = "applications"
+tags = ["os", "desktop", "audio-spectrum", "fft", "port"]
+repo = "https://github.com/fguy06790-code/GooseOS"
+description = "A partial Goose port of the LiberNT SuperLight NT-style OS, moving its desktop audio spectrum, resource widgets, layout and store retry logic into Goose modules that the native build links."
+platforms = []
+
+[native]
+c = false
+cmake = false
+tools = ["ninja", "python3"]
+
+[compat]
+skip = "an OS image build with C/C++ kernel and drivers; the Goose modules are linked into a native app rather than run standalone"

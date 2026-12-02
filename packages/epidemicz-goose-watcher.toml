@@ -1,0 +1,15 @@
+id = "epidemicz-goose-watcher"
+name = "goose_watcher"
+kind = "binding"
+category = "os-and-system"
+tags = ["directory-watcher", "inotify", "kqueue", "filesystem-watcher"]
+repo = "https://github.com/epidemicz/goose_watcher"
+description = "Directory change notifications for Goose over the OS's own watchers, delivering net changes after a quiet window, with either a blocking callback or a per-call polling API."
+platforms = ["linux", "windows"]
+
+[import]
+name = "watcher"
+
+[native]
+c = false
+cmake = true
