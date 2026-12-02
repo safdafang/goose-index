@@ -2,12 +2,12 @@
  "$schema": "https://safdafang.github.io/goose-index/schema/index.schema.json",
  "format": "goose-index",
  "version": 1,
- "generated_at": "2026-12-02T06:57:29Z",
- "meta_fetched_at": "2026-12-02T06:57:29Z",
+ "generated_at": "2026-12-02T06:58:21Z",
+ "meta_fetched_at": "2026-12-02T06:58:21Z",
  "compat": {
   "goose": "v2026.4",
-  "ran_at": "2026-11-30T14:40:49Z",
-  "run_url": "https://github.com/safdafang/goose-index/actions/runs/46438797072"
+  "ran_at": "2026-12-02T06:57:13Z",
+  "run_url": "https://github.com/safdafang/goose-index/actions/runs/46827923977"
  },
  "site": "https://safdafang.github.io/goose-index/",
  "source": "https://github.com/safdafang/goose-index",
@@ -284,7 +284,32 @@
     ]
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "fail",
+     "ref": "v0.1.0",
+     "stage": "check",
+     "detail": "github.com/MrewyOrg/goose-discord/v0.1.0/src/ws_client.goose:137: error: unknown function: random_bytes",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:33Z"
+    },
+    "macos": {
+     "status": "fail",
+     "ref": "v0.1.0",
+     "stage": "check",
+     "detail": "github.com/MrewyOrg/goose-discord/v0.1.0/src/ws_client.goose:137: error: unknown function: random_bytes",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:55:20Z"
+    },
+    "windows": {
+     "status": "fail",
+     "ref": "v0.1.0",
+     "stage": "check",
+     "detail": "github.com/MrewyOrg/goose-discord/v0.1.0/src/ws_client.goose:137: error: unknown function: random_bytes",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:52:29Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "discord",
@@ -420,7 +445,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.4",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:24Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.4",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:55:13Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.4",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:52:16Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "goose_io",
@@ -471,7 +518,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v2.0.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:03Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v2.0.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:57:00Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v2.0.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:35Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "url",
@@ -608,7 +677,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.2.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:55:13Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.2.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:37Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.2.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:37Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "wing",
@@ -2624,7 +2715,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v1.0.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:37Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v1.0.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:36Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v1.0.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:48Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "cbor",
@@ -2680,7 +2793,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v1.0.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:38Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v1.0.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:55:25Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v1.0.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:52:37Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "encoding",
@@ -2735,7 +2870,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:38Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:55:26Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:52:39Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "fix",
@@ -2929,8 +3086,39 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
-   "requires": [],
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v1.1.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:55:25Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v1.1.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:55:19Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v1.1.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:51Z"
+    }
+   },
+   "requires": [
+    {
+     "name": "encoding",
+     "source": "rekanalar/goose-encoding@v1.0.0"
+    },
+    {
+     "name": "hash",
+     "source": "github.com/kaitk/goose-hash@v0.0.4"
+    }
+   ],
    "import": {
     "name": "otp",
     "source": "github.com/rekanalar/goose-otp",
@@ -2980,7 +3168,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:24Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:52:05Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:52:02Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "pb_wire",
@@ -3030,7 +3240,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v1.0.1",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:00Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v1.0.1",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:56:57Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v1.0.1",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:29Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "semver",
@@ -3223,7 +3455,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v2.0.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:07Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v2.0.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:57:02Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v2.0.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:39Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "xml",
@@ -3415,7 +3669,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v2.0.2",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:55:29Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v2.0.2",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:55:21Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v2.0.2",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:00Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "pixel",
@@ -3656,7 +3932,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v1.0.1",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:35Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v1.0.1",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:55:22Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v1.0.1",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:52:31Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "ansi",
@@ -3707,8 +4005,35 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
-   "requires": [],
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v1.1.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:37Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v1.1.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:55:24Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v1.1.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:52:35Z"
+    }
+   },
+   "requires": [
+    {
+     "name": "unicode",
+     "source": "rekanalar/goose-unicode@v0.3.0"
+    }
+   ],
    "import": {
     "name": "diff",
     "source": "github.com/rekanalar/goose-diff",
@@ -3830,7 +4155,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v1.1.1",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:42Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v1.1.1",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:56:31Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v1.1.1",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:57Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "markdown",
@@ -3881,7 +4228,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.34.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:55:37Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.34.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:55:29Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.34.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:09Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "unicode",
@@ -4088,7 +4457,26 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "the package lives in a subdirectory, which Goose cannot import by URL yet",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:22Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "the package lives in a subdirectory, which Goose cannot import by URL yet",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:52:03Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "the package lives in a subdirectory, which Goose cannot import by URL yet",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:51:52Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "deep_goose",
@@ -4357,7 +4745,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:40Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:56:27Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:52Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "finance",
@@ -4557,7 +4967,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v1.0.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:00Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v1.0.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:56:57Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v1.0.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:29Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "scientific",
@@ -4608,7 +5040,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.11.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:02Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.11.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:56:59Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.11.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:33Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "statistics",
@@ -5462,7 +5916,35 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "check",
+     "ref": "main",
+     "stage": "build",
+     "detail": "/loclv-gs3d/repo/platform/g3_image.c:5:10: fatal error: jpeglib.h: No such file or directory",
+     "entry": "src/app_native.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:33Z"
+    },
+    "macos": {
+     "status": "check",
+     "ref": "main",
+     "stage": "build",
+     "detail": "/private/loclv-gs3d/repo/platform/g3_image.c:5:10: fatal error: 'jpeglib.h' file not found",
+     "entry": "src/app_native.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:27Z"
+    },
+    "windows": {
+     "status": "check",
+     "ref": "main",
+     "stage": "build",
+     "detail": "/loclv-gs3d/repo/platform/g3_soft.c(32,10): fatal error: 'pthread.h' file not found",
+     "entry": "src/app_native.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:45Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -5941,7 +6423,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v1.0.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:43Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v1.0.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:56:34Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v1.0.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:00Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "gander",
@@ -6216,7 +6720,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v1.2.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:39Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v1.2.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:55:27Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v1.2.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:52:40Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "glob",
@@ -6271,8 +6797,35 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
-   "requires": [],
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v1.1.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:55:38Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v1.1.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:55:30Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v1.1.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:10Z"
+    }
+   },
+   "requires": [
+    {
+     "name": "glob",
+     "source": "rekanalar/goose-glob@v1.2.0"
+    }
+   ],
    "import": {
     "name": "watch",
     "source": "github.com/rekanalar/goose-watch",
@@ -6478,7 +7031,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v1.0.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:42Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v1.0.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:56:32Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v1.0.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:57Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "process",
@@ -6944,8 +7519,43 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
-   "requires": [],
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v1.0.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:55:24Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v1.0.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:55:17Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v1.0.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:48Z"
+    }
+   },
+   "requires": [
+    {
+     "name": "finance",
+     "source": "rekanalar/goose-finance@v0.1.0"
+    },
+    {
+     "name": "process",
+     "source": "rekanalar/goose-process@v1.0.0"
+    },
+    {
+     "name": "xml",
+     "source": "rekanalar/goose-xml@v2.0.0"
+    }
+   ],
    "import": {
     "name": "bank_statement",
     "source": "github.com/rekanalar/goose-bank-statement",
@@ -7147,7 +7757,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.2.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:42Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.2.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:56:30Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.2.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:55Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "iso8583",
@@ -7198,8 +7830,43 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
-   "requires": [],
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v1.0.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:49Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v1.0.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:56:47Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v1.0.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:14Z"
+    }
+   },
+   "requires": [
+    {
+     "name": "finance",
+     "source": "rekanalar/goose-finance@v0.1.0"
+    },
+    {
+     "name": "payment_identifier",
+     "source": "rekanalar/goose-payment-identifier@v0.1.0"
+    },
+    {
+     "name": "xml",
+     "source": "rekanalar/goose-xml@v2.0.0"
+    }
+   ],
    "import": {
     "name": "payment_file",
     "source": "github.com/rekanalar/goose-payment-file",
@@ -7250,7 +7917,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:55:28Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:55:20Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:57Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "payment_identifier",
@@ -7528,7 +8217,26 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "a tool written in another language (Go) that manages compiler installs",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:22Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "a tool written in another language (Go) that manages compiler installs",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:55:11Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "a tool written in another language (Go) that manages compiler installs",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:51:59Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -7701,8 +8409,35 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
-   "requires": [],
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v1.3.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:41Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v1.3.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:56:29Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v1.3.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:54Z"
+    }
+   },
+   "requires": [
+    {
+     "name": "process",
+     "source": "rekanalar/goose-process@v1.0.0"
+    }
+   ],
    "import": {
     "name": "fuzz",
     "source": "github.com/rekanalar/goose-fuzz",
@@ -7832,7 +8567,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.6.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:43Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.6.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:56:33Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.6.0",
+     "stage": "build",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:58Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "testkit",
@@ -8167,7 +8924,32 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.16.0",
+     "stage": "build",
+     "entry": "cmd/sast.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:58Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.16.0",
+     "stage": "build",
+     "entry": "cmd/sast.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:56:55Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.16.0",
+     "stage": "build",
+     "entry": "cmd/sast.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:25Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -8770,7 +9552,26 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "an editor extension",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:22Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "an editor extension",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:55:11Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "an editor extension",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:51:59Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -9245,7 +10046,32 @@
     ]
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "ref": "master",
+     "stage": "entry",
+     "reason": "no single program file with `fn main` was found (a library, a WebAssembly module, or several programs); compat.entry in the entry file can name one",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:24Z"
+    },
+    "macos": {
+     "status": "skip",
+     "ref": "master",
+     "stage": "entry",
+     "reason": "no single program file with `fn main` was found (a library, a WebAssembly module, or several programs); compat.entry in the entry file can name one",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:52:05Z"
+    },
+    "windows": {
+     "status": "skip",
+     "ref": "master",
+     "stage": "entry",
+     "reason": "no single program file with `fn main` was found (a library, a WebAssembly module, or several programs); compat.entry in the entry file can name one",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:52:03Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -9895,7 +10721,26 @@
     ]
    },
    "upstream_fork": "Emscripten WASM build patch, in-browser linter and AST dump, C transpile output, WebGL shader translator, and extra gfx, ui and physics packages.",
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "a fork of the compiler",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:30Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "a fork of the compiler",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:23Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "a fork of the compiler",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:41Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -10003,7 +10848,26 @@
     ]
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "an editor and interpreter app for iOS, built with Xcode; it is not a buildable Goose package",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:24Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "an editor and interpreter app for iOS, built with Xcode; it is not a buildable Goose package",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:12Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "an editor and interpreter app for iOS, built with Xcode; it is not a buildable Goose package",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:31Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -10044,7 +10908,32 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "ref": "main",
+     "stage": "entry",
+     "reason": "no single program file with `fn main` was found (a library, a WebAssembly module, or several programs); compat.entry in the entry file can name one",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:30Z"
+    },
+    "macos": {
+     "status": "skip",
+     "ref": "main",
+     "stage": "entry",
+     "reason": "no single program file with `fn main` was found (a library, a WebAssembly module, or several programs); compat.entry in the entry file can name one",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:24Z"
+    },
+    "windows": {
+     "status": "skip",
+     "ref": "main",
+     "stage": "entry",
+     "reason": "no single program file with `fn main` was found (a library, a WebAssembly module, or several programs); compat.entry in the entry file can name one",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:42Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -10090,7 +10979,32 @@
     ]
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "ref": "main",
+     "stage": "entry",
+     "reason": "no single program file with `fn main` was found (a library, a WebAssembly module, or several programs); compat.entry in the entry file can name one",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:24Z"
+    },
+    "macos": {
+     "status": "skip",
+     "ref": "main",
+     "stage": "entry",
+     "reason": "no single program file with `fn main` was found (a library, a WebAssembly module, or several programs); compat.entry in the entry file can name one",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:52:06Z"
+    },
+    "windows": {
+     "status": "skip",
+     "ref": "main",
+     "stage": "entry",
+     "reason": "no single program file with `fn main` was found (a library, a WebAssembly module, or several programs); compat.entry in the entry file can name one",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:52:04Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -10132,7 +11046,32 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "entry": "al.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:28Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "entry": "al.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:55:17Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "entry": "al.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:52:23Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -10864,7 +11803,33 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "entry": "cmd/goose-edge/main.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:55:05Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "entry": "cmd/goose-edge/main.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:26Z"
+    },
+    "windows": {
+     "status": "check",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "detail": "lld-link: error: undefined symbol: __cpu_model",
+     "entry": "cmd/goose-edge/main.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:26Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -10982,7 +11947,34 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "entry": "src/main.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:31Z"
+    },
+    "macos": {
+     "status": "check",
+     "ref": "main",
+     "stage": "build",
+     "detail": "/private/mattn-goose-nostr-relay/repo/src/native.c:18:10: fatal error: 'libpq-fe.h' file not found",
+     "entry": "src/main.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:55:18Z"
+    },
+    "windows": {
+     "status": "check",
+     "ref": "main",
+     "stage": "build",
+     "detail": "/mattn-goose-nostr-relay/repo/src/native.c(9,10): fatal error: 'netinet/in.h' file not found",
+     "entry": "src/main.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:52:24Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -11178,7 +12170,33 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.5.0",
+     "stage": "build",
+     "entry": "src/main.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:37Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.5.0",
+     "stage": "build",
+     "entry": "src/main.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:35Z"
+    },
+    "windows": {
+     "status": "check",
+     "ref": "v0.5.0",
+     "stage": "build",
+     "detail": "/qs-goose-term/repo/src/pty_helper.c(16,10): fatal error: 'poll.h' file not found",
+     "entry": "src/main.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:47Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -11222,7 +12240,35 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "check",
+     "ref": "main",
+     "stage": "build",
+     "detail": "goose_ai.c:(.text.startup+0x20): undefined reference to `load_system_prompt'",
+     "entry": "goose_ai.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:30Z"
+    },
+    "macos": {
+     "status": "check",
+     "ref": "main",
+     "stage": "build",
+     "detail": "clang: error: linker command failed with exit code 1 (use -v to see invocation)",
+     "entry": "goose_ai.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:23Z"
+    },
+    "windows": {
+     "status": "check",
+     "ref": "main",
+     "stage": "build",
+     "detail": "lld-link: error: undefined symbol: load_system_prompt",
+     "entry": "goose_ai.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:41Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -11552,7 +12598,26 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "needs a CUDA or Vulkan GPU and external GGUF model weights to run",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:30Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "needs a CUDA or Vulkan GPU and external GGUF model weights to run",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:23Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "needs a CUDA or Vulkan GPU and external GGUF model weights to run",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:41Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -11658,7 +12723,32 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v1.2.0",
+     "stage": "build",
+     "entry": "app/gooswan.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:30Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v1.2.0",
+     "stage": "build",
+     "entry": "app/gooswan.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:22Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v1.2.0",
+     "stage": "build",
+     "entry": "app/gooswan.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:40Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -11712,7 +12802,35 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "check",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "detail": "/deactivated0-goosy/repo/native/goot_wayland.c:479:6: error: ‘const struct wl_pointer_listener’ has no member named ‘warp’",
+     "entry": "goosy.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:26Z"
+    },
+    "macos": {
+     "status": "check",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "detail": "/private/deactivated0-goosy/repo/native/goot_pty.c:230:9: error: call to undeclared function 'ptsname_r'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]",
+     "entry": "goosy.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:55:15Z"
+    },
+    "windows": {
+     "status": "check",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "detail": "/deactivated0-goosy/repo/native/goot_pty.c(14,10): fatal error: 'pwd.h' file not found",
+     "entry": "goosy.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:52:19Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -11756,7 +12874,26 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "a tool written in part in C with a shell-specific build; the C backend is compiled through its .build sidecar",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:43Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "a tool written in part in C with a shell-specific build; the C backend is compiled through its .build sidecar",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:56:34Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "a tool written in part in C with a shell-specific build; the C backend is compiled through its .build sidecar",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:00Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -11798,7 +12935,32 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "entry": "livingworld.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:16Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "entry": "livingworld.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:01Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "entry": "livingworld.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:23Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -12353,7 +13515,32 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "entry": "main.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:24Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "entry": "main.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:12Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "entry": "main.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:31Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -12457,7 +13644,32 @@
     ]
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.2.1",
+     "stage": "build",
+     "entry": "spacelint.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:55:17Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.2.1",
+     "stage": "build",
+     "entry": "spacelint.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:40Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.2.1",
+     "stage": "build",
+     "entry": "spacelint.goose",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:40Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -12635,7 +13847,26 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "a benchmark submission with a C layer and a Postgres dependency",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:16Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "a benchmark submission with a C layer and a Postgres dependency",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:01Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "a benchmark submission with a C layer and a Postgres dependency",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:23Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -13136,7 +14367,26 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "a written benchmark report with no buildable entry point",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:33Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "a written benchmark report with no buildable entry point",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:55:20Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "a written benchmark report with no buildable entry point",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:52:29Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -13713,7 +14963,26 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "a design proposal with illustrative examples, not a buildable project",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:24Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "a design proposal with illustrative examples, not a buildable project",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:12Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "a design proposal with illustrative examples, not a buildable project",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:31Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -13755,7 +15024,26 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "a guide with no buildable entry point",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:30Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "a guide with no buildable entry point",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:54:23Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "a guide with no buildable entry point",
+     "goose": "v2026.4",
+     "ran_at": "2026-12-02T06:53:41Z"
+    }
+   },
    "requires": [],
    "import": null
   },
