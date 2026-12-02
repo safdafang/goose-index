@@ -1,0 +1,12 @@
+id = "vsolanogo-goose"
+name = "goose"
+kind = "learning-resource"
+category = "learning"
+tags = ["examples", "threads", "floating-point", "casts", "bugs"]
+repo = "https://github.com/vsolanogo/goose"
+description = "Six small Goose programs, with Russian comments, that each show a pitfall: a thread-based account transfer race, a signed-to-unsigned cast payout, and a float clock that stops advancing at 10^16 ns."
+platforms = []
+
+[native]
+c = false
+cmake = false

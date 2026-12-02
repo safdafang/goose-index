@@ -1,0 +1,15 @@
+id = "sorins-websocketgoose"
+name = "websocketgoose"
+kind = "package"
+category = "networking"
+tags = ["websocket", "rfc6455", "permessage-deflate", "wss", "autobahn"]
+repo = "https://github.com/SorinS/websocketgoose"
+description = "Client and server WebSocket support with RFC 6455 framing, permessage-deflate and TLS, plus a pure protocol core usable over caller-supplied bytes. Includes wscat and echo command-line tools."
+platforms = []
+
+[import]
+name = "websocket"
+
+[native]
+c = false
+cmake = false

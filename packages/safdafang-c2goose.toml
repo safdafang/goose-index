@@ -1,0 +1,16 @@
+id = "safdafang-c2goose"
+name = "c2goose"
+kind = "tool"
+category = "interop"
+tags = ["c-binding", "ffi", "libclang", "code-generator", "bindings"]
+repo = "https://github.com/safdafang/c2goose"
+description = "Python generator that parses C headers with libclang and emits a Goose package of extern declarations, mapped records and C adapters, with layouts checked by static assertions against the emitted C."
+platforms = ["linux", "macos", "windows"]
+
+[native]
+c = false
+cmake = false
+tools = ["python3"]
+
+[compat]
+skip = "a tool written in another language (Python)"

@@ -1,0 +1,15 @@
+id = "x4g4p3x-honkmqtt"
+name = "honkmqtt"
+kind = "package"
+category = "networking"
+tags = ["mqtt", "codec", "packet-framing", "topic-matching", "sans-io"]
+repo = "https://github.com/x4g4p3x/honkmqtt"
+description = "Pure-Goose library for encoding, decoding and validating MQTT 3.1.1 packets plus wildcard topic filter matching. Buffers belong to the caller, so sockets and session handling stay outside the library."
+platforms = []
+
+[import]
+name = "honkmqtt"
+
+[native]
+c = false
+cmake = false

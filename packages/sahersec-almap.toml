@@ -1,0 +1,12 @@
+id = "sahersec-almap"
+name = "Almap"
+kind = "app"
+category = "applications"
+tags = ["network-scanner", "port-scanner", "raw-sockets", "os-fingerprinting", "pentesting"]
+repo = "https://github.com/SaherSec/Almap"
+description = "A port and network scanner for Linux with an async epoll connect engine, raw SYN and UDP scans, and OS and service fingerprinting, with the scan logic in Goose and sockets in C."
+platforms = ["linux"]
+
+[native]
+c = true
+cmake = false

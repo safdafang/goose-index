@@ -1,0 +1,15 @@
+id = "sorins-goose-crypto"
+name = "goose-crypto"
+kind = "package"
+category = "crypto-and-security"
+tags = ["bignum", "tls", "x509", "ssh", "asn1", "post-quantum"]
+repo = "https://github.com/SorinS/goose-crypto"
+description = "A Goose package bundling constant-time bignum arithmetic and primitives with ASN.1, X.509, TLS 1.2/1.3 and SSH modules, all written without I/O so the caller owns the sockets."
+platforms = []
+
+[import]
+name = "crypto"
+
+[native]
+c = true
+cmake = false

@@ -1,0 +1,16 @@
+id = "promotezworks-prmtz-autoclicker"
+name = "prmtz-autoclicker"
+kind = "app"
+category = "applications"
+tags = ["autoclicker", "win32", "gui", "windows-desktop", "input-automation"]
+repo = "https://github.com/promotezWorks/prmtz-autoclicker"
+description = "A Windows auto-clicker with a Win32 GDI interface and a C++ GUI layer, using SendInput and a timer for click timing, with hotkey, toggle or hold modes, and randomized intervals."
+platforms = ["windows"]
+
+[native]
+c = true
+cmake = false
+system_libs.windows = ["dwmapi", "gdi32", "gdiplus", "psapi", "user32", "winmm"]
+
+[compat]
+skip = "an app that needs special hardware"

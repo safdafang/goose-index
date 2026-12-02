@@ -1,0 +1,15 @@
+id = "sorins-goose-profiler"
+name = "goose-pprof"
+kind = "tool"
+category = "code-quality"
+tags = ["profiler", "sampling", "flamegraph", "speedscope", "cpu-profiling"]
+repo = "https://github.com/SorinS/goose-profiler"
+description = "A sampling CPU profiler that reports per-thread CPU time by Goose function, without changing the program, with views for top, call tree, folded stacks, and speedscope."
+platforms = ["linux", "macos", "windows"]
+
+[native]
+c = false
+cmake = false
+
+[compat]
+skip = "a tool written in Goose that builds and runs other Goose programs with a C toolchain; not a library to compile against"

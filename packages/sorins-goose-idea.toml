@@ -1,0 +1,15 @@
+id = "sorins-goose-idea"
+name = "goose-idea"
+kind = "editor"
+category = "editor-support"
+tags = ["intellij", "jetbrains", "language-server", "debugger", "textmate"]
+repo = "https://github.com/SorinS/goose-idea"
+description = "An IntelliJ Platform plugin that runs the Goose compiler as a language server for completion, navigation and refactoring, and adds a TextMate grammar and debugging through the Debug Adapter Protocol."
+platforms = []
+
+[native]
+c = false
+cmake = false
+
+[compat]
+skip = "an editor extension"
