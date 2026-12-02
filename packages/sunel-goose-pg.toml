@@ -1,0 +1,16 @@
+id = "sunel-goose-pg"
+name = "goose-pg"
+kind = "package"
+category = "databases"
+tags = ["postgresql", "libpq", "query-builder", "orm", "migrations"]
+repo = "https://github.com/sunel/goose-pg"
+description = "A PostgreSQL layer that derives its column lists and row decoding from a struct's fields at compile time, binds every value as a parameter, and adds offline store, migrations and a small ORM. libpq is reached through a dlopen-based C shim."
+platforms = []
+
+[import]
+name = "pg"
+
+[native]
+c = true
+cmake = false
+system_libs.linux = ["libpq-dev"]

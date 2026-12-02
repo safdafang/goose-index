@@ -1,0 +1,16 @@
+id = "sorins-xmlgoose"
+name = "xmlgoose"
+kind = "package"
+category = "encoding-and-serialization"
+tags = ["xml", "xml-dsig", "xml-enc", "c14n", "saml"]
+repo = "https://github.com/SorinS/xmlgoose"
+description = "An XML parser, builder and writer that refuses DTDs and entities, with canonicalization, XML Signature and XML Encryption modules built on the crypto library for signed documents from untrusted sources."
+platforms = []
+
+[import]
+name = "xml"
+modules = ["xml.dsig", "xml.enc", "xml.c14n"]
+
+[native]
+c = false
+cmake = false

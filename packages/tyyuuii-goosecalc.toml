@@ -1,0 +1,15 @@
+id = "tyyuuii-goosecalc"
+name = "GooseCalc"
+kind = "app"
+category = "applications"
+tags = ["android", "calculator", "sudoku", "voxel", "rawdrawandroid"]
+repo = "https://github.com/tyyuuii/GooseCalc"
+description = "An Android calculator whose logic and rendering run in Goose, with hidden cheat-code modes unlocking a Sudoku game and a voxel fractal world. Native C shims handle GL and crash logging."
+platforms = ["linux"]
+
+[native]
+c = false
+cmake = false
+
+[compat]
+skip = "an Android app that needs the NDK and an arm64 device"

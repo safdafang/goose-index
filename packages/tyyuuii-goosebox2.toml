@@ -1,0 +1,15 @@
+id = "tyyuuii-goosebox2"
+name = "goosebox2"
+kind = "binding"
+category = "gui-and-terminal"
+tags = ["termbox2", "terminal", "tui", "keyboard-input", "truecolor"]
+repo = "https://github.com/tyyuuii/goosebox2"
+description = "Goose re-implementation of the termbox2 cell-buffer terminal layer, with a C adapter for POSIX and Windows consoles, terminfo parsing and mouse decoding, plus Life and Sudoku demos."
+platforms = []
+
+[import]
+name = "termbox2"
+
+[native]
+c = true
+cmake = false

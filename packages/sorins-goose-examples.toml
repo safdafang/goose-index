@@ -1,0 +1,15 @@
+id = "sorins-goose-examples"
+name = "goose-examples"
+kind = "learning-resource"
+category = "learning"
+tags = ["tutorial", "examples", "gslib", "memory-model", "runnable"]
+repo = "https://github.com/SorinS/goose-examples"
+description = "A chapter-by-chapter set of runnable Goose programs covering basics, the memory model, concurrency, and gslib cryptography, TLS and formats, each checked against expected output."
+platforms = []
+
+[native]
+c = true
+cmake = false
+
+[compat]
+skip = "a guide with no buildable entry point"

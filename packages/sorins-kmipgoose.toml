@@ -1,0 +1,15 @@
+id = "sorins-kmipgoose"
+name = "kmipgoose"
+kind = "package"
+category = "crypto-and-security"
+tags = ["kmip", "key-management", "ttlv", "tls", "hsm"]
+repo = "https://github.com/SorinS/kmipgoose"
+description = "A KMIP 1.0 to 2.1 implementation with both client and server sides, covering TTLV, the XML and JSON encodings, wrapped and split keys, and an in-memory key manager with strict decoding."
+platforms = []
+
+[import]
+name = "kmip"
+
+[native]
+c = false
+cmake = false

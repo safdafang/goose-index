@@ -1,0 +1,15 @@
+id = "sximn-goose-the-language-tutorial"
+name = "goose-the-language-tutorial"
+kind = "learning-resource"
+category = "learning"
+tags = ["tutorial", "beginner", "examples", "slices", "byte-arrays"]
+repo = "https://github.com/sximn/goose-the-language-tutorial"
+description = "A short, codex-generated walkthrough of Goose basics in numbered programs covering functions, loops, byte arrays, slices and command handling, with prompts to predict each output before running."
+platforms = []
+
+[native]
+c = false
+cmake = false
+
+[compat]
+skip = "a guide with no buildable entry point"

@@ -1,0 +1,15 @@
+id = "rforcen-goose"
+name = "goose"
+kind = "app"
+category = "applications"
+tags = ["noaa", "weather-data", "libarchive", "game-of-life", "sudoku"]
+repo = "https://github.com/rforcen/goose"
+description = "A collection of Goose sample programs: NOAA daily weather records read from a tar.gz through a libarchive wrapper, Conway's Game of Life on polyhedra, and a sudoku solver."
+platforms = []
+
+[native]
+c = false
+cmake = false
+system_libs.linux = ["libarchive-dev"]
+system_libs.macos = ["libarchive"]
+system_libs.windows = ["libarchive"]
