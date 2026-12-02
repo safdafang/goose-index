@@ -1,0 +1,12 @@
+id = "devjysh-rivet"
+name = "Rivet"
+kind = "app"
+category = "applications"
+tags = ["appimage", "installer", "linux", "cli", "desktop-integration"]
+repo = "https://github.com/DevJysh/Rivet"
+description = "A command-line installer for AppImage applications that places menu entries, pulls out icons and keeps a registry of installs for later listing or deletion. A small C helper handles filesystem and terminal calls."
+platforms = ["linux"]
+
+[native]
+c = true
+cmake = false

@@ -1,0 +1,16 @@
+id = "dnf-sayable"
+name = "sayable"
+kind = "package"
+category = "text-and-templates"
+tags = ["humanize", "formatting", "localization", "age", "duration"]
+repo = "https://github.com/dnf/sayable"
+description = "Zero-dependency libraries that phrase ages, dates, durations and clock times the way people speak them, in 51 languages; the Goose versions cover age, date, duration and time with a CLI."
+platforms = []
+
+[import]
+name = "sayableage"
+subdir = "age/impl/goose/sayableage"
+
+[native]
+c = false
+cmake = false
