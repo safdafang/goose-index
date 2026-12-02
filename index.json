@@ -2,8 +2,8 @@
  "$schema": "https://safdafang.github.io/goose-index/schema/index.schema.json",
  "format": "goose-index",
  "version": 1,
- "generated_at": "2026-12-02T07:07:29Z",
- "meta_fetched_at": "2026-12-02T07:07:29Z",
+ "generated_at": "2026-12-02T07:10:57Z",
+ "meta_fetched_at": "2026-12-02T07:10:57Z",
  "compat": {
   "goose": "v2026.4",
   "ran_at": "2026-12-02T07:06:09Z",
@@ -40,7 +40,7 @@
    "id": "encoding-and-serialization",
    "title": "Encoding and serialization",
    "scope": "Data formats: JSON, YAML, ASN.1, binary layouts, bit packing.",
-   "count": 18
+   "count": 19
   },
   {
    "id": "text-and-templates",
@@ -58,7 +58,7 @@
    "id": "graphics-and-games",
    "title": "Graphics, audio and games",
    "scope": "Rendering, windowing, game libraries and their bindings, procedural noise.",
-   "count": 12
+   "count": 13
   },
   {
    "id": "gui-and-terminal",
@@ -118,19 +118,19 @@
    "id": "editor-support",
    "title": "Editor support",
    "scope": "Editor plugins, syntax grammars, LSP clients.",
-   "count": 10
+   "count": 11
   },
   {
    "id": "compilers-and-runtimes",
    "title": "Compilers, forks and runtimes",
    "scope": "Forks of the Goose compiler, other backends, languages derived from Goose.",
-   "count": 20
+   "count": 22
   },
   {
    "id": "applications",
    "title": "Applications",
    "scope": "Programs written in Goose: tools, games, servers, simulations.",
-   "count": 54
+   "count": 58
   },
   {
    "id": "benchmarks",
@@ -142,7 +142,7 @@
    "id": "learning",
    "title": "Learning",
    "scope": "Tutorials, guides, articles, notes, starter templates and example collections.",
-   "count": 13
+   "count": 15
   }
  ],
  "entries": [
@@ -3491,6 +3491,57 @@
    }
   },
   {
+   "id": "rogpeppe-gooson",
+   "name": "gooson",
+   "kind": "package",
+   "category": "encoding-and-serialization",
+   "tags": [
+    "json",
+    "serialization",
+    "binary-format",
+    "index",
+    "zero-copy"
+   ],
+   "description": "A JSON value stored as a flat array of tagged items that doubles as its own binary serialization, with repeated keys shared through back-references and an optional index for random access.",
+   "repo": "https://github.com/rogpeppe/gooson",
+   "url": "https://github.com/rogpeppe/gooson",
+   "page": "https://safdafang.github.io/goose-index/p/rogpeppe-gooson/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-11-07T13:50:08Z",
+   "created": "2026-11-07T13:48:18Z",
+   "stars": 0,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "gooson",
+    "source": "github.com/rogpeppe/gooson",
+    "ref": "main",
+    "pinned": false,
+    "commit": null,
+    "line": "import gooson from \"github.com/rogpeppe/gooson@main\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
    "id": "mas-bandwidth-serialize-goose",
    "name": "serialize.goose",
    "kind": "package",
@@ -5677,6 +5728,57 @@
     "pinned": false,
     "commit": null,
     "line": "import goose_ui from \"github.com/johmaru/goose_ui@main\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
+   "id": "pxblaze-goose-qt",
+   "name": "goose-qt",
+   "kind": "binding",
+   "category": "graphics-and-games",
+   "tags": [
+    "qt",
+    "qt6",
+    "gui",
+    "qml",
+    "qtc"
+   ],
+   "description": "Wraps the qtc C library so Goose programs can drive Qt 6 GUIs, QML front ends, GPU drawing and sockets through opaque handles that turn misuse into error codes rather than faults.",
+   "repo": "https://github.com/PXblaZe/goose-qt",
+   "url": "https://github.com/PXblaZe/goose-qt",
+   "page": "https://safdafang.github.io/goose-index/p/pxblaze-goose-qt/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v1.0.0",
+   "tag_count": 1,
+   "default_branch": "main",
+   "last_commit": "2026-11-27T07:15:49Z",
+   "created": "2026-11-13T15:19:59Z",
+   "stars": 1,
+   "license": "other",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "qt",
+    "source": "github.com/PXblaZe/goose-qt",
+    "ref": "v1.0.0",
+    "pinned": true,
+    "commit": "75576eaf4d087e7ca6bc9f9b5bcf43d4870972ce",
+    "line": "import qt from \"github.com/PXblaZe/goose-qt@v1.0.0\";",
     "modules": [],
     "subdir": null
    }
@@ -9755,6 +9857,47 @@
    "import": null
   },
   {
+   "id": "scriptmaster-goose-zed-hiliter",
+   "name": "goose-zed-hiliter",
+   "kind": "editor",
+   "category": "editor-support",
+   "tags": [
+    "zed",
+    "tree-sitter",
+    "highlighting",
+    "themes"
+   ],
+   "description": "A Zed extension that adds Goose syntax highlighting, built from a tree-sitter grammar, plus an optional pair of light and dark color themes.",
+   "repo": "https://github.com/scriptmaster/goose-zed-hiliter",
+   "url": "https://github.com/scriptmaster/goose-zed-hiliter",
+   "page": "https://safdafang.github.io/goose-index/p/scriptmaster-goose-zed-hiliter/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-11-06T15:06:21Z",
+   "created": "2026-11-06T14:36:36Z",
+   "stars": 0,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
    "id": "letslearnthelondon-gram-goose-extension",
    "name": "gram-goose-extension",
    "kind": "editor",
@@ -10034,6 +10177,49 @@
      "ran_at": "2026-11-30T14:26:21Z"
     }
    },
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "scriptmaster-dotgoose",
+   "name": "dotgoose",
+   "kind": "tool",
+   "category": "compilers-and-runtimes",
+   "tags": [
+    "csharp",
+    "translator",
+    "transpiler",
+    "aspnet"
+   ],
+   "description": "A translator that converts single C# files into readable Goose source, with a spec defining the mapping and a small Goose library for .NET-compatible integer and string behavior.",
+   "repo": "https://github.com/scriptmaster/dotgoose",
+   "url": "https://github.com/scriptmaster/dotgoose",
+   "page": "https://safdafang.github.io/goose-index/p/scriptmaster-dotgoose/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-11-07T09:03:31Z",
+   "created": "2026-11-06T19:58:16Z",
+   "stars": 0,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [
+    "linux"
+   ],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
    "requires": [],
    "import": null
   },
@@ -11022,6 +11208,50 @@
    "import": null
   },
   {
+   "id": "robertflorin15-goose-embedded",
+   "name": "goose-embedded",
+   "kind": "fork",
+   "category": "compilers-and-runtimes",
+   "tags": [
+    "esp32-s3",
+    "embedded",
+    "c-abi",
+    "microcontroller",
+    "esp-idf"
+   ],
+   "description": "Research into running Goose on ESP32-S3 microcontrollers: a scalar C-ABI subset with a patched runtime, host probes and ESP-IDF build checks. Hardware execution is still unverified.",
+   "repo": "https://github.com/RobertFlorin15/goose-embedded",
+   "url": "https://github.com/RobertFlorin15/goose-embedded",
+   "page": "https://safdafang.github.io/goose-index/p/robertflorin15-goose-embedded/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-11-06T07:13:37Z",
+   "created": "2026-11-06T06:33:19Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [
+    "linux"
+   ],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": "Scalar C-ABI runtime and ESP32-S3 embedding patches on top of the compiler, with host probes and an ESP-IDF build.",
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
    "id": "compusophy-goose-wasm",
    "name": "goose-wasm",
    "kind": "fork",
@@ -11627,6 +11857,50 @@
    "import": null
   },
   {
+   "id": "s2lq-awl",
+   "name": "Awl",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "browser",
+    "windows",
+    "webview2",
+    "keyboard",
+    "tui"
+   ],
+   "description": "A keyboard-driven web browser for Windows whose tab, pane and key logic is written in Goose, with the rendering delegated to WebView2 through a small C platform layer.",
+   "repo": "https://github.com/s2lq/Awl",
+   "url": "https://github.com/s2lq/Awl",
+   "page": "https://safdafang.github.io/goose-index/p/s2lq-awl/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-12-02T01:20:23Z",
+   "created": "2026-12-01T05:22:41Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [
+    "windows"
+   ],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
    "id": "swoorup-beads-goose",
    "name": "beads-goose",
    "kind": "app",
@@ -11902,6 +12176,48 @@
    "import": null
   },
   {
+   "id": "sco3-dom-json",
+   "name": "dom-json",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "json",
+    "benchmark",
+    "parser",
+    "streaming",
+    "dom"
+   ],
+   "description": "A benchmark program that parses the same small JSON payload a million times, comparing a dynamic DOM tree against a token-by-token streaming reader, with matching Rust and Go versions.",
+   "repo": "https://github.com/sco3/dom-json",
+   "url": "https://github.com/sco3/dom-json",
+   "page": "https://safdafang.github.io/goose-index/p/sco3-dom-json/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-11-13T16:20:55Z",
+   "created": "2026-11-12T20:58:20Z",
+   "stars": 0,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
    "id": "kaitk-draughts",
    "name": "draughts",
    "kind": "app",
@@ -12085,6 +12401,48 @@
      "ran_at": "2026-11-30T14:26:34Z"
     }
    },
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "rosaaalfi-genovizaquest",
+   "name": "GenovizaQuest",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "http-server",
+    "argon2",
+    "top-up",
+    "sockets",
+    "libc"
+   ],
+   "description": "A top-up service backend in Goose: a single-threaded HTTP/1.1 server over libc sockets with a JSON-snapshot store, argon2 password hashing compiled from vendored C, and an Elysia frontend proxying to it.",
+   "repo": "https://github.com/Rosaaalfi/GenovizaQuest",
+   "url": "https://github.com/Rosaaalfi/GenovizaQuest",
+   "page": "https://safdafang.github.io/goose-index/p/rosaaalfi-genovizaquest/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-11-26T18:54:06Z",
+   "created": "2026-11-26T18:51:17Z",
+   "stars": 0,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
    "requires": [],
    "import": null
   },
@@ -14213,6 +14571,47 @@
    "import": null
   },
   {
+   "id": "projekt-28-10-projekt",
+   "name": "Projekt",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "sieve",
+    "primes",
+    "stdin",
+    "interactive"
+   ],
+   "description": "An interactive Goose program that reads a range from standard input, checks each typed number character by character, and lists the primes in the range using a sieve of Eratosthenes.",
+   "repo": "https://github.com/Projekt-28-10/Projekt",
+   "url": "https://github.com/Projekt-28-10/Projekt",
+   "page": "https://safdafang.github.io/goose-index/p/projekt-28-10-projekt/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-11-09T23:27:23Z",
+   "created": "2026-10-28T11:52:38Z",
+   "stars": 1,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
    "id": "aguspiza-raytracing-goose",
    "name": "raytracing-goose",
    "kind": "app",
@@ -16156,6 +16555,95 @@
      "ran_at": "2026-12-02T06:53:41Z"
     }
    },
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "scriptmaster-gooslings",
+   "name": "gooslings",
+   "kind": "learning-resource",
+   "category": "learning",
+   "tags": [
+    "exercises",
+    "rustlings",
+    "beginner",
+    "tutorial"
+   ],
+   "description": "A set of broken Goose programs to fix, grouped into 40 topics, with a Python runner that verifies each solution against the compiler and includes reference solutions.",
+   "repo": "https://github.com/scriptmaster/gooslings",
+   "url": "https://github.com/scriptmaster/gooslings",
+   "page": "https://safdafang.github.io/goose-index/p/scriptmaster-gooslings/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-11-03T18:47:07Z",
+   "created": "2026-11-03T09:34:41Z",
+   "stars": 1,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": [
+     "python3"
+    ]
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "satyaprakashere-homework",
+   "name": "homework (goose examples)",
+   "kind": "learning-resource",
+   "category": "learning",
+   "tags": [
+    "examples",
+    "tutorial",
+    "data-structures",
+    "interpreter",
+    "games"
+   ],
+   "description": "A set of 33 example programs in the goose directory of a multi-language study repo, covering a bytecode VM, a binary search tree, a calculator, sorting, and a few small games and renderers.",
+   "repo": "https://github.com/satyaprakashere/homework",
+   "url": "https://github.com/satyaprakashere/homework",
+   "page": "https://safdafang.github.io/goose-index/p/satyaprakashere-homework/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "master",
+   "last_commit": "2026-11-17T15:16:11Z",
+   "created": "2025-08-14T05:22:55Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
    "requires": [],
    "import": null
   },

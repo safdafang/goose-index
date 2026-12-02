@@ -1,6 +1,6 @@
 {
  "version": 1,
- "fetched_at": "2026-12-02T07:07:29Z",
+ "fetched_at": "2026-12-02T07:10:57Z",
  "entries": {
   "a55uka-zed-goose": {
    "exists": true,
@@ -2086,6 +2086,33 @@
    "upstream_description": "Alex's fork of The Goose Programming Language",
    "last_commit": "2026-10-25T22:36:56Z"
   },
+  "projekt-28-10-projekt": {
+   "exists": true,
+   "repo_id": "R_kgDOVaceOw",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-10-28T11:52:38Z",
+   "stars": 1,
+   "archived": false,
+   "license": "none",
+   "upstream_description": "Praca informatyka 27.10",
+   "last_commit": "2026-11-09T23:27:23Z"
+  },
+  "pxblaze-goose-qt": {
+   "exists": true,
+   "repo_id": "R_kgDOVtRckQ",
+   "default_branch": "main",
+   "latest_tag": "v1.0.0",
+   "tag_count": 1,
+   "created": "2026-11-13T15:19:59Z",
+   "stars": 1,
+   "archived": false,
+   "license": "other",
+   "upstream_description": "Fast and safe Qt6 for Goose",
+   "last_commit": "2026-11-27T07:15:49Z",
+   "latest_tag_commit": "75576eaf4d087e7ca6bc9f9b5bcf43d4870972ce"
+  },
   "qs-goose-term": {
    "exists": true,
    "repo_id": "R_kgDOV2JLPg",
@@ -2450,6 +2477,19 @@
    "last_commit": "2026-11-16T09:45:47Z",
    "latest_tag_commit": "a1db8d6b85f2e459e2096495c53816bdf14eda7d"
   },
+  "robertflorin15-goose-embedded": {
+   "exists": true,
+   "repo_id": "R_kgDOVk1xyg",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-11-06T06:33:19Z",
+   "stars": 0,
+   "archived": false,
+   "license": "MIT",
+   "upstream_description": null,
+   "last_commit": "2026-11-06T07:13:37Z"
+  },
   "robtandy-goose": {
    "exists": true,
    "repo_id": "R_kgDOVfIIOw",
@@ -2476,6 +2516,19 @@
    "upstream_description": "Go backend and pure-Go mmap Data Stack runtime for the Goose programming language",
    "last_commit": "2026-11-09T00:40:53Z"
   },
+  "rogpeppe-gooson": {
+   "exists": true,
+   "repo_id": "R_kgDOVmQQ7A",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-11-07T13:48:18Z",
+   "stars": 0,
+   "archived": false,
+   "license": "none",
+   "upstream_description": "experiments with goose and json encoding",
+   "last_commit": "2026-11-07T13:50:08Z"
+  },
   "romanpro100-goose-zed-extension": {
    "exists": true,
    "repo_id": "R_kgDOVTbD0Q",
@@ -2488,6 +2541,19 @@
    "license": "Apache-2.0",
    "upstream_description": "Goose support for Zed",
    "last_commit": "2026-10-22T11:41:15Z"
+  },
+  "rosaaalfi-genovizaquest": {
+   "exists": true,
+   "repo_id": "R_kgDOV9Svjw",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-11-26T18:51:17Z",
+   "stars": 0,
+   "archived": false,
+   "license": "none",
+   "upstream_description": null,
+   "last_commit": "2026-11-26T18:54:06Z"
   },
   "ruslano69-lz78-goose": {
    "exists": true,
@@ -2528,6 +2594,19 @@
    "upstream_description": "Test Runner for Goose",
    "last_commit": "2026-11-28T16:13:48Z"
   },
+  "s2lq-awl": {
+   "exists": true,
+   "repo_id": "R_kgDOWCVcmw",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-12-01T05:22:41Z",
+   "stars": 0,
+   "archived": false,
+   "license": "MIT",
+   "upstream_description": null,
+   "last_commit": "2026-12-02T01:20:23Z"
+  },
   "salahraja-football-scores": {
    "exists": true,
    "repo_id": "R_kgDOJdAXkA",
@@ -2541,6 +2620,32 @@
    "upstream_description": null,
    "last_commit": "2026-11-28T17:28:30Z"
   },
+  "satyaprakashere-homework": {
+   "exists": true,
+   "repo_id": "R_kgDOPdss3w",
+   "default_branch": "master",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2025-08-14T05:22:55Z",
+   "stars": 0,
+   "archived": false,
+   "license": "MIT",
+   "upstream_description": "learning new programming languages",
+   "last_commit": "2026-11-17T15:16:11Z"
+  },
+  "sco3-dom-json": {
+   "exists": true,
+   "repo_id": "R_kgDOVsYcRg",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-11-12T20:58:20Z",
+   "stars": 0,
+   "archived": false,
+   "license": "none",
+   "upstream_description": null,
+   "last_commit": "2026-11-13T16:20:55Z"
+  },
   "scottc-goose-roc": {
    "exists": true,
    "repo_id": "R_kgDOVZAuXw",
@@ -2553,6 +2658,45 @@
    "license": "none",
    "upstream_description": "Goose lang as a host implementation for a roc platform.",
    "last_commit": "2026-11-14T12:37:05Z"
+  },
+  "scriptmaster-dotgoose": {
+   "exists": true,
+   "repo_id": "R_kgDOVllFxg",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-11-06T19:58:16Z",
+   "stars": 0,
+   "archived": false,
+   "license": "none",
+   "upstream_description": "A spec-driven C# to Goose source compiler",
+   "last_commit": "2026-11-07T09:03:31Z"
+  },
+  "scriptmaster-goose-zed-hiliter": {
+   "exists": true,
+   "repo_id": "R_kgDOVlRgRw",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-11-06T14:36:36Z",
+   "stars": 0,
+   "archived": false,
+   "license": "Apache-2.0",
+   "upstream_description": "Goose syntax highlighting and themes for Zed by M Sheriff",
+   "last_commit": "2026-11-06T15:06:21Z"
+  },
+  "scriptmaster-gooslings": {
+   "exists": true,
+   "repo_id": "R_kgDOVhLflA",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-11-03T09:34:41Z",
+   "stars": 1,
+   "archived": false,
+   "license": "none",
+   "upstream_description": "Gooslings (Gooselings) similar to rustlings",
+   "last_commit": "2026-11-03T18:47:07Z"
   },
   "shetautnetjer-goose-lsp": {
    "exists": true,
