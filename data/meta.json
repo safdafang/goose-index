@@ -1,6 +1,6 @@
 {
  "version": 1,
- "fetched_at": "2026-12-03T05:06:13Z",
+ "fetched_at": "2026-12-04T06:00:08Z",
  "entries": {
   "a55uka-zed-goose": {
    "exists": true,
@@ -22,7 +22,7 @@
    "latest_tag": "v2026.5",
    "tag_count": 6,
    "created": "2026-08-30T21:10:01Z",
-   "stars": 4013,
+   "stars": 4026,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "The Goose Programming Language",
@@ -95,7 +95,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": null,
-   "last_commit": "2026-12-02T20:38:57Z",
+   "last_commit": "2026-12-03T09:53:17Z",
    "latest_tag_commit": "8932735b83553b299d95741140c5a3af3924600c"
   },
   "aguspiza-raytracing-goose": {
@@ -191,7 +191,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": null,
-   "last_commit": "2026-12-01T12:17:50Z"
+   "last_commit": "2026-12-04T05:44:27Z"
   },
   "appdoze-gust": {
    "exists": true,
@@ -1108,7 +1108,7 @@
    "archived": false,
    "license": "none",
    "upstream_description": "can-anything-beat-c",
-   "last_commit": "2026-12-02T19:04:44Z"
+   "last_commit": "2026-12-03T17:01:45Z"
   },
   "clintecker-goose-date": {
    "exists": true,
@@ -1232,7 +1232,7 @@
    "archived": false,
    "license": "Unlicense",
    "upstream_description": "A Standalone Pure-Goose Neural Network Inference Engine (goose_llm) (llama2.c style)—with zero Python, zero PyTorch, zero llama.cpp server, and zero heap allocations.",
-   "last_commit": "2026-11-21T16:07:51Z"
+   "last_commit": "2026-12-04T03:06:00Z"
   },
   "codynnyt-goose-tutorial-and-benchmarks": {
    "exists": true,
@@ -1405,7 +1405,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": "Fast, lightweight native Wayland terminal emulator written in Goose with Pixman rendering",
-   "last_commit": "2026-11-24T12:36:42Z",
+   "last_commit": "2026-12-03T13:29:49Z",
    "latest_tag_commit": "fe7b7cdad8730ad72d55b6c5af6caf9a5ca66998"
   },
   "decryptu-goosedex": {
@@ -1714,7 +1714,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": null,
-   "last_commit": "2026-12-02T05:39:52Z"
+   "last_commit": "2026-12-04T05:54:46Z"
   },
   "goose-pond-phonelib": {
    "exists": true,
@@ -2101,7 +2101,7 @@
    "latest_tag": "v1.8.8",
    "tag_count": 27,
    "created": "2026-11-12T18:51:03Z",
-   "stars": 0,
+   "stars": 1,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "goose-web: a Next.js-like web framework for Goose, with the gweb CLI, components and server fragments",
@@ -2132,7 +2132,7 @@
    "archived": false,
    "license": "other",
    "upstream_description": "The Dew programming language and deterministic WasmGC compiler",
-   "last_commit": "2026-12-03T02:29:23Z"
+   "last_commit": "2026-12-04T05:24:24Z"
   },
   "jtenner-goose": {
    "exists": true,
@@ -2155,7 +2155,7 @@
    "latest_tag": "v0.9.4",
    "tag_count": 9,
    "created": "2026-11-09T05:05:37Z",
-   "stars": 4,
+   "stars": 5,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "A calm draughts game for Android, written in Goose",
@@ -2364,7 +2364,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": "LangArena: Programming Language Evaluation Suite",
-   "last_commit": "2026-12-02T15:38:14Z",
+   "last_commit": "2026-12-03T23:43:02Z",
    "latest_tag_commit": "0188321272cb9788580be7888d40e4bf76e25040"
   },
   "ks250206-goose-poc": {
@@ -2378,11 +2378,11 @@
    "latest_tag": null,
    "tag_count": 0,
    "created": "2026-11-30T16:48:07Z",
-   "stars": 0,
+   "stars": 1,
    "archived": false,
    "license": "other",
    "upstream_description": "My Advent of Code 2026 solutions 🪿",
-   "last_commit": "2026-12-02T23:22:05Z"
+   "last_commit": "2026-12-03T21:09:35Z"
   },
   "kumatheworld-advent-of-code-goose": {
    "exists": true,
@@ -2552,71 +2552,71 @@
    "exists": true,
    "repo_id": "R_kgDOVe0dEQ",
    "default_branch": "main",
-   "latest_tag": "v0.2",
-   "tag_count": 2,
+   "latest_tag": "v0.2.1",
+   "tag_count": 3,
    "created": "2026-11-01T07:57:07Z",
    "stars": 1,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Signed integers with no fixed width in Goose",
    "last_commit": "2026-11-02T13:10:48Z",
-   "latest_tag_commit": "d2f48f1c5db331bd0005d1c8e9ec93c27fa44b49"
+   "latest_tag_commit": "9c1d25b6975d5d7af51cd156ebde4d10fd157ce8"
   },
   "macho0x-goose-crypto": {
    "exists": true,
    "repo_id": "R_kgDOVY6GTQ",
    "default_branch": "main",
-   "latest_tag": "v0.18.1",
-   "tag_count": 10,
+   "latest_tag": "v0.18.3",
+   "tag_count": 12,
    "created": "2026-10-27T07:37:26Z",
    "stars": 1,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Hashes, public-key cryptography, and transaction signing in Goose.",
    "last_commit": "2026-11-02T13:10:49Z",
-   "latest_tag_commit": "7e0152ae066d93d855f6d6fe7cf1e9a28c133a15"
+   "latest_tag_commit": "0fa24f53fd6918c0cfeff6012b7352f60d480801"
   },
   "macho0x-goose-decimal": {
    "exists": true,
    "repo_id": "R_kgDOVey9wg",
    "default_branch": "main",
-   "latest_tag": "v0.2.1",
-   "tag_count": 2,
+   "latest_tag": "v0.2.2",
+   "tag_count": 3,
    "created": "2026-11-01T07:18:48Z",
    "stars": 1,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": null,
    "last_commit": "2026-11-02T13:10:49Z",
-   "latest_tag_commit": "826d9a5fdf40ba848fed1e5dd690bd3454c0e28d"
+   "latest_tag_commit": "55e019ae3db730b247034a8956ef3b8a21d76235"
   },
   "macho0x-goose-deflate": {
    "exists": true,
    "repo_id": "R_kgDOVexYBw",
    "default_branch": "main",
-   "latest_tag": "v0.2.1",
-   "tag_count": 2,
+   "latest_tag": "v0.2.3",
+   "tag_count": 4,
    "created": "2026-11-01T06:36:04Z",
    "stars": 1,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Raw DEFLATE, zlib, and gzip in Goose",
    "last_commit": "2026-11-02T13:10:49Z",
-   "latest_tag_commit": "c93f533c7f242512fa8bce4a05cd8264b01cbd73"
+   "latest_tag_commit": "3b1d0d38be908dbb9bc2e26411bfd7449c570147"
   },
   "macho0x-goose-ethereum": {
    "exists": true,
    "repo_id": "R_kgDOVexgsg",
    "default_branch": "main",
-   "latest_tag": "v0.2.1",
-   "tag_count": 2,
+   "latest_tag": "v0.2.2",
+   "tag_count": 3,
    "created": "2026-11-01T06:39:57Z",
    "stars": 0,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "256-bit integers, ABI, and Ethereum JSON-RPC bytes in Goose",
    "last_commit": "2026-11-02T13:10:49Z",
-   "latest_tag_commit": "3690e2ad0b09009914030133f83484b4242569e2"
+   "latest_tag_commit": "f80742b76c578025618d389396e1340391cd4e65"
   },
   "macho0x-goose-hyperliquid": {
    "exists": true,
@@ -2636,84 +2636,85 @@
    "exists": true,
    "repo_id": "R_kgDOVfB7Ng",
    "default_branch": "main",
-   "latest_tag": "v0.3.4",
-   "tag_count": 6,
+   "latest_tag": "v0.4.0",
+   "tag_count": 7,
    "created": "2026-11-01T13:01:23Z",
    "stars": 1,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Process log lines for Goose",
-   "last_commit": "2026-11-23T14:45:48Z",
-   "latest_tag_commit": "50695a3df0eb5a1048a4b183538d59f43f5eb279"
+   "last_commit": "2026-12-03T12:16:34Z",
+   "latest_tag_commit": "56b60c3e864446e7382590076befb79cbdca38a0"
   },
   "macho0x-goose-msgpack": {
    "exists": true,
    "repo_id": "R_kgDOVexZ3Q",
    "default_branch": "main",
-   "latest_tag": "v0.2.1",
-   "tag_count": 2,
+   "latest_tag": "v0.2.2",
+   "tag_count": 3,
    "created": "2026-11-01T06:36:54Z",
    "stars": 0,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "MessagePack encode and decode in Goose",
    "last_commit": "2026-11-02T13:10:49Z",
-   "latest_tag_commit": "ffd8b2555cf5addc38aa8bf3bf8bfbebd157957e"
+   "latest_tag_commit": "a3d08d25f0260a964f795008ac79468f728a1388"
   },
   "macho0x-goose-quant": {
    "exists": true,
    "repo_id": "R_kgDOVm50aQ",
    "default_branch": "main",
-   "latest_tag": null,
-   "tag_count": 0,
+   "latest_tag": "v0.1.0",
+   "tag_count": 1,
    "created": "2026-11-08T07:46:19Z",
    "stars": 0,
    "archived": false,
    "license": "other",
    "upstream_description": "Goose port of QuantLib",
-   "last_commit": "2026-11-08T07:45:56Z"
+   "last_commit": "2026-11-08T07:45:56Z",
+   "latest_tag_commit": "c7f7df55b3ab7145cc0102ef52d6b8c44a218e31"
   },
   "macho0x-goose-signature": {
    "exists": true,
    "repo_id": "R_kgDOVewpQQ",
    "default_branch": "main",
-   "latest_tag": "v0.3",
-   "tag_count": 2,
+   "latest_tag": "v0.3.2",
+   "tag_count": 4,
    "created": "2026-11-01T06:15:29Z",
    "stars": 0,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Transaction and typed-data signing in Goose",
    "last_commit": "2026-11-02T13:10:49Z",
-   "latest_tag_commit": "38b38465a1725f65848c602ae20649db3f8e103b"
+   "latest_tag_commit": "2dbfd5eb625c69d26291c095a52fd5c251f13fe8"
   },
   "macho0x-goose-toml": {
    "exists": true,
    "repo_id": "R_kgDOVfJJ3A",
    "default_branch": "main",
-   "latest_tag": "v0.2",
-   "tag_count": 1,
+   "latest_tag": "v0.2.1",
+   "tag_count": 2,
    "created": "2026-11-01T15:11:56Z",
    "stars": 0,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "A TOML 1.0 reader in Goose",
    "last_commit": "2026-11-02T13:10:49Z",
-   "latest_tag_commit": "c2e147899e37a48fa365349bc97d7aaaa36ec6bc"
+   "latest_tag_commit": "589f168e70a2c83cb1e84cbf31ebee8d27c085c6"
   },
   "macho0x-goose-uuid": {
    "exists": true,
    "repo_id": "R_kgDOVeuqOA",
    "default_branch": "main",
-   "latest_tag": "v0.4",
-   "tag_count": 3,
+   "latest_tag": "v0.4.1",
+   "tag_count": 4,
    "created": "2026-11-01T05:16:14Z",
    "stars": 0,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "UUIDs in Goose, as specified by RFC 9562.",
    "last_commit": "2026-11-02T13:10:49Z",
-   "latest_tag_commit": "527a2074e91f22dab1142462538f8756186a3f31"
+   "latest_tag_commit": "9f89fe6bcb08048a736b82f459a89f0a5f1ee785"
   },
   "mackenziebowes-goose-unixd": {
    "exists": true,
@@ -2747,15 +2748,15 @@
    "exists": true,
    "repo_id": "R_kgDOWDHwHQ",
    "default_branch": "main",
-   "latest_tag": "v0.1.4",
-   "tag_count": 5,
+   "latest_tag": "v0.1.7",
+   "tag_count": 8,
    "created": "2026-12-01T17:43:02Z",
    "stars": 2,
    "archived": false,
    "license": "Apache-2.0",
-   "upstream_description": "High-performance, drop-in replacement for NGINX written in Goose",
-   "last_commit": "2026-12-02T17:41:43Z",
-   "latest_tag_commit": "32a60734eef129cfab90439d9a40061598d1f444"
+   "upstream_description": "A faster, more secure drop-in replacement for NGINX",
+   "last_commit": "2026-12-03T20:27:40Z",
+   "latest_tag_commit": "28cfaa6f77f070f19b80d09231d1be5fbc406652"
   },
   "manymids-goose-sharp-x68000": {
    "exists": true,
@@ -2842,15 +2843,15 @@
    "exists": true,
    "repo_id": "R_kgDOVXov9w",
    "default_branch": "main",
-   "latest_tag": "v2026.4-13",
-   "tag_count": 13,
+   "latest_tag": "v2026.4-16",
+   "tag_count": 16,
    "created": "2026-10-26T07:56:00Z",
    "stars": 0,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Fast, self-hosted Goose compiler targeting direct WebAssembly and native C",
-   "last_commit": "2026-12-03T01:11:05Z",
-   "latest_tag_commit": "734713a15a04478f85789be62d625085e16fee2c"
+   "last_commit": "2026-12-04T04:03:19Z",
+   "latest_tag_commit": "ddf73421fd6dc5e3177bb95e99b715ded46da3b3"
   },
   "mewhhaha-soyouwannagame-dev": {
    "exists": true,
@@ -2863,7 +2864,7 @@
    "archived": false,
    "license": "none",
    "upstream_description": null,
-   "last_commit": "2026-12-02T21:18:54Z"
+   "last_commit": "2026-12-03T23:21:51Z"
   },
   "mewhhaha-squid-lang": {
    "exists": true,
@@ -2876,7 +2877,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": null,
-   "last_commit": "2026-12-03T04:30:17Z",
+   "last_commit": "2026-12-04T05:44:41Z",
    "latest_tag_commit": "44383fcdbe70fa3b1eada5dfb16b969b5d11674d"
   },
   "mg3994-ideatoapp": {
@@ -3798,7 +3799,7 @@
    "archived": false,
    "license": "none",
    "upstream_description": "Goose lang as a host implementation for a roc platform.",
-   "last_commit": "2026-12-02T16:00:58Z"
+   "last_commit": "2026-12-03T18:19:21Z"
   },
   "scriptmaster-dotgoose": {
    "exists": true,
@@ -3892,22 +3893,22 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": null,
-   "last_commit": "2026-12-02T16:33:14Z",
+   "last_commit": "2026-12-03T08:09:38Z",
    "latest_tag_commit": "65051272b79d3da6652b1b0ab7a1f53171b1d385"
   },
   "shuklarnav-gander": {
    "exists": true,
    "repo_id": "R_kgDOV4uwJw",
    "default_branch": "main",
-   "latest_tag": "v1.0.0",
-   "tag_count": 1,
+   "latest_tag": "v1.0.1",
+   "tag_count": 2,
    "created": "2026-11-23T13:01:58Z",
    "stars": 0,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Gander is CLI library written in Goose",
-   "last_commit": "2026-12-02T12:14:11Z",
-   "latest_tag_commit": "7df62a13e5250c087cc7621268de250f0b9d1196"
+   "last_commit": "2026-12-04T00:45:07Z",
+   "latest_tag_commit": "e335aca40eb683b9120bc3606ca9b067ee3c39ae"
   },
   "sjdsjadjajdjsa-gosling": {
    "exists": true,
@@ -3935,7 +3936,8 @@
    "license": "Apache-2.0",
    "upstream_description": "ASN1 parser in goose",
    "last_commit": "2026-11-28T23:53:38Z",
-   "latest_tag_commit": "80cce44e533db782f429b833323608ce575629f5"
+   "latest_tag_commit": "80cce44e533db782f429b833323608ce575629f5",
+   "canonical_repo": "https://github.com/SorinS/goose-asn1"
   },
   "sorins-bigmongoose": {
    "exists": true,
@@ -3976,7 +3978,7 @@
    "archived": false,
    "license": "none",
    "upstream_description": null,
-   "last_commit": "2026-12-01T23:09:01Z",
+   "last_commit": "2026-12-03T12:24:55Z",
    "latest_tag_commit": "828a1033e8bc78ec4420c3a70c22e2a694205817"
   },
   "sorins-goose-examples": {
@@ -4017,7 +4019,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Goose profiler",
-   "last_commit": "2026-12-01T23:41:15Z",
+   "last_commit": "2026-12-03T12:24:55Z",
    "latest_tag_commit": "d2016835154e24803496da4d12cd11e3f6aedb26"
   },
   "sorins-gslib": {
@@ -4031,7 +4033,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Goose Library",
-   "last_commit": "2026-12-01T23:40:54Z",
+   "last_commit": "2026-12-03T13:09:10Z",
    "latest_tag_commit": "c2532a9c66f91972298600799a1634c4b3ef2f9f"
   },
   "sorins-httpgoose": {
@@ -4045,8 +4047,9 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": null,
-   "last_commit": "2026-12-01T23:40:57Z",
-   "latest_tag_commit": "b5e8b0899843ed0a5f9a4b97b2a350c8c79c3b2f"
+   "last_commit": "2026-12-03T13:09:11Z",
+   "latest_tag_commit": "b5e8b0899843ed0a5f9a4b97b2a350c8c79c3b2f",
+   "canonical_repo": "https://github.com/SorinS/goose-http"
   },
   "sorins-kmipgoose": {
    "exists": true,
@@ -4059,8 +4062,9 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "KMIP implementation in Goose",
-   "last_commit": "2026-12-01T23:40:58Z",
-   "latest_tag_commit": "9d78ce0b577933f64e1020ac5a9c218639683b4f"
+   "last_commit": "2026-12-03T13:09:11Z",
+   "latest_tag_commit": "9d78ce0b577933f64e1020ac5a9c218639683b4f",
+   "canonical_repo": "https://github.com/SorinS/goose-kmip"
   },
   "sorins-ldapgoose": {
    "exists": true,
@@ -4073,8 +4077,9 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": null,
-   "last_commit": "2026-12-01T23:40:57Z",
-   "latest_tag_commit": "0a4ce604ec6509f1ee9ba378859eb7073323e6ba"
+   "last_commit": "2026-12-03T13:09:11Z",
+   "latest_tag_commit": "0a4ce604ec6509f1ee9ba378859eb7073323e6ba",
+   "canonical_repo": "https://github.com/SorinS/goose-ldap"
   },
   "sorins-sshgoose": {
    "exists": true,
@@ -4088,7 +4093,8 @@
    "license": "Apache-2.0",
    "upstream_description": null,
    "last_commit": "2026-11-28T23:53:41Z",
-   "latest_tag_commit": "eaedd9fe60d8f3f2730870900444a42e12296e29"
+   "latest_tag_commit": "eaedd9fe60d8f3f2730870900444a42e12296e29",
+   "canonical_repo": "https://github.com/SorinS/goose-ssh"
   },
   "sorins-tlsgoose": {
    "exists": true,
@@ -4102,7 +4108,8 @@
    "license": "Apache-2.0",
    "upstream_description": "TLS implementation for goose",
    "last_commit": "2026-11-28T23:53:41Z",
-   "latest_tag_commit": "95e49dd4bfecdf62b4dd25239cf15f9bb2404f9c"
+   "latest_tag_commit": "95e49dd4bfecdf62b4dd25239cf15f9bb2404f9c",
+   "canonical_repo": "https://github.com/SorinS/goose-tls"
   },
   "sorins-websocketgoose": {
    "exists": true,
@@ -4116,7 +4123,8 @@
    "license": "Apache-2.0",
    "upstream_description": "Websockets for Goose",
    "last_commit": "2026-11-28T23:53:43Z",
-   "latest_tag_commit": "b77d99c539a7b62db7e3f028fd852de0af03ff6d"
+   "latest_tag_commit": "b77d99c539a7b62db7e3f028fd852de0af03ff6d",
+   "canonical_repo": "https://github.com/SorinS/goose-websocket"
   },
   "sorins-x509goose": {
    "exists": true,
@@ -4130,7 +4138,8 @@
    "license": "Apache-2.0",
    "upstream_description": "x509 implementation in goose language",
    "last_commit": "2026-11-28T23:53:39Z",
-   "latest_tag_commit": "1d8ff5bfc0528821e010d6963e26fefe4a01551b"
+   "latest_tag_commit": "1d8ff5bfc0528821e010d6963e26fefe4a01551b",
+   "canonical_repo": "https://github.com/SorinS/goose-x509"
   },
   "sorins-xmlgoose": {
    "exists": true,
@@ -4143,8 +4152,9 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "XML support for goose",
-   "last_commit": "2026-12-01T23:40:55Z",
-   "latest_tag_commit": "570d90d5c02244d52d3a074fc93071489264538c"
+   "last_commit": "2026-12-03T13:09:11Z",
+   "latest_tag_commit": "570d90d5c02244d52d3a074fc93071489264538c",
+   "canonical_repo": "https://github.com/SorinS/goose-xml"
   },
   "sorins-yamlgoose": {
    "exists": true,
@@ -4157,8 +4167,9 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": null,
-   "last_commit": "2026-12-01T23:40:55Z",
-   "latest_tag_commit": "09195fa7d4a51aa44432cd1cce0bd7d41fb400c7"
+   "last_commit": "2026-12-03T13:09:11Z",
+   "latest_tag_commit": "09195fa7d4a51aa44432cd1cce0bd7d41fb400c7",
+   "canonical_repo": "https://github.com/SorinS/goose-yaml"
   },
   "sstadick-goosdoc": {
    "exists": true,
@@ -4556,7 +4567,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "The embedded development framework for Goose. Native compilation, hardware abstraction, networking, emulation, and firmware deployment for microcontrollers.",
-   "last_commit": "2026-12-03T04:04:47Z",
+   "last_commit": "2026-12-03T13:12:26Z",
    "latest_tag_commit": "89545aaeffd115f698540b7a2074a4ccc463dc99"
   },
   "vpagani-zed-goose": {
@@ -4661,7 +4672,7 @@
    "archived": false,
    "license": "none",
    "upstream_description": "Source for teoyujie.org: posts by Yu Jie Teo, built into a static site with Bun.",
-   "last_commit": "2026-12-03T02:31:17Z"
+   "last_commit": "2026-12-04T03:28:52Z"
   },
   "yujieteo-skein": {
    "exists": false
