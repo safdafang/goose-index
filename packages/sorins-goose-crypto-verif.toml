@@ -1,0 +1,16 @@
+id = "sorins-goose-crypto-verif"
+name = "goose-crypto-verif"
+kind = "tool"
+category = "code-quality"
+tags = ["formal-verification", "saw", "cryptol", "mlkem", "chacha20"]
+repo = "https://github.com/SorinS/goose-crypto-verif"
+description = "Formal verification harnesses that export goose-crypto functions and prove their generated C equal to Cryptol specifications of ML-KEM, SHA-256, ChaCha20 and Poly1305 using SAW."
+platforms = []
+
+[native]
+c = false
+cmake = false
+tools = ["cryptol", "llvm", "saw"]
+
+[compat]
+skip = "a verification project that depends on a patched goose compiler and SAW proofs"

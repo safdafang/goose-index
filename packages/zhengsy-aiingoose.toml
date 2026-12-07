@@ -1,0 +1,15 @@
+id = "zhengsy-aiingoose"
+name = "AIinGoose"
+kind = "app"
+category = "applications"
+tags = ["llm", "inference", "gguf", "tensor", "transformer"]
+repo = "https://github.com/ZHENGSY/AIinGoose"
+description = "An LLM inference engine with a tensor library, a transformer engine, a tokenizer, a GGUF checkpoint loader for Qwen2 models, and a text CLI plus terminal chat screen."
+platforms = []
+
+[native]
+c = false
+cmake = true
+
+[compat]
+skip = "a C seam built with CMake and a cc compiler is needed; the GGUF layer depends on C code and a goose-tui dependency."

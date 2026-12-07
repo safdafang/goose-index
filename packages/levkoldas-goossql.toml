@@ -1,0 +1,16 @@
+id = "levkoldas-goossql"
+name = "goossql"
+kind = "package"
+category = "databases"
+tags = ["sql", "embedded-database", "c-sdk", "arrow", "sqlite-like"]
+repo = "https://github.com/levkoldas/goossql"
+description = "An embedded SQL engine that runs inside the host application with no server process, offering prepared statements, transactions, host functions and Arrow batch export through a C SDK. Durable native storage is not yet qualified."
+platforms = ["linux", "macos"]
+
+[import]
+name = "goossql"
+
+[native]
+c = true
+cmake = false
+tools = ["python3"]

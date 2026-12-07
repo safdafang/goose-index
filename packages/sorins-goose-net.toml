@@ -1,0 +1,17 @@
+id = "sorins-goose-net"
+name = "goose-net"
+kind = "binding"
+category = "networking"
+tags = ["sockets", "tcp", "udp", "ip-address", "winsock"]
+repo = "https://github.com/SorinS/goose-net"
+description = "Socket and IP address library for Goose covering TCP and UDP connections, listeners, Unix-domain sockets, polling, system resolver lookups, prefix matching and IDNA Punycode host names. Connections use blocking sockets with timeouts on every call."
+platforms = ["linux", "macos", "windows"]
+
+[import]
+name = "net"
+modules = ["net.ip", "net.idna"]
+
+[native]
+c = true
+cmake = false
+system_libs.windows = ["ws2_32"]

@@ -1,0 +1,16 @@
+id = "sorins-goose-service"
+name = "goose-service"
+kind = "package"
+category = "os-and-system"
+tags = ["service", "systemd", "launchd", "windows-service", "daemon"]
+repo = "https://github.com/SorinS/goose-service"
+description = "Runs a Goose program as a Windows service, systemd unit or launchd agent behind one API, and installs, starts and stops it from the same binary. A small C layer talks to the platform service manager."
+platforms = ["linux", "macos", "windows"]
+
+[import]
+name = "service"
+
+[native]
+c = true
+cmake = false
+system_libs.windows = ["advapi32"]

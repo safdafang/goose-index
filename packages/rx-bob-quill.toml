@@ -1,0 +1,16 @@
+id = "rx-bob-quill"
+name = "quill"
+kind = "package"
+category = "text-and-templates"
+tags = ["logger", "logging", "structured-logging", "rotating-file", "async"]
+repo = "https://github.com/rx-bob/quill"
+description = "A structured logger that writes one complete line per call, with pretty, logfmt and JSON output, typed struct fields, scoped child contexts and a rotating file sink with an optional bounded async queue."
+platforms = ["linux", "macos"]
+
+[import]
+name = "quill"
+
+[native]
+c = true
+cmake = false
+system_libs.linux = ["libpthread-stubs0-dev"]

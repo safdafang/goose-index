@@ -1,0 +1,16 @@
+id = "rx-bob-saul-goose"
+name = "saul.goose"
+kind = "binding"
+category = "testing"
+tags = ["verification", "model-checking", "cbmc", "z3", "conformance-testing"]
+repo = "https://github.com/rx-bob/saul.goose"
+description = "Verifier bridge that tests a Goose program's behavior against a state-machine specification, offering randomized trace replay, exhaustive state search and SMT-backed symbolic checking."
+platforms = ["macos"]
+
+[import]
+name = "saul"
+
+[native]
+c = true
+cmake = false
+tools = ["python3", "z3"]

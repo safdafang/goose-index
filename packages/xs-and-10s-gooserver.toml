@@ -1,0 +1,13 @@
+id = "xs-and-10s-gooserver"
+name = "gooserver"
+kind = "app"
+category = "applications"
+tags = ["http-server", "tls", "datastar", "plod", "counter-app"]
+repo = "https://github.com/Xs-and-10s/gooserver"
+description = "A bounded application server for a Datastar counter app, with a generated route contract, exact Host and Origin checks, TLS 1.3 termination and a private Unix backend."
+platforms = ["macos"]
+
+[native]
+c = true
+cmake = false
+tools = ["pkg-config", "python3"]

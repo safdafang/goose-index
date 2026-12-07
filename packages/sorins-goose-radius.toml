@@ -1,0 +1,16 @@
+id = "sorins-goose-radius"
+name = "goose-radius"
+kind = "package"
+category = "networking"
+tags = ["radius", "radsec", "eap", "peap", "eap-tls", "authentication"]
+repo = "https://github.com/SorinS/goose-radius"
+description = "A RADIUS library with both client and server sides, covering UDP and RadSec, PAP, CHAP, MS-CHAPv2 and EAP methods like PEAP, TTLS and EAP-TLS, with Message-Authenticator enforced by default."
+platforms = []
+
+[import]
+name = "radius"
+modules = ["radius.mschap", "radius.eap", "radius.client", "radius.server"]
+
+[native]
+c = false
+cmake = false

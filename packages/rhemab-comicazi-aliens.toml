@@ -1,0 +1,12 @@
+id = "rhemab-comicazi-aliens"
+name = "comicazi_aliens"
+kind = "app"
+category = "applications"
+tags = ["tower-defense", "game", "shaders", "space"]
+repo = "https://github.com/rhemab/comicazi_aliens"
+description = "A tower defense game set in space where missile and sniper turrets fire at waves of enemies, with custom shaders for projectiles, blasts and range rings and an embedded UI font."
+platforms = []
+
+[native]
+c = false
+cmake = false

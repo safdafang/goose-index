@@ -1,0 +1,15 @@
+id = "sorins-goose-regex"
+name = "goose-regex"
+kind = "package"
+category = "text-and-templates"
+tags = ["regex", "assertions", "word-boundary", "dfa", "literal-search"]
+repo = "https://github.com/SorinS/goose-regex"
+description = "A regular expression package that extends the standard library regex module with line and text anchors, word boundaries and the multiline flag, plus faster literal searches. It keeps the standard API so a program can switch by changing one import."
+platforms = []
+
+[import]
+name = "regex"
+
+[native]
+c = false
+cmake = false

@@ -1,0 +1,15 @@
+id = "sorins-goose-ntlm"
+name = "goose-ntlm"
+kind = "package"
+category = "crypto-and-security"
+tags = ["ntlm", "authentication", "spnego", "ntlmv2", "sasl"]
+repo = "https://github.com/SorinS/goose-ntlm"
+description = "NTLMv2 authentication in Goose, covering both initiator and acceptor sides, session signing and sealing, and NTLM carried over HTTP and SASL. It refuses NTLMv1 and LM responses outright."
+platforms = []
+
+[import]
+name = "ntlm"
+
+[native]
+c = false
+cmake = false

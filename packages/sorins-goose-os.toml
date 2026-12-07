@@ -1,0 +1,17 @@
+id = "sorins-goose-os"
+name = "goose-os"
+kind = "binding"
+category = "os-and-system"
+tags = ["os-interface", "posix", "win32", "process", "registry", "terminal"]
+repo = "https://github.com/SorinS/goose-os"
+description = "Operating-system calls for Goose across Windows, Linux and macOS: host and user info, file stat and descriptors, processes, and terminals, with a C layer over POSIX and Win32 APIs."
+platforms = ["linux", "macos", "windows"]
+
+[import]
+name = "sys"
+modules = ["sys.registry", "sys.windows", "sys.unix", "sys.term", "sys.process"]
+
+[native]
+c = true
+cmake = false
+system_libs.windows = ["advapi32", "netapi32", "wtsapi32"]

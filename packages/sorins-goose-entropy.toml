@@ -1,0 +1,15 @@
+id = "sorins-goose-entropy"
+name = "entropy"
+kind = "package"
+category = "crypto-and-security"
+tags = ["csprng", "random", "getentropy", "secrets", "os-random"]
+repo = "https://github.com/SorinS/goose-entropy"
+description = "Fills buffers with unpredictable bytes taken from the host OS, meant for keys, nonces and tokens. Swapping the import for a deterministic stand-in or a hardware generator is supported by design."
+platforms = ["linux", "macos", "windows"]
+
+[import]
+name = "entropy"
+
+[native]
+c = false
+cmake = false
