@@ -1,0 +1,15 @@
+id = "aviorstudio-godot-goose"
+name = "godot-goose"
+kind = "binding"
+category = "graphics-and-games"
+tags = ["godot", "gdextension", "game-engine", "c-adapter", "code-generation"]
+repo = "https://github.com/aviorstudio/godot-goose"
+description = "Goose bindings for the Godot 4 engine, where scripts and node behaviour are authored in Goose and a generator derives the wrapper API from Godot's extension metadata. A small C layer handles engine callbacks and value lifetimes."
+platforms = ["linux", "macos", "windows"]
+
+[import]
+name = "godot"
+
+[native]
+c = false
+cmake = false

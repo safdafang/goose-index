@@ -1,0 +1,15 @@
+id = "nicodes-loon"
+name = "loon"
+kind = "package"
+category = "graphics-and-games"
+tags = ["terminal-ui", "tui", "widgets", "cell-grid", "braille"]
+repo = "https://github.com/nicodes/loon"
+description = "A terminal UI library that lays out frames of styled text, widgets, charts and pixel surfaces into a cell grid, which can be presented in a terminal or inspected in memory for comparison."
+platforms = []
+
+[import]
+name = "loon"
+
+[native]
+c = false
+cmake = true

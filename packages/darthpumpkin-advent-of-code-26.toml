@@ -1,0 +1,15 @@
+id = "darthpumpkin-advent-of-code-26"
+name = "Advent-of-Code-26"
+kind = "learning-resource"
+category = "learning"
+tags = ["advent-of-code", "benchmark", "examples", "parsing"]
+repo = "https://github.com/DarthPumpkin/Advent-of-Code-26"
+description = "Solutions to Advent of Code 2026 days 1 to 6 in Goose, with a benchmark harness that times each part over repeated runs and reports mean and standard deviation."
+platforms = []
+
+[native]
+c = false
+cmake = false
+
+[compat]
+skip = "a guide with no buildable entry point"

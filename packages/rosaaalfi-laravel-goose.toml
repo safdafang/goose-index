@@ -1,0 +1,12 @@
+id = "rosaaalfi-laravel-goose"
+name = "laravel-goose"
+kind = "app"
+category = "applications"
+tags = ["laravel", "web-framework", "sessions", "argon2", "sqlite"]
+repo = "https://github.com/Rosaaalfi/laravel-goose"
+description = "An early Goose port of a Laravel-style web framework, with routing, cookie and validation tests, SQLite-backed session storage and a Plod-based example server. Built with a vendored argon2 C library."
+platforms = ["windows"]
+
+[native]
+c = true
+cmake = false

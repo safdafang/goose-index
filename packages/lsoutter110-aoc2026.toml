@@ -1,0 +1,15 @@
+id = "lsoutter110-aoc2026"
+name = "aoc2026"
+kind = "learning-resource"
+category = "learning"
+tags = ["advent-of-code", "examples", "solutions", "puzzles"]
+repo = "https://github.com/lsoutter110/aoc2026"
+description = "Solutions to Advent of Code 2026 in Goose, one folder per day, with a shared helper library for reading puzzle input and parsing grids and number lists."
+platforms = []
+
+[native]
+c = false
+cmake = false
+
+[compat]
+skip = "a set of puzzle solutions run as standalone programs, with no library entry point"

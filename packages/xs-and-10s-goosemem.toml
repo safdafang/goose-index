@@ -1,0 +1,15 @@
+id = "xs-and-10s-goosemem"
+name = "goosemem"
+kind = "package"
+category = "os-and-system"
+tags = ["memory-management", "arena", "generation-safe", "handles", "bounded-pool"]
+repo = "https://github.com/Xs-and-10s/goosemem"
+description = "Bounded memory policies for Goose: a generation-checked handle pool with occupancy metrics, a root-owned byte arena with budgets, and scratch scopes, all with fixed logical ceilings."
+platforms = []
+
+[import]
+name = "goosemem"
+
+[native]
+c = false
+cmake = false

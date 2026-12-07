@@ -1,0 +1,15 @@
+id = "20chan-aoc"
+name = "aoc"
+kind = "learning-resource"
+category = "learning"
+tags = ["advent-of-code", "examples", "puzzles", "solutions"]
+repo = "https://github.com/20chan/aoc"
+description = "Advent of Code 2025 and 2026 puzzle solutions in Goose, one file per part, with inline test cases using a small shared helper module for input reading and assertions."
+platforms = []
+
+[native]
+c = false
+cmake = false
+
+[compat]
+skip = "a collection of puzzle solutions run as scripts, with no buildable library entry point"

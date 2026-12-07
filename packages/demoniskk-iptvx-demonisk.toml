@@ -1,0 +1,16 @@
+id = "demoniskk-iptvx-demonisk"
+name = "IPTVX-Demonisk"
+kind = "app"
+category = "applications"
+tags = ["mach-o", "binary-patching", "tvos", "dylib", "apple", "ipa"]
+repo = "https://github.com/Demoniskk/IPTVX-Demonisk"
+description = "A Goose program that rewrites a decrypted tvOS app bundle: it appends an LC_LOAD_DYLIB, flips Swift @objc entitlement getters in the Mach-O, and edits bundled .strings, driven by a GitHub Actions pipeline with its own Objective-C payload dylib."
+platforms = ["linux"]
+
+[native]
+c = false
+cmake = false
+tools = ["zig"]
+
+[compat]
+skip = "the patcher needs a decrypted IPTVX IPA and an Apple tvOS app bundle to do anything, so a compile-and-run test has no input"

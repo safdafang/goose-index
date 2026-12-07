@@ -1,0 +1,15 @@
+id = "lemon4ksan-clutch"
+name = "clutch"
+kind = "tool"
+category = "package-management"
+tags = ["build-tool", "c-backend", "compiler-cache", "incremental-build", "cmake"]
+repo = "https://github.com/Lemon4ksan/clutch"
+description = "A driver that splits the monolithic C file Goose emits into per-namespace shards, compiles them in parallel with a SHA-256 keyed object cache, and links them. It also profiles binary bloat and exports standalone C11 projects."
+platforms = ["linux", "macos", "windows"]
+
+[native]
+c = true
+cmake = false
+
+[compat]
+skip = "a tool written in Goose that wraps the compiler and C toolchain; it is driven by the goose CLI rather than imported"
