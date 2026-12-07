@@ -1,6 +1,6 @@
 {
  "version": 1,
- "fetched_at": "2026-12-07T14:36:43Z",
+ "fetched_at": "2026-12-07T17:05:53Z",
  "entries": {
   "a55uka-zed-goose": {
    "exists": true,
@@ -22,7 +22,7 @@
    "latest_tag": "v2026.5",
    "tag_count": 6,
    "created": "2026-08-30T21:10:01Z",
-   "stars": 4064,
+   "stars": 4065,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "The Goose Programming Language",
@@ -191,7 +191,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": null,
-   "last_commit": "2026-12-07T13:52:30Z"
+   "last_commit": "2026-12-07T16:43:12Z"
   },
   "appdoze-gust": {
    "exists": true,
@@ -575,7 +575,7 @@
    "archived": false,
    "license": "BSL-1.0",
    "upstream_description": "Fork of the boost.org repository, where all implementations are done with Goose.",
-   "last_commit": "2026-12-07T13:58:17Z"
+   "last_commit": "2026-12-07T15:20:53Z"
   },
   "bubio-gooswan": {
    "exists": true,
@@ -1736,7 +1736,7 @@
    "latest_tag": "v0.1.3",
    "tag_count": 3,
    "created": "2026-11-10T00:16:07Z",
-   "stars": 0,
+   "stars": 1,
    "archived": false,
    "license": "none",
    "upstream_description": "Goose compiler, linter, ast in wasm.",
@@ -2132,7 +2132,7 @@
    "archived": false,
    "license": "other",
    "upstream_description": "The Dew programming language and its self-hosting compiler — native x86-64, AArch64 and RISC-V plus WebAssembly targets, a ~1.3 MB static binary that compiles itself in about a tenth of a second.",
-   "last_commit": "2026-12-07T13:38:21Z"
+   "last_commit": "2026-12-07T16:53:57Z"
   },
   "jtenner-goose": {
    "exists": true,
@@ -2463,7 +2463,7 @@
    "latest_tag": "v0.3.0",
    "tag_count": 3,
    "created": "2026-11-27T19:17:29Z",
-   "stars": 6,
+   "stars": 7,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Zero-allocation HTTP/1.1, HTTP/2, HTTP/3, QUIC, and TLS 1.3 protocol engine and web framework for the Goose language",
@@ -2846,11 +2846,11 @@
    "latest_tag": "v2026.5-3",
    "tag_count": 19,
    "created": "2026-10-26T07:56:00Z",
-   "stars": 1,
+   "stars": 2,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Fast, self-hosted Goose compiler targeting direct WebAssembly and native C",
-   "last_commit": "2026-12-07T14:06:42Z",
+   "last_commit": "2026-12-07T16:49:17Z",
    "latest_tag_commit": "39746d3c7b4490eb628c908023ec33cd579e0f6d"
   },
   "mewhhaha-soyouwannagame-dev": {
@@ -2877,7 +2877,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": null,
-   "last_commit": "2026-12-07T12:56:43Z",
+   "last_commit": "2026-12-07T16:38:19Z",
    "latest_tag_commit": "19b06d7becf268dfb054965f1aa204e8012e6942"
   },
   "mg3994-ideatoapp": {
