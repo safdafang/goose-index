@@ -1,6 +1,26 @@
 {
  "version": 1,
  "results": {
+  "20chan-aoc": {
+   "linux": {
+    "status": "skip",
+    "reason": "a collection of puzzle solutions run as scripts, with no buildable library entry point",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:51:22Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a collection of puzzle solutions run as scripts, with no buildable library entry point",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:49:48Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a collection of puzzle solutions run as scripts, with no buildable library entry point",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:50:21Z"
+   }
+  },
   "a55uka-zed-goose": {
    "macos": {
     "status": "skip",
@@ -284,6 +304,26 @@
     "ran_at": "2026-11-30T14:31:51Z"
    }
   },
+  "alex800121-aoc-goose": {
+   "linux": {
+    "status": "skip",
+    "reason": "a learning resource is not built",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:51:32Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a learning resource is not built",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:49:50Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a learning resource is not built",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:50:03Z"
+   }
+  },
   "alexxzz-raylib-goose": {
    "linux": {
     "status": "pass",
@@ -491,6 +531,26 @@
     "ran_at": "2026-12-07T14:26:43Z"
    }
   },
+  "arrragorn-aoc-2026-goose": {
+   "linux": {
+    "status": "skip",
+    "reason": "a collection of standalone puzzle solutions with no single buildable entry point",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:51:04Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a collection of standalone puzzle solutions with no single buildable entry point",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:49:49Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a collection of standalone puzzle solutions with no single buildable entry point",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:50:16Z"
+   }
+  },
   "artsensiva-symidx": {
    "macos": {
     "status": "fail",
@@ -552,6 +612,26 @@
     "ran_at": "2026-12-07T14:23:24Z"
    }
   },
+  "atomloc-llama-x": {
+   "linux": {
+    "status": "skip",
+    "reason": "a multi-language application whose build needs Rust and Zig toolchains, with Goose only as the plan compiler",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:51:22Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a multi-language application whose build needs Rust and Zig toolchains, with Goose only as the plan compiler",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:49:48Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a multi-language application whose build needs Rust and Zig toolchains, with Goose only as the plan compiler",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:50:21Z"
+   }
+  },
   "aurthurm-goose-web": {
    "linux": {
     "status": "pass",
@@ -579,6 +659,35 @@
     "seconds": 0.3,
     "goose": "v2026.4",
     "ran_at": "2026-11-30T14:31:53Z"
+   }
+  },
+  "aviorstudio-godot-goose": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.0.2",
+    "stage": "build",
+    "requires": [],
+    "seconds": 3.0,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:51:26Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.0.2",
+    "stage": "build",
+    "requires": [],
+    "seconds": 11.6,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:50:00Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.0.2",
+    "stage": "build",
+    "requires": [],
+    "seconds": 2.1,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:50:24Z"
    }
   },
   "badman594-glog": {
@@ -1054,6 +1163,26 @@
     "requires": [],
     "goose": "v2026.5",
     "ran_at": "2026-12-07T14:23:34Z"
+   }
+  },
+  "binji-goose-spider": {
+   "linux": {
+    "status": "skip",
+    "reason": "depends on sibling repositories goose_gfx, goose_gfx2d and goose_imgui that are not part of this repository",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:51:04Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "depends on sibling repositories goose_gfx, goose_gfx2d and goose_imgui that are not part of this repository",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:49:49Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "depends on sibling repositories goose_gfx, goose_gfx2d and goose_imgui that are not part of this repository",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:50:16Z"
    }
   },
   "bkase-goose-jq": {
@@ -2727,6 +2856,26 @@
     "ran_at": "2026-11-30T14:31:58Z"
    }
   },
+  "darthpumpkin-advent-of-code-26": {
+   "linux": {
+    "status": "skip",
+    "reason": "a guide with no buildable entry point",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:51:04Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a guide with no buildable entry point",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:49:49Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a guide with no buildable entry point",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:50:16Z"
+   }
+  },
   "ddawnlll-bar": {
    "linux": {
     "status": "check",
@@ -2789,6 +2938,26 @@
     "log": "building the package ddesktop's C\ncompiling /ddawnlll-ddesktop/repo/c/dd_text.c for the package ddesktop failed (exit 1):\n    /usr/bin/cc -O2 -I/ddawnlll-ddesktop/repo/c -I/usr/include/wlroots-0.20 -I/usr/include/pixman-1 -I/usr/include/libdrm -I/usr/include/freetype2 -I/usr/include/libpng16 -I/home/build/prog/ddesktop-d70dd051/native/clang-21.0.0-a920ca84/include -fPIC -c /ddawnlll-ddesktop/repo/c/dd_text.c -o /home/build/prog/ddesktop-d70dd051/native/clang-21.0.0-a920ca84/dd_text-c9347135.o\n/ddawnlll-ddesktop/repo/c/dd_text.c:9:10: fatal error: 'GLES2/gl2.h' file not found\n    9 | #include <GLES2/gl2.h>\n      |          ^~~~~~~~~~~~~\n1 error generated.\n(the output is in /home/build/prog/ddesktop-d70dd051/native/clang-21.0.0-a920ca84/dd_text-c9347135.cc.log)\n",
     "goose": "v2026.5",
     "ran_at": "2026-12-07T14:27:41Z"
+   }
+  },
+  "ddawnlll-hokka-browser": {
+   "linux": {
+    "status": "skip",
+    "reason": "a large application that embeds V8 and native GPU and OS shells; it needs a special build and is not a simple compile target",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:51:26Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a large application that embeds V8 and native GPU and OS shells; it needs a special build and is not a simple compile target",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:50:00Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a large application that embeds V8 and native GPU and OS shells; it needs a special build and is not a simple compile target",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:50:24Z"
    }
   },
   "ddawnlll-sketchdl": {
@@ -2884,6 +3053,26 @@
     "log": "sprites.goose:6: error: cannot find the module gen.embedded_sprites, looked for\n    /private/decryptu-goosedex/repo/src/gen/embedded_sprites.goose\n    /Users/runner/work/_temp/goose/goose-v2026.5-macos-arm64/stdlib/gen/embedded_sprites.goose\n",
     "goose": "v2026.5",
     "ran_at": "2026-12-07T14:24:02Z"
+   }
+  },
+  "demoniskk-iptvx-demonisk": {
+   "linux": {
+    "status": "skip",
+    "reason": "the patcher needs a decrypted IPTVX IPA and an Apple tvOS app bundle to do anything, so a compile-and-run test has no input",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:51:26Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "the patcher needs a decrypted IPTVX IPA and an Apple tvOS app bundle to do anything, so a compile-and-run test has no input",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:50:00Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "the patcher needs a decrypted IPTVX IPA and an Apple tvOS app bundle to do anything, so a compile-and-run test has no input",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:50:24Z"
    }
   },
   "devjysh-rivet": {
@@ -4755,6 +4944,46 @@
     "ran_at": "2026-11-30T14:32:14Z"
    }
   },
+  "kokizzu-goadsl": {
+   "linux": {
+    "status": "skip",
+    "reason": "the package lives in a subdirectory, which Goose cannot import by URL yet",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:51:26Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "the package lives in a subdirectory, which Goose cannot import by URL yet",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:50:00Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "the package lives in a subdirectory, which Goose cannot import by URL yet",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:50:24Z"
+   }
+  },
+  "kokizzu-gotro": {
+   "linux": {
+    "status": "skip",
+    "reason": "the Goose code is split across per-folder modules (A/A.goose, B/B.goose, ...) with no single root entry point to build",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:51:26Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "the Goose code is split across per-folder modules (A/A.goose, B/B.goose, ...) with no single root entry point to build",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:50:00Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "the Goose code is split across per-folder modules (A/A.goose, B/B.goose, ...) with no single root entry point to build",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:50:24Z"
+   }
+  },
   "korolenkowork-honk": {
    "linux": {
     "status": "skip",
@@ -4948,6 +5177,26 @@
     "ran_at": "2026-11-30T14:32:17Z"
    }
   },
+  "lemon4ksan-clutch": {
+   "linux": {
+    "status": "skip",
+    "reason": "a tool written in Goose that wraps the compiler and C toolchain; it is driven by the goose CLI rather than imported",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:51:04Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a tool written in Goose that wraps the compiler and C toolchain; it is driven by the goose CLI rather than imported",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:49:49Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a tool written in Goose that wraps the compiler and C toolchain; it is driven by the goose CLI rather than imported",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:50:16Z"
+   }
+  },
   "lemon4ksan-goose-edge": {
    "linux": {
     "status": "pass",
@@ -4978,6 +5227,35 @@
     "ran_at": "2026-12-07T14:28:36Z"
    }
   },
+  "lemon4ksan-goose-icu": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:51:26Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.2,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:50:01Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.2,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:50:25Z"
+   }
+  },
   "lemon4ksan-goose-lit": {
    "linux": {
     "status": "pass",
@@ -5005,6 +5283,93 @@
     "seconds": 0.3,
     "goose": "v2026.5",
     "ran_at": "2026-12-07T14:28:39Z"
+   }
+  },
+  "lemon4ksan-goose-raven": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 1.6,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:51:34Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 11.5,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:50:02Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 1.4,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:50:05Z"
+   }
+  },
+  "lemon4ksan-goose-webgl": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.2,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:51:35Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.5,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:50:04Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.2,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:50:07Z"
+   }
+  },
+  "lemon4ksan-goose-webgpu": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 1.0,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:51:05Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 11.1,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:50:01Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 1.8,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:50:19Z"
    }
   },
   "lemon4ksan-goose-wing": {
@@ -5199,6 +5564,26 @@
     "log": "g3/gltf_native.goose:1400: error: variable vertex_influences may be used before it is assigned\n                vertex_influences[influence] = NativeGlbSkinInfluence { joint_index: joint_index, weight: weight_value, .. };\n                ^~~~~~~~~~~~~~~~~\n  in fn g3::native_glb_load_selected(const u8[:], i64, i64, i64) instantiated from g3/gltf_native.goose:1549\n  in fn g3::native_glb_load_primitive(const u8[:], i64, i64) instantiated from app_native.goose:70\n  in fn main() instantiated from app_native.goose:32\ng3/gltf_native.goose:1400: error: variable vertex_influences may be used before it is assigned\n                vertex_influences[influence] = NativeGlbSkinInfluence { joint_index: joint_index, weight: weight_value, .. };\n                ^~~~~~~~~~~~~~~~~\n  in fn g3::native_glb_load_selected(const u8[:], i64, i64, i64) instantiated from g3/gltf_native.goose:1555\n  in fn g3::native_glb_load_node_primitive(const u8[:], i64, i64) instantiated from g3/gltf_native.goose:1554\n",
     "goose": "v2026.5",
     "ran_at": "2026-12-07T14:28:52Z"
+   }
+  },
+  "lsoutter110-aoc2026": {
+   "linux": {
+    "status": "skip",
+    "reason": "a set of puzzle solutions run as standalone programs, with no library entry point",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:51:26Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a set of puzzle solutions run as standalone programs, with no library entry point",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:50:01Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a set of puzzle solutions run as standalone programs, with no library entry point",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:50:25Z"
    }
   },
   "macho0x-goose-bigint": {
@@ -6245,6 +6630,35 @@
     "reason": "a compiler backend, not a package",
     "goose": "v2026.4",
     "ran_at": "2026-11-30T14:32:21Z"
+   }
+  },
+  "nicodes-loon": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.7,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:51:36Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 1.5,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:50:07Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.6,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:50:08Z"
    }
   },
   "noonien-alchemistssort": {
@@ -7573,6 +7987,37 @@
     "ran_at": "2026-12-07T14:17:07Z"
    }
   },
+  "rosaaalfi-flyway": {
+   "linux": {
+    "status": "check",
+    "ref": "main",
+    "detail": "/rosaaalfi-flyway/repo/flyway-src/flyway.c:228:5: error: ‘result’ undeclared (first use in this function)",
+    "entry": "flyway-src/src/flyway.goose",
+    "stage": "build",
+    "log": "building the package flyway's C\ncompiling /rosaaalfi-flyway/repo/flyway-src/flyway.c for the package flyway failed (exit 1):\n    /usr/bin/cc -O2 -I/home/build/prog/flyway-4f00d44c/native/gcc-15.2.0-a920ca84/include -fPIC -c /rosaaalfi-flyway/repo/flyway-src/flyway.c -o /home/build/prog/flyway-4f00d44c/native/gcc-15.2.0-a920ca84/flyway-f0ca46a5.o\n/rosaaalfi-flyway/repo/flyway-src/flyway.c: In function ‘flyway_exec’:\n/rosaaalfi-flyway/repo/flyway-src/flyway.c:228:5: error: ‘result’ undeclared (first use in this function)\n  228 |     result = WIFEXITED(status) ? WEXITSTATUS(status) : 128 + WTERMSIG(status);\n      |     ^~~~~~\n/rosaaalfi-flyway/repo/flyway-src/flyway.c:228:5: note: each undeclared identifier is reported only once for each function it appears in\n(the output is in /home/build/prog/flyway-4f00d44c/native/gcc-15.2.0-a920ca84/flyway-f0ca46a5.cc.log)\n",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:51:36Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "main",
+    "entry": "flyway-src/src/flyway.goose",
+    "stage": "build",
+    "seconds": 3.2,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:50:11Z"
+   },
+   "macos": {
+    "status": "check",
+    "ref": "main",
+    "detail": "/private/rosaaalfi-flyway/repo/flyway-src/flyway.c:228:5: error: use of undeclared identifier 'result'",
+    "entry": "flyway-src/src/flyway.goose",
+    "stage": "build",
+    "log": "building the package flyway's C\ncompiling /private/rosaaalfi-flyway/repo/flyway-src/flyway.c for the package flyway failed (exit 1):\n    /usr/bin/cc -O2 -I/home/build/prog/flyway-7ff8bd2c/native/clang-21.0.0-a920ca84/include -fPIC -c /private/rosaaalfi-flyway/repo/flyway-src/flyway.c -o /home/build/prog/flyway-7ff8bd2c/native/clang-21.0.0-a920ca84/flyway-27375f3f.o\n/private/rosaaalfi-flyway/repo/flyway-src/flyway.c:228:5: error: use of undeclared identifier 'result'\n  228 |     result = WIFEXITED(status) ? WEXITSTATUS(status) : 128 + WTERMSIG(status);\n      |     ^~~~~~\n/private/rosaaalfi-flyway/repo/flyway-src/flyway.c:231:12: error: use of undeclared identifier 'result'\n  231 |     return result;\n      |            ^~~~~~\n2 errors generated.\n(the output is in /home/build/prog/flyway-7ff8bd2c/native/clang-21.0.0-a920ca84/flyway-27375f3f.cc.log)\n",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:50:09Z"
+   }
+  },
   "rosaaalfi-genovizaquest": {
    "linux": {
     "status": "skip",
@@ -7591,6 +8036,35 @@
     "reason": "a project with a separate Elysia frontend and a vendored C dependency; not a library",
     "goose": "v2026.5",
     "ran_at": "2026-12-07T14:30:45Z"
+   }
+  },
+  "rosaaalfi-laravel-goose": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.0.1-alpha",
+    "entry": "src/main.goose",
+    "stage": "build",
+    "seconds": 0.1,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:51:37Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.0.1-alpha",
+    "entry": "src/main.goose",
+    "stage": "build",
+    "seconds": 0.4,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:50:13Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.0.1-alpha",
+    "entry": "src/main.goose",
+    "stage": "build",
+    "seconds": 0.1,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:50:11Z"
    }
   },
   "ruslano69-lz78-goose": {
@@ -7679,6 +8153,38 @@
     "seconds": 12.5,
     "goose": "v2026.4",
     "ran_at": "2026-11-30T14:32:41Z"
+   }
+  },
+  "rx-bob-silly": {
+   "linux": {
+    "status": "fail",
+    "ref": "main",
+    "detail": "probe.goose:1: error: cannot fetch the package silly from github.com/rx-bob/silly@main:",
+    "stage": "check",
+    "log": "fetching the package silly from github.com/rx-bob/silly@main\nprobe.goose:1: error: cannot fetch the package silly from github.com/rx-bob/silly@main:\n/usr/bin/git -c core.longpaths=true -c advice.detachedHead=false clone -q --no-progress --depth 1 --branch main --recurse-submodules --shallow-submodules -- https://github.com/rx-bob/silly github.com/rx-bob/silly/main.tmp\nfatal: remote error: upload-pack: not our ref c1a21e0a09e57f05fdea3de58e0cc51e8477fe96\nfatal: Fetched in submodule path 'vendors/quill', but it did not contain c1a21e0a09e57f05fdea3de58e0cc51e8477fe96. Direct fetching of that commit failed.\n\n",
+    "requires": [],
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:51:07Z"
+   },
+   "windows": {
+    "status": "fail",
+    "ref": "main",
+    "detail": "probe.goose:1: error: cannot fetch the package silly from github.com/rx-bob/silly@main:",
+    "stage": "check",
+    "log": "fetching the package silly from github.com/rx-bob/silly@main\nprobe.goose:1: error: cannot fetch the package silly from github.com/rx-bob/silly@main:\n\"C:\\Program Files\\Git\\ucrt64\\bin\\git.exe\" -c core.longpaths=true -c advice.detachedHead=false clone -q --no-progress --depth 1 --branch main --recurse-submodules --shallow-submodules -- https://github.com/rx-bob/silly github.com/rx-bob/silly/main.tmp\nfatal: remote error: upload-pack: not our ref c1a21e0a09e57f05fdea3de58e0cc51e8477fe96\nfatal: Fetched in submodule path 'vendors/quill', but it did not contain c1a21e0a09e57f05fdea3de58e0cc51e8477fe96. Direct fetching of that commit failed.\n\n",
+    "requires": [],
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:50:04Z"
+   },
+   "macos": {
+    "status": "fail",
+    "ref": "main",
+    "detail": "probe.goose:1: error: cannot fetch the package silly from github.com/rx-bob/silly@main:",
+    "stage": "check",
+    "log": "fetching the package silly from github.com/rx-bob/silly@main\nprobe.goose:1: error: cannot fetch the package silly from github.com/rx-bob/silly@main:\n/opt/homebrew/bin/git -c core.longpaths=true -c advice.detachedHead=false clone -q --no-progress --depth 1 --branch main --recurse-submodules --shallow-submodules -- https://github.com/rx-bob/silly github.com/rx-bob/silly/main.tmp\nfatal: remote error: upload-pack: not our ref c1a21e0a09e57f05fdea3de58e0cc51e8477fe96\nfatal: Fetched in submodule path 'vendors/quill', but it did not contain c1a21e0a09e57f05fdea3de58e0cc51e8477fe96. Direct fetching of that commit failed.\n\n",
+    "requires": [],
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:50:22Z"
    }
   },
   "s2lq-awl": {
@@ -9800,6 +10306,35 @@
     "ran_at": "2026-12-07T14:35:30Z"
    }
   },
+  "xs-and-10s-goosemem": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:51:37Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.3,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:50:15Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.1.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:50:12Z"
+   }
+  },
   "xvolks-brainfuck-goose": {
    "linux": {
     "status": "pass",
@@ -10105,6 +10640,6 @@
   }
  },
  "goose": "v2026.5",
- "ran_at": "2026-12-07T14:35:43Z",
- "run_url": "https://github.com/safdafang/goose-index/actions/runs/47839006935"
+ "ran_at": "2026-12-07T23:51:47Z",
+ "run_url": "https://github.com/safdafang/goose-index/actions/runs/47948019758"
 }
