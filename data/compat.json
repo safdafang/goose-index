@@ -4860,6 +4860,26 @@
     "ran_at": "2026-12-07T14:28:28Z"
    }
   },
+  "kimleno1-project-boom": {
+   "linux": {
+    "status": "skip",
+    "reason": "the package lives in a subdirectory, which Goose cannot import by URL yet",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:55:00Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "the package lives in a subdirectory, which Goose cannot import by URL yet",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:52:20Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "the package lives in a subdirectory, which Goose cannot import by URL yet",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:52:55Z"
+   }
+  },
   "kmehltretter82-gdtc": {
    "linux": {
     "status": "pass",
@@ -5146,6 +5166,32 @@
     "seconds": 0.3,
     "goose": "v2026.5",
     "ran_at": "2026-12-07T14:16:38Z"
+   }
+  },
+  "larsbx-spruce-goose": {
+   "linux": {
+    "status": "skip",
+    "ref": "main",
+    "reason": "no single program file with `fn main` was found (a library, a WebAssembly module, or several programs); compat.entry in the entry file can name one",
+    "stage": "entry",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:54:30Z"
+   },
+   "windows": {
+    "status": "skip",
+    "ref": "main",
+    "reason": "no single program file with `fn main` was found (a library, a WebAssembly module, or several programs); compat.entry in the entry file can name one",
+    "stage": "entry",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:52:21Z"
+   },
+   "macos": {
+    "status": "skip",
+    "ref": "main",
+    "reason": "no single program file with `fn main` was found (a library, a WebAssembly module, or several programs); compat.entry in the entry file can name one",
+    "stage": "entry",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:52:45Z"
    }
   },
   "lazychicken-goose-commands": {
@@ -5463,6 +5509,38 @@
     "reason": "an editor extension",
     "goose": "v2026.5",
     "ran_at": "2026-12-07T14:28:50Z"
+   }
+  },
+  "levkoldas-goossql": {
+   "linux": {
+    "status": "fail",
+    "ref": "main",
+    "detail": "probe.goose:1: error: the package goossql at github.com/levkoldas/goossql/main/ has no goossql.goose",
+    "stage": "check",
+    "log": "fetching the package goossql from github.com/levkoldas/goossql@main\nprobe.goose:1: error: the package goossql at github.com/levkoldas/goossql/main/ has no goossql.goose\n",
+    "requires": [],
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:55:00Z"
+   },
+   "windows": {
+    "status": "fail",
+    "ref": "main",
+    "detail": "probe.goose:1: error: the package goossql at github.com/levkoldas/goossql/main/ has no goossql.goose",
+    "stage": "check",
+    "log": "fetching the package goossql from github.com/levkoldas/goossql@main\nprobe.goose:1: error: the package goossql at github.com/levkoldas/goossql/main/ has no goossql.goose\n",
+    "requires": [],
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:52:21Z"
+   },
+   "macos": {
+    "status": "fail",
+    "ref": "main",
+    "detail": "probe.goose:1: error: the package goossql at github.com/levkoldas/goossql/main/ has no goossql.goose",
+    "stage": "check",
+    "log": "fetching the package goossql from github.com/levkoldas/goossql@main\nprobe.goose:1: error: the package goossql at github.com/levkoldas/goossql/main/ has no goossql.goose\n",
+    "requires": [],
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:52:56Z"
    }
   },
   "lightspeedc-20261101-research-goose-language": {
@@ -6028,6 +6106,26 @@
     "ran_at": "2026-12-02T08:05:58Z"
    }
   },
+  "mainos1-aoc-2026-goose-programming-language": {
+   "linux": {
+    "status": "skip",
+    "reason": "a collection of puzzle solutions run on separate input files, with no library entry point",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:55:00Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a collection of puzzle solutions run on separate input files, with no library entry point",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:52:21Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a collection of puzzle solutions run on separate input files, with no library entry point",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:52:56Z"
+   }
+  },
   "malotho-naati": {
    "linux": {
     "status": "check",
@@ -6118,6 +6216,38 @@
     "seconds": 5.7,
     "goose": "v2026.5",
     "ran_at": "2026-12-07T14:31:03Z"
+   }
+  },
+  "markxyang-goosediary": {
+   "linux": {
+    "status": "check",
+    "ref": "main",
+    "detail": "main.c:(.text+0x531f): undefined reference to `gd_format_time'",
+    "entry": "main.goose",
+    "stage": "build",
+    "log": "_last_error'\n/usr/bin/x86_64-linux-gnu-ld.bfd: /tmp/ccDPxsWu.o: in function `app_run_g3.constprop.0':\nmain.c:(.text+0xde63): undefined reference to `gd_ensure_dir'\n/usr/bin/x86_64-linux-gnu-ld.bfd: main.c:(.text+0xded9): undefined reference to `gd_ensure_dir'\n/usr/bin/x86_64-linux-gnu-ld.bfd: main.c:(.text+0xdf7f): undefined reference to `gd_db_open'\n/usr/bin/x86_64-linux-gnu-ld.bfd: main.c:(.text+0xe099): undefined reference to `gd_db_close'\n/usr/bin/x86_64-linux-gnu-ld.bfd: main.c:(.text+0xe411): undefined reference to `gd_entry_list_json'\n/usr/bin/x86_64-linux-gnu-ld.bfd: main.c:(.text+0xe4a0): undefined reference to `gd_last_error'\n/usr/bin/x86_64-linux-gnu-ld.bfd: main.c:(.text+0xe5b0): undefined reference to `gd_entry_delete'\n/usr/bin/x86_64-linux-gnu-ld.bfd: main.c:(.text+0xe6c1): undefined reference to `gd_entry_get_json'\n/usr/bin/x86_64-linux-gnu-ld.bfd: main.c:(.text+0xe85f): undefined reference to `gd_entry_search_json'\n/usr/bin/x86_64-linux-gnu-ld.bfd: main.c:(.text+0xe8d9): undefined reference to `gd_last_error'\n/usr/bin/x86_64-linux-gnu-ld.bfd: main.c:(.text+0xea0b): undefined reference to `gd_last_error'\n/usr/bin/x86_64-linux-gnu-ld.bfd: main.c:(.text+0xeae7): undefined reference to `gd_last_error'\n/usr/bin/x86_64-linux-gnu-ld.bfd: main.c:(.text+0xebb1): undefined reference to `gd_media_get_path'\n/usr/bin/x86_64-linux-gnu-ld.bfd: main.c:(.text+0xebdd): undefined reference to `gd_open_with_os'\n/usr/bin/x86_64-linux-gnu-ld.bfd: main.c:(.text+0xecd4): undefined reference to `gd_media_delete'\n/usr/bin/x86_64-linux-gnu-ld.bfd: main.c:(.text+0xed7d): undefined reference to `gd_last_error'\n/usr/bin/x86_64-linux-gnu-ld.bfd: main.c:(.text+0xee3a): undefined reference to `gd_entry_restore'\n/usr/bin/x86_64-linux-gnu-ld.bfd: main.c:(.text+0xefac): undefined reference to `gd_last_error'\n/usr/bin/x86_64-linux-gnu-ld.bfd: main.c:(.text+0xf021): undefined reference to `gd_entry_list_trash_json'\n/usr/bin/x86_64-linux-gnu-ld.bfd: main.c:(.text+0xf0dc): undefined reference to `gd_media_list_json'\n/usr/bin/x86_64-linux-gnu-ld.bfd: main.c:(.text+0xf230): undefined reference to `gd_last_error'\n/usr/bin/x86_64-linux-gnu-ld.bfd: main.c:(.text+0xf830): undefined reference to `gd_last_error'\n/usr/bin/x86_64-linux-gnu-ld.bfd: main.c:(.text+0xf91c): undefined reference to `gd_stats_json'\n/usr/bin/x86_64-linux-gnu-ld.bfd: main.c:(.text+0xfe43): undefined reference to `gd_last_error'\n/usr/bin/x86_64-linux-gnu-ld.bfd: main.c:(.text+0xff46): undefined reference to `gd_last_error'\n/usr/bin/x86_64-linux-gnu-ld.bfd: main.c:(.text+0xffd5): undefined reference to `gd_entry_get_json'\n/usr/bin/x86_64-linux-gnu-ld.bfd: main.c:(.text+0x1026f): undefined reference to `gd_format_time'\n/usr/bin/x86_64-linux-gnu-ld.bfd: main.c:(.text+0x10783): undefined reference to `gd_last_error'\n/usr/bin/x86_64-linux-gnu-ld.bfd: main.c:(.text+0x109a6): undefined reference to `gd_last_error'\ncollect2: error: ld returned 1 exit status\n(the output is in /home/build/prog/main-700281cc/cc.log)\n",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:54:35Z"
+   },
+   "windows": {
+    "status": "check",
+    "ref": "main",
+    "detail": "lld-link: error: undefined symbol: gd_ensure_dir",
+    "entry": "main.goose",
+    "stage": "build",
+    "log": "bj:(app_run_g3)\n\n\n\nlld-link: error: undefined symbol: gd_entry_get_json\n\n>>> referenced by /home/build/prog/main-b3fb037b/main.obj:(app_run_g3)\n\n>>> referenced by /home/build/prog/main-b3fb037b/main.obj:(app_run_g3)\n\n>>> referenced by /home/build/prog/main-b3fb037b/main.obj:(app_run_g3)\n\n>>> referenced 2 more times\n\n\n\nlld-link: error: undefined symbol: gd_last_error\n\n>>> referenced by /home/build/prog/main-b3fb037b/main.obj:(app_run_g3)\n\n>>> referenced by /home/build/prog/main-b3fb037b/main.obj:(app_run_g3)\n\n>>> referenced by /home/build/prog/main-b3fb037b/main.obj:(app_run_g3)\n\n>>> referenced 17 more times\n\n\n\nlld-link: error: undefined symbol: gd_entry_list_trash_json\n\n>>> referenced by /home/build/prog/main-b3fb037b/main.obj:(app_run_g3)\n\n\n\nlld-link: error: undefined symbol: gd_entry_list_json\n\n>>> referenced by /home/build/prog/main-b3fb037b/main.obj:(app_run_g3)\n\n\n\nlld-link: error: undefined symbol: gd_entry_delete\n\n>>> referenced by /home/build/prog/main-b3fb037b/main.obj:(app_run_g3)\n\n>>> referenced by /home/build/prog/main-b3fb037b/main.obj:(app_run_g3)\n\n\n\nlld-link: error: undefined symbol: gd_entry_create\n\n>>> referenced by /home/build/prog/main-b3fb037b/main.obj:(app_run_g3)\n\n\n\nlld-link: error: undefined symbol: gd_media_attach\n\n>>> referenced by /home/build/prog/main-b3fb037b/main.obj:(app_run_g3)\n\n>>> referenced by /home/build/prog/main-b3fb037b/main.obj:(app_cmd_attach_g3)\n\n\n\nlld-link: error: undefined symbol: gd_stats_json\n\n>>> referenced by /home/build/prog/main-b3fb037b/main.obj:(app_run_g3)\n\n\n\nlld-link: error: undefined symbol: gd_entry_restore\n\n>>> referenced by /home/build/prog/main-b3fb037b/main.obj:(app_run_g3)\n\n\n\nlld-link: error: undefined symbol: gd_media_list_json\n\n>>> referenced by /home/build/prog/main-b3fb037b/main.obj:(app_run_g3)\n\n\n\nlld-link: error: undefined symbol: gd_media_get_path\n\n>>> referenced by /home/build/prog/main-b3fb037b/main.obj:(app_run_g3)\n\n\n\nlld-link: error: undefined symbol: gd_open_with_os\n\n>>> referenced by /home/build/prog/main-b3fb037b/main.obj:(app_run_g3)\n\n\n\nlld-link: error: undefined symbol: gd_db_close\n\n>>> referenced by /home/build/prog/main-b3fb037b/main.obj:(app_run_g3)\n\n\n\nlld-link: error: undefined symbol: gd_media_delete\n\n>>> referenced by /home/build/prog/main-b3fb037b/main.obj:(app_run_g3)\n\n\n\nlld-link: error: undefined symbol: gd_format_time\n\n>>> referenced by /home/build/prog/main-b3fb037b/main.obj:(app_print_entry_list_g3)\n\n>>> referenced by /home/build/prog/main-b3fb037b/main.obj:(app_print_entry_detail_g3)\n\n>>> referenced by /home/build/prog/main-b3fb037b/main.obj:(app_print_entry_detail_g3)\n\n>>> referenced 3 more times\n\n\n\nlld-link: error: undefined symbol: gd_entry_update\n\n>>> referenced by /home/build/prog/main-b3fb037b/main.obj:(app_cmd_edit_g3)\n\n\n\nlld-link: error: too many errors emitted, stopping now (use /errorlimit:0 to see all errors)\n\nclang-cl: error: linker command failed with exit code 1 (use -v to see invocation)\n\n(the output is in /home/build/prog/main-b3fb037b/cc.log)\n",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:52:41Z"
+   },
+   "macos": {
+    "status": "check",
+    "ref": "main",
+    "detail": "clang: error: linker command failed with exit code 1 (use -v to see invocation)",
+    "entry": "main.goose",
+    "stage": "build",
+    "log": "main-a0a8bd.o\n      _app_cmd_edit_g3 in main-a0a8bd.o\n  \"_gd_entry_list_json\", referenced from:\n      _app_run_g3 in main-a0a8bd.o\n  \"_gd_entry_list_trash_json\", referenced from:\n      _app_run_g3 in main-a0a8bd.o\n  \"_gd_entry_restore\", referenced from:\n      _app_run_g3 in main-a0a8bd.o\n  \"_gd_entry_search_json\", referenced from:\n      _app_run_g3 in main-a0a8bd.o\n  \"_gd_entry_update\", referenced from:\n      _app_cmd_edit_g3 in main-a0a8bd.o\n  \"_gd_format_time\", referenced from:\n      _app_print_entry_list_g3 in main-a0a8bd.o\n      _app_print_entry_detail_g3 in main-a0a8bd.o\n      _app_print_entry_detail_g3 in main-a0a8bd.o\n      _app_print_entry_markdown_g3 in main-a0a8bd.o\n      _app_cmd_sync_g3 in main-a0a8bd.o\n      _app_cmd_sync_g3 in main-a0a8bd.o\n  \"_gd_http_download_file\", referenced from:\n      _diary_sync_now_g5 in main-a0a8bd.o\n  \"_gd_http_get\", referenced from:\n      _diary_sync_now_g5 in main-a0a8bd.o\n  \"_gd_http_head\", referenced from:\n      _diary_sync_now_g5 in main-a0a8bd.o\n  \"_gd_http_post_json\", referenced from:\n      _diary_sync_now_g5 in main-a0a8bd.o\n  \"_gd_http_upload_file\", referenced from:\n      _diary_sync_now_g5 in main-a0a8bd.o\n  \"_gd_last_error\", referenced from:\n      _app_run_g3 in main-a0a8bd.o\n      _app_run_g3 in main-a0a8bd.o\n      _app_run_g3 in main-a0a8bd.o\n      _app_run_g3 in main-a0a8bd.o\n      _app_run_g3 in main-a0a8bd.o\n      _app_run_g3 in main-a0a8bd.o\n      _app_run_g3 in main-a0a8bd.o\n      _app_run_g3 in main-a0a8bd.o\n      _app_run_g3 in main-a0a8bd.o\n      _app_run_g3 in main-a0a8bd.o\n      _app_run_g3 in main-a0a8bd.o\n      _app_run_g3 in main-a0a8bd.o\n      ...\n  \"_gd_media_attach\", referenced from:\n      _app_run_g3 in main-a0a8bd.o\n      _app_cmd_attach_g3 in main-a0a8bd.o\n  \"_gd_media_delete\", referenced from:\n      _app_run_g3 in main-a0a8bd.o\n  \"_gd_media_get_path\", referenced from:\n      _app_run_g3 in main-a0a8bd.o\n  \"_gd_media_list_json\", referenced from:\n      _app_run_g3 in main-a0a8bd.o\n  \"_gd_open_with_os\", referenced from:\n      _app_run_g3 in main-a0a8bd.o\n  \"_gd_stats_json\", referenced from:\n      _app_run_g3 in main-a0a8bd.o\n  \"_gd_sync_export_json\", referenced from:\n      _diary_sync_now_g5 in main-a0a8bd.o\n  \"_gd_sync_get_config_json\", referenced from:\n      _app_cmd_sync_g3 in main-a0a8bd.o\n      _diary_sync_now_g5 in main-a0a8bd.o\n  \"_gd_sync_set_config\", referenced from:\n      _app_cmd_sync_g3 in main-a0a8bd.o\n  \"_gd_sync_set_enc_key\", referenced from:\n      _app_cmd_sync_g3 in main-a0a8bd.o\n  \"_gd_sync_set_last_sync\", referenced from:\n      _diary_sync_now_g5 in main-a0a8bd.o\n  \"_gd_sync_upsert_attachment\", referenced from:\n      _diary_sync_now_g5 in main-a0a8bd.o\n  \"_gd_sync_upsert_entry\", referenced from:\n      _diary_sync_now_g5 in main-a0a8bd.o\n      _diary_sync_now_g5 in main-a0a8bd.o\nld: symbol(s) not found for architecture arm64\nclang: error: linker command failed with exit code 1 (use -v to see invocation)\n(the output is in /home/build/prog/main-9344a4fd/cc.log)\n",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:52:49Z"
    }
   },
   "mas-bandwidth-schema": {
@@ -7878,6 +8008,35 @@
     "ran_at": "2026-12-07T14:30:45Z"
    }
   },
+  "rhemab-comicazi-aliens": {
+   "linux": {
+    "status": "pass",
+    "ref": "main",
+    "entry": "main.goose",
+    "stage": "build",
+    "seconds": 2.7,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:54:05Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "main",
+    "entry": "main.goose",
+    "stage": "build",
+    "seconds": 12.8,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:52:34Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "main",
+    "entry": "main.goose",
+    "stage": "build",
+    "seconds": 3.6,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:53:02Z"
+   }
+  },
   "robertflorin15-goose-embedded": {
    "linux": {
     "status": "skip",
@@ -8153,6 +8312,64 @@
     "seconds": 12.5,
     "goose": "v2026.4",
     "ran_at": "2026-11-30T14:32:41Z"
+   }
+  },
+  "rx-bob-quill": {
+   "linux": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:54:35Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.6,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:52:42Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.2,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:52:50Z"
+   }
+  },
+  "rx-bob-saul-goose": {
+   "linux": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [],
+    "seconds": 1.1,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:55:02Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [],
+    "seconds": 17.1,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:52:40Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "main",
+    "stage": "build",
+    "requires": [],
+    "seconds": 2.6,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:52:59Z"
    }
   },
   "rx-bob-silly": {
@@ -8639,6 +8856,35 @@
     "ran_at": "2026-12-07T14:35:00Z"
    }
   },
+  "sorins-goose-compress": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.9.8",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:55:02Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.9.8",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.3,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:52:41Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.9.8",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.2,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:53:00Z"
+   }
+  },
   "sorins-goose-crypto": {
    "linux": {
     "status": "pass",
@@ -8668,6 +8914,26 @@
     "ran_at": "2026-12-02T08:09:13Z"
    }
   },
+  "sorins-goose-crypto-verif": {
+   "linux": {
+    "status": "skip",
+    "reason": "a verification project that depends on a patched goose compiler and SAW proofs",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:54:05Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a verification project that depends on a patched goose compiler and SAW proofs",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:52:34Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a verification project that depends on a patched goose compiler and SAW proofs",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:53:02Z"
+   }
+  },
   "sorins-goose-debugger": {
    "linux": {
     "status": "pass",
@@ -8695,6 +8961,35 @@
     "seconds": 8.4,
     "goose": "v2026.5",
     "ran_at": "2026-12-07T14:31:58Z"
+   }
+  },
+  "sorins-goose-entropy": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.9.5",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:55:02Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.9.5",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.2,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:52:42Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.9.5",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.2,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:53:01Z"
    }
   },
   "sorins-goose-examples": {
@@ -8737,6 +9032,244 @@
     "ran_at": "2026-12-02T08:09:13Z"
    }
   },
+  "sorins-goose-krb5": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.9.8",
+    "stage": "build",
+    "requires": [
+     {
+      "name": "crypto",
+      "source": "SorinS/goose-crypto@v0.9.8"
+     },
+     {
+      "name": "net",
+      "source": "SorinS/netgoose@v0.9.8"
+     },
+     {
+      "name": "sys",
+      "source": "SorinS/osgoose@v0.9.8"
+     },
+     {
+      "name": "ntlm",
+      "source": "SorinS/ntlmgoose@v0.9.8"
+     },
+     {
+      "name": "ldap",
+      "source": "SorinS/ldapgoose@v0.9.8"
+     }
+    ],
+    "seconds": 1.1,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:54:08Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.9.8",
+    "stage": "build",
+    "requires": [
+     {
+      "name": "crypto",
+      "source": "SorinS/goose-crypto@v0.9.8"
+     },
+     {
+      "name": "net",
+      "source": "SorinS/netgoose@v0.9.8"
+     },
+     {
+      "name": "sys",
+      "source": "SorinS/osgoose@v0.9.8"
+     },
+     {
+      "name": "ntlm",
+      "source": "SorinS/ntlmgoose@v0.9.8"
+     },
+     {
+      "name": "ldap",
+      "source": "SorinS/ldapgoose@v0.9.8"
+     }
+    ],
+    "seconds": 0.7,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:52:42Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.9.8",
+    "stage": "build",
+    "requires": [
+     {
+      "name": "crypto",
+      "source": "SorinS/goose-crypto@v0.9.8"
+     },
+     {
+      "name": "net",
+      "source": "SorinS/netgoose@v0.9.8"
+     },
+     {
+      "name": "sys",
+      "source": "SorinS/osgoose@v0.9.8"
+     },
+     {
+      "name": "ntlm",
+      "source": "SorinS/ntlmgoose@v0.9.8"
+     },
+     {
+      "name": "ldap",
+      "source": "SorinS/ldapgoose@v0.9.8"
+     }
+    ],
+    "seconds": 0.8,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:53:07Z"
+   }
+  },
+  "sorins-goose-mime": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.9.8",
+    "stage": "build",
+    "requires": [
+     {
+      "name": "sys",
+      "source": "SorinS/osgoose@v0.9.8"
+     }
+    ],
+    "seconds": 2.8,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:54:40Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.9.8",
+    "stage": "build",
+    "requires": [
+     {
+      "name": "sys",
+      "source": "SorinS/osgoose@v0.9.8"
+     }
+    ],
+    "seconds": 1.1,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:52:46Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.9.8",
+    "stage": "build",
+    "requires": [
+     {
+      "name": "sys",
+      "source": "SorinS/osgoose@v0.9.8"
+     }
+    ],
+    "seconds": 0.7,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:52:52Z"
+   }
+  },
+  "sorins-goose-net": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.9.8",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:54:08Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.9.8",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.2,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:52:43Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.9.8",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.2,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:53:08Z"
+   }
+  },
+  "sorins-goose-ntlm": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.9.8",
+    "stage": "build",
+    "requires": [
+     {
+      "name": "crypto",
+      "source": "SorinS/goose-crypto@v0.9.8"
+     }
+    ],
+    "seconds": 0.6,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:55:04Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.9.8",
+    "stage": "build",
+    "requires": [
+     {
+      "name": "crypto",
+      "source": "SorinS/goose-crypto@v0.9.8"
+     }
+    ],
+    "seconds": 0.6,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:52:46Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.9.8",
+    "stage": "build",
+    "requires": [
+     {
+      "name": "crypto",
+      "source": "SorinS/goose-crypto@v0.9.8"
+     }
+    ],
+    "seconds": 0.4,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:53:03Z"
+   }
+  },
+  "sorins-goose-os": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.9.8",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:55:04Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.9.8",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.3,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:52:47Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.9.8",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.2,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:53:04Z"
+   }
+  },
   "sorins-goose-profiler": {
    "linux": {
     "status": "skip",
@@ -8755,6 +9288,375 @@
     "reason": "a tool written in Goose that builds and runs other Goose programs with a C toolchain; not a library to compile against",
     "goose": "v2026.4",
     "ran_at": "2026-12-02T08:09:13Z"
+   }
+  },
+  "sorins-goose-quic": {
+   "linux": {
+    "status": "fail",
+    "ref": "v0.9.5",
+    "detail": "github.com/SorinS/bigmongoose/v0.9.5/dsa.goose:23: error: cannot find the module entropy, looked for",
+    "stage": "check",
+    "log": "fetching the package asn1 from SorinS/asn1goose@v0.9.5\ngithub.com/SorinS/bigmongoose/v0.9.5/dsa.goose:23: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /home/runner/work/_temp/goose/goose-v2026.5-linux-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/slhdsa.goose:27: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /home/runner/work/_temp/goose/goose-v2026.5-linux-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/mldsa.goose:20: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /home/runner/work/_temp/goose/goose-v2026.5-linux-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/ed448.goose:21: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /home/runner/work/_temp/goose/goose-v2026.5-linux-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/x448.goose:16: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /home/runner/work/_temp/goose/goose-v2026.5-linux-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/ed25519.goose:27: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /home/runner/work/_temp/goose/goose-v2026.5-linux-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/x25519.goose:25: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /home/runner/work/_temp/goose/goose-v2026.5-linux-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/ec.goose:40: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /home/runner/work/_temp/goose/goose-v2026.5-linux-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/rsa.goose:33: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /home/runner/work/_temp/goose/goose-v2026.5-linux-x64/stdlib/entropy.goose\n",
+    "requires": [
+     {
+      "name": "net",
+      "source": "SorinS/netgoose@v0.9.5"
+     },
+     {
+      "name": "bignum",
+      "source": "SorinS/bigmongoose@v0.9.5"
+     },
+     {
+      "name": "x509",
+      "source": "SorinS/x509goose@v0.9.5"
+     },
+     {
+      "name": "tls",
+      "source": "SorinS/tlsgoose@v0.9.5"
+     },
+     {
+      "name": "asn1",
+      "source": "SorinS/asn1goose@v0.9.5"
+     }
+    ],
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:54:10Z"
+   },
+   "windows": {
+    "status": "fail",
+    "ref": "v0.9.5",
+    "detail": "github.com/SorinS/bigmongoose/v0.9.5/dsa.goose:23: error: cannot find the module entropy, looked for",
+    "stage": "check",
+    "log": "fetching the package asn1 from SorinS/asn1goose@v0.9.5\ngithub.com/SorinS/bigmongoose/v0.9.5/dsa.goose:23: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    D:/a/_temp/goose/goose-v2026.5-windows-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/slhdsa.goose:27: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    D:/a/_temp/goose/goose-v2026.5-windows-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/mldsa.goose:20: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    D:/a/_temp/goose/goose-v2026.5-windows-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/ed448.goose:21: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    D:/a/_temp/goose/goose-v2026.5-windows-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/x448.goose:16: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    D:/a/_temp/goose/goose-v2026.5-windows-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/ed25519.goose:27: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    D:/a/_temp/goose/goose-v2026.5-windows-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/x25519.goose:25: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    D:/a/_temp/goose/goose-v2026.5-windows-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/ec.goose:40: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    D:/a/_temp/goose/goose-v2026.5-windows-x64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/rsa.goose:33: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    D:/a/_temp/goose/goose-v2026.5-windows-x64/stdlib/entropy.goose\n",
+    "requires": [
+     {
+      "name": "net",
+      "source": "SorinS/netgoose@v0.9.5"
+     },
+     {
+      "name": "bignum",
+      "source": "SorinS/bigmongoose@v0.9.5"
+     },
+     {
+      "name": "x509",
+      "source": "SorinS/x509goose@v0.9.5"
+     },
+     {
+      "name": "tls",
+      "source": "SorinS/tlsgoose@v0.9.5"
+     },
+     {
+      "name": "asn1",
+      "source": "SorinS/asn1goose@v0.9.5"
+     }
+    ],
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:52:49Z"
+   },
+   "macos": {
+    "status": "fail",
+    "ref": "v0.9.5",
+    "detail": "github.com/SorinS/bigmongoose/v0.9.5/dsa.goose:23: error: cannot find the module entropy, looked for",
+    "stage": "check",
+    "log": "fetching the package asn1 from SorinS/asn1goose@v0.9.5\ngithub.com/SorinS/bigmongoose/v0.9.5/dsa.goose:23: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /Users/runner/work/_temp/goose/goose-v2026.5-macos-arm64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/slhdsa.goose:27: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /Users/runner/work/_temp/goose/goose-v2026.5-macos-arm64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/mldsa.goose:20: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /Users/runner/work/_temp/goose/goose-v2026.5-macos-arm64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/ed448.goose:21: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /Users/runner/work/_temp/goose/goose-v2026.5-macos-arm64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/x448.goose:16: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /Users/runner/work/_temp/goose/goose-v2026.5-macos-arm64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/ed25519.goose:27: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /Users/runner/work/_temp/goose/goose-v2026.5-macos-arm64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/x25519.goose:25: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /Users/runner/work/_temp/goose/goose-v2026.5-macos-arm64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/ec.goose:40: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /Users/runner/work/_temp/goose/goose-v2026.5-macos-arm64/stdlib/entropy.goose\ngithub.com/SorinS/bigmongoose/v0.9.5/rsa.goose:33: error: cannot find the module entropy, looked for\n    github.com/SorinS/bigmongoose/v0.9.5/entropy.goose\n    /Users/runner/work/_temp/goose/goose-v2026.5-macos-arm64/stdlib/entropy.goose\n",
+    "requires": [
+     {
+      "name": "net",
+      "source": "SorinS/netgoose@v0.9.5"
+     },
+     {
+      "name": "bignum",
+      "source": "SorinS/bigmongoose@v0.9.5"
+     },
+     {
+      "name": "x509",
+      "source": "SorinS/x509goose@v0.9.5"
+     },
+     {
+      "name": "tls",
+      "source": "SorinS/tlsgoose@v0.9.5"
+     },
+     {
+      "name": "asn1",
+      "source": "SorinS/asn1goose@v0.9.5"
+     }
+    ],
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:53:13Z"
+   }
+  },
+  "sorins-goose-radius": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.9.8",
+    "stage": "build",
+    "requires": [
+     {
+      "name": "crypto",
+      "source": "SorinS/goose-crypto@v0.9.8"
+     },
+     {
+      "name": "net",
+      "source": "SorinS/netgoose@v0.9.8"
+     },
+     {
+      "name": "ntlm",
+      "source": "SorinS/ntlmgoose@v0.9.8"
+     }
+    ],
+    "seconds": 0.9,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:54:11Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.9.8",
+    "stage": "build",
+    "requires": [
+     {
+      "name": "crypto",
+      "source": "SorinS/goose-crypto@v0.9.8"
+     },
+     {
+      "name": "net",
+      "source": "SorinS/netgoose@v0.9.8"
+     },
+     {
+      "name": "ntlm",
+      "source": "SorinS/ntlmgoose@v0.9.8"
+     }
+    ],
+    "seconds": 0.6,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:52:51Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.9.8",
+    "stage": "build",
+    "requires": [
+     {
+      "name": "crypto",
+      "source": "SorinS/goose-crypto@v0.9.8"
+     },
+     {
+      "name": "net",
+      "source": "SorinS/netgoose@v0.9.8"
+     },
+     {
+      "name": "ntlm",
+      "source": "SorinS/ntlmgoose@v0.9.8"
+     }
+    ],
+    "seconds": 0.7,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:53:14Z"
+   }
+  },
+  "sorins-goose-regex": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.9.8",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:54:40Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.9.8",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.4,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:52:47Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.9.8",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:52:53Z"
+   }
+  },
+  "sorins-goose-service": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.9.8",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:55:04Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.9.8",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.3,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:52:48Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.9.8",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.1,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:53:05Z"
+   }
+  },
+  "sorins-goose-smb": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.9.8",
+    "stage": "build",
+    "requires": [
+     {
+      "name": "crypto",
+      "source": "SorinS/goose-crypto@v0.9.8"
+     },
+     {
+      "name": "net",
+      "source": "SorinS/netgoose@v0.9.8"
+     },
+     {
+      "name": "ntlm",
+      "source": "SorinS/ntlmgoose@v0.9.8"
+     },
+     {
+      "name": "krb5",
+      "source": "SorinS/krb5goose@v0.9.8"
+     },
+     {
+      "name": "sys",
+      "source": "SorinS/osgoose@v0.9.8"
+     },
+     {
+      "name": "ldap",
+      "source": "SorinS/ldapgoose@v0.9.8"
+     }
+    ],
+    "seconds": 0.7,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:55:07Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.9.8",
+    "stage": "build",
+    "requires": [
+     {
+      "name": "crypto",
+      "source": "SorinS/goose-crypto@v0.9.8"
+     },
+     {
+      "name": "net",
+      "source": "SorinS/netgoose@v0.9.8"
+     },
+     {
+      "name": "ntlm",
+      "source": "SorinS/ntlmgoose@v0.9.8"
+     },
+     {
+      "name": "krb5",
+      "source": "SorinS/krb5goose@v0.9.8"
+     },
+     {
+      "name": "sys",
+      "source": "SorinS/osgoose@v0.9.8"
+     },
+     {
+      "name": "ldap",
+      "source": "SorinS/ldapgoose@v0.9.8"
+     }
+    ],
+    "seconds": 0.8,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:52:55Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.9.8",
+    "stage": "build",
+    "requires": [
+     {
+      "name": "crypto",
+      "source": "SorinS/goose-crypto@v0.9.8"
+     },
+     {
+      "name": "net",
+      "source": "SorinS/netgoose@v0.9.8"
+     },
+     {
+      "name": "ntlm",
+      "source": "SorinS/ntlmgoose@v0.9.8"
+     },
+     {
+      "name": "krb5",
+      "source": "SorinS/krb5goose@v0.9.8"
+     },
+     {
+      "name": "sys",
+      "source": "SorinS/osgoose@v0.9.8"
+     },
+     {
+      "name": "ldap",
+      "source": "SorinS/ldapgoose@v0.9.8"
+     }
+    ],
+    "seconds": 1.2,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:53:10Z"
+   }
+  },
+  "sorins-goose-sspi": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.9.8",
+    "stage": "build",
+    "requires": [
+     {
+      "name": "net",
+      "source": "SorinS/netgoose@v0.9.8"
+     }
+    ],
+    "seconds": 0.1,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:54:12Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.9.8",
+    "stage": "build",
+    "requires": [
+     {
+      "name": "net",
+      "source": "SorinS/netgoose@v0.9.8"
+     }
+    ],
+    "seconds": 0.3,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:52:52Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.9.8",
+    "stage": "build",
+    "requires": [
+     {
+      "name": "net",
+      "source": "SorinS/netgoose@v0.9.8"
+     }
+    ],
+    "seconds": 0.2,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:53:15Z"
    }
   },
   "sorins-gslib": {
@@ -8799,6 +9701,26 @@
     "seconds": 0.4,
     "goose": "v2026.5",
     "ran_at": "2026-12-07T14:35:03Z"
+   }
+  },
+  "sorins-homebrew-goose": {
+   "linux": {
+    "status": "skip",
+    "reason": "a packaging formula with no buildable Goose code",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:54:12Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a packaging formula with no buildable Goose code",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:52:52Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a packaging formula with no buildable Goose code",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:53:15Z"
    }
   },
   "sorins-httpgoose": {
@@ -10335,6 +11257,36 @@
     "ran_at": "2026-12-07T23:50:12Z"
    }
   },
+  "xs-and-10s-gooserver": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.1.0-alpha.1",
+    "entry": "src/gooserv-server.goose",
+    "stage": "build",
+    "seconds": 10.3,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:54:25Z"
+   },
+   "windows": {
+    "status": "check",
+    "ref": "v0.1.0-alpha.1",
+    "detail": "/xs-and-10s-gooserver/repo/src/gooserv_server_native.c(17,10): fatal error: 'sys/file.h' file not found",
+    "entry": "src/gooserv-server.goose",
+    "stage": "build",
+    "log": "building the package gooserv-server's C\ncompiling /xs-and-10s-gooserver/repo/src/gooserv_server_native.c for the package gooserv-server failed (exit 1):\n    \"C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\Llvm\\x64\\bin\\clang-cl.exe\" /nologo /O2 /I/home/build/prog/gooserv-server-2d5625af/native/clang-cl-22.1.3-86879411/include /c /xs-and-10s-gooserver/repo/src/gooserv_server_native.c /Fo:/home/build/prog/gooserv-server-2d5625af/native/clang-cl-22.1.3-86879411/gooserv_server_native-043cf92a.obj\n/xs-and-10s-gooserver/repo/src/gooserv_server_native.c(17,10): fatal error: 'sys/file.h' file not found\n\n   17 | #include <sys/file.h>\n\n      |          ^~~~~~~~~~~~\n\n1 error generated.\n\n(the output is in /home/build/prog/gooserv-server-2d5625af/native/clang-cl-22.1.3-86879411/gooserv_server_native-043cf92a.cc.log)\n",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:53:02Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.1.0-alpha.1",
+    "entry": "src/gooserv-server.goose",
+    "stage": "build",
+    "seconds": 8.8,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:53:28Z"
+   }
+  },
   "xvolks-brainfuck-goose": {
    "linux": {
     "status": "pass",
@@ -10589,6 +11541,87 @@
     "ran_at": "2026-12-02T07:57:16Z"
    }
   },
+  "zhengsy-aiingoose": {
+   "linux": {
+    "status": "skip",
+    "reason": "a C seam built with CMake and a cc compiler is needed; the GGUF layer depends on C code and a goose-tui dependency.",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:55:07Z"
+   },
+   "windows": {
+    "status": "skip",
+    "reason": "a C seam built with CMake and a cc compiler is needed; the GGUF layer depends on C code and a goose-tui dependency.",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:52:55Z"
+   },
+   "macos": {
+    "status": "skip",
+    "reason": "a C seam built with CMake and a cc compiler is needed; the GGUF layer depends on C code and a goose-tui dependency.",
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:53:10Z"
+   }
+  },
+  "zhengsy-goose-llm": {
+   "linux": {
+    "status": "fail",
+    "ref": "v0.2.0",
+    "detail": "probe.goose:1: error: the package nn at github.com/ZHENGSY/goose-llm/v0.2.0/ has no nn.goose",
+    "stage": "check",
+    "log": "fetching the package nn from github.com/ZHENGSY/goose-llm@v0.2.0\nprobe.goose:1: error: the package nn at github.com/ZHENGSY/goose-llm/v0.2.0/ has no nn.goose\n",
+    "requires": [],
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:54:25Z"
+   },
+   "windows": {
+    "status": "fail",
+    "ref": "v0.2.0",
+    "detail": "probe.goose:1: error: the package nn at github.com/ZHENGSY/goose-llm/v0.2.0/ has no nn.goose",
+    "stage": "check",
+    "log": "fetching the package nn from github.com/ZHENGSY/goose-llm@v0.2.0\nprobe.goose:1: error: the package nn at github.com/ZHENGSY/goose-llm/v0.2.0/ has no nn.goose\n",
+    "requires": [],
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:53:03Z"
+   },
+   "macos": {
+    "status": "fail",
+    "ref": "v0.2.0",
+    "detail": "probe.goose:1: error: the package nn at github.com/ZHENGSY/goose-llm/v0.2.0/ has no nn.goose",
+    "stage": "check",
+    "log": "fetching the package nn from github.com/ZHENGSY/goose-llm@v0.2.0\nprobe.goose:1: error: the package nn at github.com/ZHENGSY/goose-llm/v0.2.0/ has no nn.goose\n",
+    "requires": [],
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:53:30Z"
+   }
+  },
+  "zhengsy-goose-tensor": {
+   "linux": {
+    "status": "pass",
+    "ref": "v0.7.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.6,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:54:42Z"
+   },
+   "windows": {
+    "status": "pass",
+    "ref": "v0.7.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.6,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:52:49Z"
+   },
+   "macos": {
+    "status": "pass",
+    "ref": "v0.7.0",
+    "stage": "build",
+    "requires": [],
+    "seconds": 0.2,
+    "goose": "v2026.5",
+    "ran_at": "2026-12-07T23:52:54Z"
+   }
+  },
   "zhengsy-goose-tui": {
    "macos": {
     "status": "pass",
@@ -10640,6 +11673,6 @@
   }
  },
  "goose": "v2026.5",
- "ran_at": "2026-12-07T23:51:47Z",
- "run_url": "https://github.com/safdafang/goose-index/actions/runs/47948019758"
+ "ran_at": "2026-12-07T23:55:15Z",
+ "run_url": "https://github.com/safdafang/goose-index/actions/runs/47948413472"
 }
