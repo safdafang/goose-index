@@ -1,0 +1,16 @@
+id = "sorins-goose-sspi"
+name = "goose-sspi"
+kind = "package"
+category = "crypto-and-security"
+tags = ["windows", "sspi", "schannel", "tls", "negotiate", "kerberos"]
+repo = "https://github.com/SorinS/goose-sspi"
+description = "Binds Windows' SSPI and Schannel with extern blocks and no C, giving credentials, security contexts, sign and seal, a Schannel TLS client and HTTP Negotiate authentication. Other platforms get a status instead of a crash."
+platforms = ["windows"]
+
+[import]
+name = "sspi"
+modules = ["sspi.schannel", "sspi.negotiate"]
+
+[native]
+c = false
+cmake = false

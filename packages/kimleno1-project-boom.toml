@@ -1,0 +1,18 @@
+id = "kimleno1-project-boom"
+name = "project-boom"
+kind = "binding"
+category = "math-and-science"
+tags = ["tensor", "autograd", "neural-network", "machine-learning", "c-binding", "f32"]
+repo = "https://github.com/KimLeno1/project-boom"
+description = "An AI stack for Goose split into small libraries: f32 tensor kernels, reverse-mode autograd, dense layers with activations, dataset batching and SGD/momentum/Adam, with the data path kept in C behind validated u64 handles."
+platforms = ["linux"]
+
+[import]
+name = "goose_tensor"
+subdir = "libraries/goose-tensor"
+modules = ["goose_grad", "goose_neural", "goose_data", "goose_train"]
+
+[native]
+c = true
+cmake = false
+tools = ["ninja"]

@@ -1,0 +1,15 @@
+id = "mainos1-aoc-2026-goose-programming-language"
+name = "AOC_2026-goose-programming-language"
+kind = "learning-resource"
+category = "learning"
+tags = ["advent-of-code", "solutions", "examples"]
+repo = "https://github.com/mainos1/AOC_2026-goose-programming-language"
+description = "Advent of Code 2026 solutions in Goose, one program per day, reading puzzle input from a file given on the command line and printing both parts."
+platforms = []
+
+[native]
+c = false
+cmake = false
+
+[compat]
+skip = "a collection of puzzle solutions run on separate input files, with no library entry point"

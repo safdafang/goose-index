@@ -1,0 +1,15 @@
+id = "sorins-goose-quic"
+name = "goose-quic"
+kind = "package"
+category = "networking"
+tags = ["quic", "http3", "qpack", "sans-io", "tls13"]
+repo = "https://github.com/SorinS/goose-quic"
+description = "QUIC version 1 with HTTP/3 and QPACK, both client and server, as a sans-IO connection that a test can run in memory or a UDP driver can carry. Uses a TLS 1.3 implementation in its QUIC mode."
+platforms = []
+
+[import]
+name = "quic"
+
+[native]
+c = false
+cmake = false

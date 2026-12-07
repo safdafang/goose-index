@@ -1,0 +1,15 @@
+id = "sorins-goose-mime"
+name = "goose-mime"
+kind = "package"
+category = "encoding-and-serialization"
+tags = ["mime", "multipart", "quoted-printable", "media-types", "rfc2047"]
+repo = "https://github.com/SorinS/goose-mime"
+description = "Parses media types, decodes and encodes RFC 2047 words, and handles quoted-printable and header sections. Its multipart module reads bodies incrementally without performing any I/O itself, mirroring Go's behaviour."
+platforms = []
+
+[import]
+name = "mime"
+
+[native]
+c = false
+cmake = false

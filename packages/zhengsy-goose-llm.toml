@@ -1,0 +1,15 @@
+id = "zhengsy-goose-llm"
+name = "goose-llm"
+kind = "package"
+category = "language-extensions"
+tags = ["inference", "transformer", "tensor", "c-abi", "simd"]
+repo = "https://github.com/ZHENGSY/goose-llm"
+description = "A f32 tensor layer for transformer forward passes, with fused norms, softmax and SwiGLU gate kernels, GGUF-layout projections and a C ABI for zero-copy host calls."
+platforms = []
+
+[import]
+name = "nn"
+
+[native]
+c = false
+cmake = false

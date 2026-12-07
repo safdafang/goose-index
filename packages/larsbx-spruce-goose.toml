@@ -1,0 +1,13 @@
+id = "larsbx-spruce-goose"
+name = "spruce-goose"
+kind = "app"
+category = "applications"
+tags = ["worker-pool", "supervisor", "model-checking", "quint", "model-based-testing"]
+repo = "https://github.com/larsbx/spruce-goose"
+description = "A supervised worker pool whose supervisor logic is checked against a Quint specification, with replay of model-generated event sequences and live runs with injected worker crashes."
+platforms = []
+
+[native]
+c = false
+cmake = false
+tools = ["node", "python3"]

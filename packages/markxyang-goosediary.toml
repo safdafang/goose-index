@@ -1,0 +1,12 @@
+id = "markxyang-goosediary"
+name = "goosediary"
+kind = "app"
+category = "applications"
+tags = ["diary", "sqlite", "fts5", "gtk4", "cli", "personal-data"]
+repo = "https://github.com/MarkXYang/goosediary"
+description = "A personal diary CLI and GTK4 desktop app with full-text search over an embedded SQLite database, picture and video attachments stored by content hash, and an optional self-hosted sync server."
+platforms = []
+
+[native]
+c = false
+cmake = false

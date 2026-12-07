@@ -1,0 +1,16 @@
+id = "sorins-goose-smb"
+name = "smb"
+kind = "package"
+category = "networking"
+tags = ["smb", "smb3", "file-sharing", "ntlm", "kerberos"]
+repo = "https://github.com/SorinS/goose-smb"
+description = "Client for SMB2 and SMB3 file shares over direct TCP, covering dialects 2.0.2 through 3.1.1 with signing and encryption enforced by default. Offers file, directory and share operations plus a command-line client."
+platforms = []
+
+[import]
+name = "smb"
+modules = ["smb.messages", "smb.client"]
+
+[native]
+c = false
+cmake = false

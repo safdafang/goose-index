@@ -1,0 +1,15 @@
+id = "sorins-homebrew-goose"
+name = "homebrew-goose"
+kind = "tool"
+category = "package-management"
+tags = ["homebrew", "tap", "installer", "package-manager"]
+repo = "https://github.com/SorinS/homebrew-goose"
+description = "Homebrew tap that installs the Goose compiler from its release archives, with the builtin gfx, physics, audio and ui packages compiled into the binary, verified against the release checksums."
+platforms = ["linux", "macos"]
+
+[native]
+c = false
+cmake = false
+
+[compat]
+skip = "a packaging formula with no buildable Goose code"

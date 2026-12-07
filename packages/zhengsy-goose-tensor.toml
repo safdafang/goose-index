@@ -1,0 +1,16 @@
+id = "zhengsy-goose-tensor"
+name = "goose-tensor"
+kind = "package"
+category = "math-and-science"
+tags = ["tensor", "ndarray", "views", "strides", "matmul", "numpy-crossvalidation"]
+repo = "https://github.com/ZHENGSY/goose-tensor"
+description = "Strided N-dimensional tensor views over caller-owned buffers, with destination-passing operators that never allocate, plus an optional thread pool for matrix products. Results are cross-checked against NumPy."
+platforms = []
+
+[import]
+name = "tensor"
+modules = ["tensor.mt"]
+
+[native]
+c = false
+cmake = false

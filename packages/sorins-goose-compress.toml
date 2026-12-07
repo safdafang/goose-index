@@ -1,0 +1,15 @@
+id = "sorins-goose-compress"
+name = "goose-compress"
+kind = "package"
+category = "compression-and-archives"
+tags = ["deflate", "gzip", "xz", "zip", "tar", "bzip2"]
+repo = "https://github.com/SorinS/goose-compress"
+description = "Pure-Goose compression formats and archives covering DEFLATE, gzip, zlib, LZW, bzip2, xz and zip, plus tar, all working on caller-owned buffers with bounded memory and decompression limits."
+platforms = []
+
+[import]
+name = "compress"
+
+[native]
+c = false
+cmake = false

@@ -1,0 +1,15 @@
+id = "sorins-goose-krb5"
+name = "goose-krb5"
+kind = "package"
+category = "crypto-and-security"
+tags = ["kerberos", "gssapi", "spnego", "pkinit", "keytab"]
+repo = "https://github.com/SorinS/goose-krb5"
+description = "Kerberos V5 client and service library with GSS-API, SPNEGO and HTTP Negotiate, reading and writing MIT keytab and credential cache files. Includes FAST armor, SPAKE and PKINIT pre-authentication, and PAC parsing."
+platforms = []
+
+[import]
+name = "krb5"
+
+[native]
+c = false
+cmake = false
