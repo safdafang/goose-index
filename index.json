@@ -2,8 +2,8 @@
  "$schema": "https://safdafang.github.io/goose-index/schema/index.schema.json",
  "format": "goose-index",
  "version": 1,
- "generated_at": "2026-12-07T17:05:53Z",
- "meta_fetched_at": "2026-12-07T17:05:53Z",
+ "generated_at": "2026-12-07T23:50:14Z",
+ "meta_fetched_at": "2026-12-07T23:50:14Z",
  "compat": {
   "goose": "v2026.5",
   "ran_at": "2026-12-07T14:35:43Z",
@@ -16,7 +16,7 @@
    "id": "networking",
    "title": "Networking and web",
    "scope": "Sockets, HTTP clients and servers, web frameworks, URLs, ACME.",
-   "count": 26
+   "count": 28
   },
   {
    "id": "crypto-and-security",
@@ -52,13 +52,13 @@
    "id": "math-and-science",
    "title": "Math and science",
    "scope": "Numerics, linear algebra, FFT, random numbers, domain science libraries.",
-   "count": 12
+   "count": 13
   },
   {
    "id": "graphics-and-games",
    "title": "Graphics, audio and games",
    "scope": "Rendering, windowing, game libraries and their bindings, procedural noise.",
-   "count": 16
+   "count": 21
   },
   {
    "id": "gui-and-terminal",
@@ -70,7 +70,7 @@
    "id": "os-and-system",
    "title": "OS, files and time",
    "scope": "Files and streams, processes, dates and times, command-line arguments, logging to the system.",
-   "count": 22
+   "count": 23
   },
   {
    "id": "language-extensions",
@@ -82,7 +82,7 @@
    "id": "interop",
    "title": "Interop with other languages",
    "scope": "Calling other languages from Goose, or Goose from them.",
-   "count": 3
+   "count": 4
   },
   {
    "id": "domain-specific",
@@ -94,7 +94,7 @@
    "id": "package-management",
    "title": "Build and package management",
    "scope": "Package managers, dependency tools and build-system integrations (Bazel, Nix) for Goose.",
-   "count": 7
+   "count": 9
   },
   {
    "id": "testing",
@@ -130,7 +130,7 @@
    "id": "applications",
    "title": "Applications",
    "scope": "Programs written in Goose: tools, games, servers, simulations.",
-   "count": 86
+   "count": 91
   },
   {
    "id": "benchmarks",
@@ -142,7 +142,7 @@
    "id": "learning",
    "title": "Learning",
    "scope": "Tutorials, guides, articles, notes, starter templates and example collections.",
-   "count": 19
+   "count": 24
   }
  ],
  "entries": [
@@ -960,9 +960,9 @@
    "latest_tag": "v0.3.0",
    "tag_count": 3,
    "default_branch": "main",
-   "last_commit": "2026-12-07T12:51:37Z",
+   "last_commit": "2026-12-07T20:14:17Z",
    "created": "2026-11-27T19:17:29Z",
-   "stars": 7,
+   "stars": 8,
    "license": "Apache-2.0",
    "license_source": "github",
    "platforms": [
@@ -1102,6 +1102,58 @@
      "goost.pool"
     ],
     "subdir": null
+   }
+  },
+  {
+   "id": "kokizzu-gotro",
+   "name": "gotro",
+   "kind": "package",
+   "category": "networking",
+   "tags": [
+    "web-framework",
+    "databases",
+    "postgresql",
+    "clickhouse",
+    "template-engine",
+    "port"
+   ],
+   "description": "A long-lived Go library and web-framework collection being carried over to Goose module by module — database adapters, string/array/time helpers, crypto and a template engine — with ported tests kept beside each Go package.",
+   "repo": "https://github.com/kokizzu/gotro",
+   "url": "https://github.com/kokizzu/gotro",
+   "page": "https://safdafang.github.io/goose-index/p/kokizzu-gotro/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v1.6708.1652",
+   "tag_count": 199,
+   "default_branch": "master",
+   "last_commit": "2026-12-07T23:47:55Z",
+   "created": "2017-02-23T04:52:07Z",
+   "stars": 53,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "A",
+    "source": "github.com/kokizzu/gotro",
+    "ref": "v1.6708.1652",
+    "pinned": true,
+    "commit": "d493e7d30a18207e30f6b16130464a67d53df75b",
+    "line": null,
+    "modules": [],
+    "subdir": "A"
    }
   },
   {
@@ -1733,6 +1785,60 @@
     "pinned": true,
     "commit": "c906d1551af49c2918d878005aaa19158a8bb5b3",
     "line": "import plod from \"github.com/kaitk/plod@v0.5.13\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
+   "id": "rx-bob-silly",
+   "name": "silly",
+   "kind": "package",
+   "category": "networking",
+   "tags": [
+    "http-server",
+    "http1",
+    "server-sent-events",
+    "routing",
+    "static-files"
+   ],
+   "description": "Server library whose handlers can be a single function or routes keyed by an enum, with the app choosing connection and request size caps. It also serves files from disk and streams server-sent events.",
+   "repo": "https://github.com/rx-bob/silly",
+   "url": "https://github.com/rx-bob/silly",
+   "page": "https://safdafang.github.io/goose-index/p/rx-bob-silly/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-12-07T23:05:11Z",
+   "created": "2026-11-01T17:27:51Z",
+   "stars": 1,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [
+    "linux",
+    "macos"
+   ],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "silly",
+    "source": "github.com/rx-bob/silly",
+    "ref": "main",
+    "pinned": false,
+    "commit": null,
+    "line": "import silly from \"github.com/rx-bob/silly@main\";",
     "modules": [],
     "subdir": null
    }
@@ -8273,6 +8379,57 @@
    }
   },
   {
+   "id": "kokizzu-goadsl",
+   "name": "goadsl",
+   "kind": "package",
+   "category": "math-and-science",
+   "tags": [
+    "algorithms",
+    "data-structures",
+    "graph",
+    "collections",
+    "sketches"
+   ],
+   "description": "Generic algorithms and data structures written in Goose alongside a Go implementation, covering sorting, graph flows, segment trees, heaps, tries and probabilistic sketches.",
+   "repo": "https://github.com/kokizzu/goadsl",
+   "url": "https://github.com/kokizzu/goadsl",
+   "page": "https://safdafang.github.io/goose-index/p/kokizzu-goadsl/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "master",
+   "last_commit": "2026-12-05T15:29:28Z",
+   "created": "2014-07-15T09:52:08Z",
+   "stars": 5,
+   "license": "GPL-3.0",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "goadsl",
+    "source": "github.com/kokizzu/goadsl",
+    "ref": "master",
+    "pinned": false,
+    "commit": null,
+    "line": null,
+    "modules": [],
+    "subdir": "goose"
+   }
+  },
+  {
    "id": "macho0x-goose-bigint",
    "name": "goose-bigint",
    "kind": "package",
@@ -9390,6 +9547,112 @@
    }
   },
   {
+   "id": "nicodes-loon",
+   "name": "loon",
+   "kind": "package",
+   "category": "graphics-and-games",
+   "tags": [
+    "terminal-ui",
+    "tui",
+    "widgets",
+    "cell-grid",
+    "braille"
+   ],
+   "description": "A terminal UI library that lays out frames of styled text, widgets, charts and pixel surfaces into a cell grid, which can be presented in a terminal or inspected in memory for comparison.",
+   "repo": "https://github.com/nicodes/loon",
+   "url": "https://github.com/nicodes/loon",
+   "page": "https://safdafang.github.io/goose-index/p/nicodes-loon/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.1.0",
+   "tag_count": 2,
+   "default_branch": "main",
+   "last_commit": "2026-12-07T05:49:57Z",
+   "created": "2026-12-01T06:44:37Z",
+   "stars": 1,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": true,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "loon",
+    "source": "github.com/nicodes/loon",
+    "ref": "v0.1.0",
+    "pinned": true,
+    "commit": "0025947fdb4739b7c85addff3b71a67b524972ea",
+    "line": "import loon from \"github.com/nicodes/loon@v0.1.0\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
+   "id": "aviorstudio-godot-goose",
+   "name": "godot-goose",
+   "kind": "binding",
+   "category": "graphics-and-games",
+   "tags": [
+    "godot",
+    "gdextension",
+    "game-engine",
+    "c-adapter",
+    "code-generation"
+   ],
+   "description": "Goose bindings for the Godot 4 engine, where scripts and node behaviour are authored in Goose and a generator derives the wrapper API from Godot's extension metadata. A small C layer handles engine callbacks and value lifetimes.",
+   "repo": "https://github.com/aviorstudio/godot-goose",
+   "url": "https://github.com/aviorstudio/godot-goose",
+   "page": "https://safdafang.github.io/goose-index/p/aviorstudio-godot-goose/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.0.2",
+   "tag_count": 2,
+   "default_branch": "main",
+   "last_commit": "2026-12-04T04:06:49Z",
+   "created": "2026-11-30T09:16:18Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "godot",
+    "source": "github.com/aviorstudio/godot-goose",
+    "ref": "v0.0.2",
+    "pinned": true,
+    "commit": "f5eda9f538eee542e33e34c3999b71782ef5fd3d",
+    "line": "import godot from \"github.com/aviorstudio/godot-goose@v0.0.2\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
    "id": "pxblaze-goose-qt",
    "name": "goose-qt",
    "kind": "binding",
@@ -9458,6 +9721,59 @@
     "pinned": true,
     "commit": "75576eaf4d087e7ca6bc9f9b5bcf43d4870972ce",
     "line": "import qt from \"github.com/PXblaZe/goose-qt@v1.0.0\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
+   "id": "lemon4ksan-goose-raven",
+   "name": "goose-raven",
+   "kind": "binding",
+   "category": "graphics-and-games",
+   "tags": [
+    "raven",
+    "gui",
+    "xml-ui",
+    "canvas",
+    "c11"
+   ],
+   "description": "Goose bindings for the Raven GUI library, generated from its C header, with a 48-byte display-list 2D canvas and a Sans-IO event layer. The Raven library is loaded at runtime rather than linked.",
+   "repo": "https://github.com/Lemon4ksan/goose-raven",
+   "url": "https://github.com/Lemon4ksan/goose-raven",
+   "page": "https://safdafang.github.io/goose-index/p/lemon4ksan-goose-raven/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.1.0",
+   "tag_count": 1,
+   "default_branch": "main",
+   "last_commit": "2026-12-06T09:58:24Z",
+   "created": "2026-12-02T17:18:01Z",
+   "stars": 0,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": [
+     "python3"
+    ]
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "raven",
+    "source": "github.com/Lemon4ksan/goose-raven",
+    "ref": "v0.1.0",
+    "pinned": true,
+    "commit": "a1843270cc047a256c3ea37de6e617d7d6b3016b",
+    "line": "import raven from \"github.com/Lemon4ksan/goose-raven@v0.1.0\";",
     "modules": [],
     "subdir": null
    }
@@ -9698,6 +10014,114 @@
    }
   },
   {
+   "id": "lemon4ksan-goose-webgl",
+   "name": "goose-webgl",
+   "kind": "binding",
+   "category": "graphics-and-games",
+   "tags": [
+    "webgl",
+    "webgl2",
+    "angle",
+    "opengl-es",
+    "sandbox"
+   ],
+   "description": "A sandboxed WebGL 1.0 and 2.0 runtime that loads ANGLE at run time and falls back to a deterministic in-memory software backend. Handles are generational and checked before any call reaches the native bridge.",
+   "repo": "https://github.com/Lemon4ksan/goose-webgl",
+   "url": "https://github.com/Lemon4ksan/goose-webgl",
+   "page": "https://safdafang.github.io/goose-index/p/lemon4ksan-goose-webgl/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.1.0",
+   "tag_count": 1,
+   "default_branch": "main",
+   "last_commit": "2026-12-02T09:25:32Z",
+   "created": "2026-12-02T08:02:22Z",
+   "stars": 0,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "webgl",
+    "source": "github.com/Lemon4ksan/goose-webgl",
+    "ref": "v0.1.0",
+    "pinned": true,
+    "commit": "5213952767c4ce92602d278d7df0d562ef3c92f0",
+    "line": "import webgl from \"github.com/Lemon4ksan/goose-webgl@v0.1.0\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
+   "id": "lemon4ksan-goose-webgpu",
+   "name": "goose-webgpu",
+   "kind": "binding",
+   "category": "graphics-and-games",
+   "tags": [
+    "webgpu",
+    "wgpu-native",
+    "compute-shaders",
+    "render-pipelines",
+    "wgsl"
+   ],
+   "description": "Goose bindings to WebGPU that load wgpu-native at runtime instead of linking an SDK, using generation-checked handles for GPU objects and synchronous buffer and texture readback helpers.",
+   "repo": "https://github.com/Lemon4ksan/goose-webgpu",
+   "url": "https://github.com/Lemon4ksan/goose-webgpu",
+   "page": "https://safdafang.github.io/goose-index/p/lemon4ksan-goose-webgpu/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.1.0",
+   "tag_count": 1,
+   "default_branch": "main",
+   "last_commit": "2026-12-06T09:58:20Z",
+   "created": "2026-12-03T13:28:59Z",
+   "stars": 0,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": [
+     "python3"
+    ]
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "webgpu",
+    "source": "github.com/Lemon4ksan/goose-webgpu",
+    "ref": "v0.1.0",
+    "pinned": true,
+    "commit": "ea15c5939e81e5c0741db8eab4cda4adb3a21dd9",
+    "line": "import webgpu from \"github.com/Lemon4ksan/goose-webgpu@v0.1.0\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
    "id": "aardappel-goose-gfx",
    "name": "goose_gfx",
    "kind": "binding",
@@ -9715,10 +10139,10 @@
    "page": "https://safdafang.github.io/goose-index/p/aardappel-goose-gfx/",
    "available": true,
    "archived": false,
-   "latest_tag": "v4",
-   "tag_count": 4,
+   "latest_tag": "v5",
+   "tag_count": 5,
    "default_branch": "main",
-   "last_commit": "2026-12-06T23:45:04Z",
+   "last_commit": "2026-12-07T20:41:04Z",
    "created": "2026-10-11T04:29:32Z",
    "stars": 13,
    "license": "Apache-2.0",
@@ -9786,10 +10210,10 @@
    "import": {
     "name": "gfx",
     "source": "github.com/aardappel/goose_gfx",
-    "ref": "v4",
+    "ref": "v5",
     "pinned": true,
-    "commit": "712c79c44681dbd319dd7419ee07c0339cd038c1",
-    "line": "import gfx from \"github.com/aardappel/goose_gfx@v4\";",
+    "commit": "73c712244c647d399330fbb774eab91db96da8af",
+    "line": "import gfx from \"github.com/aardappel/goose_gfx@v5\";",
     "modules": [
      "audio",
      "ui"
@@ -11734,6 +12158,57 @@
    }
   },
   {
+   "id": "xs-and-10s-goosemem",
+   "name": "goosemem",
+   "kind": "package",
+   "category": "os-and-system",
+   "tags": [
+    "memory-management",
+    "arena",
+    "generation-safe",
+    "handles",
+    "bounded-pool"
+   ],
+   "description": "Bounded memory policies for Goose: a generation-checked handle pool with occupancy metrics, a root-owned byte arena with budgets, and scratch scopes, all with fixed logical ceilings.",
+   "repo": "https://github.com/Xs-and-10s/goosemem",
+   "url": "https://github.com/Xs-and-10s/goosemem",
+   "page": "https://safdafang.github.io/goose-index/p/xs-and-10s-goosemem/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.1.0",
+   "tag_count": 1,
+   "default_branch": "main",
+   "last_commit": "2026-12-01T18:30:00Z",
+   "created": "2026-12-01T18:31:00Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "goosemem",
+    "source": "github.com/Xs-and-10s/goosemem",
+    "ref": "v0.1.0",
+    "pinned": true,
+    "commit": "b661e42cf7c9f0e7165951f1958ea471b480da1a",
+    "line": "import goosemem from \"github.com/Xs-and-10s/goosemem@v0.1.0\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
    "id": "sstadick-goosio",
    "name": "goosio",
    "kind": "package",
@@ -12593,6 +13068,63 @@
    },
    "requires": [],
    "import": null
+  },
+  {
+   "id": "lemon4ksan-goose-icu",
+   "name": "goose-icu",
+   "kind": "binding",
+   "category": "interop",
+   "tags": [
+    "icu",
+    "unicode",
+    "ecma-402",
+    "collation",
+    "i18n"
+   ],
+   "description": "Internationalization library for Goose that loads the operating system's ICU at runtime through a C11 shim, with no ICU headers needed at build time. Covers collation, number and date formatting, plurals, segmentation and normalization.",
+   "repo": "https://github.com/Lemon4ksan/goose-icu",
+   "url": "https://github.com/Lemon4ksan/goose-icu",
+   "page": "https://safdafang.github.io/goose-index/p/lemon4ksan-goose-icu/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.1.0",
+   "tag_count": 1,
+   "default_branch": "main",
+   "last_commit": "2026-12-04T14:58:35Z",
+   "created": "2026-12-02T10:46:03Z",
+   "stars": 0,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [
+      "libicu-dev"
+     ],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "icu",
+    "source": "github.com/Lemon4ksan/goose-icu",
+    "ref": "v0.1.0",
+    "pinned": true,
+    "commit": "f2187de8f457bcbbaf7a2f0777473f1c4510725e",
+    "line": "import icu from \"github.com/Lemon4ksan/goose-icu@v0.1.0\";",
+    "modules": [],
+    "subdir": null
+   }
   },
   {
    "id": "safdafang-c2goose",
@@ -13715,6 +14247,95 @@
      "ran_at": "2026-12-07T14:13:45Z"
     }
    },
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "lemon4ksan-clutch",
+   "name": "clutch",
+   "kind": "tool",
+   "category": "package-management",
+   "tags": [
+    "build-tool",
+    "c-backend",
+    "compiler-cache",
+    "incremental-build",
+    "cmake"
+   ],
+   "description": "A driver that splits the monolithic C file Goose emits into per-namespace shards, compiles them in parallel with a SHA-256 keyed object cache, and links them. It also profiles binary bloat and exports standalone C11 projects.",
+   "repo": "https://github.com/Lemon4ksan/clutch",
+   "url": "https://github.com/Lemon4ksan/clutch",
+   "page": "https://safdafang.github.io/goose-index/p/lemon4ksan-clutch/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.1.0",
+   "tag_count": 1,
+   "default_branch": "main",
+   "last_commit": "2026-12-07T14:13:13Z",
+   "created": "2026-12-07T06:17:35Z",
+   "stars": 0,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "rosaaalfi-flyway",
+   "name": "flyway",
+   "kind": "tool",
+   "category": "package-management",
+   "tags": [
+    "package-manager",
+    "dependency-management",
+    "lockfile",
+    "manifest",
+    "cli",
+    "codegen"
+   ],
+   "description": "A dependency manager for Goose projects: it turns require and dev-require blocks in a flyway.gm manifest into the import lines the compiler reads, keeps a flyway.lock lockfile in sync, and shells out through a small C helper.",
+   "repo": "https://github.com/Rosaaalfi/flyway",
+   "url": "https://github.com/Rosaaalfi/flyway",
+   "page": "https://safdafang.github.io/goose-index/p/rosaaalfi-flyway/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-12-07T20:28:38Z",
+   "created": "2026-12-07T19:01:27Z",
+   "stars": 0,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
    "requires": [],
    "import": null
   },
@@ -15788,7 +16409,7 @@
    "default_branch": "master",
    "last_commit": "2026-12-07T00:25:11Z",
    "created": "2026-08-30T21:10:01Z",
-   "stars": 4065,
+   "stars": 4073,
    "license": "Apache-2.0",
    "license_source": "github",
    "platforms": [
@@ -15909,10 +16530,10 @@
    "page": "https://safdafang.github.io/goose-index/p/mewhhaha-goose-to-wasm/",
    "available": true,
    "archived": false,
-   "latest_tag": "v2026.5-3",
-   "tag_count": 19,
+   "latest_tag": "v2026.5-4",
+   "tag_count": 20,
    "default_branch": "main",
-   "last_commit": "2026-12-07T16:49:17Z",
+   "last_commit": "2026-12-07T23:36:17Z",
    "created": "2026-10-26T07:56:00Z",
    "stars": 2,
    "license": "Apache-2.0",
@@ -16225,7 +16846,7 @@
    "latest_tag": null,
    "tag_count": 0,
    "default_branch": "master",
-   "last_commit": "2026-12-07T16:53:57Z",
+   "last_commit": "2026-12-07T22:32:21Z",
    "created": "2025-02-20T12:21:30Z",
    "stars": 3,
    "license": "other",
@@ -17645,7 +18266,7 @@
    "latest_tag": null,
    "tag_count": 0,
    "default_branch": "main",
-   "last_commit": "2026-12-06T13:30:28Z",
+   "last_commit": "2026-12-07T20:33:38Z",
    "created": "2026-11-30T16:48:07Z",
    "stars": 1,
    "license": "other",
@@ -20048,6 +20669,51 @@
    "import": null
   },
   {
+   "id": "binji-goose-spider",
+   "name": "goose-spider",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "solitaire",
+    "card-game",
+    "imgui",
+    "vector-art",
+    "shader"
+   ],
+   "description": "A Spider Solitaire game with one, two or four suits, drawn with vector artwork into a card atlas, a felt shader, animated card flights and synthesized sounds, plus saved statistics.",
+   "repo": "https://github.com/binji/goose-spider",
+   "url": "https://github.com/binji/goose-spider",
+   "page": "https://safdafang.github.io/goose-index/p/binji-goose-spider/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-12-03T18:09:24Z",
+   "created": "2026-12-03T18:02:25Z",
+   "stars": 0,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [
+    "linux",
+    "windows"
+   ],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
    "id": "innomon-goose-sql-p2p",
    "name": "goose-sql-p2p",
    "kind": "app",
@@ -21413,6 +22079,49 @@
    "import": null
   },
   {
+   "id": "ddawnlll-hokka-browser",
+   "name": "hokka-browser",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "browser",
+    "web-engine",
+    "layout",
+    "v8"
+   ],
+   "description": "A low-RAM web browser engine in which the DOM, CSS cascade, layout and URL resolution are implemented in Goose, with V8 or QuickJS for scripting and a native macOS shell.",
+   "repo": "https://github.com/ddawnlll/hokka-browser",
+   "url": "https://github.com/ddawnlll/hokka-browser",
+   "page": "https://safdafang.github.io/goose-index/p/ddawnlll-hokka-browser/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.6.2",
+   "tag_count": 7,
+   "default_branch": "main",
+   "last_commit": "2026-12-07T06:09:28Z",
+   "created": "2026-12-05T15:40:27Z",
+   "stars": 3,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [
+    "macos"
+   ],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
    "id": "jon49-imagebase",
    "name": "Imagebase",
    "kind": "app",
@@ -21548,6 +22257,97 @@
    "import": null
   },
   {
+   "id": "demoniskk-iptvx-demonisk",
+   "name": "IPTVX-Demonisk",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "mach-o",
+    "binary-patching",
+    "tvos",
+    "dylib",
+    "apple",
+    "ipa"
+   ],
+   "description": "A Goose program that rewrites a decrypted tvOS app bundle: it appends an LC_LOAD_DYLIB, flips Swift @objc entitlement getters in the Mach-O, and edits bundled .strings, driven by a GitHub Actions pipeline with its own Objective-C payload dylib.",
+   "repo": "https://github.com/Demoniskk/IPTVX-Demonisk",
+   "url": "https://github.com/Demoniskk/IPTVX-Demonisk",
+   "page": "https://safdafang.github.io/goose-index/p/demoniskk-iptvx-demonisk/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-12-07T14:52:57Z",
+   "created": "2026-12-07T03:27:33Z",
+   "stars": 0,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [
+    "linux"
+   ],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": [
+     "zig"
+    ]
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "rosaaalfi-laravel-goose",
+   "name": "laravel-goose",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "laravel",
+    "web-framework",
+    "sessions",
+    "argon2",
+    "sqlite"
+   ],
+   "description": "An early Goose port of a Laravel-style web framework, with routing, cookie and validation tests, SQLite-backed session storage and a Plod-based example server. Built with a vendored argon2 C library.",
+   "repo": "https://github.com/Rosaaalfi/laravel-goose",
+   "url": "https://github.com/Rosaaalfi/laravel-goose",
+   "page": "https://safdafang.github.io/goose-index/p/rosaaalfi-laravel-goose/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.0.1-alpha",
+   "tag_count": 1,
+   "default_branch": "main",
+   "last_commit": "2026-12-07T17:31:36Z",
+   "created": "2026-12-07T11:26:41Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [
+    "windows"
+   ],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
    "id": "aofsnorth-livingworld-new",
    "name": "LivingWorld (Goose Edition)",
    "kind": "app",
@@ -21568,7 +22368,7 @@
    "latest_tag": null,
    "tag_count": 0,
    "default_branch": "main",
-   "last_commit": "2026-12-07T16:43:12Z",
+   "last_commit": "2026-12-07T22:31:37Z",
    "created": "2026-11-22T17:02:11Z",
    "stars": 2,
    "license": "MIT",
@@ -21678,6 +22478,51 @@
      "ran_at": "2026-12-07T14:13:48Z"
     }
    },
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "atomloc-llama-x",
+   "name": "LLama.X-",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "gguf",
+    "inference",
+    "llama",
+    "execution-plan",
+    "quantization"
+   ],
+   "description": "A GGUF CPU inference runtime for LLaMA and Qwen3 models, split across Rust, Zig and Goose, where Goose compiles the execution plan that selects kernels from the model header.",
+   "repo": "https://github.com/AtomLOC/LLama.X-",
+   "url": "https://github.com/AtomLOC/LLama.X-",
+   "page": "https://safdafang.github.io/goose-index/p/atomloc-llama-x/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-12-05T04:37:28Z",
+   "created": "2026-11-14T22:48:13Z",
+   "stars": 0,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": [
+     "cargo",
+     "zig"
+    ]
+   },
+   "upstream_fork": null,
+   "compat": null,
    "requires": [],
    "import": null
   },
@@ -23161,7 +24006,7 @@
    "latest_tag": "v0.9.0",
    "tag_count": 12,
    "default_branch": "main",
-   "last_commit": "2026-12-07T16:38:19Z",
+   "last_commit": "2026-12-07T18:47:29Z",
    "created": "2026-09-24T17:55:57Z",
    "stars": 0,
    "license": "MIT",
@@ -24238,6 +25083,88 @@
    "import": null
   },
   {
+   "id": "darthpumpkin-advent-of-code-26",
+   "name": "Advent-of-Code-26",
+   "kind": "learning-resource",
+   "category": "learning",
+   "tags": [
+    "advent-of-code",
+    "benchmark",
+    "examples",
+    "parsing"
+   ],
+   "description": "Solutions to Advent of Code 2026 days 1 to 6 in Goose, with a benchmark harness that times each part over repeated runs and reports mean and standard deviation.",
+   "repo": "https://github.com/DarthPumpkin/Advent-of-Code-26",
+   "url": "https://github.com/DarthPumpkin/Advent-of-Code-26",
+   "page": "https://safdafang.github.io/goose-index/p/darthpumpkin-advent-of-code-26/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-12-07T00:47:54Z",
+   "created": "2026-12-01T23:04:27Z",
+   "stars": 0,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "20chan-aoc",
+   "name": "aoc",
+   "kind": "learning-resource",
+   "category": "learning",
+   "tags": [
+    "advent-of-code",
+    "examples",
+    "puzzles",
+    "solutions"
+   ],
+   "description": "Advent of Code 2025 and 2026 puzzle solutions in Goose, one file per part, with inline test cases using a small shared helper module for input reading and assertions.",
+   "repo": "https://github.com/20chan/aoc",
+   "url": "https://github.com/20chan/aoc",
+   "page": "https://safdafang.github.io/goose-index/p/20chan-aoc/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-12-07T14:45:05Z",
+   "created": "2026-12-02T10:01:08Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
    "id": "mightypancake-aoc-2025",
    "name": "AOC-2025",
    "kind": "learning-resource",
@@ -24293,6 +25220,128 @@
      "ran_at": "2026-12-07T14:16:53Z"
     }
    },
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "alex800121-aoc-goose",
+   "name": "aoc-goose",
+   "kind": "learning-resource",
+   "category": "learning",
+   "tags": [
+    "advent-of-code",
+    "puzzles",
+    "example",
+    "parser"
+   ],
+   "description": "Advent of Code 2025 and 2026 solutions split into per-day modules, with a shared parser and utility library for reading puzzle inputs.",
+   "repo": "https://github.com/alex800121/aoc-goose",
+   "url": "https://github.com/alex800121/aoc-goose",
+   "page": "https://safdafang.github.io/goose-index/p/alex800121-aoc-goose/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "master",
+   "last_commit": "2026-12-05T02:35:08Z",
+   "created": "2026-11-28T10:41:07Z",
+   "stars": 0,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "lsoutter110-aoc2026",
+   "name": "aoc2026",
+   "kind": "learning-resource",
+   "category": "learning",
+   "tags": [
+    "advent-of-code",
+    "examples",
+    "solutions",
+    "puzzles"
+   ],
+   "description": "Solutions to Advent of Code 2026 in Goose, one folder per day, with a shared helper library for reading puzzle input and parsing grids and number lists.",
+   "repo": "https://github.com/lsoutter110/aoc2026",
+   "url": "https://github.com/lsoutter110/aoc2026",
+   "page": "https://safdafang.github.io/goose-index/p/lsoutter110-aoc2026/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-12-06T21:11:26Z",
+   "created": "2026-12-01T06:20:11Z",
+   "stars": 0,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "arrragorn-aoc-2026-goose",
+   "name": "AOC_2026_Goose",
+   "kind": "learning-resource",
+   "category": "learning",
+   "tags": [
+    "advent-of-code",
+    "examples",
+    "solutions"
+   ],
+   "description": "Solutions to the first six days of Advent of Code 2026, each day split into a part one and part two program, with a sort-based variant of day four part two.",
+   "repo": "https://github.com/Arrragorn/AOC_2026_Goose",
+   "url": "https://github.com/Arrragorn/AOC_2026_Goose",
+   "page": "https://safdafang.github.io/goose-index/p/arrragorn-aoc-2026-goose/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-12-07T04:50:50Z",
+   "created": "2026-12-01T20:13:45Z",
+   "stars": 0,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
    "requires": [],
    "import": null
   },
