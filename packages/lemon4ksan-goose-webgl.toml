@@ -1,0 +1,15 @@
+id = "lemon4ksan-goose-webgl"
+name = "goose-webgl"
+kind = "binding"
+category = "graphics-and-games"
+tags = ["webgl", "webgl2", "angle", "opengl-es", "sandbox"]
+repo = "https://github.com/Lemon4ksan/goose-webgl"
+description = "A sandboxed WebGL 1.0 and 2.0 runtime that loads ANGLE at run time and falls back to a deterministic in-memory software backend. Handles are generational and checked before any call reaches the native bridge."
+platforms = ["linux", "macos", "windows"]
+
+[import]
+name = "webgl"
+
+[native]
+c = true
+cmake = false

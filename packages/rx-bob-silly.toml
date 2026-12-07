@@ -1,0 +1,15 @@
+id = "rx-bob-silly"
+name = "silly"
+kind = "package"
+category = "networking"
+tags = ["http-server", "http1", "server-sent-events", "routing", "static-files"]
+repo = "https://github.com/rx-bob/silly"
+description = "Server library whose handlers can be a single function or routes keyed by an enum, with the app choosing connection and request size caps. It also serves files from disk and streams server-sent events."
+platforms = ["linux", "macos"]
+
+[import]
+name = "silly"
+
+[native]
+c = true
+cmake = false

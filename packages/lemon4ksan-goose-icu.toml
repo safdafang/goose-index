@@ -1,0 +1,16 @@
+id = "lemon4ksan-goose-icu"
+name = "goose-icu"
+kind = "binding"
+category = "interop"
+tags = ["icu", "unicode", "ecma-402", "collation", "i18n"]
+repo = "https://github.com/Lemon4ksan/goose-icu"
+description = "Internationalization library for Goose that loads the operating system's ICU at runtime through a C11 shim, with no ICU headers needed at build time. Covers collation, number and date formatting, plurals, segmentation and normalization."
+platforms = ["linux", "macos", "windows"]
+
+[import]
+name = "icu"
+
+[native]
+c = true
+cmake = false
+system_libs.linux = ["libicu-dev"]

@@ -1,0 +1,16 @@
+id = "kokizzu-goadsl"
+name = "goadsl"
+kind = "package"
+category = "math-and-science"
+tags = ["algorithms", "data-structures", "graph", "collections", "sketches"]
+repo = "https://github.com/kokizzu/goadsl"
+description = "Generic algorithms and data structures written in Goose alongside a Go implementation, covering sorting, graph flows, segment trees, heaps, tries and probabilistic sketches."
+platforms = []
+
+[import]
+name = "goadsl"
+subdir = "goose"
+
+[native]
+c = false
+cmake = false

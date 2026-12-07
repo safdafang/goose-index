@@ -1,0 +1,16 @@
+id = "atomloc-llama-x"
+name = "LLama.X-"
+kind = "app"
+category = "applications"
+tags = ["gguf", "inference", "llama", "execution-plan", "quantization"]
+repo = "https://github.com/AtomLOC/LLama.X-"
+description = "A GGUF CPU inference runtime for LLaMA and Qwen3 models, split across Rust, Zig and Goose, where Goose compiles the execution plan that selects kernels from the model header."
+platforms = []
+
+[native]
+c = false
+cmake = false
+tools = ["cargo", "zig"]
+
+[compat]
+skip = "a multi-language application whose build needs Rust and Zig toolchains, with Goose only as the plan compiler"

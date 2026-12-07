@@ -1,0 +1,16 @@
+id = "lemon4ksan-goose-raven"
+name = "goose-raven"
+kind = "binding"
+category = "graphics-and-games"
+tags = ["raven", "gui", "xml-ui", "canvas", "c11"]
+repo = "https://github.com/Lemon4ksan/goose-raven"
+description = "Goose bindings for the Raven GUI library, generated from its C header, with a 48-byte display-list 2D canvas and a Sans-IO event layer. The Raven library is loaded at runtime rather than linked."
+platforms = []
+
+[import]
+name = "raven"
+
+[native]
+c = true
+cmake = false
+tools = ["python3"]

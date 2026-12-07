@@ -1,0 +1,16 @@
+id = "lemon4ksan-goose-webgpu"
+name = "goose-webgpu"
+kind = "binding"
+category = "graphics-and-games"
+tags = ["webgpu", "wgpu-native", "compute-shaders", "render-pipelines", "wgsl"]
+repo = "https://github.com/Lemon4ksan/goose-webgpu"
+description = "Goose bindings to WebGPU that load wgpu-native at runtime instead of linking an SDK, using generation-checked handles for GPU objects and synchronous buffer and texture readback helpers."
+platforms = []
+
+[import]
+name = "webgpu"
+
+[native]
+c = true
+cmake = false
+tools = ["python3"]

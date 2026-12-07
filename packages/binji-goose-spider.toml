@@ -1,0 +1,15 @@
+id = "binji-goose-spider"
+name = "goose-spider"
+kind = "app"
+category = "applications"
+tags = ["solitaire", "card-game", "imgui", "vector-art", "shader"]
+repo = "https://github.com/binji/goose-spider"
+description = "A Spider Solitaire game with one, two or four suits, drawn with vector artwork into a card atlas, a felt shader, animated card flights and synthesized sounds, plus saved statistics."
+platforms = ["linux", "windows"]
+
+[native]
+c = false
+cmake = false
+
+[compat]
+skip = "depends on sibling repositories goose_gfx, goose_gfx2d and goose_imgui that are not part of this repository"

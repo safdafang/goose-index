@@ -1,0 +1,12 @@
+id = "alex800121-aoc-goose"
+name = "aoc-goose"
+kind = "learning-resource"
+category = "learning"
+tags = ["advent-of-code", "puzzles", "example", "parser"]
+repo = "https://github.com/alex800121/aoc-goose"
+description = "Advent of Code 2025 and 2026 solutions split into per-day modules, with a shared parser and utility library for reading puzzle inputs."
+platforms = []
+
+[native]
+c = false
+cmake = false

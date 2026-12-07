@@ -1,0 +1,15 @@
+id = "arrragorn-aoc-2026-goose"
+name = "AOC_2026_Goose"
+kind = "learning-resource"
+category = "learning"
+tags = ["advent-of-code", "examples", "solutions"]
+repo = "https://github.com/Arrragorn/AOC_2026_Goose"
+description = "Solutions to the first six days of Advent of Code 2026, each day split into a part one and part two program, with a sort-based variant of day four part two."
+platforms = []
+
+[native]
+c = false
+cmake = false
+
+[compat]
+skip = "a collection of standalone puzzle solutions with no single buildable entry point"

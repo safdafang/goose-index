@@ -1,0 +1,19 @@
+id = "kokizzu-gotro"
+name = "gotro"
+kind = "package"
+category = "networking"
+tags = ["web-framework", "databases", "postgresql", "clickhouse", "template-engine", "port"]
+repo = "https://github.com/kokizzu/gotro"
+description = "A long-lived Go library and web-framework collection being carried over to Goose module by module — database adapters, string/array/time helpers, crypto and a template engine — with ported tests kept beside each Go package."
+platforms = []
+
+[import]
+name = "A"
+subdir = "A"
+
+[native]
+c = true
+cmake = false
+
+[compat]
+skip = "the Goose code is split across per-folder modules (A/A.goose, B/B.goose, ...) with no single root entry point to build"

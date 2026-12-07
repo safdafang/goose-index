@@ -1,0 +1,15 @@
+id = "ddawnlll-hokka-browser"
+name = "hokka-browser"
+kind = "app"
+category = "applications"
+tags = ["browser", "web-engine", "layout", "v8"]
+repo = "https://github.com/ddawnlll/hokka-browser"
+description = "A low-RAM web browser engine in which the DOM, CSS cascade, layout and URL resolution are implemented in Goose, with V8 or QuickJS for scripting and a native macOS shell."
+platforms = ["macos"]
+
+[native]
+c = false
+cmake = false
+
+[compat]
+skip = "a large application that embeds V8 and native GPU and OS shells; it needs a special build and is not a simple compile target"

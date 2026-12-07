@@ -1,0 +1,12 @@
+id = "rosaaalfi-flyway"
+name = "flyway"
+kind = "tool"
+category = "package-management"
+tags = ["package-manager", "dependency-management", "lockfile", "manifest", "cli", "codegen"]
+repo = "https://github.com/Rosaaalfi/flyway"
+description = "A dependency manager for Goose projects: it turns require and dev-require blocks in a flyway.gm manifest into the import lines the compiler reads, keeps a flyway.lock lockfile in sync, and shells out through a small C helper."
+platforms = []
+
+[native]
+c = true
+cmake = false
