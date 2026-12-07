@@ -758,6 +758,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-01"
   },
+  "alexbrainman/sspi": {
+   "name": "alexbrainman/sspi",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "alexcb/systemd-hacking-with-earthly": {
    "name": "alexcb/systemd-hacking-with-earthly",
    "decision": "excluded",
@@ -6325,6 +6331,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-07"
   },
+  "galoisinc/saw-script": {
+   "name": "GaloisInc/saw-script",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "galvanised-goose/lmsc261": {
    "name": "galvanised-goose/lmsc261",
    "decision": "excluded",
@@ -6866,6 +6878,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "go-krb5/krb5": {
+   "name": "go-krb5/krb5",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "go-laoji/netcore-n60-pro-honk": {
    "name": "go-laoji/netcore-n60-pro-honk",
    "decision": "excluded",
@@ -7161,11 +7179,53 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-07"
   },
+  "goose73/goose-automations": {
+   "name": "Goose73/goose-automations",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "gooseaiagent/gooseskills": {
    "name": "GooseAIAgent/GooseSkills",
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "gooseberryos/gooseberry-artwork": {
+   "name": "gooseberryos/gooseberry-artwork",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
+  "gooseberryos/gooseberry-desktop": {
+   "name": "gooseberryos/gooseberry-desktop",
+   "decision": "excluded",
+   "reason": "empty repository",
+   "checked": "2026-12-07"
+  },
+  "gooseberryos/gooseberry-live": {
+   "name": "gooseberryos/gooseberry-live",
+   "decision": "excluded",
+   "reason": "empty repository",
+   "checked": "2026-12-07"
+  },
+  "gooseberryos/gooseberry-tests": {
+   "name": "gooseberryos/gooseberry-tests",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
+  "gooseberryos/gooseberryos.github.io": {
+   "name": "gooseberryos/gooseberryos.github.io",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
+  "gooseboop/gooseboop.github.io": {
+   "name": "gooseboop/gooseboop.github.io",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "goosecannon/gc-suite-releases": {
    "name": "goosecannon/gc-suite-releases",
@@ -7190,6 +7250,30 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "gooseg4g/goosenest-amocrm-to-warehouse": {
+   "name": "GooseG4G/goosenest-amocrm-to-warehouse",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
+  "goosegh/goosegh-rtd-test": {
+   "name": "GooseGH/goosegh-rtd-test",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
+  "goosehost/goosehost": {
+   "name": "GooseHost/GooseHost",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
+  "goosehost/goosehost-cli": {
+   "name": "GooseHost/GooseHost-CLI",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "goosejs1/goosejs": {
    "name": "goosejs1/goosejs",
@@ -7221,6 +7305,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "gooseloc/gooseloc.github.io": {
+   "name": "GOOSELoc/gooseloc.github.io",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "goosemango337/gooseos": {
    "name": "goosemango337/gooseos",
    "decision": "excluded",
@@ -7245,6 +7335,18 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "gooseob/gooseob.github.io": {
+   "name": "GooseOb/gooseob.github.io",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
+  "goosepod/goosepod.github.io": {
+   "name": "goosepod/goosepod.github.io",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "gooserootcom/gooseroot.com": {
    "name": "gooserootcom/gooseroot.com",
    "decision": "excluded",
@@ -7256,6 +7358,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "goosethekanuck/goose.net.co": {
+   "name": "GooseTheKanuck/Goose.net.co",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "goosethings/goosethings.github.io": {
    "name": "GooseThings/GooseThings.github.io",
@@ -7322,6 +7430,18 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "goosnav/goosnav-comic-maker": {
+   "name": "goosnav/goosnav-comic-maker",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
+  "goosnav/goosnav-frame": {
+   "name": "goosnav/goosnav-frame",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "goossee6/goose-ui": {
    "name": "goossee6/goose-ui",
@@ -7443,6 +7563,18 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "graphic-goose/excelentrbf": {
+   "name": "graphic-goose/ExcelentRBF",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
+  "graphic-goose/ferreus_rbf_rs": {
+   "name": "graphic-goose/ferreus_rbf_rs",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "graphify-labs/graphify": {
    "name": "Graphify-Labs/graphify",
    "decision": "excluded",
@@ -7461,11 +7593,23 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "greatgoosepogo/greatgoose": {
+   "name": "GreatGoosePoGo/GreatGoose",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "green-hats/quietspeak": {
    "name": "Green-hats/QuietSpeak",
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "grhalbgott/goosenotes": {
+   "name": "GrHalbgott/GooseNotes",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "grimmdev/goose-wasm": {
    "name": "grimmdev/Goose-WASM",
@@ -7629,6 +7773,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "guyte31987/gooshie-releases": {
+   "name": "guyte31987/gooshie-releases",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "gvtret/goose": {
    "name": "gvtret/goose",
    "decision": "excluded",
@@ -7665,6 +7815,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "hackno75/goosebumps-club": {
+   "name": "Hackno75/Goosebumps-club",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "hacperme/qt_idf": {
    "name": "hacperme/qt_idf",
    "decision": "excluded",
@@ -7694,6 +7850,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "halimcuk/u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c": {
+   "name": "Halimcuk/u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "haltenlewis-star/adm-201-test": {
    "name": "haltenlewis-star/adm-201-test",
@@ -7888,6 +8050,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "hellolucyheart/funniest-late-excuse-lucy": {
+   "name": "hellolucyheart/funniest-late-excuse-lucy",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "henry-wiki/hkai": {
    "name": "henry-wiki/hkai",
    "decision": "excluded",
@@ -7929,6 +8097,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "hgoos/hatich-goose": {
+   "name": "hgoos/hatich-goose",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "hhollenstain/omp-honk-marketplace": {
    "name": "hhollenstain/omp-honk-marketplace",
@@ -8117,6 +8291,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "hmseeb/redesign-badaaas-com-c23e": {
+   "name": "hmseeb/redesign-badaaas-com-c23e",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "hmseeb/redesign-bhtekbookkeeping-com-7c31": {
    "name": "hmseeb/redesign-bhtekbookkeeping-com-7c31",
    "decision": "excluded",
@@ -8135,6 +8315,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "hmseeb/redesign-instagram-com-a8b1": {
+   "name": "hmseeb/redesign-instagram-com-a8b1",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "hmseeb/redesign-jetzautogroup-com-dd61": {
    "name": "hmseeb/redesign-jetzautogroup-com-dd61",
    "decision": "excluded",
@@ -8146,6 +8332,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "hmseeb/redesign-maxcelservices-com-6c97": {
+   "name": "hmseeb/redesign-maxcelservices-com-6c97",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "hmseeb/redesign-munozservicesaz-com-e8c9": {
    "name": "hmseeb/redesign-munozservicesaz-com-e8c9",
@@ -8201,11 +8393,23 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "hmseeb/site-prospect-traveling-not-7c7c": {
+   "name": "hmseeb/site-prospect-traveling-not-7c7c",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "hmseeb/site-red-1-realty-richard-t-f989": {
    "name": "hmseeb/site-red-1-realty-richard-t-f989",
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "hmseeb/site-redhead-sassy-nails-mo-ce91": {
+   "name": "hmseeb/site-redhead-sassy-nails-mo-ce91",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "hmseeb/site-restaurant-mexican-foo-f48c": {
    "name": "hmseeb/site-restaurant-mexican-foo-f48c",
@@ -8272,6 +8476,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "honk-fest-west/www-hfw": {
+   "name": "honk-fest-west/www-hfw",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "honk-hq/n8n": {
    "name": "honk-hq/n8n",
@@ -8351,6 +8561,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "honkinggoose/git-gosling": {
+   "name": "HonkingGoose/git-gosling",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "honkit/honkit": {
    "name": "honkit/honkit",
    "decision": "excluded",
@@ -8375,6 +8591,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "honklerofcolor/honklerofcolor.github.io": {
+   "name": "HonklerOfColor/honklerofcolor.github.io",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "honklimoservice-boop/honk-ecard": {
    "name": "honklimoservice-boop/honk-ecard",
    "decision": "excluded",
@@ -8393,11 +8615,35 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "honkware/honkware-craft": {
+   "name": "Honkware/honkware-craft",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
+  "honky-tonk-host/honky-tonk-host": {
+   "name": "honky-tonk-host/honky-tonk-host",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
+  "honkytong889/honkytong889": {
+   "name": "honkytong889/honkytong889",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "honkytonkunderground/honky-tonk-underground": {
    "name": "Honkytonkunderground/Honky-Tonk-Underground",
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "hopperfreunde/goose-workspace": {
+   "name": "hopperfreunde/goose-workspace",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "horaguchi/github-trending-history": {
    "name": "horaguchi/github-trending-history",
@@ -8537,6 +8783,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "hwilds100-blip/road-to-el-goosta": {
+   "name": "hwilds100-blip/road-to-el-goosta",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "hxc18/honk-openwrt-nn6000v2": {
    "name": "HXC18/honk-openwrt-nn6000v2",
    "decision": "excluded",
@@ -8587,6 +8839,12 @@
   },
   "iainchesworthlabs/icl-common-infra": {
    "name": "iainchesworthlabs/icl-common-infra",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
+  "iamacarpet/go-win64api": {
+   "name": "iamacarpet/go-win64api",
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-07"
@@ -8657,6 +8915,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "icpryde/goosebumps-tracker": {
+   "name": "icpryde/goosebumps-tracker",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "idiagovaleta/la-terminal": {
    "name": "iDiagoValeta/La-Terminal",
    "decision": "excluded",
@@ -8716,6 +8980,12 @@
    "decision": "excluded",
    "reason": "name collision: uses or wraps pressly/goose (Go database migrations); no Goose source",
    "checked": "2026-12-02"
+  },
+  "iliasskjaja/iec61850-digital-substation-and-pmu-twin": {
+   "name": "iliasskjaja/iec61850-digital-substation-and-pmu-twin",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "illenilsson/xmip-core-library-asn1": {
    "name": "IlleNilsson/xmip-core-library-asn1",
@@ -9011,6 +9281,18 @@
    "reason": "fork of aardappel/goose with no commits of its own on its default branch",
    "checked": "2026-12-07"
   },
+  "izikdepth/gooseyard": {
+   "name": "izikdepth/Gooseyard",
+   "decision": "excluded",
+   "reason": "name collision: about block/goose (AI agent); no Goose source",
+   "checked": "2026-12-07"
+  },
+  "izikdepth/gooseyard-indexer": {
+   "name": "izikdepth/gooseyard-indexer",
+   "decision": "excluded",
+   "reason": "empty repository",
+   "checked": "2026-12-07"
+  },
   "j-mazz/wildfire-boundary-tracker": {
    "name": "J-mazz/wildfire-boundary-tracker",
    "decision": "excluded",
@@ -9071,11 +9353,23 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "jakub-lewinski-dev/goose-safe-ftp": {
+   "name": "jakub-lewinski-dev/goose-safe-ftp",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "jamacku/systemd-mergify-playground": {
    "name": "jamacku/systemd-mergify-playground",
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "jamel-goslingstc/jamel-goslingstc-notes": {
+   "name": "jamel-goslingstc/jamel-goslingstc-notes",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "james-gosling/inventario-api": {
    "name": "James-gosling/inventario-api",
@@ -9095,11 +9389,29 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "james-gosling/svr-ofilinea": {
+   "name": "James-gosling/svr-ofilinea",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
+  "james-gosling/vertex-setter-backup-info": {
+   "name": "James-gosling/vertex-setter-backup-info",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "jamesodhunt/abox": {
    "name": "jamesodhunt/abox",
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "jamesstark2029-coder/callofgoosulhu-main": {
+   "name": "jamesstark2029-coder/CallOfGoosulhu-main",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "jamieramsell/goose-game": {
    "name": "jamieramsell/goose-game",
@@ -9179,6 +9491,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "jawsublime-byte/mother-goose": {
+   "name": "jawsublime-byte/mother-goose",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "jaydg/roguelikelib": {
    "name": "jaydg/RoguelikeLib",
    "decision": "excluded",
@@ -9227,6 +9545,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "jdev-02/gooseline-model-hq": {
+   "name": "jdev-02/gooseline-model-hq",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "jeangowhy/tour-of-c-2023": {
    "name": "Jeangowhy/Tour-of-C-2023",
    "decision": "excluded",
@@ -9250,6 +9574,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "jeremyjhill-ctrl/gooseberry-farm-apps": {
+   "name": "jeremyjhill-ctrl/gooseberry-farm-apps",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "jerry-honk/futures-data": {
    "name": "Jerry-HONK/futures-data",
@@ -9366,6 +9696,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "jkauflin/grhaweb": {
+   "name": "jkauflin/GrhaWeb",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "jlcatonjr/agentteams": {
    "name": "jlcatonjr/agentteams",
    "decision": "excluded",
@@ -9438,6 +9774,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "joeyf116/goose-health": {
+   "name": "joeyf116/goose-health",
+   "decision": "excluded",
+   "reason": "name collision: uses or wraps pressly/goose (Go database migrations); no Goose source",
+   "checked": "2026-12-07"
   },
   "johanthenamelessmonster/goosey": {
    "name": "JohanTheNamelessMonster/GOOSEY",
@@ -9554,6 +9896,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "jonathancadepowers/sillygoose": {
+   "name": "jonathancadepowers/sillygoose",
+   "decision": "excluded",
+   "reason": "name collision: uses or wraps pressly/goose (Go database migrations); no Goose source",
+   "checked": "2026-12-07"
+  },
   "jonmseaman/oolitemigration": {
    "name": "jonmseaman/OoliteMigration",
    "decision": "excluded",
@@ -9571,6 +9919,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "jose43000878-hub/honkai-star-rail-caculator": {
+   "name": "jose43000878-hub/Honkai-Star-rail-caculator",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "joseg-asm/aurora-runtime": {
    "name": "JoseG-asm/Aurora-Runtime",
@@ -9806,6 +10160,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "kacky000/buckled-goose": {
+   "name": "kacky000/buckled-goose",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "kacky000/grandpas-swamp": {
    "name": "kacky000/grandpas-swamp",
    "decision": "excluded",
@@ -9817,6 +10177,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "kaikai-muse-agent/funniest-late-excuse": {
+   "name": "kaikai-muse-agent/funniest-late-excuse",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "kaitk/draughts": {
    "name": "kaitk/draughts",
@@ -9865,6 +10231,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "kanedfhkh-debug/goosevr-appeals": {
+   "name": "kanedfhkh-debug/GooseVR-Appeals",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "kankusakabe/kankusakabe.github.io": {
    "name": "KanKusakabe/KanKusakabe.github.io",
@@ -9944,11 +10316,23 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "keepline/goose-render-index": {
+   "name": "keepline/goose-render-index",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "kejun/daily-rss": {
    "name": "kejun/daily-rss",
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "kenidn24/late-line-big-laugh": {
+   "name": "KenIDN24/late-line-big-laugh",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "kenjinote/chat": {
    "name": "kenjinote/chat",
@@ -9967,6 +10351,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "kenzok8/honkloom": {
+   "name": "kenzok8/HonkLoom",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "kenzok8/openwrt-honk": {
    "name": "kenzok8/openwrt-honk",
@@ -10051,6 +10441,12 @@
    "decision": "excluded",
    "reason": "name collision: about block/goose (AI agent); no Goose source",
    "checked": "2026-12-02"
+  },
+  "kimleno1/project-boom": {
+   "name": "KimLeno1/project-boom",
+   "checked": "2026-12-07",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "decision": "proposed"
   },
   "kindr007/airplay-esp32": {
    "name": "KinDR007/airplay-esp32",
@@ -10215,6 +10611,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "kolhozcraft/desktopgooserust": {
+   "name": "KolhozCraft/DesktopGooseRust",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "konacodes/duck-lang": {
    "name": "konacodes/duck-lang",
    "decision": "excluded",
@@ -10232,6 +10634,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "kouweizhu/goose-report": {
+   "name": "kouweizhu/goose-report",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "krabbatek/krabbascript": {
    "name": "KrabbaTek/krabbascript",
@@ -10264,6 +10672,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "kritpitak-gif/goose-reader-site": {
+   "name": "kritpitak-gif/goose-reader-site",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "krteke/waddle": {
    "name": "krteke/waddle",
    "decision": "excluded",
@@ -10294,6 +10708,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "kuda-goose/driver-snv-indel": {
+   "name": "KuDa-Goose/driver-snv-indel",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "kuipercm/ah-app": {
    "name": "kuipercm/ah-app",
@@ -10392,11 +10812,23 @@
    "reason": "name collision: about block/goose (AI agent); no Goose source",
    "checked": "2026-12-02"
   },
+  "kylemix/stoned_goose_website": {
+   "name": "KyleMix/stoned_goose_website",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "kyunkyunpeachdisco-maker/honkowa-soup": {
    "name": "kyunkyunpeachdisco-maker/honkowa-soup",
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "kyuyrii/snap-goosestation-emulator": {
+   "name": "Kyuyrii/Snap-goosestation-emulator",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "kzhao94/goose-occ": {
    "name": "kzhao94/GOOSE-OCC",
@@ -10446,6 +10878,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "lakshmi-devadas/scl-parser": {
+   "name": "lakshmi-devadas/scl-parser",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "lambdaclass/concrete": {
    "name": "lambdaclass/concrete",
    "decision": "excluded",
@@ -10494,6 +10932,18 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "larsbx/spruce-goose": {
+   "name": "larsbx/spruce-goose",
+   "checked": "2026-12-07",
+   "model": "anthropic/claude-haiku-5.5",
+   "decision": "proposed"
+  },
+  "larsbx/spruce-goose-": {
+   "name": "larsbx/spruce-goose-",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "laster-dev/memllvm": {
    "name": "Laster-dev/MemLLVM",
    "decision": "excluded",
@@ -10523,6 +10973,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "lazy-b-goose/opinnot": {
+   "name": "lazy-b-goose/Opinnot",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "lazycat-contrib/honk-lzcapp": {
    "name": "lazycat-contrib/honk-lzcapp",
@@ -10560,6 +11016,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "leeleviai/studio-goose-media": {
+   "name": "leeleviai/studio-goose-media",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "leenknegt-eu/goose-buddy": {
    "name": "leenknegt-eu/goose-buddy",
    "decision": "excluded",
@@ -10577,6 +11039,13 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "leiysky/goosedb": {
+   "name": "leiysky/GooseDB",
+   "checked": "2026-12-07",
+   "model": "anthropic/claude-haiku-5.5",
+   "decision": "excluded",
+   "reason": "model: namesake: GooseDB is a Rust SQL engine whose '.goose' files are binary native-table fixtures with a GOOSEDB1 header, not Goose language source. It shares only the name 'goose' with the Goose language and is unrelated to aardappel's language."
   },
   "lemon-chad/nupizlang": {
    "name": "Lemon-Chad/NupizLang",
@@ -10674,6 +11143,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "leowhite-goose/astronautical-engineering-simulator": {
+   "name": "leowhite-goose/Astronautical-Engineering-Simulator",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "leowux/blog": {
    "name": "leowux/blog",
    "decision": "excluded",
@@ -10717,11 +11192,23 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "levkoldas/goossql": {
+   "name": "levkoldas/goossql",
+   "checked": "2026-12-07",
+   "model": "anthropic/claude-haiku-5.5",
+   "decision": "proposed"
+  },
   "lexus2016/consilium": {
    "name": "Lexus2016/consilium",
    "decision": "excluded",
    "reason": "name collision: uses or wraps pressly/goose (Go database migrations); no Goose source",
    "checked": "2026-12-02"
+  },
+  "lfraser-dev/goose-warhammer": {
+   "name": "lfraser-dev/GOOSE-WARHAMMER",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "lgstreamer/gstreamer-webos-25": {
    "name": "lgstreamer/gstreamer-webos-25",
@@ -10831,6 +11318,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "lightxa/makefun-u-adzinsyariif-late-line-big-laugh-5cda898d": {
+   "name": "lightxa/makefun-u-adzinsyariif-late-line-big-laugh-5cda898d",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "ligrsystems/gstreamer-debug": {
    "name": "ligrsystems/gstreamer-debug",
    "decision": "excluded",
@@ -10842,6 +11335,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "lilianrgd/honk-garage": {
+   "name": "LilianRGD/honk-garage",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "lilithhafner/jokes": {
    "name": "LilithHafner/Jokes",
@@ -11041,6 +11540,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "lordlouis/local-transcriptor": {
+   "name": "lordlouis/local-transcriptor",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "lorenzosella99/emma-honkai": {
    "name": "lorenzosella99/Emma-Honkai",
    "decision": "excluded",
@@ -11131,6 +11636,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "lucascampos42/chathist": {
+   "name": "lucascampos42/chathist",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "lucascompython/progtp": {
    "name": "lucascompython/ProgTP",
    "decision": "excluded",
@@ -11150,6 +11661,12 @@
    "decision": "excluded",
    "reason": "model: incidental: The Goose code is real and substantial, but it is one of five language implementations of the same LLVM rewrite (C, Rust, Zig, Goose, Jai) checked by a shared harness. The project is primarily a multi-language rewrite where Goose is one sample among many implementations, which mat"
   },
+  "lucasrennok/honkai-relics-optimize": {
+   "name": "lucasrennok/honkai-relics-optimize",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "lucastuxnet/sbseg_goose_p4": {
    "name": "lucastuxnet/SBSEG_GOOSE_P4",
    "decision": "excluded",
@@ -11168,6 +11685,18 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "luckbiggoose/goose-curios": {
+   "name": "LuckBigGoose/goose-curios",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
+  "luckbiggoose/goose-hardtack": {
+   "name": "LuckBigGoose/goose-hardtack",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "lucky73747/psbox-ps4": {
    "name": "Lucky73747/PSBOX-PS4",
    "decision": "excluded",
@@ -11179,6 +11708,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "luganzianthony-commits/gooswift": {
+   "name": "luganzianthony-commits/GooSwift",
+   "decision": "excluded",
+   "reason": "empty repository",
+   "checked": "2026-12-07"
   },
   "luigifcruz/stelline": {
    "name": "luigifcruz/stelline",
@@ -11259,6 +11794,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "lzt4568-wq/goose-h5-rebalanced": {
+   "name": "lzt4568-wq/goose-h5-rebalanced",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "lzwme/homebrew-cn": {
    "name": "lzwme/homebrew-cn",
    "decision": "excluded",
@@ -11276,6 +11817,12 @@
    "decision": "excluded",
    "reason": "empty repository",
    "checked": "2026-12-02"
+  },
+  "m4dd3n1/gentle-goose-wiki": {
+   "name": "m4dd3n1/gentle-goose-wiki",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "m7thzje/game2": {
    "name": "m7thzje/game2",
@@ -11337,6 +11884,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "magic0whi/honkit-plugin-katex": {
+   "name": "magic0whi/honkit-plugin-katex",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "magic0whi/notebook": {
    "name": "magic0whi/notebook",
    "decision": "excluded",
@@ -11361,6 +11914,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "mainos1/aoc_2026-goose-programming-language": {
+   "name": "mainos1/AOC_2026-goose-programming-language",
+   "checked": "2026-12-07",
+   "model": "anthropic/claude-haiku-5.5",
+   "decision": "proposed"
+  },
   "mainthay963-design/aaaa": {
    "name": "mainthay963-design/Aaaa",
    "decision": "excluded",
@@ -11384,6 +11943,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "mallendog12-debug/cosmic-goose-site": {
+   "name": "mallendog12-debug/cosmic-goose-site",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "malotho/naati": {
    "name": "malotho/naati",
@@ -11463,6 +12028,12 @@
    "reason": "name collision: uses or wraps pressly/goose (Go database migrations); no Goose source",
    "checked": "2026-12-02"
   },
+  "marcusjsmith/goose-ied-simulator": {
+   "name": "marcusjsmith/goose-ied-simulator",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "marekwas12/robot_z_manipulatorem": {
    "name": "marekwas12/robot_z_manipulatorem",
    "decision": "excluded",
@@ -11492,6 +12063,12 @@
    "decision": "excluded",
    "reason": "fork of aardappel/goose with no commits of its own on its default branch",
    "checked": "2026-12-07"
+  },
+  "markxyang/goosediary": {
+   "name": "MarkXYang/goosediary",
+   "checked": "2026-12-07",
+   "model": "anthropic/claude-haiku-5.5",
+   "decision": "proposed"
   },
   "mars3219/gstreamer": {
    "name": "mars3219/gstreamer",
@@ -11547,6 +12124,24 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "matheuskauanalvesdasilva8273-debug/duck--and--goose-": {
+   "name": "matheuskauanalvesdasilva8273-debug/Duck--and--Goose-",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
+  "matheuskauanalvesdasilva8273-debug/duck-and-goose-": {
+   "name": "matheuskauanalvesdasilva8273-debug/Duck-and-Goose-",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
+  "matheuskauanalvesdasilva8273-debug/goose-and-duck": {
+   "name": "matheuskauanalvesdasilva8273-debug/Goose-and-duck",
+   "decision": "excluded",
+   "reason": "empty repository",
+   "checked": "2026-12-07"
+  },
   "mattjmcnaughton/feed-the-goose": {
    "name": "mattjmcnaughton/feed-the-goose",
    "decision": "excluded",
@@ -11601,11 +12196,23 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "mbahjito087-stack/u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c": {
+   "name": "mbahjito087-stack/u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "mbeckem/tiro": {
    "name": "mbeckem/tiro",
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "mbrassey/agtop": {
+   "name": "MBrassey/agtop",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "mc256/honkai-rule-server": {
    "name": "mc256/honkai-rule-server",
@@ -11739,6 +12346,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "mdellavo/goosemas": {
+   "name": "mdellavo/goosemas",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "mebinthattil/hackernews-daily-email-digest": {
    "name": "mebinthattil/HackerNews-Daily-Email-Digest",
    "decision": "excluded",
@@ -11775,6 +12388,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "mei-rune/gooselite": {
+   "name": "mei-rune/gooselite",
+   "decision": "excluded",
+   "reason": "name collision: uses or wraps pressly/goose (Go database migrations); no Goose source",
+   "checked": "2026-12-07"
   },
   "mel0k1/faloya": {
    "name": "mel0k1/faloya",
@@ -11872,6 +12491,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "michael-lofink/goose-personal-drive": {
+   "name": "Michael-Lofink/goose-personal-drive",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "michaelinzo/honkai-star-rail-app": {
    "name": "MiChaelinzo/honkai-star-rail-app",
    "decision": "excluded",
@@ -11967,6 +12592,12 @@
    "decision": "excluded",
    "reason": "name collision: uses or wraps pressly/goose (Go database migrations); no Goose source",
    "checked": "2026-12-02"
+  },
+  "mikeclintonai/zeroshot-openclaw-skill": {
+   "name": "MikeClintonAI/zeroshot-openclaw-skill",
+   "decision": "excluded",
+   "reason": "name collision: about block/goose (AI agent); no Goose source",
+   "checked": "2026-12-07"
   },
   "mikefernandez-pro/a-goose-tale": {
    "name": "MikeFernandez-Pro/a-goose-tale",
@@ -12190,6 +12821,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "mohamed-pradel/oota-assistant-ia-locale": {
+   "name": "mohamed-pradel/oota-assistant-ia-locale",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "mohamed1984/pgen": {
    "name": "Mohamed1984/pgen",
    "decision": "excluded",
@@ -12219,6 +12856,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "monojkumar2001/goose": {
+   "name": "monojkumar2001/goose",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "monster0506/rss-subscriber": {
    "name": "Monster0506/rss-subscriber",
@@ -12388,6 +13031,12 @@
    "model": "anthropic/claude-haiku-5.5",
    "decision": "proposed"
   },
+  "mrscraper-com/mrscraper-goose": {
+   "name": "mrscraper-com/mrscraper-goose",
+   "decision": "excluded",
+   "reason": "name collision: about block/goose (AI agent); no Goose source",
+   "checked": "2026-12-07"
+  },
   "msa52412/honkai-impact-3-7.0-il2cpp-map-and-server": {
    "name": "msa52412/honkai-impact-3-7.0-IL2CPP-map-and-Server",
    "decision": "excluded",
@@ -12406,11 +13055,23 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "muhammadaldy198/late-goose-loaf-0542": {
+   "name": "muhammadaldy198/late-goose-loaf-0542",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "muhammadali-imran/ice": {
    "name": "muhammadali-imran/ICE",
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "multiplemasters/goose-collage": {
+   "name": "multiplemasters/goose-collage",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "munaalaneme/grain-vibecoded-video-and-audio-editor": {
    "name": "MunaAlaneme/Grain-Vibecoded-Video-and-Audio-Editor",
@@ -12525,6 +13186,12 @@
    "decision": "excluded",
    "reason": "fork of aardappel/goose with no commits of its own on its default branch",
    "checked": "2026-12-02"
+  },
+  "nakajimamotoharu/honkai3rd-elysian-realm-guide": {
+   "name": "NakajimaMotoharu/honkai3rd-elysian-realm-guide",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "namba3/commonplace": {
    "name": "namba3/commonplace",
@@ -12670,6 +13337,18 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "nghyuu/u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c-entry": {
+   "name": "Nghyuu/u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c-entry",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
+  "ngntier/u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c": {
+   "name": "Ngntier/u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "ngochuongg/tabyss": {
    "name": "NgocHuongg/TAbyss",
    "decision": "excluded",
@@ -12682,11 +13361,23 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "nguyenhuong74/u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c": {
+   "name": "nguyenhuong74/u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "niakw/prospero.eden-encore-vendor": {
    "name": "niakw/Prospero.Eden-Encore-vendor",
    "decision": "excluded",
    "reason": "name collision: uses or wraps pressly/goose (Go database migrations); no Goose source",
    "checked": "2026-12-02"
+  },
+  "nicchester/sauerstuff": {
+   "name": "nicchester/sauerstuff",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "nickel85/mongoose": {
    "name": "Nickel85/Mongoose",
@@ -12711,6 +13402,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "niklas-olsson/silly-goose": {
+   "name": "niklas-olsson/silly-goose",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "nikosz20/desktopterror": {
    "name": "Nikosz20/DesktopTerror",
@@ -12838,6 +13535,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-01"
   },
+  "noten-dev/gooseomp": {
+   "name": "Noten-dev/gooseOmp",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "notepad-plus-plus/userdefinedlanguages": {
    "name": "notepad-plus-plus/userDefinedLanguages",
    "decision": "excluded",
@@ -12910,6 +13613,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "nuo1nuo/goose-catch-game": {
+   "name": "nuo1nuo/goose-catch-game",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "nupp-lang/nupp": {
    "name": "nupp-lang/nupp",
    "decision": "excluded",
@@ -12952,6 +13661,18 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "oaw6-njit/it-610-gooseneck": {
+   "name": "oaw6-njit/IT-610-Gooseneck",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
+  "obtuse-goose/autocardanywhere": {
+   "name": "Obtuse-Goose/AutocardAnywhere",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "oconnor0/goose": {
    "name": "oconnor0/goose",
@@ -13049,6 +13770,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "oliviahuaa/goosecorp-ooo": {
+   "name": "Oliviahuaa/goosecorp-ooo",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "omae8tsuzaki/techweeklyreport": {
    "name": "omae8Tsuzaki/TechWeeklyReport",
    "decision": "excluded",
@@ -13090,6 +13817,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "open-tempest-labs/agentrealm": {
+   "name": "open-tempest-labs/agentrealm",
+   "decision": "excluded",
+   "reason": "name collision: about block/goose (AI agent); no Goose source",
+   "checked": "2026-12-07"
   },
   "open-vela/external_opus": {
    "name": "open-vela/external_opus",
@@ -13144,6 +13877,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "openqodex/openqodex": {
+   "name": "openqodex/openqodex",
+   "decision": "excluded",
+   "reason": "name collision: uses or wraps pressly/goose (Go database migrations); no Goose source",
+   "checked": "2026-12-07"
   },
   "openrc/openrc": {
    "name": "OpenRC/openrc",
@@ -13362,6 +14101,12 @@
    "decision": "excluded",
    "reason": "model: fork-without-changes: This is a Goose compiler fork, so it is Goose-related, but its only commits ahead of upstream are merges that pull in aardappel/goose master. Per the rules, merges do not count as meaningful commits, so it is a fork without changes of its own. A maintainer could recheck "
   },
+  "paddling-goose/bird-graph": {
+   "name": "paddling-goose/bird-graph",
+   "decision": "excluded",
+   "reason": "empty repository",
+   "checked": "2026-12-07"
+  },
   "padworld-entertainment/worldofpadman": {
    "name": "PadWorld-Entertainment/worldofpadman",
    "decision": "excluded",
@@ -13385,6 +14130,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "paladin-2024/offline-ai-agent-setup": {
+   "name": "paladin-2024/Offline-ai-agent-setup",
+   "decision": "excluded",
+   "reason": "name collision: about block/goose (AI agent); no Goose source",
+   "checked": "2026-12-07"
   },
   "palawan-collective/golden-goose-eggs-work": {
    "name": "palawan-collective/golden-goose-eggs-work",
@@ -13469,6 +14220,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "pawelwos1987/ctxgate-proxy": {
+   "name": "PawelWos1987/ctxgate-proxy",
+   "decision": "excluded",
+   "reason": "name collision: about block/goose (AI agent); no Goose source",
+   "checked": "2026-12-07"
   },
   "pawex/poradnik-zmian-od-cpp11": {
    "name": "PaweX/Poradnik-zmian-od-Cpp11",
@@ -13602,11 +14359,23 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "pieceofmindcloud/pom-plugin-goose": {
+   "name": "pieceofmindcloud/pom-plugin-goose",
+   "decision": "excluded",
+   "reason": "name collision: about block/goose (AI agent); no Goose source",
+   "checked": "2026-12-07"
+  },
   "pierd/abstrusegoose": {
    "name": "pierd/abstrusegoose",
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "pikkson/desktop-goose": {
+   "name": "Pikkson/Desktop-Goose",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "pinardy/tech-newsletter": {
    "name": "pinardy/tech-newsletter",
@@ -13638,6 +14407,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "pirsona/project_gooseberry": {
+   "name": "Pirsona/project_gooseberry",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "pistachio-noir/pistachio-fm": {
    "name": "pistachio-noir/pistachio-fm",
    "decision": "excluded",
@@ -13655,6 +14430,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "pkgctefqgqav1325/honk-plonk-arith-gate-31": {
+   "name": "PkgCtefQgqAv1325/honk-plonk-arith-gate-31",
+   "decision": "excluded",
+   "reason": "empty repository",
+   "checked": "2026-12-07"
   },
   "pkgforge-dev/devin-desktop-appimage": {
    "name": "pkgforge-dev/Devin-Desktop-AppImage",
@@ -13686,6 +14467,18 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "platformer230/goose-page": {
+   "name": "platformer230/goose-page",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
+  "platformer230/goose.html": {
+   "name": "platformer230/goose.html",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "platiscsan/fyuu-engine": {
    "name": "PlatiscSan/fyuu-engine",
    "decision": "excluded",
@@ -13697,6 +14490,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "play-omega-games/count-with-me": {
+   "name": "Play-Omega-Games/count-with-me",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "play-omega-games/rhyme-time": {
    "name": "Play-Omega-Games/rhyme-time",
@@ -13836,6 +14635,12 @@
    "model": "anthropic/claude-haiku-5.5",
    "decision": "proposed"
   },
+  "promoteglobal/goosebumps-channel": {
+   "name": "promoteglobal/goosebumps-Channel",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "promotezworks/prmtz-autoclicker": {
    "name": "promotezWorks/prmtz-autoclicker",
    "checked": "2026-12-02",
@@ -13878,6 +14683,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "putriwindiasty22/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40": {
+   "name": "putriwindiasty22/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "pxblaze/goose": {
    "name": "PXblaZe/goose",
    "decision": "excluded",
@@ -13907,6 +14718,30 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "pygmy-goose/data": {
+   "name": "Pygmy-Goose/data",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
+  "pygmy-goose/extension": {
+   "name": "Pygmy-Goose/extension",
+   "decision": "excluded",
+   "reason": "name collision: uses or wraps pressly/goose (Go database migrations); no Goose source",
+   "checked": "2026-12-07"
+  },
+  "pygmy-goose/pygmy-goose": {
+   "name": "Pygmy-Goose/pygmy-goose",
+   "decision": "excluded",
+   "reason": "name collision: uses or wraps pressly/goose (Go database migrations); no Goose source",
+   "checked": "2026-12-07"
+  },
+  "pygmy-goose/third-party": {
+   "name": "Pygmy-Goose/third-party",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "pypa/gh-action-pypi-publish": {
    "name": "pypa/gh-action-pypi-publish",
@@ -14021,6 +14856,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "quarrinexus/goose-plotter": {
+   "name": "Quarrinexus/GOOSE-Plotter",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "quarto-dev/quarto-cli": {
    "name": "quarto-dev/quarto-cli",
@@ -14160,6 +15001,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "rami145629150/honk-plonk-arith-gate-31": {
+   "name": "rami145629150/honk-plonk-arith-gate-31",
+   "decision": "excluded",
+   "reason": "empty repository",
+   "checked": "2026-12-07"
+  },
   "randomizedcoder/object-caching-experiments": {
    "name": "randomizedcoder/object-caching-experiments",
    "decision": "excluded",
@@ -14178,11 +15025,29 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-07"
   },
+  "ranstar02/goose-ransom-late-excuse": {
+   "name": "ranstar02/goose-ransom-late-excuse",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
+  "rapid-falcon-16-9117/late-line-big-laugh-20261202": {
+   "name": "rapid-falcon-16-9117/late-line-big-laugh-20261202",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "rapid7/resynth": {
    "name": "rapid7/resynth",
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "rardiyansyah001-dotcom/late-excuse-goose-ransom": {
+   "name": "rardiyansyah001-dotcom/late-excuse-goose-ransom",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "raspberrypi-ui/wf-panel-pi": {
    "name": "raspberrypi-ui/wf-panel-pi",
@@ -14256,6 +15121,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "realxovox/eng1team10_goosegame": {
+   "name": "realxovox/ENG1Team10_GooseGame",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "redfox20/recpp": {
    "name": "RedFox20/ReCpp",
    "decision": "excluded",
@@ -14279,6 +15150,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "redman-goose/pwn.college": {
+   "name": "redman-goose/pwn.college",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "reducm/hugo-jasjojo": {
    "name": "reducm/hugo-jasjojo",
@@ -14527,6 +15404,18 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "rhemab/comicazi_aliens": {
+   "name": "rhemab/comicazi_aliens",
+   "checked": "2026-12-07",
+   "model": "anthropic/claude-haiku-5.5",
+   "decision": "proposed"
+  },
+  "rhinerad/knox-honkers-and-bangers": {
+   "name": "rhinerad/knox-honkers-and-bangers",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "rhysd/actionlint": {
    "name": "rhysd/actionlint",
    "decision": "excluded",
@@ -14556,6 +15445,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "rifsan/ue5_goose": {
+   "name": "Rifsan/UE5_goose",
+   "decision": "excluded",
+   "reason": "empty repository",
+   "checked": "2026-12-07"
   },
   "rigaya/rkmppenc": {
    "name": "rigaya/rkmppenc",
@@ -14842,6 +15737,18 @@
    "reason": "name collision: about block/goose (AI agent); no Goose source",
    "checked": "2026-12-02"
   },
+  "rx-bob/quill": {
+   "name": "rx-bob/quill",
+   "checked": "2026-12-07",
+   "model": "anthropic/claude-haiku-5.5",
+   "decision": "proposed"
+  },
+  "rx-bob/saul.goose": {
+   "name": "rx-bob/saul.goose",
+   "checked": "2026-12-07",
+   "model": "anthropic/claude-haiku-5.5",
+   "decision": "proposed"
+  },
   "rx-bob/silly": {
    "name": "rx-bob/silly",
    "checked": "2026-12-07",
@@ -14853,6 +15760,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "ryangosling0508/ryangosling0508": {
+   "name": "RyanGosling0508/RyanGosling0508",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "ryangswe/tech-digest": {
    "name": "ryangswe/tech-digest",
@@ -14901,6 +15814,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "s1dney22/jamesgosling": {
+   "name": "s1dney22/JamesGosling",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "s2lq/awl": {
    "name": "s2lq/Awl",
@@ -15226,6 +16145,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "saulyez/goose-3js": {
+   "name": "saulyez/goose-3js",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "sauryah/vlc-win64": {
    "name": "sauryah/vlc-win64",
    "decision": "excluded",
@@ -15307,6 +16232,12 @@
    "decision": "excluded",
    "reason": "model: incidental: Goose is one small tutorial folder inside a personal, mainly Rust and C, multi-language repository, so it fits the incidental rule. The two tutorial files look like Goose code, though the syntax check disagreed. A maintainer could check whether the tutorial files really compile wi"
   },
+  "scottdeborah17682/honk-plonk-arith-gate-31": {
+   "name": "Scottdeborah17682/honk-plonk-arith-gate-31",
+   "decision": "excluded",
+   "reason": "empty repository",
+   "checked": "2026-12-07"
+  },
   "scottellis/lpc17xx.cmsis.driver.library": {
    "name": "scottellis/lpc17xx.cmsis.driver.library",
    "decision": "excluded",
@@ -15368,6 +16299,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "seanbeirnes/t-cubed": {
+   "name": "seanbeirnes/t-cubed",
+   "decision": "excluded",
+   "reason": "name collision: uses or wraps pressly/goose (Go database migrations); no Goose source",
+   "checked": "2026-12-07"
+  },
   "seann-dev/skill-muse": {
    "name": "Seann-dev/skill-muse",
    "decision": "excluded",
@@ -15385,6 +16322,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "sebchevre/goose-adentofia-2025": {
+   "name": "sebChevre/goose-adentofia-2025",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "sebgod/dotcc": {
    "name": "sebgod/dotcc",
@@ -15453,11 +16396,23 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "sendycrypto67-lgtm/late-excuse-goose-20261203": {
+   "name": "sendycrypto67-lgtm/late-excuse-goose-20261203",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "senjun-team/senjun-courses": {
    "name": "senjun-team/senjun-courses",
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "sergey-s-v/goose-workspace": {
+   "name": "Sergey-S-V/goose-workspace",
+   "decision": "excluded",
+   "reason": "name collision: about block/goose (AI agent); no Goose source",
+   "checked": "2026-12-07"
   },
   "sergiocupa/appserver": {
    "name": "sergiocupa/appserver",
@@ -15561,6 +16516,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "shaobj4/switchboard": {
+   "name": "Shaobj4/switchboard",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "sharkdp/hyperfine": {
    "name": "sharkdp/hyperfine",
    "decision": "excluded",
@@ -15658,6 +16619,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-07"
   },
+  "shmelewlad/goose-openrouter-retry-build": {
+   "name": "Shmelewlad/goose-openrouter-retry-build",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "shobe996/honkai-star-rail-db": {
    "name": "shobe996/honkai-star-rail-db",
    "decision": "excluded",
@@ -15675,6 +16642,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "shriramkv/aaif-agentic-toolkit": {
+   "name": "shriramkv/aaif-agentic-toolkit",
+   "decision": "excluded",
+   "reason": "name collision: about block/goose (AI agent); no Goose source",
+   "checked": "2026-12-07"
   },
   "shubh1855/chirpy-api": {
    "name": "shubh1855/chirpy-api",
@@ -15724,6 +16697,12 @@
    "decision": "excluded",
    "reason": "name collision: about block/goose (AI agent); no Goose source",
    "checked": "2026-12-02"
+  },
+  "sidik9991/makefun-late-excuse": {
+   "name": "Sidik9991/makefun-late-excuse",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "silent-caliber/goose": {
    "name": "Silent-Caliber/goose",
@@ -15791,6 +16770,12 @@
    "reason": "name collision: about block/goose (AI agent); no Goose source",
    "checked": "2026-12-02"
   },
+  "sjbavier/goose-process-orchestrator": {
+   "name": "sjbavier/goose-process-orchestrator",
+   "decision": "excluded",
+   "reason": "name collision: uses or wraps pressly/goose (Go database migrations); no Goose source",
+   "checked": "2026-12-07"
+  },
   "sjdsjadjajdjsa/gosling": {
    "name": "sjdsjadjajdjsa/gosling",
    "checked": "2026-12-02",
@@ -15814,6 +16799,24 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "slowlyor/makefun-u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c": {
+   "name": "slowlyor/makefun-u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
+  "smcstylus/smcstylus-anchorvec": {
+   "name": "smcstylus/smcstylus-anchorvec",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
+  "smcstylus/smcstylus-varenum": {
+   "name": "smcstylus/smcstylus-varenum",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "smiaopasi/psilearning": {
    "name": "sMiaoPaSi/psiLearning",
@@ -15923,6 +16926,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "sompong1933/makefun-late-excuse": {
+   "name": "Sompong1933/makefun-late-excuse",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "sonichigo/single-gateway": {
    "name": "Sonichigo/single-gateway",
    "decision": "excluded",
@@ -15971,15 +16980,33 @@
    "reason": "fork of aardappel/goose with no commits of its own on its default branch",
    "checked": "2026-12-02"
   },
+  "sorins/goose-compress": {
+   "name": "SorinS/goose-compress",
+   "checked": "2026-12-07",
+   "model": "anthropic/claude-haiku-5.5",
+   "decision": "proposed"
+  },
   "sorins/goose-crypto": {
    "name": "SorinS/goose-crypto",
    "checked": "2026-12-02",
    "model": "anthropic/claude-haiku-5.5",
    "decision": "proposed"
   },
+  "sorins/goose-crypto-verif": {
+   "name": "SorinS/goose-crypto-verif",
+   "checked": "2026-12-07",
+   "model": "anthropic/claude-haiku-5.5",
+   "decision": "proposed"
+  },
   "sorins/goose-debugger": {
    "name": "SorinS/goose-debugger",
    "checked": "2026-12-02",
+   "model": "anthropic/claude-haiku-5.5",
+   "decision": "proposed"
+  },
+  "sorins/goose-entropy": {
+   "name": "SorinS/goose-entropy",
+   "checked": "2026-12-07",
    "model": "anthropic/claude-haiku-5.5",
    "decision": "proposed"
   },
@@ -15995,9 +17022,75 @@
    "model": "anthropic/claude-haiku-5.5",
    "decision": "proposed"
   },
+  "sorins/goose-krb5": {
+   "name": "SorinS/goose-krb5",
+   "checked": "2026-12-07",
+   "model": "anthropic/claude-haiku-5.5",
+   "decision": "proposed"
+  },
+  "sorins/goose-lean": {
+   "name": "SorinS/goose-lean",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
+  "sorins/goose-mime": {
+   "name": "SorinS/goose-mime",
+   "checked": "2026-12-07",
+   "model": "anthropic/claude-haiku-5.5",
+   "decision": "proposed"
+  },
+  "sorins/goose-net": {
+   "name": "SorinS/goose-net",
+   "checked": "2026-12-07",
+   "model": "anthropic/claude-haiku-5.5",
+   "decision": "proposed"
+  },
+  "sorins/goose-ntlm": {
+   "name": "SorinS/goose-ntlm",
+   "checked": "2026-12-07",
+   "model": "anthropic/claude-haiku-5.5",
+   "decision": "proposed"
+  },
+  "sorins/goose-os": {
+   "name": "SorinS/goose-os",
+   "checked": "2026-12-07",
+   "model": "anthropic/claude-haiku-5.5",
+   "decision": "proposed"
+  },
   "sorins/goose-profiler": {
    "name": "SorinS/goose-profiler",
    "checked": "2026-12-02",
+   "model": "anthropic/claude-haiku-5.5",
+   "decision": "proposed"
+  },
+  "sorins/goose-quic": {
+   "name": "SorinS/goose-quic",
+   "checked": "2026-12-07",
+   "model": "anthropic/claude-haiku-5.5",
+   "decision": "proposed"
+  },
+  "sorins/goose-radius": {
+   "name": "SorinS/goose-radius",
+   "checked": "2026-12-07",
+   "model": "anthropic/claude-haiku-5.5",
+   "decision": "proposed"
+  },
+  "sorins/goose-regex": {
+   "name": "SorinS/goose-regex",
+   "checked": "2026-12-07",
+   "model": "anthropic/claude-haiku-5.5",
+   "decision": "proposed"
+  },
+  "sorins/goose-service": {
+   "name": "SorinS/goose-service",
+   "checked": "2026-12-07",
+   "model": "anthropic/claude-haiku-5.5",
+   "decision": "proposed"
+  },
+  "sorins/goose-smb": {
+   "name": "SorinS/goose-smb",
+   "checked": "2026-12-07",
    "model": "anthropic/claude-haiku-5.5",
    "decision": "proposed"
   },
@@ -16006,6 +17099,24 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "sorins/goose-sspi": {
+   "name": "SorinS/goose-sspi",
+   "checked": "2026-12-07",
+   "model": "anthropic/claude-haiku-5.5",
+   "decision": "proposed"
+  },
+  "sorins/goose-webrtc": {
+   "name": "SorinS/goose-webrtc",
+   "decision": "excluded",
+   "reason": "empty repository",
+   "checked": "2026-12-07"
+  },
+  "sorins/homebrew-goose": {
+   "name": "SorinS/homebrew-goose",
+   "checked": "2026-12-07",
+   "model": "anthropic/claude-haiku-5.5",
+   "decision": "proposed"
   },
   "sorins/kmipgoose": {
    "name": "SorinS/kmipgoose",
@@ -16062,6 +17173,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "spoofgoose/spoofgoose-extensions": {
+   "name": "spoofgoose/SpoofGoose-Extensions",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "spring-ai-community/spring-ai-acp-harness-client": {
    "name": "spring-ai-community/spring-ai-acp-harness-client",
    "decision": "excluded",
@@ -16092,6 +17209,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "square/goose-vscode": {
+   "name": "square/goose-vscode",
+   "decision": "excluded",
+   "reason": "name collision: about block/goose (AI agent); no Goose source",
+   "checked": "2026-12-07"
+  },
   "squared-netizen/squared": {
    "name": "squared-netizen/squared",
    "decision": "excluded",
@@ -16115,6 +17238,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "sruthiksha-source/goose-patrol-website": {
+   "name": "Sruthiksha-source/goose-patrol-website",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "ss2k26/go-svelte-starter-kit": {
    "name": "ss2k26/go-svelte-starter-kit",
@@ -16231,6 +17360,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "starman99x/goosestation-builder": {
+   "name": "Starman99x/goosestation-builder",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "stefanvonranda/tycho": {
    "name": "StefanVonRanda/tycho",
    "decision": "excluded",
@@ -16267,17 +17402,41 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "stevenwilliam46/honkai-star-retail-front-end": {
+   "name": "StevenWilliam46/Honkai-Star-Retail-Front-End",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "sticky-goose-856/dressmaker-creative-cheat": {
    "name": "sticky-goose-856/dressmaker-creative-cheat",
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "stijnr7/minigame-madness": {
+   "name": "StijnR7/minigame-madness",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
+  "stillhang/drgoose": {
+   "name": "stillhang/DrGoose",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "stmicroelectronics/libcamera": {
    "name": "STMicroelectronics/libcamera",
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "stone2y3/honkai-xueyuan-route": {
+   "name": "Stone2y3/Honkai-Xueyuan-Route",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "stonesanddice/gnubg-nn-pypi": {
    "name": "StonesAndDice/gnubg-nn-pypi",
@@ -16290,6 +17449,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "strange-goose/projet-pweb1-nour": {
+   "name": "strange-goose/projet-pweb1-nour",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "strawberry9/cobaltc": {
    "name": "strawberry9/CobaltC",
@@ -16308,6 +17473,12 @@
    "decision": "excluded",
    "reason": "name collision: about block/goose (AI agent); no Goose source",
    "checked": "2026-12-02"
+  },
+  "studioladybelle/gooselog": {
+   "name": "StudioLadyBelle/GooseLog",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "stupid-invenctions/thehonkbutton": {
    "name": "Stupid-Invenctions/TheHonkButton",
@@ -16357,6 +17528,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "suirobot/late-line-makefun": {
+   "name": "Suirobot/late-line-makefun",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "sumon08/luban": {
    "name": "sumon08/luban",
    "decision": "excluded",
@@ -16393,11 +17570,23 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "superbasedapp/plugins": {
+   "name": "superbasedapp/plugins",
+   "decision": "excluded",
+   "reason": "name collision: about block/goose (AI agent); no Goose source",
+   "checked": "2026-12-07"
+  },
   "supersonic-xserver/sonicd": {
    "name": "supersonic-xserver/sonicd",
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "supreme323/mr-goose-dot-files": {
+   "name": "supreme323/Mr-Goose-Dot-Files",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "suro-rett/dmcreatejson": {
    "name": "suro-rett/DMCreateJson",
@@ -16446,6 +17635,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "syakirapzahara/honkai-star-retail": {
+   "name": "syakirapzahara/honkai-star-retail",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "syamsi02/u-kiencx-sorry-i-heard-that-wrong-1858c729": {
    "name": "Syamsi02/u-kiencx-sorry-i-heard-that-wrong-1858c729",
@@ -16585,6 +17780,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "tame0001/goose": {
+   "name": "tame0001/goose",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "tamnd/hn-daily-index": {
    "name": "tamnd/hn-daily-index",
    "decision": "excluded",
@@ -16657,11 +17858,23 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "taruntomar122/ted-gooseby": {
+   "name": "TarunTomar122/ted-gooseby",
+   "decision": "excluded",
+   "reason": "name collision: about block/goose (AI agent); no Goose source",
+   "checked": "2026-12-07"
+  },
   "tashirka1/url-shortener": {
    "name": "tashirka1/url-shortener",
    "decision": "excluded",
    "reason": "name collision: uses or wraps pressly/goose (Go database migrations); no Goose source",
    "checked": "2026-12-02"
+  },
+  "tatata17/ppgcom.gooside.com": {
+   "name": "tatata17/ppgcom.gooside.com",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "tatsat3mutee/devpulse": {
    "name": "tatsat3mutee/devpulse",
@@ -16674,6 +17887,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "taufan98/late-for-work-excuse": {
+   "name": "taufan98/late-for-work-excuse",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "taxguzqwerty/samp-mobile-cef-launcher-agussamp": {
    "name": "taxguzqwerty/SAMP-MOBILE-CEF-LAUNCHER-AGUSSAMP",
@@ -16729,6 +17948,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "tdvrdev/goose": {
+   "name": "tdvrdev/Goose",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "tdwyer/goose-omp-tui": {
    "name": "tdwyer/goose-omp-tui",
    "decision": "excluded",
@@ -16758,6 +17983,18 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "teck-cheng/goose-privacy": {
+   "name": "Teck-Cheng/goose-privacy",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
+  "tecno-consultores/base-go": {
+   "name": "tecno-consultores/base-go",
+   "decision": "excluded",
+   "reason": "name collision: uses or wraps pressly/goose (Go database migrations); no Goose source",
+   "checked": "2026-12-07"
   },
   "tedcracker/pi-automation-traffic-tester": {
    "name": "TedCracker/pi-automation-traffic-tester",
@@ -16801,6 +18038,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "temuwolverine/honklock": {
+   "name": "TemuWolverine/HonkLock",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "tenarian/orbital": {
    "name": "Tenarian/orbital",
@@ -16898,6 +18141,12 @@
    "reason": "fork of aardappel/goose with no commits of its own on its default branch",
    "checked": "2026-12-02"
   },
+  "the-robot-works/goosegym": {
+   "name": "The-Robot-Works/GooseGym",
+   "decision": "excluded",
+   "reason": "empty repository",
+   "checked": "2026-12-07"
+  },
   "theamirhosssein/class-manager": {
    "name": "TheAmirhosssein/class-manager",
    "decision": "excluded",
@@ -16915,6 +18164,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "thebombasti/project-gullible": {
+   "name": "thebombasti/Project-Gullible",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "thecyberixnetwork/trichat": {
    "name": "thecyberixnetwork/Trichat",
@@ -17019,6 +18274,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "thouis/honkpractice": {
+   "name": "thouis/HONKPractice",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "thrandex/omarchy-plugin-honk": {
    "name": "thrandex/omarchy-plugin-honk",
@@ -17182,6 +18443,12 @@
    "model": "anthropic/claude-haiku-5.5",
    "decision": "proposed"
   },
+  "tomcohendev/goosebumps-design-skills": {
+   "name": "TomCohenDev/goosebumps-design-skills",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "tomorrowx6/alicehub": {
    "name": "TomorrowX6/AliceHub",
    "decision": "excluded",
@@ -17272,11 +18539,29 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "tpojka/perturbation": {
+   "name": "Tpojka/perturbation",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "tr4m0ryp/goose": {
    "name": "tr4m0ryp/goose",
    "decision": "excluded",
    "reason": "fork of aardappel/goose with no commits of its own on its default branch",
    "checked": "2026-12-02"
+  },
+  "tranquilnaturevista-code/goose-took-my-parking-spot": {
+   "name": "tranquilnaturevista-code/goose-took-my-parking-spot",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
+  "travisbuilds/duckduckgoose": {
+   "name": "TravisBuilds/DuckDuckGoose",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "trbjo/bob-launcher": {
    "name": "trbjo/bob-launcher",
@@ -17289,6 +18574,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "tredy-ai/rogue-goose-ts": {
+   "name": "tredy-ai/rogue-goose-ts",
+   "decision": "excluded",
+   "reason": "name collision: about block/goose (AI agent); no Goose source",
+   "checked": "2026-12-07"
   },
   "trentagon/goose": {
    "name": "trentagon/goose",
@@ -17314,6 +18605,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "trinnyyoshi/porchgoose": {
+   "name": "trinnyyoshi/PorchGoose",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "tripegithub/xiaozhiai": {
    "name": "tripeGithub/xiaozhiai",
    "decision": "excluded",
@@ -17325,6 +18622,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "tristan189/honkai-ai-assistant": {
+   "name": "Tristan189/honkai-ai-assistant",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "trkodlama/makaleler": {
    "name": "trkodlama/makaleler",
@@ -17361,6 +18664,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "trysac/sk039-zero-downtime-migrations": {
+   "name": "Trysac/sk039-zero-downtime-migrations",
+   "decision": "excluded",
+   "reason": "name collision: uses or wraps pressly/goose (Go database migrations); no Goose source",
+   "checked": "2026-12-07"
   },
   "tsantalis/refactoringminer": {
    "name": "tsantalis/RefactoringMiner",
@@ -17409,6 +18718,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "tuba-goose/smallhomeservernix": {
+   "name": "Tuba-goose/smallHomeServerNix",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "tukuyomil032/my-ws": {
    "name": "tukuyomil032/my-ws",
@@ -17477,6 +18792,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "u-a-goose/u-a-goose.github.io": {
+   "name": "U-A-Goose/u-a-goose.github.io",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "u00dxk2/agent-ops-patterns": {
    "name": "u00dxk2/agent-ops-patterns",
    "decision": "excluded",
@@ -17525,6 +18846,12 @@
    "reason": "name collision: about block/goose (AI agent); no Goose source",
    "checked": "2026-12-02"
   },
+  "unkindgoose/unkindgoose": {
+   "name": "UnkindGoose/UnkindGoose",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "unpixelated-ideas/goosechoose": {
    "name": "unpixelated-ideas/goosechoose",
    "decision": "excluded",
@@ -17562,6 +18889,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "ushakovsergeysergey/goose-os": {
+   "name": "UshakovSergeySergey/goose-os",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "ut-osa/earp": {
    "name": "ut-osa/earp",
    "decision": "excluded",
@@ -17580,6 +18913,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "uvallie/potyagus": {
+   "name": "uvallie/Potyagus",
+   "decision": "excluded",
+   "reason": "name collision: uses or wraps pressly/goose (Go database migrations); no Goose source",
+   "checked": "2026-12-07"
+  },
   "v-unikernel/mlibc": {
    "name": "v-unikernel/mlibc",
    "decision": "excluded",
@@ -17591,6 +18930,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "vanraj-adit/goosework": {
+   "name": "vanraj-adit/Goosework",
+   "decision": "excluded",
+   "reason": "name collision: about block/goose (AI agent); no Goose source",
+   "checked": "2026-12-07"
   },
   "varnish/libvmod-riscv": {
    "name": "varnish/libvmod-riscv",
@@ -17657,6 +19002,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "vfansss/open-oca": {
+   "name": "VFansss/open-oca",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "vfhe/vfhe": {
    "name": "vfhe/vfhe",
@@ -17814,6 +19165,12 @@
    "model": "anthropic/claude-haiku-5.5",
    "decision": "proposed"
   },
+  "vovarogalski-ui/goose-mod": {
+   "name": "vovarogalski-ui/goose-mod",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "voxie-viewer/voxie": {
    "name": "voxie-viewer/voxie",
    "decision": "excluded",
@@ -17886,6 +19243,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "wajeeh-alam/goose": {
+   "name": "wajeeh-alam/goose",
+   "decision": "excluded",
+   "reason": "name collision: uses or wraps pressly/goose (Go database migrations); no Goose source",
+   "checked": "2026-12-07"
+  },
   "waldnercharles/chibi": {
    "name": "waldnercharles/chibi",
    "decision": "excluded",
@@ -17952,6 +19315,12 @@
    "reason": "name collision: about block/goose (AI agent); no Goose source",
    "checked": "2026-12-02"
   },
+  "wayot07/late-again-03dec": {
+   "name": "Wayot07/late-again-03dec",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "wcoom/honk-android": {
    "name": "Wcoom/honk-android",
    "decision": "excluded",
@@ -18012,6 +19381,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "westerngazoo/goose-cuentas": {
+   "name": "westerngazoo/goose-cuentas",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "weymann/openhab-claude": {
    "name": "weymann/openhab-claude",
    "decision": "excluded",
@@ -18041,6 +19416,18 @@
    "decision": "excluded",
    "reason": "name collision: about block/goose (AI agent); no Goose source",
    "checked": "2026-12-02"
+  },
+  "whotherealgoose882/whotherealgoose882.github.io": {
+   "name": "WhotheRealGoose882/WhotheRealGoose882.github.io",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
+  "whotherealgoose882thanks/whotherealgoose882thanks.github.io": {
+   "name": "WhoTheRealGoose882Thanks/WhoTheRealGoose882Thanks.github.io",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "whycanty/nork": {
    "name": "whycanty/nork",
@@ -18101,6 +19488,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "wizeworksllc/wizelens-plugins": {
+   "name": "wizeworksllc/wizelens-plugins",
+   "decision": "excluded",
+   "reason": "name collision: about block/goose (AI agent); no Goose source",
+   "checked": "2026-12-07"
   },
   "wjqsec/aidfuzzer": {
    "name": "wjqsec/aidfuzzer",
@@ -18167,6 +19560,18 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "wpplugins/goosegrade": {
+   "name": "WPPlugins/goosegrade",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
+  "wpplugins/goosehold-card-share": {
+   "name": "WPPlugins/goosehold-card-share",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "wpsdoo001/auto_install_honk": {
    "name": "wpsdoo001/auto_Install_honk",
@@ -18252,11 +19657,23 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "xgander-404/x-gander": {
+   "name": "XGander-404/X-Gander",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "xgoose-dev/xgoose-lite": {
    "name": "xGoose-dev/xgoose-lite",
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "xgoose-sigma/_goose_game_": {
+   "name": "xGoose-sigma/_Goose_Game_",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "xgoose-sigma/goose": {
    "name": "xGoose-sigma/Goose",
@@ -18281,6 +19698,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "xiaotnb/goose": {
+   "name": "xiaoTnb/Goose",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "xidoyatovvv-ops/goose": {
    "name": "xidoyatovvv-ops/goose",
@@ -18336,6 +19759,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "xiu-12138/gooseee": {
+   "name": "xiu-12138/Gooseee",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "xlings-res/goose": {
    "name": "xlings-res/goose",
    "decision": "excluded",
@@ -18354,6 +19783,18 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "xmip-io/xmip-core-library-asn1": {
+   "name": "xmip-io/xmip-core-library-asn1",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
+  "xmip-io/xmip-core-transport-iec-61850": {
+   "name": "xmip-io/xmip-core-transport-iec-61850",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "xnorpx/rust-opus": {
    "name": "xnorpx/rust-opus",
    "decision": "excluded",
@@ -18366,6 +19807,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "xrip/star-goose": {
+   "name": "xrip/star-goose",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "xrlil-batya/xray-omp-x64": {
    "name": "xrLil-Batya/xray-omp-x64",
    "decision": "excluded",
@@ -18374,6 +19821,12 @@
   },
   "xs-and-10s/goosemem": {
    "name": "Xs-and-10s/goosemem",
+   "checked": "2026-12-07",
+   "model": "anthropic/claude-haiku-5.5",
+   "decision": "proposed"
+  },
+  "xs-and-10s/gooserver": {
+   "name": "Xs-and-10s/gooserver",
    "checked": "2026-12-07",
    "model": "anthropic/claude-haiku-5.5",
    "decision": "proposed"
@@ -18395,6 +19848,18 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "xxxxmickxxxx-beep/honk-pond": {
+   "name": "xxxxmickxxxx-beep/honk-pond",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
+  "xy-zak/mothergoose": {
+   "name": "xy-zak/MotherGoose",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "xyagainagain/goosepond.love": {
    "name": "XYAgainAgain/GoosePond.love",
@@ -18437,6 +19902,18 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "yangdahyee/goose_ar": {
+   "name": "yangdahyee/goose_ar",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
+  "yangkaiming0/late-excuse-sentence": {
+   "name": "YangKaiMing0/late-excuse-sentence",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "yanolzma1-a11y/goose": {
    "name": "yanolzma1-a11y/Goose",
@@ -18582,6 +20059,12 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "yobrave/onebug-12040525-goose": {
+   "name": "yobrave/onebug-12040525-goose",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
   "yomihub-project/honkai-impact-mod-tool-yomi": {
    "name": "YomiHub-Project/Honkai-Impact-Mod-Tool-Yomi",
    "decision": "excluded",
@@ -18636,6 +20119,18 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "you/goose-llm": {
+   "name": "you/goose-llm",
+   "decision": "excluded",
+   "reason": "not found (deleted, private or renamed away)",
+   "checked": "2026-12-07"
+  },
+  "you/goose-tensor": {
+   "name": "you/goose-tensor",
+   "decision": "excluded",
+   "reason": "not found (deleted, private or renamed away)",
+   "checked": "2026-12-07"
+  },
   "youky27/honk-n1-learning": {
    "name": "youky27/honk-n1-learning",
    "decision": "excluded",
@@ -18653,6 +20148,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "yoyo841028-creator/goose-game": {
+   "name": "yoyo841028-creator/goose-game",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "yoyofr/modizer": {
    "name": "yoyofr/modizer",
@@ -18773,6 +20274,12 @@
    "decision": "excluded",
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
+  },
+  "zach-shirley/honk-empire": {
+   "name": "Zach-Shirley/honk-empire",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
   },
   "zagrios/neptune": {
    "name": "Zagrios/neptune",
@@ -18906,6 +20413,24 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "zhengsy/aiingoose": {
+   "name": "ZHENGSY/AIinGoose",
+   "checked": "2026-12-07",
+   "model": "anthropic/claude-haiku-5.5",
+   "decision": "proposed"
+  },
+  "zhengsy/goose-llm": {
+   "name": "ZHENGSY/goose-llm",
+   "checked": "2026-12-07",
+   "model": "anthropic/claude-haiku-5.5",
+   "decision": "proposed"
+  },
+  "zhengsy/goose-tensor": {
+   "name": "ZHENGSY/goose-tensor",
+   "checked": "2026-12-07",
+   "model": "anthropic/claude-haiku-5.5",
+   "decision": "proposed"
+  },
   "zhijunio/zhijunio": {
    "name": "zhijunio/zhijunio",
    "decision": "excluded",
@@ -18990,6 +20515,18 @@
    "reason": "no .goose files, no sidecar, README does not mention the Goose language",
    "checked": "2026-12-02"
   },
+  "zuoyilove/late-again-one-line": {
+   "name": "zuoyilove/late-again-one-line",
+   "decision": "excluded",
+   "reason": "no .goose files, no sidecar, README does not mention the Goose language",
+   "checked": "2026-12-07"
+  },
+  "zuoyunlai/zoder": {
+   "name": "zuoyunlai/Zoder",
+   "decision": "excluded",
+   "reason": "name collision: about block/goose (AI agent); no Goose source",
+   "checked": "2026-12-07"
+  },
   "zupat/related_post_gen": {
    "name": "zupat/related_post_gen",
    "decision": "excluded",
@@ -19033,2490 +20570,5 @@
    "checked": "2026-12-02"
   }
  },
- "pending": {
-  "goose73/goose-automations": {
-   "name": "Goose73/goose-automations",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "gooseberryos/gooseberry-artwork": {
-   "name": "gooseberryos/gooseberry-artwork",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "gooseberryos/gooseberry-desktop": {
-   "name": "gooseberryos/gooseberry-desktop",
-   "sources": [
-    "repo-search:goose package",
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "gooseberryos/gooseberry-live": {
-   "name": "gooseberryos/gooseberry-live",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "gooseberryos/gooseberry-tests": {
-   "name": "gooseberryos/gooseberry-tests",
-   "sources": [
-    "repo-search:goose test",
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "gooseberryos/gooseberryos.github.io": {
-   "name": "gooseberryos/gooseberryos.github.io",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "gooseboop/gooseboop.github.io": {
-   "name": "gooseboop/gooseboop.github.io",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "gooseg4g/goosenest-amocrm-to-warehouse": {
-   "name": "GooseG4G/goosenest-amocrm-to-warehouse",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "goosegh/goosegh-rtd-test": {
-   "name": "GooseGH/goosegh-rtd-test",
-   "sources": [
-    "repo-search:goose test",
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "goosehost/goosehost": {
-   "name": "GooseHost/GooseHost",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "goosehost/goosehost-cli": {
-   "name": "GooseHost/GooseHost-CLI",
-   "sources": [
-    "repo-search:goose cli",
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "gooseloc/gooseloc.github.io": {
-   "name": "GOOSELoc/gooseloc.github.io",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "gooseob/gooseob.github.io": {
-   "name": "GooseOb/gooseob.github.io",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "goosepod/goosepod.github.io": {
-   "name": "goosepod/goosepod.github.io",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "goosethekanuck/goose.net.co": {
-   "name": "GooseTheKanuck/Goose.net.co",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "goosnav/goosnav-comic-maker": {
-   "name": "goosnav/goosnav-comic-maker",
-   "sources": [
-    "repo-search:goos in:name"
-   ]
-  },
-  "goosnav/goosnav-frame": {
-   "name": "goosnav/goosnav-frame",
-   "sources": [
-    "repo-search:goos in:name"
-   ]
-  },
-  "graphic-goose/excelentrbf": {
-   "name": "graphic-goose/ExcelentRBF",
-   "sources": [
-    "repo-search:goose in:name"
-   ]
-  },
-  "graphic-goose/ferreus_rbf_rs": {
-   "name": "graphic-goose/ferreus_rbf_rs",
-   "sources": [
-    "repo-search:goose in:name"
-   ]
-  },
-  "greatgoosepogo/greatgoose": {
-   "name": "GreatGoosePoGo/GreatGoose",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "grhalbgott/goosenotes": {
-   "name": "GrHalbgott/GooseNotes",
-   "sources": [
-    "repo-search:goose http",
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "guyte31987/gooshie-releases": {
-   "name": "guyte31987/gooshie-releases",
-   "sources": [
-    "repo-search:goos in:name"
-   ]
-  },
-  "hackno75/goosebumps-club": {
-   "name": "Hackno75/Goosebumps-club",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "halimcuk/u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c": {
-   "name": "Halimcuk/u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c",
-   "sources": [
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "hellolucyheart/funniest-late-excuse-lucy": {
-   "name": "hellolucyheart/funniest-late-excuse-lucy",
-   "sources": [
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "hgoos/hatich-goose": {
-   "name": "hgoos/hatich-goose",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "hmseeb/redesign-badaaas-com-c23e": {
-   "name": "hmseeb/redesign-badaaas-com-c23e",
-   "sources": [
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "hmseeb/redesign-instagram-com-a8b1": {
-   "name": "hmseeb/redesign-instagram-com-a8b1",
-   "sources": [
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "hmseeb/redesign-maxcelservices-com-6c97": {
-   "name": "hmseeb/redesign-maxcelservices-com-6c97",
-   "sources": [
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "hmseeb/site-prospect-traveling-not-7c7c": {
-   "name": "hmseeb/site-prospect-traveling-not-7c7c",
-   "sources": [
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "hmseeb/site-redhead-sassy-nails-mo-ce91": {
-   "name": "hmseeb/site-redhead-sassy-nails-mo-ce91",
-   "sources": [
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "honk-fest-west/www-hfw": {
-   "name": "honk-fest-west/www-hfw",
-   "sources": [
-    "repo-search:honk in:name"
-   ]
-  },
-  "honkinggoose/git-gosling": {
-   "name": "HonkingGoose/git-gosling",
-   "sources": [
-    "repo-search:goose tutorial",
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:gosling in:name"
-   ]
-  },
-  "honklerofcolor/honklerofcolor.github.io": {
-   "name": "HonklerOfColor/honklerofcolor.github.io",
-   "sources": [
-    "repo-search:honk in:name"
-   ]
-  },
-  "honkware/honkware-craft": {
-   "name": "Honkware/honkware-craft",
-   "sources": [
-    "repo-search:honk in:name"
-   ]
-  },
-  "honky-tonk-host/honky-tonk-host": {
-   "name": "honky-tonk-host/honky-tonk-host",
-   "sources": [
-    "repo-search:honk in:name"
-   ]
-  },
-  "honkytong889/honkytong889": {
-   "name": "honkytong889/honkytong889",
-   "sources": [
-    "repo-search:honk in:name"
-   ]
-  },
-  "hopperfreunde/goose-workspace": {
-   "name": "hopperfreunde/goose-workspace",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "hwilds100-blip/road-to-el-goosta": {
-   "name": "hwilds100-blip/road-to-el-goosta",
-   "sources": [
-    "repo-search:goos in:name"
-   ]
-  },
-  "icpryde/goosebumps-tracker": {
-   "name": "icpryde/goosebumps-tracker",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "iliasskjaja/iec61850-digital-substation-and-pmu-twin": {
-   "name": "iliasskjaja/iec61850-digital-substation-and-pmu-twin",
-   "sources": [
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "izikdepth/gooseyard": {
-   "name": "izikdepth/Gooseyard",
-   "sources": [
-    "repo-search:goose test",
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "izikdepth/gooseyard-indexer": {
-   "name": "izikdepth/gooseyard-indexer",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "jakub-lewinski-dev/goose-safe-ftp": {
-   "name": "jakub-lewinski-dev/goose-safe-ftp",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "jamel-goslingstc/jamel-goslingstc-notes": {
-   "name": "jamel-goslingstc/jamel-goslingstc-notes",
-   "sources": [
-    "repo-search:gosling in:name"
-   ]
-  },
-  "james-gosling/svr-ofilinea": {
-   "name": "James-gosling/svr-ofilinea",
-   "sources": [
-    "repo-search:gosling in:name"
-   ]
-  },
-  "james-gosling/vertex-setter-backup-info": {
-   "name": "James-gosling/vertex-setter-backup-info",
-   "sources": [
-    "repo-search:gosling in:name"
-   ]
-  },
-  "jamesstark2029-coder/callofgoosulhu-main": {
-   "name": "jamesstark2029-coder/CallOfGoosulhu-main",
-   "sources": [
-    "repo-search:goos in:name"
-   ]
-  },
-  "jawsublime-byte/mother-goose": {
-   "name": "jawsublime-byte/mother-goose",
-   "sources": [
-    "repo-search:goose test",
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "jdev-02/gooseline-model-hq": {
-   "name": "jdev-02/gooseline-model-hq",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "jeremyjhill-ctrl/gooseberry-farm-apps": {
-   "name": "jeremyjhill-ctrl/gooseberry-farm-apps",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "jkauflin/grhaweb": {
-   "name": "jkauflin/GrhaWeb",
-   "sources": [
-    "repo-search:gander"
-   ]
-  },
-  "joeyf116/goose-health": {
-   "name": "joeyf116/goose-health",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "jonathancadepowers/sillygoose": {
-   "name": "jonathancadepowers/sillygoose",
-   "sources": [
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "jose43000878-hub/honkai-star-rail-caculator": {
-   "name": "jose43000878-hub/Honkai-Star-rail-caculator",
-   "sources": [
-    "repo-search:honk in:name"
-   ]
-  },
-  "kacky000/buckled-goose": {
-   "name": "kacky000/buckled-goose",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "kaikai-muse-agent/funniest-late-excuse": {
-   "name": "kaikai-muse-agent/funniest-late-excuse",
-   "sources": [
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "kanedfhkh-debug/goosevr-appeals": {
-   "name": "kanedfhkh-debug/GooseVR-Appeals",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "keepline/goose-render-index": {
-   "name": "keepline/goose-render-index",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "kenidn24/late-line-big-laugh": {
-   "name": "KenIDN24/late-line-big-laugh",
-   "sources": [
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "kenzok8/honkloom": {
-   "name": "kenzok8/HonkLoom",
-   "sources": [
-    "repo-search:honk in:name"
-   ]
-  },
-  "kimleno1/project-boom": {
-   "name": "KimLeno1/project-boom",
-   "sources": [
-    "repo-search:aardappel in:readme",
-    "repo-search:aardappel/goose in:readme",
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "kolhozcraft/desktopgooserust": {
-   "name": "KolhozCraft/DesktopGooseRust",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "kouweizhu/goose-report": {
-   "name": "kouweizhu/goose-report",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "kritpitak-gif/goose-reader-site": {
-   "name": "kritpitak-gif/goose-reader-site",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "kuda-goose/driver-snv-indel": {
-   "name": "KuDa-Goose/driver-snv-indel",
-   "sources": [
-    "repo-search:goose in:name"
-   ]
-  },
-  "kylemix/stoned_goose_website": {
-   "name": "KyleMix/stoned_goose_website",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "kyuyrii/snap-goosestation-emulator": {
-   "name": "Kyuyrii/Snap-goosestation-emulator",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "lakshmi-devadas/scl-parser": {
-   "name": "lakshmi-devadas/scl-parser",
-   "sources": [
-    "repo-search:goose parser",
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "larsbx/spruce-goose": {
-   "name": "larsbx/spruce-goose",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "larsbx/spruce-goose-": {
-   "name": "larsbx/spruce-goose-",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "lazy-b-goose/opinnot": {
-   "name": "lazy-b-goose/Opinnot",
-   "sources": [
-    "repo-search:goose in:name"
-   ]
-  },
-  "leeleviai/studio-goose-media": {
-   "name": "leeleviai/studio-goose-media",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "leiysky/goosedb": {
-   "name": "leiysky/GooseDB",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "leowhite-goose/astronautical-engineering-simulator": {
-   "name": "leowhite-goose/Astronautical-Engineering-Simulator",
-   "sources": [
-    "repo-search:goose in:name"
-   ]
-  },
-  "levkoldas/goossql": {
-   "name": "levkoldas/goossql",
-   "sources": [
-    "repo-search:goos in:name"
-   ]
-  },
-  "lfraser-dev/goose-warhammer": {
-   "name": "lfraser-dev/GOOSE-WARHAMMER",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "lightxa/makefun-u-adzinsyariif-late-line-big-laugh-5cda898d": {
-   "name": "lightxa/makefun-u-adzinsyariif-late-line-big-laugh-5cda898d",
-   "sources": [
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "lilianrgd/honk-garage": {
-   "name": "LilianRGD/honk-garage",
-   "sources": [
-    "repo-search:honk in:name"
-   ]
-  },
-  "lordlouis/local-transcriptor": {
-   "name": "lordlouis/local-transcriptor",
-   "sources": [
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "lucascampos42/chathist": {
-   "name": "lucascampos42/chathist",
-   "sources": [
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "lucasrennok/honkai-relics-optimize": {
-   "name": "lucasrennok/honkai-relics-optimize",
-   "sources": [
-    "repo-search:honk in:name"
-   ]
-  },
-  "luckbiggoose/goose-curios": {
-   "name": "LuckBigGoose/goose-curios",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "luckbiggoose/goose-hardtack": {
-   "name": "LuckBigGoose/goose-hardtack",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "luganzianthony-commits/gooswift": {
-   "name": "luganzianthony-commits/GooSwift",
-   "sources": [
-    "repo-search:goos in:name"
-   ]
-  },
-  "lzt4568-wq/goose-h5-rebalanced": {
-   "name": "lzt4568-wq/goose-h5-rebalanced",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "m4dd3n1/gentle-goose-wiki": {
-   "name": "m4dd3n1/gentle-goose-wiki",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "magic0whi/honkit-plugin-katex": {
-   "name": "magic0whi/honkit-plugin-katex",
-   "sources": [
-    "repo-search:honk in:name"
-   ]
-  },
-  "mainos1/aoc_2026-goose-programming-language": {
-   "name": "mainos1/AOC_2026-goose-programming-language",
-   "sources": [
-    "repo-search:goose language",
-    "repo-search:goose lang",
-    "repo-search:goose-lang",
-    "repo-search:goose programming language",
-    "repo-search:goose in:name",
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "mallendog12-debug/cosmic-goose-site": {
-   "name": "mallendog12-debug/cosmic-goose-site",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "marcusjsmith/goose-ied-simulator": {
-   "name": "marcusjsmith/goose-ied-simulator",
-   "sources": [
-    "repo-search:goose ui",
-    "repo-search:goose in:name",
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "markxyang/goosediary": {
-   "name": "MarkXYang/goosediary",
-   "sources": [
-    "repo-search:written in goose",
-    "repo-search:goose in:name",
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "matheuskauanalvesdasilva8273-debug/duck--and--goose-": {
-   "name": "matheuskauanalvesdasilva8273-debug/Duck--and--Goose-",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "matheuskauanalvesdasilva8273-debug/duck-and-goose-": {
-   "name": "matheuskauanalvesdasilva8273-debug/Duck-and-Goose-",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "matheuskauanalvesdasilva8273-debug/goose-and-duck": {
-   "name": "matheuskauanalvesdasilva8273-debug/Goose-and-duck",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "mbahjito087-stack/u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c": {
-   "name": "mbahjito087-stack/u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c",
-   "sources": [
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "mbrassey/agtop": {
-   "name": "MBrassey/agtop",
-   "sources": [
-    "repo-search:goose ui",
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "mdellavo/goosemas": {
-   "name": "mdellavo/goosemas",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "mei-rune/gooselite": {
-   "name": "mei-rune/gooselite",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "michael-lofink/goose-personal-drive": {
-   "name": "Michael-Lofink/goose-personal-drive",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "mikeclintonai/zeroshot-openclaw-skill": {
-   "name": "MikeClintonAI/zeroshot-openclaw-skill",
-   "sources": [
-    "repo-search:goose http",
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "mohamed-pradel/oota-assistant-ia-locale": {
-   "name": "mohamed-pradel/oota-assistant-ia-locale",
-   "sources": [
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "monojkumar2001/goose": {
-   "name": "monojkumar2001/goose",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "mrscraper-com/mrscraper-goose": {
-   "name": "mrscraper-com/mrscraper-goose",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "muhammadaldy198/late-goose-loaf-0542": {
-   "name": "muhammadaldy198/late-goose-loaf-0542",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "multiplemasters/goose-collage": {
-   "name": "multiplemasters/goose-collage",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "nakajimamotoharu/honkai3rd-elysian-realm-guide": {
-   "name": "NakajimaMotoharu/honkai3rd-elysian-realm-guide",
-   "sources": [
-    "repo-search:honk in:name"
-   ]
-  },
-  "nghyuu/u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c-entry": {
-   "name": "Nghyuu/u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c-entry",
-   "sources": [
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "ngntier/u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c": {
-   "name": "Ngntier/u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c",
-   "sources": [
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "nguyenhuong74/u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c": {
-   "name": "nguyenhuong74/u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c",
-   "sources": [
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "nicchester/sauerstuff": {
-   "name": "nicchester/sauerstuff",
-   "sources": [
-    "repo-search:aardappel in:readme"
-   ]
-  },
-  "niklas-olsson/silly-goose": {
-   "name": "niklas-olsson/silly-goose",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "noten-dev/gooseomp": {
-   "name": "Noten-dev/gooseOmp",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "nuo1nuo/goose-catch-game": {
-   "name": "nuo1nuo/goose-catch-game",
-   "sources": [
-    "repo-search:goose game",
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "oaw6-njit/it-610-gooseneck": {
-   "name": "oaw6-njit/IT-610-Gooseneck",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "obtuse-goose/autocardanywhere": {
-   "name": "Obtuse-Goose/AutocardAnywhere",
-   "sources": [
-    "repo-search:goose in:name"
-   ]
-  },
-  "oliviahuaa/goosecorp-ooo": {
-   "name": "Oliviahuaa/goosecorp-ooo",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "open-tempest-labs/agentrealm": {
-   "name": "open-tempest-labs/agentrealm",
-   "sources": [
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "openqodex/openqodex": {
-   "name": "openqodex/openqodex",
-   "sources": [
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "paddling-goose/bird-graph": {
-   "name": "paddling-goose/bird-graph",
-   "sources": [
-    "repo-search:goose in:name"
-   ]
-  },
-  "paladin-2024/offline-ai-agent-setup": {
-   "name": "paladin-2024/Offline-ai-agent-setup",
-   "sources": [
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "pawelwos1987/ctxgate-proxy": {
-   "name": "PawelWos1987/ctxgate-proxy",
-   "sources": [
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "pieceofmindcloud/pom-plugin-goose": {
-   "name": "pieceofmindcloud/pom-plugin-goose",
-   "sources": [
-    "repo-search:goose plugin",
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "pikkson/desktop-goose": {
-   "name": "Pikkson/Desktop-Goose",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "pirsona/project_gooseberry": {
-   "name": "Pirsona/project_gooseberry",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "pkgctefqgqav1325/honk-plonk-arith-gate-31": {
-   "name": "PkgCtefQgqAv1325/honk-plonk-arith-gate-31",
-   "sources": [
-    "repo-search:honk in:name"
-   ]
-  },
-  "platformer230/goose-page": {
-   "name": "platformer230/goose-page",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "platformer230/goose.html": {
-   "name": "platformer230/goose.html",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "play-omega-games/count-with-me": {
-   "name": "Play-Omega-Games/count-with-me",
-   "sources": [
-    "repo-search:goose library",
-    "repo-search:goose game",
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "promoteglobal/goosebumps-channel": {
-   "name": "promoteglobal/goosebumps-Channel",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "putriwindiasty22/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40": {
-   "name": "putriwindiasty22/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40",
-   "sources": [
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "pygmy-goose/data": {
-   "name": "Pygmy-Goose/data",
-   "sources": [
-    "repo-search:goose in:name"
-   ]
-  },
-  "pygmy-goose/extension": {
-   "name": "Pygmy-Goose/extension",
-   "sources": [
-    "repo-search:goose in:name"
-   ]
-  },
-  "pygmy-goose/pygmy-goose": {
-   "name": "Pygmy-Goose/pygmy-goose",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "pygmy-goose/third-party": {
-   "name": "Pygmy-Goose/third-party",
-   "sources": [
-    "repo-search:goose in:name"
-   ]
-  },
-  "quarrinexus/goose-plotter": {
-   "name": "Quarrinexus/GOOSE-Plotter",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "rami145629150/honk-plonk-arith-gate-31": {
-   "name": "rami145629150/honk-plonk-arith-gate-31",
-   "sources": [
-    "repo-search:honk in:name"
-   ]
-  },
-  "ranstar02/goose-ransom-late-excuse": {
-   "name": "ranstar02/goose-ransom-late-excuse",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "rapid-falcon-16-9117/late-line-big-laugh-20261202": {
-   "name": "rapid-falcon-16-9117/late-line-big-laugh-20261202",
-   "sources": [
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "rardiyansyah001-dotcom/late-excuse-goose-ransom": {
-   "name": "rardiyansyah001-dotcom/late-excuse-goose-ransom",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "realxovox/eng1team10_goosegame": {
-   "name": "realxovox/ENG1Team10_GooseGame",
-   "sources": [
-    "repo-search:goose game",
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "redman-goose/pwn.college": {
-   "name": "redman-goose/pwn.college",
-   "sources": [
-    "repo-search:goose in:name"
-   ]
-  },
-  "rhemab/comicazi_aliens": {
-   "name": "rhemab/comicazi_aliens",
-   "sources": [
-    "repo-search:written in goose",
-    "repo-search:goose game",
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "rhinerad/knox-honkers-and-bangers": {
-   "name": "rhinerad/knox-honkers-and-bangers",
-   "sources": [
-    "repo-search:honk in:name"
-   ]
-  },
-  "rifsan/ue5_goose": {
-   "name": "Rifsan/UE5_goose",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "rx-bob/quill": {
-   "name": "rx-bob/quill",
-   "sources": [
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "rx-bob/saul.goose": {
-   "name": "rx-bob/saul.goose",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "ryangosling0508/ryangosling0508": {
-   "name": "RyanGosling0508/RyanGosling0508",
-   "sources": [
-    "repo-search:gosling in:name"
-   ]
-  },
-  "s1dney22/jamesgosling": {
-   "name": "s1dney22/JamesGosling",
-   "sources": [
-    "repo-search:gosling in:name"
-   ]
-  },
-  "saulyez/goose-3js": {
-   "name": "saulyez/goose-3js",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "scottdeborah17682/honk-plonk-arith-gate-31": {
-   "name": "Scottdeborah17682/honk-plonk-arith-gate-31",
-   "sources": [
-    "repo-search:honk in:name"
-   ]
-  },
-  "seanbeirnes/t-cubed": {
-   "name": "seanbeirnes/t-cubed",
-   "sources": [
-    "repo-search:written in goose"
-   ]
-  },
-  "sebchevre/goose-adentofia-2025": {
-   "name": "sebChevre/goose-adentofia-2025",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "sendycrypto67-lgtm/late-excuse-goose-20261203": {
-   "name": "sendycrypto67-lgtm/late-excuse-goose-20261203",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "sergey-s-v/goose-workspace": {
-   "name": "Sergey-S-V/goose-workspace",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "shaobj4/switchboard": {
-   "name": "Shaobj4/switchboard",
-   "sources": [
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "shmelewlad/goose-openrouter-retry-build": {
-   "name": "Shmelewlad/goose-openrouter-retry-build",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "shriramkv/aaif-agentic-toolkit": {
-   "name": "shriramkv/aaif-agentic-toolkit",
-   "sources": [
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "sidik9991/makefun-late-excuse": {
-   "name": "Sidik9991/makefun-late-excuse",
-   "sources": [
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "sjbavier/goose-process-orchestrator": {
-   "name": "sjbavier/goose-process-orchestrator",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "slowlyor/makefun-u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c": {
-   "name": "slowlyor/makefun-u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c",
-   "sources": [
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "smcstylus/smcstylus-anchorvec": {
-   "name": "smcstylus/smcstylus-anchorvec",
-   "sources": [
-    "repo-search:aardappel in:readme",
-    "repo-search:aardappel/goose in:readme"
-   ]
-  },
-  "smcstylus/smcstylus-varenum": {
-   "name": "smcstylus/smcstylus-varenum",
-   "sources": [
-    "repo-search:aardappel in:readme",
-    "repo-search:aardappel/goose in:readme"
-   ]
-  },
-  "sompong1933/makefun-late-excuse": {
-   "name": "Sompong1933/makefun-late-excuse",
-   "sources": [
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "sorins/goose-compress": {
-   "name": "SorinS/goose-compress",
-   "sources": [
-    "repo-search:goose compress",
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "sorins/goose-crypto-verif": {
-   "name": "SorinS/goose-crypto-verif",
-   "sources": [
-    "repo-search:goose crypto",
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "sorins/goose-entropy": {
-   "name": "SorinS/goose-entropy",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "sorins/goose-krb5": {
-   "name": "SorinS/goose-krb5",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "sorins/goose-lean": {
-   "name": "SorinS/goose-lean",
-   "sources": [
-    "repo-search:written in goose",
-    "repo-search:goose in:name",
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "sorins/goose-mime": {
-   "name": "SorinS/goose-mime",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "sorins/goose-net": {
-   "name": "SorinS/goose-net",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "sorins/goose-ntlm": {
-   "name": "SorinS/goose-ntlm",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "sorins/goose-os": {
-   "name": "SorinS/goose-os",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "sorins/goose-quic": {
-   "name": "SorinS/goose-quic",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "sorins/goose-radius": {
-   "name": "SorinS/goose-radius",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "sorins/goose-regex": {
-   "name": "SorinS/goose-regex",
-   "sources": [
-    "repo-search:goose regex",
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "sorins/goose-service": {
-   "name": "SorinS/goose-service",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "sorins/goose-smb": {
-   "name": "SorinS/goose-smb",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "sorins/goose-sspi": {
-   "name": "SorinS/goose-sspi",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "sorins/goose-webrtc": {
-   "name": "SorinS/goose-webrtc",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "sorins/homebrew-goose": {
-   "name": "SorinS/homebrew-goose",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "spoofgoose/spoofgoose-extensions": {
-   "name": "spoofgoose/SpoofGoose-Extensions",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "square/goose-vscode": {
-   "name": "square/goose-vscode",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "sruthiksha-source/goose-patrol-website": {
-   "name": "Sruthiksha-source/goose-patrol-website",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "starman99x/goosestation-builder": {
-   "name": "Starman99x/goosestation-builder",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "stevenwilliam46/honkai-star-retail-front-end": {
-   "name": "StevenWilliam46/Honkai-Star-Retail-Front-End",
-   "sources": [
-    "repo-search:honk in:name"
-   ]
-  },
-  "stijnr7/minigame-madness": {
-   "name": "StijnR7/minigame-madness",
-   "sources": [
-    "repo-search:aardappel in:readme"
-   ]
-  },
-  "stillhang/drgoose": {
-   "name": "stillhang/DrGoose",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "stone2y3/honkai-xueyuan-route": {
-   "name": "Stone2y3/Honkai-Xueyuan-Route",
-   "sources": [
-    "repo-search:honk in:name"
-   ]
-  },
-  "strange-goose/projet-pweb1-nour": {
-   "name": "strange-goose/projet-pweb1-nour",
-   "sources": [
-    "repo-search:goose in:name"
-   ]
-  },
-  "studioladybelle/gooselog": {
-   "name": "StudioLadyBelle/GooseLog",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "suirobot/late-line-makefun": {
-   "name": "Suirobot/late-line-makefun",
-   "sources": [
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "superbasedapp/plugins": {
-   "name": "superbasedapp/plugins",
-   "sources": [
-    "repo-search:goose plugin",
-    "repo-search:goose cli",
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "supreme323/mr-goose-dot-files": {
-   "name": "supreme323/Mr-Goose-Dot-Files",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "syakirapzahara/honkai-star-retail": {
-   "name": "syakirapzahara/honkai-star-retail",
-   "sources": [
-    "repo-search:honk in:name"
-   ]
-  },
-  "tame0001/goose": {
-   "name": "tame0001/goose",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "taruntomar122/ted-gooseby": {
-   "name": "TarunTomar122/ted-gooseby",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "tatata17/ppgcom.gooside.com": {
-   "name": "tatata17/ppgcom.gooside.com",
-   "sources": [
-    "repo-search:goos in:name"
-   ]
-  },
-  "taufan98/late-for-work-excuse": {
-   "name": "taufan98/late-for-work-excuse",
-   "sources": [
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "tdvrdev/goose": {
-   "name": "tdvrdev/Goose",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "teck-cheng/goose-privacy": {
-   "name": "Teck-Cheng/goose-privacy",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "tecno-consultores/base-go": {
-   "name": "tecno-consultores/base-go",
-   "sources": [
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "temuwolverine/honklock": {
-   "name": "TemuWolverine/HonkLock",
-   "sources": [
-    "repo-search:honk in:name"
-   ]
-  },
-  "the-robot-works/goosegym": {
-   "name": "The-Robot-Works/GooseGym",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "thebombasti/project-gullible": {
-   "name": "thebombasti/Project-Gullible",
-   "sources": [
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "thouis/honkpractice": {
-   "name": "thouis/HONKPractice",
-   "sources": [
-    "repo-search:honk in:name"
-   ]
-  },
-  "tomcohendev/goosebumps-design-skills": {
-   "name": "TomCohenDev/goosebumps-design-skills",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "tpojka/perturbation": {
-   "name": "Tpojka/perturbation",
-   "sources": [
-    "repo-search:goose cli",
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "tranquilnaturevista-code/goose-took-my-parking-spot": {
-   "name": "tranquilnaturevista-code/goose-took-my-parking-spot",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "travisbuilds/duckduckgoose": {
-   "name": "TravisBuilds/DuckDuckGoose",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "tredy-ai/rogue-goose-ts": {
-   "name": "tredy-ai/rogue-goose-ts",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "trinnyyoshi/porchgoose": {
-   "name": "trinnyyoshi/PorchGoose",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "tristan189/honkai-ai-assistant": {
-   "name": "Tristan189/honkai-ai-assistant",
-   "sources": [
-    "repo-search:honk in:name"
-   ]
-  },
-  "trysac/sk039-zero-downtime-migrations": {
-   "name": "Trysac/sk039-zero-downtime-migrations",
-   "sources": [
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "tuba-goose/smallhomeservernix": {
-   "name": "Tuba-goose/smallHomeServerNix",
-   "sources": [
-    "repo-search:goose in:name"
-   ]
-  },
-  "u-a-goose/u-a-goose.github.io": {
-   "name": "U-A-Goose/u-a-goose.github.io",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "unkindgoose/unkindgoose": {
-   "name": "UnkindGoose/UnkindGoose",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "ushakovsergeysergey/goose-os": {
-   "name": "UshakovSergeySergey/goose-os",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "uvallie/potyagus": {
-   "name": "uvallie/Potyagus",
-   "sources": [
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "vanraj-adit/goosework": {
-   "name": "vanraj-adit/Goosework",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "vfansss/open-oca": {
-   "name": "VFansss/open-oca",
-   "sources": [
-    "repo-search:goose game",
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "vovarogalski-ui/goose-mod": {
-   "name": "vovarogalski-ui/goose-mod",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "wajeeh-alam/goose": {
-   "name": "wajeeh-alam/goose",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "wayot07/late-again-03dec": {
-   "name": "Wayot07/late-again-03dec",
-   "sources": [
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "westerngazoo/goose-cuentas": {
-   "name": "westerngazoo/goose-cuentas",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "whotherealgoose882/whotherealgoose882.github.io": {
-   "name": "WhotheRealGoose882/WhotheRealGoose882.github.io",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "whotherealgoose882thanks/whotherealgoose882thanks.github.io": {
-   "name": "WhoTheRealGoose882Thanks/WhoTheRealGoose882Thanks.github.io",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "wizeworksllc/wizelens-plugins": {
-   "name": "wizeworksllc/wizelens-plugins",
-   "sources": [
-    "repo-search:goose plugin",
-    "repo-search:goose cli",
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "wpplugins/goosegrade": {
-   "name": "WPPlugins/goosegrade",
-   "sources": [
-    "repo-search:goose http",
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "wpplugins/goosehold-card-share": {
-   "name": "WPPlugins/goosehold-card-share",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "xgander-404/x-gander": {
-   "name": "XGander-404/X-Gander",
-   "sources": [
-    "repo-search:gander"
-   ]
-  },
-  "xgoose-sigma/_goose_game_": {
-   "name": "xGoose-sigma/_Goose_Game_",
-   "sources": [
-    "repo-search:goose game",
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "xiaotnb/goose": {
-   "name": "xiaoTnb/Goose",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "xiu-12138/gooseee": {
-   "name": "xiu-12138/Gooseee",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "xmip-io/xmip-core-library-asn1": {
-   "name": "xmip-io/xmip-core-library-asn1",
-   "sources": [
-    "repo-search:goose library",
-    "repo-search:written in goose",
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "xmip-io/xmip-core-transport-iec-61850": {
-   "name": "xmip-io/xmip-core-transport-iec-61850",
-   "sources": [
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "xrip/star-goose": {
-   "name": "xrip/star-goose",
-   "sources": [
-    "repo-search:goose port",
-    "repo-search:goose in:name",
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "xs-and-10s/gooserver": {
-   "name": "Xs-and-10s/gooserver",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "xxxxmickxxxx-beep/honk-pond": {
-   "name": "xxxxmickxxxx-beep/honk-pond",
-   "sources": [
-    "repo-search:honk in:name"
-   ]
-  },
-  "xy-zak/mothergoose": {
-   "name": "xy-zak/MotherGoose",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "yangdahyee/goose_ar": {
-   "name": "yangdahyee/goose_ar",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "yangkaiming0/late-excuse-sentence": {
-   "name": "YangKaiMing0/late-excuse-sentence",
-   "sources": [
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "yobrave/onebug-12040525-goose": {
-   "name": "yobrave/onebug-12040525-goose",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "yoyo841028-creator/goose-game": {
-   "name": "yoyo841028-creator/goose-game",
-   "sources": [
-    "repo-search:goose game",
-    "repo-search:goose in:name",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "zach-shirley/honk-empire": {
-   "name": "Zach-Shirley/honk-empire",
-   "sources": [
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:honk in:name"
-   ]
-  },
-  "zhengsy/aiingoose": {
-   "name": "ZHENGSY/AIinGoose",
-   "sources": [
-    "repo-search:goose library",
-    "repo-search:goose cli",
-    "repo-search:goose in:name",
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "zhengsy/goose-llm": {
-   "name": "ZHENGSY/goose-llm",
-   "sources": [
-    "repo-search:goose in:name",
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "zhengsy/goose-tensor": {
-   "name": "ZHENGSY/goose-tensor",
-   "sources": [
-    "repo-search:goose library",
-    "repo-search:goose in:name",
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose",
-    "repo-search:goos in:name"
-   ]
-  },
-  "zuoyilove/late-again-one-line": {
-   "name": "zuoyilove/late-again-one-line",
-   "sources": [
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  },
-  "zuoyunlai/zoder": {
-   "name": "zuoyunlai/Zoder",
-   "sources": [
-    "repo-search:goose in:description",
-    "repo-search:goose-",
-    "repo-search:-goose",
-    "repo-search:goose_",
-    "repo-search:_goose"
-   ]
-  }
- }
+ "pending": {}
 }
