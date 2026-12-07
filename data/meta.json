@@ -1,6 +1,6 @@
 {
  "version": 1,
- "fetched_at": "2026-12-07T23:50:14Z",
+ "fetched_at": "2026-12-07T23:52:45Z",
  "entries": {
   "20chan-aoc": {
    "exists": true,
@@ -2420,6 +2420,19 @@
    "upstream_description": "Trying some interesting stuff in Goose",
    "last_commit": "2026-11-17T20:07:11Z"
   },
+  "kimleno1-project-boom": {
+   "exists": true,
+   "repo_id": "R_kgDOWEthwA",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-12-02T21:45:27Z",
+   "stars": 0,
+   "archived": false,
+   "license": "none",
+   "upstream_description": "goose ai",
+   "last_commit": "2026-12-02T21:38:22Z"
+  },
   "kmehltretter82-gdtc": {
    "exists": true,
    "repo_id": "R_kgDOVXS5uw",
@@ -2560,6 +2573,19 @@
    "upstream_description": "raylib bindings for Goose Programming Language",
    "last_commit": "2026-11-22T05:12:53Z",
    "latest_tag_commit": "a45a370e24271f8d71703143414fd69c6eb82f18"
+  },
+  "larsbx-spruce-goose": {
+   "exists": true,
+   "repo_id": "R_kgDOWHZ6mg",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-12-05T00:43:30Z",
+   "stars": 0,
+   "archived": false,
+   "license": "none",
+   "upstream_description": null,
+   "last_commit": "2026-12-07T22:48:28Z"
   },
   "lazychicken-goose-commands": {
    "exists": true,
@@ -2711,6 +2737,19 @@
    "license": "MIT",
    "upstream_description": null,
    "last_commit": "2026-11-24T00:33:06Z"
+  },
+  "levkoldas-goossql": {
+   "exists": true,
+   "repo_id": "R_kgDOWHDCgQ",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-12-04T17:05:57Z",
+   "stars": 0,
+   "archived": false,
+   "license": "none",
+   "upstream_description": null,
+   "last_commit": "2026-12-04T17:44:23Z"
   },
   "lightspeedc-20261101-research-goose-language": {
    "exists": true,
@@ -2973,6 +3012,19 @@
    "last_commit": "2026-11-09T19:41:20Z",
    "latest_tag_commit": "979a4ea382b820575fe88d8845373e98d398ff85"
   },
+  "mainos1-aoc-2026-goose-programming-language": {
+   "exists": true,
+   "repo_id": "R_kgDOWC0O3w",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-12-01T13:24:59Z",
+   "stars": 0,
+   "archived": false,
+   "license": "MIT",
+   "upstream_description": "Advent of Code in goose programming language",
+   "last_commit": "2026-12-06T15:11:36Z"
+  },
   "malotho-naati": {
    "exists": true,
    "repo_id": "R_kgDOWDHwHQ",
@@ -3013,6 +3065,19 @@
    "upstream_description": null,
    "last_commit": "2026-11-05T23:35:43Z",
    "latest_tag_commit": "042ec0944e7bbc8755b4565a0f96e0d7c70e8cea"
+  },
+  "markxyang-goosediary": {
+   "exists": true,
+   "repo_id": "R_kgDOWJWzTw",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-12-06T20:39:56Z",
+   "stars": 0,
+   "archived": false,
+   "license": "none",
+   "upstream_description": "Personal diary written in Goose with embedded SQLite3 (FTS5), picture/video attachments, and planned PostgreSQL cloud sync, Desktop GUI, and Android support.",
+   "last_commit": "2026-12-07T03:21:00Z"
   },
   "mas-bandwidth-schema": {
    "exists": true,
@@ -3099,15 +3164,15 @@
    "exists": true,
    "repo_id": "R_kgDOUp4i-A",
    "default_branch": "main",
-   "latest_tag": "v0.9.0",
-   "tag_count": 12,
+   "latest_tag": "v0.10.0",
+   "tag_count": 13,
    "created": "2026-09-24T17:55:57Z",
    "stars": 0,
    "archived": false,
    "license": "MIT",
    "upstream_description": null,
-   "last_commit": "2026-12-07T18:47:29Z",
-   "latest_tag_commit": "19b06d7becf268dfb054965f1aa204e8012e6942"
+   "last_commit": "2026-12-07T23:51:11Z",
+   "latest_tag_commit": "4eab2164ed6bbe63b150455928802f15da480be9"
   },
   "mg3994-ideatoapp": {
    "exists": false
@@ -3835,6 +3900,19 @@
    "upstream_description": "goose lang",
    "last_commit": "2026-12-06T08:23:55Z"
   },
+  "rhemab-comicazi-aliens": {
+   "exists": true,
+   "repo_id": "R_kgDOWGce1w",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-12-04T07:06:48Z",
+   "stars": 0,
+   "archived": false,
+   "license": "none",
+   "upstream_description": "Space tower defense game written in Goose",
+   "last_commit": "2026-12-07T20:45:18Z"
+  },
   "robertflorin15-goose-embedded": {
    "exists": true,
    "repo_id": "R_kgDOVk1xyg",
@@ -3978,6 +4056,32 @@
    "license": "none",
    "upstream_description": "Test Runner for Goose",
    "last_commit": "2026-12-04T21:31:18Z"
+  },
+  "rx-bob-quill": {
+   "exists": true,
+   "repo_id": "R_kgDOWH8FEA",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-12-05T13:40:46Z",
+   "stars": 0,
+   "archived": false,
+   "license": "none",
+   "upstream_description": "An opinionated Logger for Goose",
+   "last_commit": "2026-12-05T15:30:25Z"
+  },
+  "rx-bob-saul-goose": {
+   "exists": true,
+   "repo_id": "R_kgDOWHp7dA",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-12-05T07:30:15Z",
+   "stars": 0,
+   "archived": false,
+   "license": "none",
+   "upstream_description": null,
+   "last_commit": "2026-12-05T02:28:48Z"
   },
   "rx-bob-silly": {
    "exists": true,
@@ -4236,6 +4340,20 @@
    "last_commit": "2026-11-28T23:53:37Z",
    "latest_tag_commit": "5fa62c6577d1df4854e15cdd74c11fedf1a4b251"
   },
+  "sorins-goose-compress": {
+   "exists": true,
+   "repo_id": "R_kgDOVeERRg",
+   "default_branch": "main",
+   "latest_tag": "v0.9.8",
+   "tag_count": 4,
+   "created": "2026-10-31T11:59:12Z",
+   "stars": 0,
+   "archived": false,
+   "license": "Apache-2.0",
+   "upstream_description": null,
+   "last_commit": "2026-12-03T13:09:10Z",
+   "latest_tag_commit": "05395b5d123b16eec5be10d95e7988a5d74ed364"
+  },
   "sorins-goose-crypto": {
    "exists": true,
    "repo_id": "R_kgDOWBgmpg",
@@ -4250,6 +4368,19 @@
    "last_commit": "2026-12-01T15:11:00Z",
    "latest_tag_commit": "406ebfaa63e465d4ae3239420656a6f1cf80115d"
   },
+  "sorins-goose-crypto-verif": {
+   "exists": true,
+   "repo_id": "R_kgDOWFLZzQ",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-12-03T07:58:13Z",
+   "stars": 0,
+   "archived": false,
+   "license": "none",
+   "upstream_description": null,
+   "last_commit": "2026-12-05T13:46:37Z"
+  },
   "sorins-goose-debugger": {
    "exists": true,
    "repo_id": "R_kgDOV3dhjg",
@@ -4263,6 +4394,20 @@
    "upstream_description": null,
    "last_commit": "2026-12-03T12:24:55Z",
    "latest_tag_commit": "828a1033e8bc78ec4420c3a70c22e2a694205817"
+  },
+  "sorins-goose-entropy": {
+   "exists": true,
+   "repo_id": "R_kgDOVxdr0Q",
+   "default_branch": "main",
+   "latest_tag": "v0.9.5",
+   "tag_count": 2,
+   "created": "2026-11-17T08:57:14Z",
+   "stars": 0,
+   "archived": false,
+   "license": "Apache-2.0",
+   "upstream_description": null,
+   "last_commit": "2026-11-28T23:53:36Z",
+   "latest_tag_commit": "d68a82a39f8451abd1417ba7fa1d52bd27e71284"
   },
   "sorins-goose-examples": {
    "exists": true,
@@ -4291,6 +4436,76 @@
    "last_commit": "2026-11-29T19:54:36Z",
    "latest_tag_commit": "0fc1c824a658711ca47fb44b47c7a8989709d765"
   },
+  "sorins-goose-krb5": {
+   "exists": true,
+   "repo_id": "R_kgDOVzqAtA",
+   "default_branch": "main",
+   "latest_tag": "v0.9.8",
+   "tag_count": 3,
+   "created": "2026-11-18T23:33:47Z",
+   "stars": 0,
+   "archived": false,
+   "license": "Apache-2.0",
+   "upstream_description": null,
+   "last_commit": "2026-12-03T13:09:11Z",
+   "latest_tag_commit": "ec60a446460b427b4abb0639be59d0779c3dbba2"
+  },
+  "sorins-goose-mime": {
+   "exists": true,
+   "repo_id": "R_kgDOVeEQeA",
+   "default_branch": "main",
+   "latest_tag": "v0.9.8",
+   "tag_count": 4,
+   "created": "2026-10-31T11:58:56Z",
+   "stars": 0,
+   "archived": false,
+   "license": "Apache-2.0",
+   "upstream_description": null,
+   "last_commit": "2026-12-03T13:09:11Z",
+   "latest_tag_commit": "0147997555676e63337914adc72ad817579dce07"
+  },
+  "sorins-goose-net": {
+   "exists": true,
+   "repo_id": "R_kgDOVvnU7w",
+   "default_branch": "main",
+   "latest_tag": "v0.9.8",
+   "tag_count": 4,
+   "created": "2026-11-15T20:27:50Z",
+   "stars": 0,
+   "archived": false,
+   "license": "Apache-2.0",
+   "upstream_description": null,
+   "last_commit": "2026-12-03T13:09:10Z",
+   "latest_tag_commit": "cff3f3f5de78f7871cfa4549d5c251a302783081"
+  },
+  "sorins-goose-ntlm": {
+   "exists": true,
+   "repo_id": "R_kgDOVvnRlA",
+   "default_branch": "main",
+   "latest_tag": "v0.9.8",
+   "tag_count": 4,
+   "created": "2026-11-15T20:26:45Z",
+   "stars": 0,
+   "archived": false,
+   "license": "Apache-2.0",
+   "upstream_description": null,
+   "last_commit": "2026-12-03T13:09:11Z",
+   "latest_tag_commit": "831712f5544033f28c885ccca9e91804f15726dd"
+  },
+  "sorins-goose-os": {
+   "exists": true,
+   "repo_id": "R_kgDOVwsayg",
+   "default_branch": "main",
+   "latest_tag": "v0.9.8",
+   "tag_count": 4,
+   "created": "2026-11-16T17:32:05Z",
+   "stars": 0,
+   "archived": false,
+   "license": "Apache-2.0",
+   "upstream_description": null,
+   "last_commit": "2026-12-03T13:09:11Z",
+   "latest_tag_commit": "9e5d36492e1582253eba173d814db50d1eab2852"
+  },
   "sorins-goose-profiler": {
    "exists": true,
    "repo_id": "R_kgDOWAgjyQ",
@@ -4305,6 +4520,90 @@
    "last_commit": "2026-12-03T12:24:55Z",
    "latest_tag_commit": "d2016835154e24803496da4d12cd11e3f6aedb26"
   },
+  "sorins-goose-quic": {
+   "exists": true,
+   "repo_id": "R_kgDOV2eGrg",
+   "default_branch": "main",
+   "latest_tag": "v0.9.5",
+   "tag_count": 2,
+   "created": "2026-11-21T09:54:18Z",
+   "stars": 0,
+   "archived": false,
+   "license": "Apache-2.0",
+   "upstream_description": null,
+   "last_commit": "2026-11-28T23:53:42Z",
+   "latest_tag_commit": "403cffcaa585867286f8bd852e2287788db20712"
+  },
+  "sorins-goose-radius": {
+   "exists": true,
+   "repo_id": "R_kgDOV2d5jQ",
+   "default_branch": "main",
+   "latest_tag": "v0.9.8",
+   "tag_count": 3,
+   "created": "2026-11-21T09:50:02Z",
+   "stars": 0,
+   "archived": false,
+   "license": "Apache-2.0",
+   "upstream_description": null,
+   "last_commit": "2026-12-03T13:09:11Z",
+   "latest_tag_commit": "06af29fdded4c07ca388e77976d2dd08fbff7e45"
+  },
+  "sorins-goose-regex": {
+   "exists": true,
+   "repo_id": "R_kgDOV_QyZQ",
+   "default_branch": "main",
+   "latest_tag": "v0.9.8",
+   "tag_count": 2,
+   "created": "2026-11-28T13:43:43Z",
+   "stars": 0,
+   "archived": false,
+   "license": "Apache-2.0",
+   "upstream_description": null,
+   "last_commit": "2026-12-03T13:09:12Z",
+   "latest_tag_commit": "9a1ccaafe9b96edff6f30d85f6f8fb763c78b1de"
+  },
+  "sorins-goose-service": {
+   "exists": true,
+   "repo_id": "R_kgDOVwDPRw",
+   "default_branch": "main",
+   "latest_tag": "v0.9.8",
+   "tag_count": 4,
+   "created": "2026-11-16T07:12:14Z",
+   "stars": 0,
+   "archived": false,
+   "license": "Apache-2.0",
+   "upstream_description": null,
+   "last_commit": "2026-12-03T13:09:12Z",
+   "latest_tag_commit": "ae16110f949643855ee81d653a6fd3599b347bad"
+  },
+  "sorins-goose-smb": {
+   "exists": true,
+   "repo_id": "R_kgDOVzqHxQ",
+   "default_branch": "main",
+   "latest_tag": "v0.9.8",
+   "tag_count": 3,
+   "created": "2026-11-18T23:36:39Z",
+   "stars": 0,
+   "archived": false,
+   "license": "Apache-2.0",
+   "upstream_description": null,
+   "last_commit": "2026-12-03T13:09:11Z",
+   "latest_tag_commit": "e31c590bfbb6dc61fdc2445ea02dc2ca81942115"
+  },
+  "sorins-goose-sspi": {
+   "exists": true,
+   "repo_id": "R_kgDOVwsEDg",
+   "default_branch": "main",
+   "latest_tag": "v0.9.8",
+   "tag_count": 4,
+   "created": "2026-11-16T17:26:47Z",
+   "stars": 0,
+   "archived": false,
+   "license": "Apache-2.0",
+   "upstream_description": null,
+   "last_commit": "2026-12-03T13:09:12Z",
+   "latest_tag_commit": "3b473d799c0c165dff44b480e0ae0240e4f0959c"
+  },
   "sorins-gslib": {
    "exists": true,
    "repo_id": "R_kgDOVeBBGg",
@@ -4318,6 +4617,19 @@
    "upstream_description": "Goose Library",
    "last_commit": "2026-12-03T13:09:10Z",
    "latest_tag_commit": "c2532a9c66f91972298600799a1634c4b3ef2f9f"
+  },
+  "sorins-homebrew-goose": {
+   "exists": true,
+   "repo_id": "R_kgDOWJIEGA",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-12-06T16:16:09Z",
+   "stars": 0,
+   "archived": false,
+   "license": "none",
+   "upstream_description": null,
+   "last_commit": "2026-12-06T16:13:37Z"
   },
   "sorins-httpgoose": {
    "exists": true,
@@ -4907,6 +5219,20 @@
    "last_commit": "2026-12-01T18:30:00Z",
    "latest_tag_commit": "b661e42cf7c9f0e7165951f1958ea471b480da1a"
   },
+  "xs-and-10s-gooserver": {
+   "exists": true,
+   "repo_id": "R_kgDOWKdKKg",
+   "default_branch": "main",
+   "latest_tag": "v0.1.0-alpha.1",
+   "tag_count": 1,
+   "created": "2026-12-07T17:07:49Z",
+   "stars": 0,
+   "archived": false,
+   "license": "MIT",
+   "upstream_description": null,
+   "last_commit": "2026-12-07T17:21:07Z",
+   "latest_tag_commit": "eacc1b9afbb30cacce0fd0ec2537401231bcd849"
+  },
   "xvolks-brainfuck-goose": {
    "exists": true,
    "repo_id": "R_kgDOVWNg5g",
@@ -4990,6 +5316,47 @@
    "upstream_description": null,
    "last_commit": "2026-11-30T05:40:54Z",
    "latest_tag_commit": "5ff8ba6797f8fd2a9bdc20a3629a66b5ab5fae41"
+  },
+  "zhengsy-aiingoose": {
+   "exists": true,
+   "repo_id": "R_kgDOWC00UQ",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-12-01T13:33:10Z",
+   "stars": 0,
+   "archived": false,
+   "license": "Apache-2.0",
+   "upstream_description": "LLM inference engine in Goose: tensor library, engine, facilities, CLI/TUI",
+   "last_commit": "2026-12-03T13:05:16Z"
+  },
+  "zhengsy-goose-llm": {
+   "exists": true,
+   "repo_id": "R_kgDOWGxF7Q",
+   "default_branch": "main",
+   "latest_tag": "v0.2.0",
+   "tag_count": 2,
+   "created": "2026-12-04T12:43:17Z",
+   "stars": 0,
+   "archived": false,
+   "license": "MIT",
+   "upstream_description": "LLM inference tensor layer in Goose: fused kernels and a C ABI, built on goose-tensor",
+   "last_commit": "2026-12-04T12:53:01Z",
+   "latest_tag_commit": "dbcad266b05738e1477f0ece1994cccee3a5fa36"
+  },
+  "zhengsy-goose-tensor": {
+   "exists": true,
+   "repo_id": "R_kgDOWGvsow",
+   "default_branch": "main",
+   "latest_tag": "v0.7.0",
+   "tag_count": 9,
+   "created": "2026-12-04T12:21:32Z",
+   "stars": 0,
+   "archived": false,
+   "license": "MIT",
+   "upstream_description": "Borrowed N-d tensor library for Goose: no heap, no GC, destination-passing kernels",
+   "last_commit": "2026-12-07T05:42:06Z",
+   "latest_tag_commit": "cf21816e0a9f3a3bb5c8fb71491fff46dec760f5"
   },
   "zhengsy-goose-tui": {
    "exists": true,

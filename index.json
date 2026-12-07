@@ -2,8 +2,8 @@
  "$schema": "https://safdafang.github.io/goose-index/schema/index.schema.json",
  "format": "goose-index",
  "version": 1,
- "generated_at": "2026-12-07T23:50:14Z",
- "meta_fetched_at": "2026-12-07T23:50:14Z",
+ "generated_at": "2026-12-07T23:52:45Z",
+ "meta_fetched_at": "2026-12-07T23:52:45Z",
  "compat": {
   "goose": "v2026.5",
   "ran_at": "2026-12-07T14:35:43Z",
@@ -16,43 +16,43 @@
    "id": "networking",
    "title": "Networking and web",
    "scope": "Sockets, HTTP clients and servers, web frameworks, URLs, ACME.",
-   "count": 28
+   "count": 32
   },
   {
    "id": "crypto-and-security",
    "title": "Cryptography and security",
    "scope": "TLS, hashes, ciphers, X.509, SSH, big-number arithmetic for crypto.",
-   "count": 13
+   "count": 17
   },
   {
    "id": "databases",
    "title": "Databases",
    "scope": "Database bindings, drivers and engines.",
-   "count": 10
+   "count": 11
   },
   {
    "id": "compression-and-archives",
    "title": "Compression and archives",
    "scope": "DEFLATE, gzip, zstd and friends; tar and zip.",
-   "count": 12
+   "count": 13
   },
   {
    "id": "encoding-and-serialization",
    "title": "Encoding and serialization",
    "scope": "Data formats: JSON, YAML, ASN.1, binary layouts, bit packing.",
-   "count": 28
+   "count": 29
   },
   {
    "id": "text-and-templates",
    "title": "Text and templates",
    "scope": "Template engines, string utilities, parsing helpers, logging formats.",
-   "count": 16
+   "count": 18
   },
   {
    "id": "math-and-science",
    "title": "Math and science",
    "scope": "Numerics, linear algebra, FFT, random numbers, domain science libraries.",
-   "count": 13
+   "count": 15
   },
   {
    "id": "graphics-and-games",
@@ -70,13 +70,13 @@
    "id": "os-and-system",
    "title": "OS, files and time",
    "scope": "Files and streams, processes, dates and times, command-line arguments, logging to the system.",
-   "count": 23
+   "count": 25
   },
   {
    "id": "language-extensions",
    "title": "Language extensions",
    "scope": "Libraries that add programming models on top of Goose: effects, SIMD, generics helpers.",
-   "count": 2
+   "count": 3
   },
   {
    "id": "interop",
@@ -94,13 +94,13 @@
    "id": "package-management",
    "title": "Build and package management",
    "scope": "Package managers, dependency tools and build-system integrations (Bazel, Nix) for Goose.",
-   "count": 9
+   "count": 10
   },
   {
    "id": "testing",
    "title": "Testing",
    "scope": "Test runners, assertion libraries, property testing, fuzzing.",
-   "count": 4
+   "count": 5
   },
   {
    "id": "documentation",
@@ -112,7 +112,7 @@
    "id": "code-quality",
    "title": "Formatting, linting and analysis",
    "scope": "Formatters, linters, static analysis outside the compiler.",
-   "count": 6
+   "count": 7
   },
   {
    "id": "editor-support",
@@ -130,7 +130,7 @@
    "id": "applications",
    "title": "Applications",
    "scope": "Programs written in Goose: tools, games, servers, simulations.",
-   "count": 91
+   "count": 96
   },
   {
    "id": "benchmarks",
@@ -142,7 +142,7 @@
    "id": "learning",
    "title": "Learning",
    "scope": "Tutorials, guides, articles, notes, starter templates and example collections.",
-   "count": 24
+   "count": 25
   }
  ],
  "entries": [
@@ -709,6 +709,114 @@
     "commit": null,
     "line": "import net from \"github.com/Felmond13/goose-net@main\";",
     "modules": [],
+    "subdir": null
+   }
+  },
+  {
+   "id": "sorins-goose-quic",
+   "name": "goose-quic",
+   "kind": "package",
+   "category": "networking",
+   "tags": [
+    "quic",
+    "http3",
+    "qpack",
+    "sans-io",
+    "tls13"
+   ],
+   "description": "QUIC version 1 with HTTP/3 and QPACK, both client and server, as a sans-IO connection that a test can run in memory or a UDP driver can carry. Uses a TLS 1.3 implementation in its QUIC mode.",
+   "repo": "https://github.com/SorinS/goose-quic",
+   "url": "https://github.com/SorinS/goose-quic",
+   "page": "https://safdafang.github.io/goose-index/p/sorins-goose-quic/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.9.5",
+   "tag_count": 2,
+   "default_branch": "main",
+   "last_commit": "2026-11-28T23:53:42Z",
+   "created": "2026-11-21T09:54:18Z",
+   "stars": 0,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "quic",
+    "source": "github.com/SorinS/goose-quic",
+    "ref": "v0.9.5",
+    "pinned": true,
+    "commit": "403cffcaa585867286f8bd852e2287788db20712",
+    "line": "import quic from \"github.com/SorinS/goose-quic@v0.9.5\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
+   "id": "sorins-goose-radius",
+   "name": "goose-radius",
+   "kind": "package",
+   "category": "networking",
+   "tags": [
+    "radius",
+    "radsec",
+    "eap",
+    "peap",
+    "eap-tls",
+    "authentication"
+   ],
+   "description": "A RADIUS library with both client and server sides, covering UDP and RadSec, PAP, CHAP, MS-CHAPv2 and EAP methods like PEAP, TTLS and EAP-TLS, with Message-Authenticator enforced by default.",
+   "repo": "https://github.com/SorinS/goose-radius",
+   "url": "https://github.com/SorinS/goose-radius",
+   "page": "https://safdafang.github.io/goose-index/p/sorins-goose-radius/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.9.8",
+   "tag_count": 3,
+   "default_branch": "main",
+   "last_commit": "2026-12-03T13:09:11Z",
+   "created": "2026-11-21T09:50:02Z",
+   "stars": 0,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "radius",
+    "source": "github.com/SorinS/goose-radius",
+    "ref": "v0.9.8",
+    "pinned": true,
+    "commit": "06af29fdded4c07ca388e77976d2dd08fbff7e45",
+    "line": "import radius from \"github.com/SorinS/goose-radius@v0.9.8\";",
+    "modules": [
+     "radius.mschap",
+     "radius.eap",
+     "radius.client",
+     "radius.server"
+    ],
     "subdir": null
    }
   },
@@ -1844,6 +1952,60 @@
    }
   },
   {
+   "id": "sorins-goose-smb",
+   "name": "smb",
+   "kind": "package",
+   "category": "networking",
+   "tags": [
+    "smb",
+    "smb3",
+    "file-sharing",
+    "ntlm",
+    "kerberos"
+   ],
+   "description": "Client for SMB2 and SMB3 file shares over direct TCP, covering dialects 2.0.2 through 3.1.1 with signing and encryption enforced by default. Offers file, directory and share operations plus a command-line client.",
+   "repo": "https://github.com/SorinS/goose-smb",
+   "url": "https://github.com/SorinS/goose-smb",
+   "page": "https://safdafang.github.io/goose-index/p/sorins-goose-smb/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.9.8",
+   "tag_count": 3,
+   "default_branch": "main",
+   "last_commit": "2026-12-03T13:09:11Z",
+   "created": "2026-11-18T23:36:39Z",
+   "stars": 0,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "smb",
+    "source": "github.com/SorinS/goose-smb",
+    "ref": "v0.9.8",
+    "pinned": true,
+    "commit": "e31c590bfbb6dc61fdc2445ea02dc2ca81942115",
+    "line": "import smb from \"github.com/SorinS/goose-smb@v0.9.8\";",
+    "modules": [
+     "smb.messages",
+     "smb.client"
+    ],
+    "subdir": null
+   }
+  },
+  {
    "id": "bhare1985-goose-io-tcpproxy",
    "name": "tcprouter",
    "kind": "package",
@@ -2344,6 +2506,66 @@
    }
   },
   {
+   "id": "sorins-goose-net",
+   "name": "goose-net",
+   "kind": "binding",
+   "category": "networking",
+   "tags": [
+    "sockets",
+    "tcp",
+    "udp",
+    "ip-address",
+    "winsock"
+   ],
+   "description": "Socket and IP address library for Goose covering TCP and UDP connections, listeners, Unix-domain sockets, polling, system resolver lookups, prefix matching and IDNA Punycode host names. Connections use blocking sockets with timeouts on every call.",
+   "repo": "https://github.com/SorinS/goose-net",
+   "url": "https://github.com/SorinS/goose-net",
+   "page": "https://safdafang.github.io/goose-index/p/sorins-goose-net/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.9.8",
+   "tag_count": 4,
+   "default_branch": "main",
+   "last_commit": "2026-12-03T13:09:10Z",
+   "created": "2026-11-15T20:27:50Z",
+   "stars": 0,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": [
+      "ws2_32"
+     ]
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "net",
+    "source": "github.com/SorinS/goose-net",
+    "ref": "v0.9.8",
+    "pinned": true,
+    "commit": "cff3f3f5de78f7871cfa4549d5c251a302783081",
+    "line": "import net from \"github.com/SorinS/goose-net@v0.9.8\";",
+    "modules": [
+     "net.ip",
+     "net.idna"
+    ],
+    "subdir": null
+   }
+  },
+  {
    "id": "sorins-bigmongoose",
    "name": "bigmongoose",
    "kind": "package",
@@ -2414,6 +2636,61 @@
     "pinned": true,
     "commit": "5fa62c6577d1df4854e15cdd74c11fedf1a4b251",
     "line": "import bignum from \"github.com/SorinS/bigmongoose@v0.9.5\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
+   "id": "sorins-goose-entropy",
+   "name": "entropy",
+   "kind": "package",
+   "category": "crypto-and-security",
+   "tags": [
+    "csprng",
+    "random",
+    "getentropy",
+    "secrets",
+    "os-random"
+   ],
+   "description": "Fills buffers with unpredictable bytes taken from the host OS, meant for keys, nonces and tokens. Swapping the import for a deterministic stand-in or a hardware generator is supported by design.",
+   "repo": "https://github.com/SorinS/goose-entropy",
+   "url": "https://github.com/SorinS/goose-entropy",
+   "page": "https://safdafang.github.io/goose-index/p/sorins-goose-entropy/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.9.5",
+   "tag_count": 2,
+   "default_branch": "main",
+   "last_commit": "2026-11-28T23:53:36Z",
+   "created": "2026-11-17T08:57:14Z",
+   "stars": 0,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "entropy",
+    "source": "github.com/SorinS/goose-entropy",
+    "ref": "v0.9.5",
+    "pinned": true,
+    "commit": "d68a82a39f8451abd1417ba7fa1d52bd27e71284",
+    "line": "import entropy from \"github.com/SorinS/goose-entropy@v0.9.5\";",
     "modules": [],
     "subdir": null
    }
@@ -2720,6 +2997,108 @@
    }
   },
   {
+   "id": "sorins-goose-krb5",
+   "name": "goose-krb5",
+   "kind": "package",
+   "category": "crypto-and-security",
+   "tags": [
+    "kerberos",
+    "gssapi",
+    "spnego",
+    "pkinit",
+    "keytab"
+   ],
+   "description": "Kerberos V5 client and service library with GSS-API, SPNEGO and HTTP Negotiate, reading and writing MIT keytab and credential cache files. Includes FAST armor, SPAKE and PKINIT pre-authentication, and PAC parsing.",
+   "repo": "https://github.com/SorinS/goose-krb5",
+   "url": "https://github.com/SorinS/goose-krb5",
+   "page": "https://safdafang.github.io/goose-index/p/sorins-goose-krb5/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.9.8",
+   "tag_count": 3,
+   "default_branch": "main",
+   "last_commit": "2026-12-03T13:09:11Z",
+   "created": "2026-11-18T23:33:47Z",
+   "stars": 0,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "krb5",
+    "source": "github.com/SorinS/goose-krb5",
+    "ref": "v0.9.8",
+    "pinned": true,
+    "commit": "ec60a446460b427b4abb0639be59d0779c3dbba2",
+    "line": "import krb5 from \"github.com/SorinS/goose-krb5@v0.9.8\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
+   "id": "sorins-goose-ntlm",
+   "name": "goose-ntlm",
+   "kind": "package",
+   "category": "crypto-and-security",
+   "tags": [
+    "ntlm",
+    "authentication",
+    "spnego",
+    "ntlmv2",
+    "sasl"
+   ],
+   "description": "NTLMv2 authentication in Goose, covering both initiator and acceptor sides, session signing and sealing, and NTLM carried over HTTP and SASL. It refuses NTLMv1 and LM responses outright.",
+   "repo": "https://github.com/SorinS/goose-ntlm",
+   "url": "https://github.com/SorinS/goose-ntlm",
+   "page": "https://safdafang.github.io/goose-index/p/sorins-goose-ntlm/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.9.8",
+   "tag_count": 4,
+   "default_branch": "main",
+   "last_commit": "2026-12-03T13:09:11Z",
+   "created": "2026-11-15T20:26:45Z",
+   "stars": 0,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "ntlm",
+    "source": "github.com/SorinS/goose-ntlm",
+    "ref": "v0.9.8",
+    "pinned": true,
+    "commit": "831712f5544033f28c885ccca9e91804f15726dd",
+    "line": "import ntlm from \"github.com/SorinS/goose-ntlm@v0.9.8\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
    "id": "clintecker-goose-sha256",
    "name": "goose-sha256",
    "kind": "package",
@@ -2788,6 +3167,63 @@
     "commit": "e7e811f98d9a7aa902409ca6ea48956461610c39",
     "line": "import sha256 from \"github.com/clintecker/goose-sha256@v1\";",
     "modules": [],
+    "subdir": null
+   }
+  },
+  {
+   "id": "sorins-goose-sspi",
+   "name": "goose-sspi",
+   "kind": "package",
+   "category": "crypto-and-security",
+   "tags": [
+    "windows",
+    "sspi",
+    "schannel",
+    "tls",
+    "negotiate",
+    "kerberos"
+   ],
+   "description": "Binds Windows' SSPI and Schannel with extern blocks and no C, giving credentials, security contexts, sign and seal, a Schannel TLS client and HTTP Negotiate authentication. Other platforms get a status instead of a crash.",
+   "repo": "https://github.com/SorinS/goose-sspi",
+   "url": "https://github.com/SorinS/goose-sspi",
+   "page": "https://safdafang.github.io/goose-index/p/sorins-goose-sspi/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.9.8",
+   "tag_count": 4,
+   "default_branch": "main",
+   "last_commit": "2026-12-03T13:09:12Z",
+   "created": "2026-11-16T17:26:47Z",
+   "stars": 0,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [
+    "windows"
+   ],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "sspi",
+    "source": "github.com/SorinS/goose-sspi",
+    "ref": "v0.9.8",
+    "pinned": true,
+    "commit": "3b473d799c0c165dff44b480e0ae0240e4f0959c",
+    "line": "import sspi from \"github.com/SorinS/goose-sspi@v0.9.8\";",
+    "modules": [
+     "sspi.schannel",
+     "sspi.negotiate"
+    ],
     "subdir": null
    }
   },
@@ -3697,6 +4133,62 @@
    }
   },
   {
+   "id": "levkoldas-goossql",
+   "name": "goossql",
+   "kind": "package",
+   "category": "databases",
+   "tags": [
+    "sql",
+    "embedded-database",
+    "c-sdk",
+    "arrow",
+    "sqlite-like"
+   ],
+   "description": "An embedded SQL engine that runs inside the host application with no server process, offering prepared statements, transactions, host functions and Arrow batch export through a C SDK. Durable native storage is not yet qualified.",
+   "repo": "https://github.com/levkoldas/goossql",
+   "url": "https://github.com/levkoldas/goossql",
+   "page": "https://safdafang.github.io/goose-index/p/levkoldas-goossql/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-12-04T17:44:23Z",
+   "created": "2026-12-04T17:05:57Z",
+   "stars": 0,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [
+    "linux",
+    "macos"
+   ],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": [
+     "python3"
+    ]
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "goossql",
+    "source": "github.com/levkoldas/goossql",
+    "ref": "main",
+    "pinned": false,
+    "commit": null,
+    "line": "import goossql from \"github.com/levkoldas/goossql@main\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
    "id": "josephheinz-goose-postgres",
    "name": "goose-postgres",
    "kind": "binding",
@@ -4226,6 +4718,58 @@
     "pinned": true,
     "commit": "6f0c17ac4ceeca930cc7cd9c6b5d9293c8b09f50",
     "line": "import compress from \"github.com/kaitk/goose-compress@v0.1.4\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
+   "id": "sorins-goose-compress",
+   "name": "goose-compress",
+   "kind": "package",
+   "category": "compression-and-archives",
+   "tags": [
+    "deflate",
+    "gzip",
+    "xz",
+    "zip",
+    "tar",
+    "bzip2"
+   ],
+   "description": "Pure-Goose compression formats and archives covering DEFLATE, gzip, zlib, LZW, bzip2, xz and zip, plus tar, all working on caller-owned buffers with bounded memory and decompression limits.",
+   "repo": "https://github.com/SorinS/goose-compress",
+   "url": "https://github.com/SorinS/goose-compress",
+   "page": "https://safdafang.github.io/goose-index/p/sorins-goose-compress/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.9.8",
+   "tag_count": 4,
+   "default_branch": "main",
+   "last_commit": "2026-12-03T13:09:10Z",
+   "created": "2026-10-31T11:59:12Z",
+   "stars": 0,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "compress",
+    "source": "github.com/SorinS/goose-compress",
+    "ref": "v0.9.8",
+    "pinned": true,
+    "commit": "05395b5d123b16eec5be10d95e7988a5d74ed364",
+    "line": "import compress from \"github.com/SorinS/goose-compress@v0.9.8\";",
     "modules": [],
     "subdir": null
    }
@@ -5664,6 +6208,57 @@
     "pinned": true,
     "commit": "4cbac4924c9b3ea70c8895ba22eb9ca69e365146",
     "line": "import layout from \"github.com/clintecker/goose-layout@v1\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
+   "id": "sorins-goose-mime",
+   "name": "goose-mime",
+   "kind": "package",
+   "category": "encoding-and-serialization",
+   "tags": [
+    "mime",
+    "multipart",
+    "quoted-printable",
+    "media-types",
+    "rfc2047"
+   ],
+   "description": "Parses media types, decodes and encodes RFC 2047 words, and handles quoted-printable and header sections. Its multipart module reads bodies incrementally without performing any I/O itself, mirroring Go's behaviour.",
+   "repo": "https://github.com/SorinS/goose-mime",
+   "url": "https://github.com/SorinS/goose-mime",
+   "page": "https://safdafang.github.io/goose-index/p/sorins-goose-mime/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.9.8",
+   "tag_count": 4,
+   "default_branch": "main",
+   "last_commit": "2026-12-03T13:09:11Z",
+   "created": "2026-10-31T11:58:56Z",
+   "stars": 0,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "mime",
+    "source": "github.com/SorinS/goose-mime",
+    "ref": "v0.9.8",
+    "pinned": true,
+    "commit": "0147997555676e63337914adc72ad817579dce07",
+    "line": "import mime from \"github.com/SorinS/goose-mime@v0.9.8\";",
     "modules": [],
     "subdir": null
    }
@@ -7710,6 +8305,57 @@
    }
   },
   {
+   "id": "sorins-goose-regex",
+   "name": "goose-regex",
+   "kind": "package",
+   "category": "text-and-templates",
+   "tags": [
+    "regex",
+    "assertions",
+    "word-boundary",
+    "dfa",
+    "literal-search"
+   ],
+   "description": "A regular expression package that extends the standard library regex module with line and text anchors, word boundaries and the multiline flag, plus faster literal searches. It keeps the standard API so a program can switch by changing one import.",
+   "repo": "https://github.com/SorinS/goose-regex",
+   "url": "https://github.com/SorinS/goose-regex",
+   "page": "https://safdafang.github.io/goose-index/p/sorins-goose-regex/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.9.8",
+   "tag_count": 2,
+   "default_branch": "main",
+   "last_commit": "2026-12-03T13:09:12Z",
+   "created": "2026-11-28T13:43:43Z",
+   "stars": 0,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "regex",
+    "source": "github.com/SorinS/goose-regex",
+    "ref": "v0.9.8",
+    "pinned": true,
+    "commit": "9a1ccaafe9b96edff6f30d85f6f8fb763c78b1de",
+    "line": "import regex from \"github.com/SorinS/goose-regex@v0.9.8\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
    "id": "carabistouflette-goose-semver",
    "name": "goose-semver",
    "kind": "package",
@@ -8152,6 +8798,62 @@
     "pinned": true,
     "commit": "00735914337fee969d3afa4ac204771121d5f5d2",
     "line": "import goostr from \"github.com/sstadick/goose-bstr@v0.4.0\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
+   "id": "rx-bob-quill",
+   "name": "quill",
+   "kind": "package",
+   "category": "text-and-templates",
+   "tags": [
+    "logger",
+    "logging",
+    "structured-logging",
+    "rotating-file",
+    "async"
+   ],
+   "description": "A structured logger that writes one complete line per call, with pretty, logfmt and JSON output, typed struct fields, scoped child contexts and a rotating file sink with an optional bounded async queue.",
+   "repo": "https://github.com/rx-bob/quill",
+   "url": "https://github.com/rx-bob/quill",
+   "page": "https://safdafang.github.io/goose-index/p/rx-bob-quill/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-12-05T15:30:25Z",
+   "created": "2026-12-05T13:40:46Z",
+   "stars": 0,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [
+    "linux",
+    "macos"
+   ],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [
+      "libpthread-stubs0-dev"
+     ],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "quill",
+    "source": "github.com/rx-bob/quill",
+    "ref": "main",
+    "pinned": false,
+    "commit": null,
+    "line": "import quill from \"github.com/rx-bob/quill@main\";",
     "modules": [],
     "subdir": null
    }
@@ -9016,6 +9718,60 @@
    }
   },
   {
+   "id": "zhengsy-goose-tensor",
+   "name": "goose-tensor",
+   "kind": "package",
+   "category": "math-and-science",
+   "tags": [
+    "tensor",
+    "ndarray",
+    "views",
+    "strides",
+    "matmul",
+    "numpy-crossvalidation"
+   ],
+   "description": "Strided N-dimensional tensor views over caller-owned buffers, with destination-passing operators that never allocate, plus an optional thread pool for matrix products. Results are cross-checked against NumPy.",
+   "repo": "https://github.com/ZHENGSY/goose-tensor",
+   "url": "https://github.com/ZHENGSY/goose-tensor",
+   "page": "https://safdafang.github.io/goose-index/p/zhengsy-goose-tensor/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.7.0",
+   "tag_count": 9,
+   "default_branch": "main",
+   "last_commit": "2026-12-07T05:42:06Z",
+   "created": "2026-12-04T12:21:32Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "tensor",
+    "source": "github.com/ZHENGSY/goose-tensor",
+    "ref": "v0.7.0",
+    "pinned": true,
+    "commit": "cf21816e0a9f3a3bb5c8fb71491fff46dec760f5",
+    "line": "import tensor from \"github.com/ZHENGSY/goose-tensor@v0.7.0\";",
+    "modules": [
+     "tensor.mt"
+    ],
+    "subdir": null
+   }
+  },
+  {
    "id": "elcharitas-goose-bio",
    "name": "goose_bio",
    "kind": "package",
@@ -9169,6 +9925,67 @@
     "line": "import terence from \"github.com/Nurysso/terence@main\";",
     "modules": [],
     "subdir": null
+   }
+  },
+  {
+   "id": "kimleno1-project-boom",
+   "name": "project-boom",
+   "kind": "binding",
+   "category": "math-and-science",
+   "tags": [
+    "tensor",
+    "autograd",
+    "neural-network",
+    "machine-learning",
+    "c-binding",
+    "f32"
+   ],
+   "description": "An AI stack for Goose split into small libraries: f32 tensor kernels, reverse-mode autograd, dense layers with activations, dataset batching and SGD/momentum/Adam, with the data path kept in C behind validated u64 handles.",
+   "repo": "https://github.com/KimLeno1/project-boom",
+   "url": "https://github.com/KimLeno1/project-boom",
+   "page": "https://safdafang.github.io/goose-index/p/kimleno1-project-boom/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-12-02T21:38:22Z",
+   "created": "2026-12-02T21:45:27Z",
+   "stars": 0,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [
+    "linux"
+   ],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": [
+     "ninja"
+    ]
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "goose_tensor",
+    "source": "github.com/KimLeno1/project-boom",
+    "ref": "main",
+    "pinned": false,
+    "commit": null,
+    "line": null,
+    "modules": [
+     "goose_grad",
+     "goose_neural",
+     "goose_data",
+     "goose_train"
+    ],
+    "subdir": "libraries/goose-tensor"
    }
   },
   {
@@ -11775,6 +12592,63 @@
    }
   },
   {
+   "id": "sorins-goose-service",
+   "name": "goose-service",
+   "kind": "package",
+   "category": "os-and-system",
+   "tags": [
+    "service",
+    "systemd",
+    "launchd",
+    "windows-service",
+    "daemon"
+   ],
+   "description": "Runs a Goose program as a Windows service, systemd unit or launchd agent behind one API, and installs, starts and stops it from the same binary. A small C layer talks to the platform service manager.",
+   "repo": "https://github.com/SorinS/goose-service",
+   "url": "https://github.com/SorinS/goose-service",
+   "page": "https://safdafang.github.io/goose-index/p/sorins-goose-service/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.9.8",
+   "tag_count": 4,
+   "default_branch": "main",
+   "last_commit": "2026-12-03T13:09:12Z",
+   "created": "2026-11-16T07:12:14Z",
+   "stars": 0,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": [
+      "advapi32"
+     ]
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "service",
+    "source": "github.com/SorinS/goose-service",
+    "ref": "v0.9.8",
+    "pinned": true,
+    "commit": "ae16110f949643855ee81d653a6fd3599b347bad",
+    "line": "import service from \"github.com/SorinS/goose-service@v0.9.8\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
    "id": "carabistouflette-goose-task",
    "name": "goose-task",
    "kind": "package",
@@ -12442,6 +13316,72 @@
    }
   },
   {
+   "id": "sorins-goose-os",
+   "name": "goose-os",
+   "kind": "binding",
+   "category": "os-and-system",
+   "tags": [
+    "os-interface",
+    "posix",
+    "win32",
+    "process",
+    "registry",
+    "terminal"
+   ],
+   "description": "Operating-system calls for Goose across Windows, Linux and macOS: host and user info, file stat and descriptors, processes, and terminals, with a C layer over POSIX and Win32 APIs.",
+   "repo": "https://github.com/SorinS/goose-os",
+   "url": "https://github.com/SorinS/goose-os",
+   "page": "https://safdafang.github.io/goose-index/p/sorins-goose-os/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.9.8",
+   "tag_count": 4,
+   "default_branch": "main",
+   "last_commit": "2026-12-03T13:09:11Z",
+   "created": "2026-11-16T17:32:05Z",
+   "stars": 0,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": [
+      "advapi32",
+      "netapi32",
+      "wtsapi32"
+     ]
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "sys",
+    "source": "github.com/SorinS/goose-os",
+    "ref": "v0.9.8",
+    "pinned": true,
+    "commit": "9e5d36492e1582253eba173d814db50d1eab2852",
+    "line": "import sys from \"github.com/SorinS/goose-os@v0.9.8\";",
+    "modules": [
+     "sys.registry",
+     "sys.windows",
+     "sys.unix",
+     "sys.term",
+     "sys.process"
+    ],
+    "subdir": null
+   }
+  },
+  {
    "id": "rekanalar-goose-process",
    "name": "goose-process",
    "kind": "binding",
@@ -12925,6 +13865,57 @@
    },
    "requires": [],
    "import": null
+  },
+  {
+   "id": "zhengsy-goose-llm",
+   "name": "goose-llm",
+   "kind": "package",
+   "category": "language-extensions",
+   "tags": [
+    "inference",
+    "transformer",
+    "tensor",
+    "c-abi",
+    "simd"
+   ],
+   "description": "A f32 tensor layer for transformer forward passes, with fused norms, softmax and SwiGLU gate kernels, GGUF-layout projections and a C ABI for zero-copy host calls.",
+   "repo": "https://github.com/ZHENGSY/goose-llm",
+   "url": "https://github.com/ZHENGSY/goose-llm",
+   "page": "https://safdafang.github.io/goose-index/p/zhengsy-goose-llm/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.2.0",
+   "tag_count": 2,
+   "default_branch": "main",
+   "last_commit": "2026-12-04T12:53:01Z",
+   "created": "2026-12-04T12:43:17Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "nn",
+    "source": "github.com/ZHENGSY/goose-llm",
+    "ref": "v0.2.0",
+    "pinned": true,
+    "commit": "dbcad266b05738e1477f0ece1994cccee3a5fa36",
+    "line": "import nn from \"github.com/ZHENGSY/goose-llm@v0.2.0\";",
+    "modules": [],
+    "subdir": null
+   }
   },
   {
    "id": "sstadick-goosimd",
@@ -14544,6 +15535,50 @@
    "import": null
   },
   {
+   "id": "sorins-homebrew-goose",
+   "name": "homebrew-goose",
+   "kind": "tool",
+   "category": "package-management",
+   "tags": [
+    "homebrew",
+    "tap",
+    "installer",
+    "package-manager"
+   ],
+   "description": "Homebrew tap that installs the Goose compiler from its release archives, with the builtin gfx, physics, audio and ui packages compiled into the binary, verified against the release checksums.",
+   "repo": "https://github.com/SorinS/homebrew-goose",
+   "url": "https://github.com/SorinS/homebrew-goose",
+   "page": "https://safdafang.github.io/goose-index/p/sorins-homebrew-goose/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-12-06T16:13:37Z",
+   "created": "2026-12-06T16:16:09Z",
+   "stars": 0,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [
+    "linux",
+    "macos"
+   ],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
    "id": "carabistouflette-honk",
    "name": "honk",
    "kind": "tool",
@@ -14984,6 +16019,62 @@
    }
   },
   {
+   "id": "rx-bob-saul-goose",
+   "name": "saul.goose",
+   "kind": "binding",
+   "category": "testing",
+   "tags": [
+    "verification",
+    "model-checking",
+    "cbmc",
+    "z3",
+    "conformance-testing"
+   ],
+   "description": "Verifier bridge that tests a Goose program's behavior against a state-machine specification, offering randomized trace replay, exhaustive state search and SMT-backed symbolic checking.",
+   "repo": "https://github.com/rx-bob/saul.goose",
+   "url": "https://github.com/rx-bob/saul.goose",
+   "page": "https://safdafang.github.io/goose-index/p/rx-bob-saul-goose/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-12-05T02:28:48Z",
+   "created": "2026-12-05T07:30:15Z",
+   "stars": 0,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [
+    "macos"
+   ],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": [
+     "python3",
+     "z3"
+    ]
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": {
+    "name": "saul",
+    "source": "github.com/rx-bob/saul.goose",
+    "ref": "main",
+    "pinned": false,
+    "commit": null,
+    "line": "import saul from \"github.com/rx-bob/saul.goose@main\";",
+    "modules": [],
+    "subdir": null
+   }
+  },
+  {
    "id": "rx-bob-goosetest",
    "name": "goosetest",
    "kind": "tool",
@@ -15260,6 +16351,52 @@
      "ran_at": "2026-12-07T14:16:13Z"
     }
    },
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "sorins-goose-crypto-verif",
+   "name": "goose-crypto-verif",
+   "kind": "tool",
+   "category": "code-quality",
+   "tags": [
+    "formal-verification",
+    "saw",
+    "cryptol",
+    "mlkem",
+    "chacha20"
+   ],
+   "description": "Formal verification harnesses that export goose-crypto functions and prove their generated C equal to Cryptol specifications of ML-KEM, SHA-256, ChaCha20 and Poly1305 using SAW.",
+   "repo": "https://github.com/SorinS/goose-crypto-verif",
+   "url": "https://github.com/SorinS/goose-crypto-verif",
+   "page": "https://safdafang.github.io/goose-index/p/sorins-goose-crypto-verif/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-12-05T13:46:37Z",
+   "created": "2026-12-03T07:58:13Z",
+   "stars": 0,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": [
+     "cryptol",
+     "llvm",
+     "saw"
+    ]
+   },
+   "upstream_fork": null,
+   "compat": null,
    "requires": [],
    "import": null
   },
@@ -18384,6 +19521,48 @@
    "import": null
   },
   {
+   "id": "zhengsy-aiingoose",
+   "name": "AIinGoose",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "llm",
+    "inference",
+    "gguf",
+    "tensor",
+    "transformer"
+   ],
+   "description": "An LLM inference engine with a tensor library, a transformer engine, a tokenizer, a GGUF checkpoint loader for Qwen2 models, and a text CLI plus terminal chat screen.",
+   "repo": "https://github.com/ZHENGSY/AIinGoose",
+   "url": "https://github.com/ZHENGSY/AIinGoose",
+   "page": "https://safdafang.github.io/goose-index/p/zhengsy-aiingoose/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-12-03T13:05:16Z",
+   "created": "2026-12-01T13:33:10Z",
+   "stars": 0,
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": true,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
    "id": "loclv-agent-ls",
    "name": "al",
    "kind": "app",
@@ -19140,6 +20319,47 @@
      "ran_at": "2026-12-07T14:13:33Z"
     }
    },
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "rhemab-comicazi-aliens",
+   "name": "comicazi_aliens",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "tower-defense",
+    "game",
+    "shaders",
+    "space"
+   ],
+   "description": "A tower defense game set in space where missile and sniper turrets fire at waves of enemies, with custom shaders for projectiles, blasts and range rings and an embedded UI font.",
+   "repo": "https://github.com/rhemab/comicazi_aliens",
+   "url": "https://github.com/rhemab/comicazi_aliens",
+   "page": "https://safdafang.github.io/goose-index/p/rhemab-comicazi-aliens/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-12-07T20:45:18Z",
+   "created": "2026-12-04T07:06:48Z",
+   "stars": 0,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
    "requires": [],
    "import": null
   },
@@ -21404,6 +22624,49 @@
    "import": null
   },
   {
+   "id": "markxyang-goosediary",
+   "name": "goosediary",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "diary",
+    "sqlite",
+    "fts5",
+    "gtk4",
+    "cli",
+    "personal-data"
+   ],
+   "description": "A personal diary CLI and GTK4 desktop app with full-text search over an embedded SQLite database, picture and video attachments stored by content hash, and an optional self-hosted sync server.",
+   "repo": "https://github.com/MarkXYang/goosediary",
+   "url": "https://github.com/MarkXYang/goosediary",
+   "page": "https://safdafang.github.io/goose-index/p/markxyang-goosediary/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-12-07T03:21:00Z",
+   "created": "2026-12-06T20:39:56Z",
+   "stars": 0,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
    "id": "endorpheen-gooseinfer",
    "name": "GooseInfer",
    "kind": "app",
@@ -21528,6 +22791,53 @@
      "ran_at": "2026-12-07T14:16:12Z"
     }
    },
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "xs-and-10s-gooserver",
+   "name": "gooserver",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "http-server",
+    "tls",
+    "datastar",
+    "plod",
+    "counter-app"
+   ],
+   "description": "A bounded application server for a Datastar counter app, with a generated route contract, exact Host and Origin checks, TLS 1.3 termination and a private Unix backend.",
+   "repo": "https://github.com/Xs-and-10s/gooserver",
+   "url": "https://github.com/Xs-and-10s/gooserver",
+   "page": "https://safdafang.github.io/goose-index/p/xs-and-10s-gooserver/",
+   "available": true,
+   "archived": false,
+   "latest_tag": "v0.1.0-alpha.1",
+   "tag_count": 1,
+   "default_branch": "main",
+   "last_commit": "2026-12-07T17:21:07Z",
+   "created": "2026-12-07T17:07:49Z",
+   "stars": 0,
+   "license": "MIT",
+   "license_source": "github",
+   "platforms": [
+    "macos"
+   ],
+   "native": {
+    "c": true,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": [
+     "pkg-config",
+     "python3"
+    ]
+   },
+   "upstream_fork": null,
+   "compat": null,
    "requires": [],
    "import": null
   },
@@ -23986,6 +25296,51 @@
    "import": null
   },
   {
+   "id": "larsbx-spruce-goose",
+   "name": "spruce-goose",
+   "kind": "app",
+   "category": "applications",
+   "tags": [
+    "worker-pool",
+    "supervisor",
+    "model-checking",
+    "quint",
+    "model-based-testing"
+   ],
+   "description": "A supervised worker pool whose supervisor logic is checked against a Quint specification, with replay of model-generated event sequences and live runs with injected worker crashes.",
+   "repo": "https://github.com/larsbx/spruce-goose",
+   "url": "https://github.com/larsbx/spruce-goose",
+   "page": "https://safdafang.github.io/goose-index/p/larsbx-spruce-goose/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-12-07T22:48:28Z",
+   "created": "2026-12-05T00:43:30Z",
+   "stars": 0,
+   "license": "none",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": [
+     "node",
+     "python3"
+    ]
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
    "id": "mewhhaha-squid-lang",
    "name": "squid-lang",
    "kind": "app",
@@ -24003,10 +25358,10 @@
    "page": "https://safdafang.github.io/goose-index/p/mewhhaha-squid-lang/",
    "available": true,
    "archived": false,
-   "latest_tag": "v0.9.0",
-   "tag_count": 12,
+   "latest_tag": "v0.10.0",
+   "tag_count": 13,
    "default_branch": "main",
-   "last_commit": "2026-12-07T18:47:29Z",
+   "last_commit": "2026-12-07T23:51:11Z",
    "created": "2026-09-24T17:55:57Z",
    "stars": 0,
    "license": "MIT",
@@ -25288,6 +26643,46 @@
    "created": "2026-12-01T06:20:11Z",
    "stars": 0,
    "license": "none",
+   "license_source": "github",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "mainos1-aoc-2026-goose-programming-language",
+   "name": "AOC_2026-goose-programming-language",
+   "kind": "learning-resource",
+   "category": "learning",
+   "tags": [
+    "advent-of-code",
+    "solutions",
+    "examples"
+   ],
+   "description": "Advent of Code 2026 solutions in Goose, one program per day, reading puzzle input from a file given on the command line and printing both parts.",
+   "repo": "https://github.com/mainos1/AOC_2026-goose-programming-language",
+   "url": "https://github.com/mainos1/AOC_2026-goose-programming-language",
+   "page": "https://safdafang.github.io/goose-index/p/mainos1-aoc-2026-goose-programming-language/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-12-06T15:11:36Z",
+   "created": "2026-12-01T13:24:59Z",
+   "stars": 0,
+   "license": "MIT",
    "license_source": "github",
    "platforms": [],
    "native": {
