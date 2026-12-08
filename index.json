@@ -2,12 +2,12 @@
  "$schema": "https://safdafang.github.io/goose-index/schema/index.schema.json",
  "format": "goose-index",
  "version": 1,
- "generated_at": "2026-12-07T23:52:45Z",
- "meta_fetched_at": "2026-12-07T23:52:45Z",
+ "generated_at": "2026-12-08T16:47:14Z",
+ "meta_fetched_at": "2026-12-08T16:47:14Z",
  "compat": {
   "goose": "v2026.5",
-  "ran_at": "2026-12-07T14:35:43Z",
-  "run_url": "https://github.com/safdafang/goose-index/actions/runs/47839006935"
+  "ran_at": "2026-12-07T23:55:15Z",
+  "run_url": "https://github.com/safdafang/goose-index/actions/runs/47948413472"
  },
  "site": "https://safdafang.github.io/goose-index/",
  "source": "https://github.com/safdafang/goose-index",
@@ -750,8 +750,54 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
-   "requires": [],
+   "compat": {
+    "linux": {
+     "status": "fail",
+     "ref": "v0.9.5",
+     "stage": "check",
+     "detail": "github.com/SorinS/bigmongoose/v0.9.5/dsa.goose:23: error: cannot find the module entropy, looked for",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:54:10Z"
+    },
+    "macos": {
+     "status": "fail",
+     "ref": "v0.9.5",
+     "stage": "check",
+     "detail": "github.com/SorinS/bigmongoose/v0.9.5/dsa.goose:23: error: cannot find the module entropy, looked for",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:53:13Z"
+    },
+    "windows": {
+     "status": "fail",
+     "ref": "v0.9.5",
+     "stage": "check",
+     "detail": "github.com/SorinS/bigmongoose/v0.9.5/dsa.goose:23: error: cannot find the module entropy, looked for",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:52:49Z"
+    }
+   },
+   "requires": [
+    {
+     "name": "asn1",
+     "source": "SorinS/asn1goose@v0.9.5"
+    },
+    {
+     "name": "bignum",
+     "source": "SorinS/bigmongoose@v0.9.5"
+    },
+    {
+     "name": "net",
+     "source": "SorinS/netgoose@v0.9.5"
+    },
+    {
+     "name": "tls",
+     "source": "SorinS/tlsgoose@v0.9.5"
+    },
+    {
+     "name": "x509",
+     "source": "SorinS/x509goose@v0.9.5"
+    }
+   ],
    "import": {
     "name": "quic",
     "source": "github.com/SorinS/goose-quic",
@@ -802,8 +848,43 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
-   "requires": [],
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.9.8",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:54:11Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.9.8",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:53:14Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.9.8",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:52:51Z"
+    }
+   },
+   "requires": [
+    {
+     "name": "crypto",
+     "source": "SorinS/goose-crypto@v0.9.8"
+    },
+    {
+     "name": "net",
+     "source": "SorinS/netgoose@v0.9.8"
+    },
+    {
+     "name": "ntlm",
+     "source": "SorinS/ntlmgoose@v0.9.8"
+    }
+   ],
    "import": {
     "name": "radius",
     "source": "github.com/SorinS/goose-radius",
@@ -1234,7 +1315,7 @@
    "latest_tag": "v1.6708.1652",
    "tag_count": 199,
    "default_branch": "master",
-   "last_commit": "2026-12-07T23:47:55Z",
+   "last_commit": "2026-12-08T16:13:31Z",
    "created": "2017-02-23T04:52:07Z",
    "stars": 53,
    "license": "MIT",
@@ -1251,7 +1332,26 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "the Goose code is split across per-folder modules (A/A.goose, B/B.goose, ...) with no single root entry point to build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:51:26Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "the Goose code is split across per-folder modules (A/A.goose, B/B.goose, ...) with no single root entry point to build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:50:24Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "the Goose code is split across per-folder modules (A/A.goose, B/B.goose, ...) with no single root entry point to build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:50:00Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "A",
@@ -1918,7 +2018,7 @@
    "latest_tag": null,
    "tag_count": 0,
    "default_branch": "main",
-   "last_commit": "2026-12-07T23:05:11Z",
+   "last_commit": "2026-12-08T16:28:20Z",
    "created": "2026-11-01T17:27:51Z",
    "stars": 1,
    "license": "Apache-2.0",
@@ -1938,7 +2038,32 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "fail",
+     "ref": "main",
+     "stage": "check",
+     "detail": "probe.goose:1: error: cannot fetch the package silly from github.com/rx-bob/silly@main:",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:51:07Z"
+    },
+    "macos": {
+     "status": "fail",
+     "ref": "main",
+     "stage": "check",
+     "detail": "probe.goose:1: error: cannot fetch the package silly from github.com/rx-bob/silly@main:",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:50:22Z"
+    },
+    "windows": {
+     "status": "fail",
+     "ref": "main",
+     "stage": "check",
+     "detail": "probe.goose:1: error: cannot fetch the package silly from github.com/rx-bob/silly@main:",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:50:04Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "silly",
@@ -1989,8 +2114,55 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
-   "requires": [],
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.9.8",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:55:07Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.9.8",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:53:10Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.9.8",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:52:55Z"
+    }
+   },
+   "requires": [
+    {
+     "name": "crypto",
+     "source": "SorinS/goose-crypto@v0.9.8"
+    },
+    {
+     "name": "krb5",
+     "source": "SorinS/krb5goose@v0.9.8"
+    },
+    {
+     "name": "ldap",
+     "source": "SorinS/ldapgoose@v0.9.8"
+    },
+    {
+     "name": "net",
+     "source": "SorinS/netgoose@v0.9.8"
+    },
+    {
+     "name": "ntlm",
+     "source": "SorinS/ntlmgoose@v0.9.8"
+    },
+    {
+     "name": "sys",
+     "source": "SorinS/osgoose@v0.9.8"
+    }
+   ],
    "import": {
     "name": "smb",
     "source": "github.com/SorinS/goose-smb",
@@ -2549,7 +2721,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.9.8",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:54:08Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.9.8",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:53:08Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.9.8",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:52:43Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "net",
@@ -2682,7 +2876,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.9.5",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:55:02Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.9.5",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:53:01Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.9.5",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:52:42Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "entropy",
@@ -3034,8 +3250,51 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
-   "requires": [],
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.9.8",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:54:08Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.9.8",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:53:07Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.9.8",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:52:42Z"
+    }
+   },
+   "requires": [
+    {
+     "name": "crypto",
+     "source": "SorinS/goose-crypto@v0.9.8"
+    },
+    {
+     "name": "ldap",
+     "source": "SorinS/ldapgoose@v0.9.8"
+    },
+    {
+     "name": "net",
+     "source": "SorinS/netgoose@v0.9.8"
+    },
+    {
+     "name": "ntlm",
+     "source": "SorinS/ntlmgoose@v0.9.8"
+    },
+    {
+     "name": "sys",
+     "source": "SorinS/osgoose@v0.9.8"
+    }
+   ],
    "import": {
     "name": "krb5",
     "source": "github.com/SorinS/goose-krb5",
@@ -3085,8 +3344,35 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
-   "requires": [],
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.9.8",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:55:04Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.9.8",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:53:03Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.9.8",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:52:46Z"
+    }
+   },
+   "requires": [
+    {
+     "name": "crypto",
+     "source": "SorinS/goose-crypto@v0.9.8"
+    }
+   ],
    "import": {
     "name": "ntlm",
     "source": "github.com/SorinS/goose-ntlm",
@@ -3211,8 +3497,35 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
-   "requires": [],
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.9.8",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:54:12Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.9.8",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:53:15Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.9.8",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:52:52Z"
+    }
+   },
+   "requires": [
+    {
+     "name": "net",
+     "source": "SorinS/netgoose@v0.9.8"
+    }
+   ],
    "import": {
     "name": "sspi",
     "source": "github.com/SorinS/goose-sspi",
@@ -3846,7 +4159,7 @@
    "latest_tag": "v0.1.0",
    "tag_count": 1,
    "default_branch": "main",
-   "last_commit": "2026-11-29T10:47:36Z",
+   "last_commit": "2026-12-08T10:53:38Z",
    "created": "2026-11-12T18:37:01Z",
    "stars": 0,
    "license": "other",
@@ -4175,7 +4488,32 @@
     ]
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "fail",
+     "ref": "main",
+     "stage": "check",
+     "detail": "probe.goose:1: error: the package goossql at github.com/levkoldas/goossql/main/ has no goossql.goose",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:55:00Z"
+    },
+    "macos": {
+     "status": "fail",
+     "ref": "main",
+     "stage": "check",
+     "detail": "probe.goose:1: error: the package goossql at github.com/levkoldas/goossql/main/ has no goossql.goose",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:52:56Z"
+    },
+    "windows": {
+     "status": "fail",
+     "ref": "main",
+     "stage": "check",
+     "detail": "probe.goose:1: error: the package goossql at github.com/levkoldas/goossql/main/ has no goossql.goose",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:52:21Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "goossql",
@@ -4761,7 +5099,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.9.8",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:55:02Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.9.8",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:53:00Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.9.8",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:52:41Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "compress",
@@ -5240,7 +5600,7 @@
    "latest_tag": "v0.1.2",
    "tag_count": 3,
    "default_branch": "main",
-   "last_commit": "2026-11-29T10:47:33Z",
+   "last_commit": "2026-12-08T10:53:39Z",
    "created": "2026-11-12T16:37:41Z",
    "stars": 0,
    "license": "other",
@@ -5411,7 +5771,7 @@
    "latest_tag": "v0.1.0",
    "tag_count": 1,
    "default_branch": "main",
-   "last_commit": "2026-11-29T10:47:38Z",
+   "last_commit": "2026-12-08T10:53:36Z",
    "created": "2026-11-11T16:03:12Z",
    "stars": 0,
    "license": "MIT",
@@ -6250,8 +6610,35 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
-   "requires": [],
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.9.8",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:54:40Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.9.8",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:52:52Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.9.8",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:52:46Z"
+    }
+   },
+   "requires": [
+    {
+     "name": "sys",
+     "source": "SorinS/osgoose@v0.9.8"
+    }
+   ],
    "import": {
     "name": "mime",
     "source": "github.com/SorinS/goose-mime",
@@ -6656,7 +7043,7 @@
    "latest_tag": "v0.4.0",
    "tag_count": 7,
    "default_branch": "main",
-   "last_commit": "2026-11-29T10:47:44Z",
+   "last_commit": "2026-12-08T10:59:11Z",
    "created": "2026-11-12T16:32:55Z",
    "stars": 0,
    "license": "other",
@@ -8342,7 +8729,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.9.8",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:54:40Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.9.8",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:52:53Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.9.8",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:52:47Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "regex",
@@ -8743,7 +9152,7 @@
    "latest_tag": "v0.4.0",
    "tag_count": 6,
    "default_branch": "main",
-   "last_commit": "2026-12-01T13:06:38Z",
+   "last_commit": "2026-12-08T10:53:30Z",
    "created": "2026-10-29T13:52:08Z",
    "stars": 0,
    "license": "MIT",
@@ -8845,7 +9254,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:54:35Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:52:50Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:52:42Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "quill",
@@ -9118,7 +9549,26 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "the package lives in a subdirectory, which Goose cannot import by URL yet",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:51:26Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "the package lives in a subdirectory, which Goose cannot import by URL yet",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:50:24Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "the package lives in a subdirectory, which Goose cannot import by URL yet",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:50:00Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "goadsl",
@@ -9756,7 +10206,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.7.0",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:54:42Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.7.0",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:52:54Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.7.0",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:52:49Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "tensor",
@@ -9970,7 +10442,26 @@
     ]
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "the package lives in a subdirectory, which Goose cannot import by URL yet",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:55:00Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "the package lives in a subdirectory, which Goose cannot import by URL yet",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:52:55Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "the package lives in a subdirectory, which Goose cannot import by URL yet",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:52:20Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "goose_tensor",
@@ -10381,10 +10872,10 @@
    "page": "https://safdafang.github.io/goose-index/p/nicodes-loon/",
    "available": true,
    "archived": false,
-   "latest_tag": "v0.1.0",
-   "tag_count": 2,
+   "latest_tag": "v0.2.0",
+   "tag_count": 3,
    "default_branch": "main",
-   "last_commit": "2026-12-07T05:49:57Z",
+   "last_commit": "2026-12-08T07:37:38Z",
    "created": "2026-12-01T06:44:37Z",
    "stars": 1,
    "license": "MIT",
@@ -10401,15 +10892,37 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:51:36Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:50:08Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:50:07Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "loon",
     "source": "github.com/nicodes/loon",
-    "ref": "v0.1.0",
+    "ref": "v0.2.0",
     "pinned": true,
-    "commit": "0025947fdb4739b7c85addff3b71a67b524972ea",
-    "line": "import loon from \"github.com/nicodes/loon@v0.1.0\";",
+    "commit": "8d4fbcdb7260f5e7ffe6948effcb8ec6a3817e17",
+    "line": "import loon from \"github.com/nicodes/loon@v0.2.0\";",
     "modules": [],
     "subdir": null
    }
@@ -10456,7 +10969,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.0.2",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:51:26Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.0.2",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:50:24Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.0.2",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:50:00Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "godot",
@@ -10582,7 +11117,29 @@
     ]
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:51:34Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:50:05Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:50:02Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "raven",
@@ -10776,7 +11333,7 @@
    "latest_tag": "v0.1.0",
    "tag_count": 1,
    "default_branch": "main",
-   "last_commit": "2026-11-29T10:47:43Z",
+   "last_commit": "2026-12-08T10:53:41Z",
    "created": "2026-11-11T20:34:35Z",
    "stars": 0,
    "license": "MIT",
@@ -10872,7 +11429,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:51:35Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:50:07Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:50:04Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "webgl",
@@ -10925,7 +11504,29 @@
     ]
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:51:05Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:50:19Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:50:01Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "webgpu",
@@ -11296,7 +11897,7 @@
    "latest_tag": null,
    "tag_count": 0,
    "default_branch": "main",
-   "last_commit": "2026-11-30T14:16:24Z",
+   "last_commit": "2026-12-08T07:47:47Z",
    "created": "2026-11-14T22:41:56Z",
    "stars": 0,
    "license": "none",
@@ -12635,7 +13236,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.9.8",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:55:04Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.9.8",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:53:05Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.9.8",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:52:48Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "service",
@@ -13069,7 +13692,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:51:37Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:50:12Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:50:15Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "goosemem",
@@ -13102,7 +13747,7 @@
    "latest_tag": "v0.3.0",
    "tag_count": 5,
    "default_branch": "main",
-   "last_commit": "2026-11-29T10:47:40Z",
+   "last_commit": "2026-12-08T10:53:34Z",
    "created": "2026-11-02T20:15:16Z",
    "stars": 0,
    "license": "MIT",
@@ -13181,7 +13826,7 @@
    "latest_tag": "v0.1.0",
    "tag_count": 1,
    "default_branch": "main",
-   "last_commit": "2026-11-29T10:47:41Z",
+   "last_commit": "2026-12-08T10:53:32Z",
    "created": "2026-10-31T11:05:14Z",
    "stars": 1,
    "license": "MIT",
@@ -13362,7 +14007,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.9.8",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:55:04Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.9.8",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:53:04Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.9.8",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:52:47Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "sys",
@@ -13904,7 +14571,32 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "fail",
+     "ref": "v0.2.0",
+     "stage": "check",
+     "detail": "probe.goose:1: error: the package nn at github.com/ZHENGSY/goose-llm/v0.2.0/ has no nn.goose",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:54:25Z"
+    },
+    "macos": {
+     "status": "fail",
+     "ref": "v0.2.0",
+     "stage": "check",
+     "detail": "probe.goose:1: error: the package nn at github.com/ZHENGSY/goose-llm/v0.2.0/ has no nn.goose",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:53:30Z"
+    },
+    "windows": {
+     "status": "fail",
+     "ref": "v0.2.0",
+     "stage": "check",
+     "detail": "probe.goose:1: error: the package nn at github.com/ZHENGSY/goose-llm/v0.2.0/ has no nn.goose",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:53:03Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "nn",
@@ -13937,7 +14629,7 @@
    "latest_tag": "v0.3.0",
    "tag_count": 4,
    "default_branch": "main",
-   "last_commit": "2026-11-29T10:47:45Z",
+   "last_commit": "2026-12-08T10:53:29Z",
    "created": "2026-10-29T20:19:43Z",
    "stars": 0,
    "license": "MIT",
@@ -14104,7 +14796,29 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:51:26Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:50:25Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.1.0",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:50:01Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "icu",
@@ -14427,10 +15141,10 @@
    "page": "https://safdafang.github.io/goose-index/p/sstadick-goose-bio/",
    "available": true,
    "archived": false,
-   "latest_tag": "v0.4.1",
-   "tag_count": 6,
+   "latest_tag": "v0.4.2",
+   "tag_count": 7,
    "default_branch": "main",
-   "last_commit": "2026-11-29T10:47:35Z",
+   "last_commit": "2026-12-08T10:53:25Z",
    "created": "2026-11-10T14:58:22Z",
    "stars": 0,
    "license": "other",
@@ -14474,10 +15188,10 @@
    "import": {
     "name": "bio",
     "source": "github.com/sstadick/goose-bio",
-    "ref": "v0.4.1",
+    "ref": "v0.4.2",
     "pinned": true,
-    "commit": "2ba5a65e3d5c840d69b15cbd9019478bdc379b64",
-    "line": "import bio from \"github.com/sstadick/goose-bio@v0.4.1\";",
+    "commit": "7e417e18044cee045c2cba1c2ec891392e3183bc",
+    "line": "import bio from \"github.com/sstadick/goose-bio@v0.4.2\";",
     "modules": [
      "iitree",
      "lapper",
@@ -15283,7 +15997,26 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "a tool written in Goose that wraps the compiler and C toolchain; it is driven by the goose CLI rather than imported",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:51:04Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "a tool written in Goose that wraps the compiler and C toolchain; it is driven by the goose CLI rather than imported",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:50:16Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "a tool written in Goose that wraps the compiler and C toolchain; it is driven by the goose CLI rather than imported",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:49:49Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -15326,7 +16059,34 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "check",
+     "ref": "main",
+     "stage": "build",
+     "detail": "/rosaaalfi-flyway/repo/flyway-src/flyway.c:228:5: error: ‘result’ undeclared (first use in this function)",
+     "entry": "flyway-src/src/flyway.goose",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:51:36Z"
+    },
+    "macos": {
+     "status": "check",
+     "ref": "main",
+     "stage": "build",
+     "detail": "/private/rosaaalfi-flyway/repo/flyway-src/flyway.c:228:5: error: use of undeclared identifier 'result'",
+     "entry": "flyway-src/src/flyway.goose",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:50:09Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "entry": "flyway-src/src/flyway.goose",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:50:11Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -15489,10 +16249,10 @@
    "page": "https://safdafang.github.io/goose-index/p/sstadick-gooseverse/",
    "available": true,
    "archived": false,
-   "latest_tag": "nightly-2026-11-29-060f03a",
-   "tag_count": 2,
+   "latest_tag": "nightly-2026-12-08-aeed61b",
+   "tag_count": 3,
    "default_branch": "main",
-   "last_commit": "2026-11-29T10:51:05Z",
+   "last_commit": "2026-12-08T10:56:53Z",
    "created": "2026-11-07T19:41:37Z",
    "stars": 0,
    "license": "MIT",
@@ -15574,7 +16334,26 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "a packaging formula with no buildable Goose code",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:54:12Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "a packaging formula with no buildable Goose code",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:53:15Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "a packaging formula with no buildable Goose code",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:52:52Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -16061,7 +16840,29 @@
     ]
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:55:02Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:52:59Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:52:40Z"
+    }
+   },
    "requires": [],
    "import": {
     "name": "saul",
@@ -16167,7 +16968,7 @@
    "latest_tag": "v0.3.1",
    "tag_count": 4,
    "default_branch": "main",
-   "last_commit": "2026-11-29T10:47:39Z",
+   "last_commit": "2026-12-08T10:53:27Z",
    "created": "2026-10-31T11:21:33Z",
    "stars": 0,
    "license": "MIT",
@@ -16396,7 +17197,26 @@
     ]
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "a verification project that depends on a patched goose compiler and SAW proofs",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:54:05Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "a verification project that depends on a patched goose compiler and SAW proofs",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:53:02Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "a verification project that depends on a patched goose compiler and SAW proofs",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:52:34Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -16819,7 +17639,7 @@
    "latest_tag": null,
    "tag_count": 0,
    "default_branch": "master",
-   "last_commit": "2026-11-24T21:12:35Z",
+   "last_commit": "2026-12-08T03:12:04Z",
    "created": "2026-10-30T02:05:02Z",
    "stars": 0,
    "license": "none",
@@ -17541,12 +18361,12 @@
    "page": "https://safdafang.github.io/goose-index/p/aardappel-goose/",
    "available": true,
    "archived": false,
-   "latest_tag": "v2026.5",
-   "tag_count": 6,
+   "latest_tag": "v2026.6",
+   "tag_count": 7,
    "default_branch": "master",
-   "last_commit": "2026-12-07T00:25:11Z",
+   "last_commit": "2026-12-08T01:15:45Z",
    "created": "2026-08-30T21:10:01Z",
-   "stars": 4073,
+   "stars": 4085,
    "license": "Apache-2.0",
    "license_source": "github",
    "platforms": [
@@ -17667,10 +18487,10 @@
    "page": "https://safdafang.github.io/goose-index/p/mewhhaha-goose-to-wasm/",
    "available": true,
    "archived": false,
-   "latest_tag": "v2026.5-4",
-   "tag_count": 20,
+   "latest_tag": "v2026.6-1",
+   "tag_count": 21,
    "default_branch": "main",
-   "last_commit": "2026-12-07T23:36:17Z",
+   "last_commit": "2026-12-08T16:44:03Z",
    "created": "2026-10-26T07:56:00Z",
    "stars": 2,
    "license": "Apache-2.0",
@@ -17855,7 +18675,7 @@
    "default_branch": "master",
    "last_commit": "2026-11-22T13:58:13Z",
    "created": "2026-11-22T14:10:35Z",
-   "stars": 0,
+   "stars": 1,
    "license": "none",
    "license_source": "github",
    "platforms": [],
@@ -17983,7 +18803,7 @@
    "latest_tag": null,
    "tag_count": 0,
    "default_branch": "master",
-   "last_commit": "2026-12-07T22:32:21Z",
+   "last_commit": "2026-12-08T15:17:54Z",
    "created": "2025-02-20T12:21:30Z",
    "stars": 3,
    "license": "other",
@@ -18839,7 +19659,7 @@
    "latest_tag": null,
    "tag_count": 0,
    "default_branch": "master",
-   "last_commit": "2026-12-07T01:02:51Z",
+   "last_commit": "2026-12-08T02:04:51Z",
    "created": "2026-10-24T22:19:36Z",
    "stars": 0,
    "license": "Apache-2.0",
@@ -19213,7 +20033,7 @@
    "latest_tag": null,
    "tag_count": 0,
    "default_branch": "main",
-   "last_commit": "2026-12-04T11:55:53Z",
+   "last_commit": "2026-12-08T09:06:12Z",
    "created": "2026-12-01T09:30:07Z",
    "stars": 0,
    "license": "Apache-2.0",
@@ -19558,7 +20378,26 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "a C seam built with CMake and a cc compiler is needed; the GGUF layer depends on C code and a goose-tui dependency.",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:55:07Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "a C seam built with CMake and a cc compiler is needed; the GGUF layer depends on C code and a goose-tui dependency.",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:53:10Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "a C seam built with CMake and a cc compiler is needed; the GGUF layer depends on C code and a goose-tui dependency.",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:52:55Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -20359,7 +21198,32 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "entry": "main.goose",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:54:05Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "entry": "main.goose",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:53:02Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "main",
+     "stage": "build",
+     "entry": "main.goose",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:52:34Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -21617,10 +22481,10 @@
    "page": "https://safdafang.github.io/goose-index/p/sstadick-goose-perbase/",
    "available": true,
    "archived": false,
-   "latest_tag": "v0.1.4",
-   "tag_count": 5,
+   "latest_tag": "v0.1.5",
+   "tag_count": 6,
    "default_branch": "main",
-   "last_commit": "2026-11-29T10:47:46Z",
+   "last_commit": "2026-12-08T11:00:37Z",
    "created": "2026-11-12T20:42:53Z",
    "stars": 0,
    "license": "MIT",
@@ -21929,7 +22793,26 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "depends on sibling repositories goose_gfx, goose_gfx2d and goose_imgui that are not part of this repository",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:51:04Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "depends on sibling repositories goose_gfx, goose_gfx2d and goose_imgui that are not part of this repository",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:50:16Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "depends on sibling repositories goose_gfx, goose_gfx2d and goose_imgui that are not part of this repository",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:49:49Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -22645,7 +23528,7 @@
    "latest_tag": null,
    "tag_count": 0,
    "default_branch": "main",
-   "last_commit": "2026-12-07T03:21:00Z",
+   "last_commit": "2026-12-08T00:31:05Z",
    "created": "2026-12-06T20:39:56Z",
    "stars": 0,
    "license": "none",
@@ -22662,7 +23545,35 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "check",
+     "ref": "main",
+     "stage": "build",
+     "detail": "main.c:(.text+0x531f): undefined reference to `gd_format_time'",
+     "entry": "main.goose",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:54:35Z"
+    },
+    "macos": {
+     "status": "check",
+     "ref": "main",
+     "stage": "build",
+     "detail": "clang: error: linker command failed with exit code 1 (use -v to see invocation)",
+     "entry": "main.goose",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:52:49Z"
+    },
+    "windows": {
+     "status": "check",
+     "ref": "main",
+     "stage": "build",
+     "detail": "lld-link: error: undefined symbol: gd_ensure_dir",
+     "entry": "main.goose",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:52:41Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -22837,7 +23748,33 @@
     ]
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.1.0-alpha.1",
+     "stage": "build",
+     "entry": "src/gooserv-server.goose",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:54:25Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.1.0-alpha.1",
+     "stage": "build",
+     "entry": "src/gooserv-server.goose",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:53:28Z"
+    },
+    "windows": {
+     "status": "check",
+     "ref": "v0.1.0-alpha.1",
+     "stage": "build",
+     "detail": "/xs-and-10s-gooserver/repo/src/gooserv_server_native.c(17,10): fatal error: 'sys/file.h' file not found",
+     "entry": "src/gooserv-server.goose",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:53:02Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -23408,9 +24345,9 @@
    "latest_tag": "v0.6.2",
    "tag_count": 7,
    "default_branch": "main",
-   "last_commit": "2026-12-07T06:09:28Z",
+   "last_commit": "2026-12-08T15:26:16Z",
    "created": "2026-12-05T15:40:27Z",
-   "stars": 3,
+   "stars": 4,
    "license": "none",
    "license_source": "github",
    "platforms": [
@@ -23427,7 +24364,26 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "a large application that embeds V8 and native GPU and OS shells; it needs a special build and is not a simple compile target",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:51:26Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "a large application that embeds V8 and native GPU and OS shells; it needs a special build and is not a simple compile target",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:50:24Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "a large application that embeds V8 and native GPU and OS shells; it needs a special build and is not a simple compile target",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:50:00Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -23609,7 +24565,26 @@
     ]
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "the patcher needs a decrypted IPTVX IPA and an Apple tvOS app bundle to do anything, so a compile-and-run test has no input",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:51:26Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "the patcher needs a decrypted IPTVX IPA and an Apple tvOS app bundle to do anything, so a compile-and-run test has no input",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:50:24Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "the patcher needs a decrypted IPTVX IPA and an Apple tvOS app bundle to do anything, so a compile-and-run test has no input",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:50:00Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -23653,7 +24628,32 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "pass",
+     "ref": "v0.0.1-alpha",
+     "stage": "build",
+     "entry": "src/main.goose",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:51:37Z"
+    },
+    "macos": {
+     "status": "pass",
+     "ref": "v0.0.1-alpha",
+     "stage": "build",
+     "entry": "src/main.goose",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:50:11Z"
+    },
+    "windows": {
+     "status": "pass",
+     "ref": "v0.0.1-alpha",
+     "stage": "build",
+     "entry": "src/main.goose",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:50:13Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -23678,7 +24678,7 @@
    "latest_tag": null,
    "tag_count": 0,
    "default_branch": "main",
-   "last_commit": "2026-12-07T22:31:37Z",
+   "last_commit": "2026-12-08T10:09:53Z",
    "created": "2026-11-22T17:02:11Z",
    "stars": 2,
    "license": "MIT",
@@ -23832,7 +24832,26 @@
     ]
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "a multi-language application whose build needs Rust and Zig toolchains, with Goose only as the plan compiler",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:51:22Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "a multi-language application whose build needs Rust and Zig toolchains, with Goose only as the plan compiler",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:50:21Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "a multi-language application whose build needs Rust and Zig toolchains, with Goose only as the plan compiler",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:49:48Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -24908,15 +25927,15 @@
    "repo": "https://github.com/DevJysh/Rivet",
    "url": "https://github.com/DevJysh/Rivet",
    "page": "https://safdafang.github.io/goose-index/p/devjysh-rivet/",
-   "available": true,
+   "available": false,
    "archived": false,
-   "latest_tag": "v0.1.0",
-   "tag_count": 1,
-   "default_branch": "main",
-   "last_commit": "2026-11-21T16:10:59Z",
-   "created": "2026-11-11T04:15:57Z",
-   "stars": 0,
-   "license": "MIT",
+   "latest_tag": null,
+   "tag_count": null,
+   "default_branch": null,
+   "last_commit": null,
+   "created": null,
+   "stars": null,
+   "license": null,
    "license_source": "github",
    "platforms": [
     "linux"
@@ -25050,7 +26069,7 @@
    "latest_tag": null,
    "tag_count": 0,
    "default_branch": "main",
-   "last_commit": "2026-12-05T10:46:37Z",
+   "last_commit": "2026-12-08T14:20:15Z",
    "created": "2026-11-08T09:17:48Z",
    "stars": 0,
    "license": "none",
@@ -25316,7 +26335,7 @@
    "latest_tag": null,
    "tag_count": 0,
    "default_branch": "main",
-   "last_commit": "2026-12-07T22:48:28Z",
+   "last_commit": "2026-12-08T16:08:56Z",
    "created": "2026-12-05T00:43:30Z",
    "stars": 0,
    "license": "none",
@@ -25336,7 +26355,32 @@
     ]
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "ref": "main",
+     "stage": "entry",
+     "reason": "no single program file with `fn main` was found (a library, a WebAssembly module, or several programs); compat.entry in the entry file can name one",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:54:30Z"
+    },
+    "macos": {
+     "status": "skip",
+     "ref": "main",
+     "stage": "entry",
+     "reason": "no single program file with `fn main` was found (a library, a WebAssembly module, or several programs); compat.entry in the entry file can name one",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:52:45Z"
+    },
+    "windows": {
+     "status": "skip",
+     "ref": "main",
+     "stage": "entry",
+     "reason": "no single program file with `fn main` was found (a library, a WebAssembly module, or several programs); compat.entry in the entry file can name one",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:52:21Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -25358,10 +26402,10 @@
    "page": "https://safdafang.github.io/goose-index/p/mewhhaha-squid-lang/",
    "available": true,
    "archived": false,
-   "latest_tag": "v0.10.0",
-   "tag_count": 13,
+   "latest_tag": "v0.10.1",
+   "tag_count": 14,
    "default_branch": "main",
-   "last_commit": "2026-12-07T23:51:11Z",
+   "last_commit": "2026-12-08T06:49:56Z",
    "created": "2026-09-24T17:55:57Z",
    "stars": 0,
    "license": "MIT",
@@ -26276,7 +27320,7 @@
    "default_branch": "main",
    "last_commit": "2026-11-08T03:32:54Z",
    "created": "2026-10-14T13:35:09Z",
-   "stars": 100,
+   "stars": 101,
    "license": "MIT",
    "license_source": "github",
    "platforms": [
@@ -26474,7 +27518,26 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "a guide with no buildable entry point",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:51:04Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "a guide with no buildable entry point",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:50:16Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "a guide with no buildable entry point",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:49:49Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -26515,7 +27578,26 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "a collection of puzzle solutions run as scripts, with no buildable library entry point",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:51:22Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "a collection of puzzle solutions run as scripts, with no buildable library entry point",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:50:21Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "a collection of puzzle solutions run as scripts, with no buildable library entry point",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:49:48Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -26598,7 +27680,7 @@
    "latest_tag": null,
    "tag_count": 0,
    "default_branch": "master",
-   "last_commit": "2026-12-05T02:35:08Z",
+   "last_commit": "2026-12-08T06:37:51Z",
    "created": "2026-11-28T10:41:07Z",
    "stars": 0,
    "license": "none",
@@ -26615,7 +27697,26 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "a learning resource is not built",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:51:32Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "a learning resource is not built",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:50:03Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "a learning resource is not built",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:49:50Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -26656,7 +27757,26 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "a set of puzzle solutions run as standalone programs, with no library entry point",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:51:26Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "a set of puzzle solutions run as standalone programs, with no library entry point",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:50:25Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "a set of puzzle solutions run as standalone programs, with no library entry point",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:50:01Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -26696,7 +27816,26 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "a collection of puzzle solutions run on separate input files, with no library entry point",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:55:00Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "a collection of puzzle solutions run on separate input files, with no library entry point",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:52:56Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "a collection of puzzle solutions run on separate input files, with no library entry point",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:52:21Z"
+    }
+   },
    "requires": [],
    "import": null
   },
@@ -26719,7 +27858,7 @@
    "latest_tag": null,
    "tag_count": 0,
    "default_branch": "main",
-   "last_commit": "2026-12-07T04:50:50Z",
+   "last_commit": "2026-12-08T03:59:23Z",
    "created": "2026-12-01T20:13:45Z",
    "stars": 0,
    "license": "none",
@@ -26736,7 +27875,26 @@
     "tools": []
    },
    "upstream_fork": null,
-   "compat": null,
+   "compat": {
+    "linux": {
+     "status": "skip",
+     "reason": "a collection of standalone puzzle solutions with no single buildable entry point",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:51:04Z"
+    },
+    "macos": {
+     "status": "skip",
+     "reason": "a collection of standalone puzzle solutions with no single buildable entry point",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:50:16Z"
+    },
+    "windows": {
+     "status": "skip",
+     "reason": "a collection of standalone puzzle solutions with no single buildable entry point",
+     "goose": "v2026.5",
+     "ran_at": "2026-12-07T23:49:49Z"
+    }
+   },
    "requires": [],
    "import": null
   },
