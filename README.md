@@ -65,8 +65,8 @@ _Sockets, HTTP clients and servers, web frameworks, URLs, ACME._
   `import acme from "github.com/kaitk/goose-acme@v0.0.5";`
 - **[goose-discord](https://github.com/MrewyOrg/goose-discord)** — Discord API v10 client covering the Gateway, REST and slash commands, with generated models from the OpenAPI spec, sharding, and a gateway thread separate from the handler thread. 🏷 v0.1.0 · ✅ ❌⏳ 🟡
   `import discord from "github.com/MrewyOrg/goose-discord@v0.1.0";`
-- **[goose-http](https://github.com/kaitk/goose-http)** — The most complete HTTP server stack for Goose: per-worker event loops on io_uring, epoll, kqueue or IOCP, with WebSockets, HTTP/2, HTTP/3, static files and an outbound client. Upstream benchmarks against it. ★ 26 · 🏷 v0.6.0 · ✅ ✅ ✅
-  `import http from "github.com/kaitk/goose-http@v0.6.0";`
+- **[goose-http](https://github.com/kaitk/goose-http)** — The most complete HTTP server stack for Goose: per-worker event loops on io_uring, epoll, kqueue or IOCP, with WebSockets, HTTP/2, HTTP/3, static files and an outbound client. Upstream benchmarks against it. ★ 26 · 🏷 v0.6.3 · ✅ ✅ ✅
+  `import http from "github.com/kaitk/goose-http@v0.6.3";`
 - **[goose-io](https://github.com/BHare1985/goose-io)** — Defines one set of operations that network protocol libraries and event loops can both target, so either side can be swapped. Includes a test-only in-memory loop and a suite that checks an event loop's conformance. 🏷 v0.4 · ✅ ✅⏳ ✅
   `import goose_io from "github.com/BHare1985/goose-io@v0.4";`
 - **[goose-io-dns](https://github.com/BHare1985/goose-io-dns)** — Adds host-name lookup to a goose-io event loop by wrapping the system resolver in a layer that delivers ip:port strings to dial. Includes standalone parse and lookup helpers for synchronous use. ❌ ❌⏳ ❌
@@ -103,8 +103,8 @@ _Sockets, HTTP clients and servers, web frameworks, URLs, ACME._
   `import ldap from "github.com/SorinS/goose-ldap@v0.9.8";`
 - **[net](https://github.com/jdrobertso/net)** — General networking: TCP clients and servers with client-side TLS, URL handling, and a full-featured HTTP/1.1 client with cookies, redirects and a non-blocking threaded mode. TLS uses Schannel on Windows and OpenSSL elsewhere. 🏷 v0.2.0 · ✅ ✅ ✅
   `import net from "github.com/jdrobertso/net@v0.2.0";`
-- **[plod](https://github.com/kaitk/plod)** — An Actix-inspired REST framework on goose-http with scopes, extractors and middleware, plus a generator that produces types, JSON codecs and a router from an OpenAPI 3.1 spec. ★ 25 · 🏷 v0.5.16 · ✅ ✅ ✅
-  `import plod from "github.com/kaitk/plod@v0.5.16";`
+- **[plod](https://github.com/kaitk/plod)** — An Actix-inspired REST framework on goose-http with scopes, extractors and middleware, plus a generator that produces types, JSON codecs and a router from an OpenAPI 3.1 spec. ★ 25 · 🏷 v0.5.18 · ✅ ✅ ✅
+  `import plod from "github.com/kaitk/plod@v0.5.18";`
 - **[silly](https://github.com/rx-bob/silly)** — Server library whose handlers can be a single function or routes keyed by an enum, with the app choosing connection and request size caps. It also serves files from disk and streams server-sent events. ★ 1 · ❌ ❌ ❌
   `import silly from "github.com/rx-bob/silly@main";`
 - **[smb](https://github.com/SorinS/goose-smb)** — Client for SMB2 and SMB3 file shares over direct TCP, covering dialects 2.0.2 through 3.1.1 with signing and encryption enforced by default. Offers file, directory and share operations plus a command-line client. 🏷 v0.9.8 · ✅ ✅ ✅
@@ -138,8 +138,8 @@ _TLS, hashes, ciphers, X.509, SSH, big-number arithmetic for crypto._
   `import crypto from "github.com/Macho0x/goose-crypto@v0.18.4";`
 - **[goose-crypto](https://github.com/SorinS/goose-crypto)** — A Goose package bundling constant-time bignum arithmetic and primitives with ASN.1, X.509, TLS 1.2/1.3 and SSH modules, all written without I/O so the caller owns the sockets. 🏷 v0.9.8 · ✅ ✅⏳ ✅
   `import crypto from "github.com/SorinS/goose-crypto@v0.9.8";`
-- **[goose-hash](https://github.com/kaitk/goose-hash)** — SHA-1, SHA-256, HMAC, PBKDF2, constant-time comparison and OS random bytes, using CPU SHA instructions where they exist. ★ 1 · 🏷 v0.0.5 · ✅ ✅⏳ ✅
-  `import hash from "github.com/kaitk/goose-hash@v0.0.5";`
+- **[goose-hash](https://github.com/kaitk/goose-hash)** — SHA-1, SHA-256, HMAC, PBKDF2, constant-time comparison and OS random bytes, using CPU SHA instructions where they exist. ★ 1 · 🏷 v0.0.6 · ✅ ✅⏳ ✅
+  `import hash from "github.com/kaitk/goose-hash@v0.0.6";`
 - **[goose-krb5](https://github.com/SorinS/goose-krb5)** — Kerberos V5 client and service library with GSS-API, SPNEGO and HTTP Negotiate, reading and writing MIT keytab and credential cache files. Includes FAST armor, SPAKE and PKINIT pre-authentication, and PAC parsing. 🏷 v0.9.8 · ✅ ✅ ✅
   `import krb5 from "github.com/SorinS/goose-krb5@v0.9.8";`
 - **[goose-ntlm](https://github.com/SorinS/goose-ntlm)** — NTLMv2 authentication in Goose, covering both initiator and acceptor sides, session signing and sealing, and NTLM carried over HTTP and SASL. It refuses NTLMv1 and LM responses outright. 🏷 v0.9.8 · ✅ ✅ ✅
@@ -173,8 +173,8 @@ _Database bindings, drivers and engines._
   `import pg from "github.com/sunel/goose-pg@v0.1.0";`
 - **[goose-postgres](https://github.com/BHare1985/goose-postgres-with-io)** — A PostgreSQL client that exchanges raw protocol bytes with the caller, leaving socket handling to the host program. Pipelined queries are matched to their results, and a blocking facade is also offered. ✅ ✅ ✅
   `import pg from "github.com/BHare1985/goose-postgres-with-io@main";`
-- **[goose-postgres](https://github.com/kaitk/goose-postgres)** — A PostgreSQL client that speaks protocol 3.0 as bytes in and bytes out, leaving sockets to the caller's event loop; it handles SCRAM login, pipelined queries and result decoding, and pairs with goose-http's loop. ★ 4 · 🏷 v0.0.12 · ✅ ✅ ✅
-  `import pg from "github.com/kaitk/goose-postgres@v0.0.12";`
+- **[goose-postgres](https://github.com/kaitk/goose-postgres)** — A PostgreSQL client that speaks protocol 3.0 as bytes in and bytes out, leaving sockets to the caller's event loop; it handles SCRAM login, pipelined queries and result decoding, and pairs with goose-http's loop. ★ 4 · 🏷 v0.0.15 · ✅ ✅ ✅
+  `import pg from "github.com/kaitk/goose-postgres@v0.0.15";`
 - **[goossql](https://github.com/levkoldas/goossql)** — An embedded SQL engine that runs inside the host application with no server process, offering prepared statements, transactions, host functions and Arrow batch export through a C SDK. Durable native storage is not yet qualified. ⚠️ no license · ❌ ❌ ❌
   `import goossql from "github.com/levkoldas/goossql@main";`
 - **[goose-postgres](https://github.com/josephheinz/goose-postgres)** _binding_ — PostgreSQL client over the system libpq, with a per-thread connection cache, a statement cache keyed by SQL text, and typed binds and reads. A query builder sits on top of the prepared statements. 🏷 v0.1.0 · ✅ ✅ ✅
@@ -194,8 +194,8 @@ _Database bindings, drivers and engines._
 
 _DEFLATE, gzip, zstd and friends; tar and zip._
 
-- **[goose-compress](https://github.com/kaitk/goose-compress)** — Compression encoders for gzip, zlib, raw DEFLATE and zstd, mostly Goose with a few C hot loops, including a flushing streaming mode; goose-http uses it for responses. ★ 3 · 🏷 v0.1.5 · ✅ ✅ ✅
-  `import compress from "github.com/kaitk/goose-compress@v0.1.5";`
+- **[goose-compress](https://github.com/kaitk/goose-compress)** — Compression encoders for gzip, zlib, raw DEFLATE and zstd, mostly Goose with a few C hot loops, including a flushing streaming mode; goose-http uses it for responses. ★ 3 · 🏷 v0.1.6 · ✅ ✅ ✅
+  `import compress from "github.com/kaitk/goose-compress@v0.1.6";`
 - **[goose-compress](https://github.com/SorinS/goose-compress)** — Pure-Goose compression formats and archives covering DEFLATE, gzip, zlib, LZW, bzip2, xz and zip, plus tar, all working on caller-owned buffers with bounded memory and decompression limits. 🏷 v0.9.8 · ✅ ✅ ✅
   `import compress from "github.com/SorinS/goose-compress@v0.9.8";`
 - **[goose-deflate](https://github.com/Macho0x/goose-deflate)** — DEFLATE decoding of all block types plus a simple encoder (fixed Huffman or stored blocks), with zlib and gzip framing. ★ 1 · 🏷 v0.2.3 · ✅ ✅ ✅
@@ -554,7 +554,7 @@ _Formatters, linters, static analysis outside the compiler._
 - **[goose-crypto-verif](https://github.com/SorinS/goose-crypto-verif)** _tool_ — Formal verification harnesses that export goose-crypto functions and prove their generated C equal to Cryptol specifications of ML-KEM, SHA-256, ChaCha20 and Poly1305 using SAW. ⚠️ no license
 - **[goose-pprof](https://github.com/SorinS/goose-profiler)** _tool_ — A sampling CPU profiler that reports per-thread CPU time by Goose function, without changing the program, with views for top, call tree, folded stacks, and speedscope. 🏷 v0.4.0
 - **[goose-sast](https://github.com/rekanalar/goose-sast)** _tool_ — A static security linter for Goose source that reports findings with rule IDs, CWE numbers and severities, and also checks dependency manifests against ban, licence, source and advisory policies. 🏷 v0.16.0 · ✅ ✅⏳ ✅
-- **[goosefmt](https://github.com/rx-bob/goosefmt)** _tool_ — A formatter and linter for Goose written in Goose, with format, lint and check commands that walk a directory tree. ★ 2 · ✅ ✅⏳ ✅
+- **[goosefmt](https://github.com/rx-bob/goosefmt)** _tool_ — A formatter and linter for Goose written in Goose, with format, lint and check commands that walk a directory tree. ★ 3 · ✅ ✅⏳ ✅
 - **[Swan](https://github.com/shetautnetjer/Swan)** — A local code-intelligence server for AI agents, speaking MCP: definitions, references, change impact, related tests and live errors, built on goose-sqlite, goose-lsp and goose-treesitter. 🏷 baseline-2026-11-14 · 🟡 🟡 🟡
 
 ## Editor support
@@ -580,14 +580,14 @@ _Forks of the Goose compiler, other backends, languages derived from Goose._
 
 - **[arwad](https://github.com/bashar-al-agha/arwad)** _tool_ — An R package that keeps R syntax but compiles numeric kernels to native code through Goose, aimed at faster bootstraps with results identical to R. ★ 7 · 🏷 v0.2.0
 - **[dotgoose](https://github.com/scriptmaster/dotgoose)** _tool_ — A translator that converts single C# files into readable Goose source, with a spec defining the mapping and a small Goose library for .NET-compatible integer and string behavior. ⚠️ no license
-- **[Goose](https://github.com/aardappel/goose)** _tool_ — The Goose compiler, standard library, language server and VS Code extension: the reference implementation every other entry builds on. ★ 4116 · 🏷 v2026.6
+- **[Goose](https://github.com/aardappel/goose)** _tool_ — The Goose compiler, standard library, language server and VS Code extension: the reference implementation every other entry builds on. ★ 4127 · 🏷 v2026.6
 - **[goose-core2](https://github.com/nurupoga/goose-core2)** _tool_ — An experimental port that runs Goose-generated C as ESP-IDF firmware on the M5Stack Core2 (ESP32), with benchmarks against C and no_std Rust on the device. ★ 1 · ⚠️ no license
 - **[goose-to-wasm](https://github.com/mewhhaha/goose-to-wasm)** _tool_ — A backend that reuses the Goose frontend and emits WebAssembly directly, without C or LLVM, for a documented subset of the language; benchmarked on V8 and Wasmtime. ★ 3 · 🏷 v2026.6-2
 - **[goose-wasm](https://github.com/nenaaki/goose-wasm)** _tool_ — An unofficial WebAssembly backend that builds against a pinned upstream Goose checkout kept as a submodule.
 - **[goose.go](https://github.com/robtandy/goose.go)** _tool_ — A backend that keeps the upstream Goose frontend and emits plain Go with a pure-Go data stack runtime, so Goose code can live in Go services without cgo. ★ 4
 - **[saras](https://github.com/innomon/saras)** _tool_ — A compiler written in Lean 4 that extracts verified Lean programs, carried through Aeneas, into Goose source with stack-allocated arrays and in-place mutation recovery. ★ 1 · ⚠️ no license
 - **[skein](https://github.com/yujieteo/skein)** _tool_ — A units-checked modelling language for finite-element and finite-volume simulation whose compiler, written in Goose, emits Goose and can produce a browser page via WebAssembly. **repository unavailable**
-- **[dewdrop](https://github.com/jtenner/dewdrop)** — An ahead-of-time compiler for the Dew language, written in Goose, emitting Linux ELF objects for x86-64, AArch64 and RV64 or multi-memory WebAssembly modules. ★ 3 · 🏷 v0.2.0
+- **[dewdrop](https://github.com/dewdrop-org/dewdrop)** — An ahead-of-time compiler for the Dew language, written in Goose, emitting Linux ELF objects for x86-64, AArch64 and RV64 or multi-memory WebAssembly modules. ★ 3 · 🏷 v0.2.0
 - **[faloya](https://github.com/mel0k1/faloya)** _fork_ — A language derived from Goose with its own C++ compiler: adds ${} string interpolation, a \|> pipeline operator and extra binary-buffer primitives, plus a self-hosted lexer and parser, emitting readable C.
 - **[goose (binji's WebAssembly fork)](https://github.com/binji/goose)** _fork_ — A Goose co-maintainer's fork adding a WebAssembly backend over the interpreter's bytecode and a browser playground running the compiler as WASI.
 - **[goose (carabistouflette's package isolation fork)](https://github.com/carabistouflette/goose)** _fork_ — A compiler fork that adds opt-in isolated instances for pure-Goose packages and feature conditions on declarations within the package dependency graph.
@@ -681,7 +681,7 @@ _Programs written in Goose: tools, games, servers, simulations._
 - **[IPTVX-Demonisk](https://github.com/Demoniskk/IPTVX-Demonisk)** — A Goose program that rewrites a decrypted tvOS app bundle: it appends an LC_LOAD_DYLIB, flips Swift @objc entitlement getters in the Mach-O, and edits bundled .strings, driven by a GitHub Actions pipeline with its own Objective-C payload dylib. ⚠️ no license
 - **[laravel-goose](https://github.com/Rosaaalfi/laravel-goose)** — An early Goose port of a Laravel-style web framework, with routing, cookie and validation tests, SQLite-backed session storage and a Plod-based example server. Built with a vendored argon2 C library. 🏷 v0.0.1-alpha · ✅ ✅ ✅
 - **[LivingWorld (Goose Edition)](https://github.com/Aofsnorth/LivingWorld-New)** — A Minecraft Java and Bedrock cross-play server written in Goose, with its own protocol encoders, DEFLATE and zlib code, and a C99 FFI layer for sockets, crypto and the worldgen bridge. ★ 2 · ✅ ✅ ✅
-- **[llama-goose](https://github.com/aguspiza/llama-goose)** — A work-in-progress port of llama.cpp and its ggml tensor library to Goose, built with goose build instead of CMake, tracking upstream llama.cpp commit by commit. ★ 1 · 🏷 v0.1.0
+- **[llama-goose](https://github.com/aguspiza/llama-goose)** — A work-in-progress port of llama.cpp and its ggml tensor library to Goose, built with goose build instead of CMake, tracking upstream llama.cpp commit by commit. ★ 2 · 🏷 v0.1.0
 - **[LLama.X-](https://github.com/AtomLOC/LLama.X-)** — A GGUF CPU inference runtime for LLaMA and Qwen3 models, split across Rust, Zig and Goose, where Goose compiles the execution plan that selects kernels from the model header. ⚠️ no license
 - **[Loose-Goose](https://github.com/MossaJehad/Loose-Goose)** — A console Rock, Paper, Scissors game that plays against a random computer opponent and keeps a running score of wins, losses and ties until the player quits. ⚠️ no license · ✅ ✅⏳ ✅
 - **[mandelbrot-goose](https://github.com/jesper-olsen/mandelbrot-goose)** — Renders the Mandelbrot set as terminal ASCII or as gnuplot data, in single-threaded and threaded versions, as one entry in the author's cross-language Mandelbrot suite. ⚠️ no license · ✅ ✅ ✅
@@ -752,7 +752,7 @@ _Tutorials, guides, articles, notes, starter templates and example collections._
 - **[goose-language](https://github.com/immutex/goose-language)** _learning_ — An agent skill that gives coding models Goose's memory model, syntax and compiler diagnostics, backed by nine example programs checked against the compiler. ★ 4
 - **[goose-playground](https://github.com/akari-iku/goose-playground)** _learning_ — Small Japanese-language experiments that probe Goose's lifetime rules: which dangling references the compiler rejects, plus an L-system written in Goose, Rust and C++ side by side. ⚠️ no license
 - **[goose-resume-conditions](https://github.com/bkietz/goose-resume-conditions)** _learning_ — A design proposal for Goose coroutines that replaces the shared Wait and Event enums with named resume conditions, with echo-server and watchdog examples showing the scheduler side. ⚠️ no license
-- **[Goose-skills](https://github.com/diddy62626/Goose-skills)** _learning_ — A set of 77 Markdown skill files, organized by topic, that give AI coding agents syntax, idioms and pitfalls for writing Goose. Each entry cites the official docs it condenses, so readers can verify claims against the source.
+- **[Goose-skills](https://github.com/diddy62626/Goose-skills)** _learning_ — A set of 77 Markdown skill files, organized by topic, that give AI coding agents syntax, idioms and pitfalls for writing Goose. Each entry cites the official docs it condenses, so readers can verify claims against the source. ★ 1
 - **[goose-the-language-tutorial](https://github.com/sximn/goose-the-language-tutorial)** _learning_ — A short, codex-generated walkthrough of Goose basics in numbered programs covering functions, loops, byte arrays, slices and command handling, with prompts to predict each output before running. ⚠️ no license
 - **[gooslings](https://github.com/scriptmaster/gooslings)** _learning_ — A set of broken Goose programs to fix, grouped into 40 topics, with a Python runner that verifies each solution against the compiler and includes reference solutions. ★ 1 · ⚠️ no license
 - **[homework (goose examples)](https://github.com/satyaprakashere/homework)** _learning_ — A set of 33 example programs in the goose directory of a multi-language study repo, covering a bytecode VM, a binary search tree, a calculator, sorting, and a few small games and renderers.
@@ -772,4 +772,4 @@ Adding a project is one file, `packages/<id>.toml`, in a pull request: see [CONT
 
 The code here (`scripts/`, `web/`, `.github/`) is [MIT](LICENSE); the entry data and descriptions (`packages/`, `data/`, this README and `index.json`) are [CC0 1.0](LICENSE). Listed projects keep their own licenses. Goose is a project of its own authors; this index is not affiliated with it.
 
-<sub>Generated 2026-12-10T20:56:51Z.</sub>
+<sub>Generated 2026-12-11T22:00:52Z.</sub>
