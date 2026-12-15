@@ -1,0 +1,16 @@
+id = "sablerite-rust-goose-template"
+name = "Rust-Goose-Template"
+kind = "app"
+category = "applications"
+tags = ["rust-interop", "template", "project-generator", "ffi", "bindgen"]
+repo = "https://github.com/Sablerite/Rust-Goose-Template"
+description = "A generator for Rust programs that call Goose kernels, with a C bridge regenerated from Goose's header, Goose-side and Rust-side tests, and benchmarks against plain Rust."
+platforms = ["windows"]
+
+[native]
+c = false
+cmake = false
+tools = ["cargo", "cargo-deny", "cargo-nextest", "clang-cl", "just", "pwsh", "rustup"]
+
+[compat]
+skip = "a project template whose Rust side needs a Windows toolchain and generator scripts"

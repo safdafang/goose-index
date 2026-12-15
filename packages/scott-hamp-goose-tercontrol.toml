@@ -1,0 +1,15 @@
+id = "scott-hamp-goose-tercontrol"
+name = "goose-tercontrol"
+kind = "binding"
+category = "gui-and-terminal"
+tags = ["terminal", "tui", "ansi", "cursor", "c-binding"]
+repo = "https://github.com/scott-hamp/goose-tercontrol"
+description = "A Goose wrapper over a C terminal control library, providing ANSI color constants, cursor and screen clearing, raw key input and terminal size queries through a small C shim."
+platforms = []
+
+[import]
+name = "tercontrol"
+
+[native]
+c = true
+cmake = false

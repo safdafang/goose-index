@@ -1,0 +1,12 @@
+id = "sorins-goose-dap-adapter"
+name = "goose-dap"
+kind = "app"
+category = "applications"
+tags = ["debugger", "dap", "lldb", "debug-adapter", "proxy"]
+repo = "https://github.com/SorinS/goose-dap-adapter"
+description = "A debug-protocol middleman that translates the generated C view of a program in LLDB into the source language's names, types and watch expressions, requiring nothing beyond LLDB itself."
+platforms = ["macos"]
+
+[native]
+c = false
+cmake = false

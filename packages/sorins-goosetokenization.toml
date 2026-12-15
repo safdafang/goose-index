@@ -1,0 +1,12 @@
+id = "sorins-goosetokenization"
+name = "GooseTokenization"
+kind = "app"
+category = "crypto-and-security"
+tags = ["tokenization", "format-preserving", "feistel", "aes", "policy"]
+repo = "https://github.com/SorinS/GooseTokenization"
+description = "Data tokenization in Goose with DATA, NUMBER, LONG and ENC types, byte-compatible with Java and Go/Rust tools, plus a policy-driven command line for batch tokenize and detokenize."
+platforms = []
+
+[native]
+c = false
+cmake = false

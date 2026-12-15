@@ -1,0 +1,17 @@
+id = "prime31-tune"
+name = "Tune"
+kind = "binding"
+category = "graphics-and-games"
+tags = ["audio", "zig", "c-abi", "walzer", "sokol-audio"]
+repo = "https://github.com/prime31/Tune"
+description = "Audio engine for games, built in Zig and exposed through a C interface with Goose bindings on top. Plays Walzer-format songs, Ogg files and synthesized effects, routed through effect buses."
+platforms = []
+
+[import]
+name = "tune"
+modules = ["tune.walzer"]
+
+[native]
+c = false
+cmake = true
+tools = ["zig"]

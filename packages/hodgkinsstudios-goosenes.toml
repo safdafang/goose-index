@@ -1,0 +1,13 @@
+id = "hodgkinsstudios-goosenes"
+name = "GooseNES"
+kind = "app"
+category = "applications"
+tags = ["nes", "emulator", "sdl3", "famicom", "retro-games"]
+repo = "https://github.com/HodgkinsStudios/GooseNES"
+description = "A Nintendo Entertainment System emulator with the CPU, PPU, APU and mappers written in Goose, plus a small C bridge for SDL3 windowing, audio and gamepads. Also loads Famicom Disk System and NSF files."
+platforms = ["linux"]
+
+[native]
+c = true
+cmake = false
+system_libs.linux = ["libsdl3-dev"]

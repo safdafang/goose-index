@@ -1,0 +1,15 @@
+id = "kaitk-goose-template"
+name = "goose-template"
+kind = "package"
+category = "text-and-templates"
+tags = ["handlebars", "templates", "html-escaping", "zero-allocation", "pure-goose"]
+repo = "https://github.com/kaitk/goose-template"
+description = "Handlebars-style template engine that parses once and renders straight into a caller's buffer from typed structs, with escaping on by default and no intermediate JSON conversion."
+platforms = []
+
+[import]
+name = "template"
+
+[native]
+c = false
+cmake = false

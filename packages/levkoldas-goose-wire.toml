@@ -1,0 +1,19 @@
+id = "levkoldas-goose-wire"
+name = "goose_wire"
+kind = "package"
+category = "encoding-and-serialization"
+tags = ["serialization", "codec", "json", "cbor", "messagepack", "protobuf", "parquet"]
+repo = "https://github.com/levkoldas/goose_wire"
+description = "Generates Goose codec functions from resolved types and a JSON field policy, covering dozens of data formats from text to columnar files, with streaming decoders and canonical output."
+platforms = ["linux"]
+
+[import]
+name = "goose_wire"
+
+[native]
+c = false
+cmake = false
+tools = ["bash", "jq", "ninja"]
+
+[compat]
+skip = "requires a patched Goose compiler (tools/compiler.patch) not available upstream, so an automated latest-compiler build test would fail"

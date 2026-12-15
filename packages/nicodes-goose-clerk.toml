@@ -1,0 +1,15 @@
+id = "nicodes-goose-clerk"
+name = "goose-clerk"
+kind = "package"
+category = "encoding-and-serialization"
+tags = ["clerk", "authentication", "jwt", "rsa-verification", "sessions"]
+repo = "https://github.com/nicodes/goose-clerk"
+description = "Auth helper that signs users in through an email one-time code, mints short-lived tokens, and checks RS256 session tokens against a JWK, JWKS or PEM key. Transport and clock come from the caller."
+platforms = []
+
+[import]
+name = "clerk"
+
+[native]
+c = false
+cmake = false

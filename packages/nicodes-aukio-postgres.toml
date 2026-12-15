@@ -1,0 +1,15 @@
+id = "nicodes-aukio-postgres"
+name = "aukio-postgres"
+kind = "package"
+category = "databases"
+tags = ["postgresql", "client", "scram-sha-256", "coroutines", "connection-pool"]
+repo = "https://github.com/nicodes/aukio-postgres"
+description = "A PostgreSQL client for Goose that buffers each connection in shared pools sized to demand, so an idle link stays small. It covers the wire protocol, prepared statements and cancellable timeouts."
+platforms = ["linux", "macos"]
+
+[import]
+name = "aukio_postgres"
+
+[native]
+c = false
+cmake = false

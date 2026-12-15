@@ -1,0 +1,15 @@
+id = "koalas2648-goose-body-problem"
+name = "goose-body-problem"
+kind = "app"
+category = "applications"
+tags = ["gravity", "simulation", "spaceship", "planets", "game"]
+repo = "https://github.com/KOALAS2648/goose-body-problem"
+description = "A small interactive simulation where spaceships are launched with the mouse and pulled by gravity from planets, drawn with a UI layer and wrapped at the screen edges."
+platforms = []
+
+[native]
+c = false
+cmake = false
+
+[compat]
+skip = "an app that depends on unpublished gfx and ui modules and has no entry in the repo's own build"

@@ -1,0 +1,20 @@
+id = "nicodes-aukio-goose-tls"
+name = "aukio-goose-tls"
+kind = "package"
+category = "crypto-and-security"
+tags = ["tls13", "tls", "client", "certificates", "coroutines"]
+repo = "https://github.com/nicodes/aukio-goose-tls"
+description = "Connects Aukio's TCP streams to goose-tls, giving Goose programs a TLS 1.3 client with certificate checks, key updates and clean close handling. Written entirely in Goose, without C code."
+platforms = ["linux", "macos"]
+
+[import]
+name = "aukio_tls"
+
+[native]
+c = false
+cmake = false
+system_libs.linux = ["libsdl2-dev"]
+tools = ["mise", "ninja", "python3"]
+
+[compat]
+skip = "requires the Goose compiler commit pinned in goose.pin"

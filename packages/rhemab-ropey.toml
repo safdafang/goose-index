@@ -1,0 +1,12 @@
+id = "rhemab-ropey"
+name = "ropey"
+kind = "app"
+category = "applications"
+tags = ["rope", "text-data-structure", "utf8", "slot-pool"]
+repo = "https://github.com/rhemab/ropey"
+description = "A rope for editing UTF-8 text, built on a slot pool of nodes, with insert, remove, slice and full-text read operations. Includes a small demo main that loads a file into the rope."
+platforms = []
+
+[native]
+c = false
+cmake = false
