@@ -1,0 +1,12 @@
+id = "azurakey07-ux-gooseforge"
+name = "GooseForge"
+kind = "app"
+category = "applications"
+tags = ["asset-generator", "image-to-3d", "sprite", "pbr-textures", "gltf"]
+repo = "https://github.com/azurakey07-ux/gooseforge"
+description = "An offline asset generator with a CLI and a native desktop GUI that makes 2D sprites, PBR texture packs and 3D meshes from text prompts, with exports for Unity, Unreal and Blender. Its brain is a small neural network trained inside the program."
+platforms = []
+
+[native]
+c = false
+cmake = false

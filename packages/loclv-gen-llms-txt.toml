@@ -1,0 +1,12 @@
+id = "loclv-gen-llms-txt"
+name = "gen-llms-txt"
+kind = "app"
+category = "applications"
+tags = ["llms-txt", "astro", "static-site", "documentation", "cli"]
+repo = "https://github.com/loclv/gen-llms-txt"
+description = "A command-line generator that scans an Astro project's routes, sitemap settings, home page copy, content collections and FAQs to write an llms.txt file, without site-specific configuration."
+platforms = []
+
+[native]
+c = false
+cmake = false

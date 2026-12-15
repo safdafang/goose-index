@@ -1,0 +1,15 @@
+id = "nicodes-aukio"
+name = "aukio"
+kind = "package"
+category = "os-and-system"
+tags = ["async-runtime", "coroutines", "epoll", "kqueue", "timers", "simulation"]
+repo = "https://github.com/nicodes/aukio"
+description = "An async task runtime whose coroutines wait with ordinary calls, backed by epoll, kqueue or Windows timers, with a deterministic simulation backend that replays runs from a seed."
+platforms = ["linux", "macos", "windows"]
+
+[import]
+name = "aukio"
+
+[native]
+c = false
+cmake = false

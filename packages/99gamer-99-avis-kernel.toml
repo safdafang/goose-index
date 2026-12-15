@@ -1,0 +1,13 @@
+id = "99gamer-99-avis-kernel"
+name = "Avis-Kernel"
+kind = "app"
+category = "applications"
+tags = ["kernel", "x86-64", "bare-metal", "multiboot", "coroutines"]
+repo = "https://github.com/99Gamer-99/Avis-Kernel"
+description = "An experimental x86-64 kernel in Goose that boots through Multiboot and interleaves two coroutine tasks, each on its own stack with guard bytes. It parses executable headers but has no loader for them yet."
+platforms = ["linux"]
+
+[native]
+c = false
+cmake = false
+tools = ["binutils", "gdb", "python3", "qemu-system-x86_64"]

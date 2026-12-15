@@ -1,0 +1,15 @@
+id = "jochris-goose-wa"
+name = "goose-wa"
+kind = "package"
+category = "networking"
+tags = ["whatsapp", "whatsapp-web", "protocol", "jid", "binary-codec"]
+repo = "https://github.com/jochris/goose-wa"
+description = "Experimental WhatsApp Web client library covering JID parsing and formatting, Signal addresses and binary string and node codecs. Networking, auth and transport are still unimplemented."
+platforms = []
+
+[import]
+name = "goose_wa"
+
+[native]
+c = false
+cmake = false

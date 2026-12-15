@@ -1,0 +1,18 @@
+id = "grepjava-baguio"
+name = "baguio"
+kind = "package"
+category = "os-and-system"
+tags = ["async-runtime", "work-stealing", "scheduler", "coroutines", "tokio-like"]
+repo = "https://github.com/grepjava/baguio"
+description = "An async task runtime with a work-stealing multi-threaded scheduler, a hierarchical timing wheel and edge-triggered socket, file and process I/O. Its scheduling core is written in C11 and exposed through Goose APIs."
+platforms = []
+
+[import]
+name = "baguio"
+
+[native]
+c = true
+cmake = false
+system_libs.linux = ["pthread"]
+system_libs.macos = ["pthread"]
+system_libs.windows = ["ws2_32"]

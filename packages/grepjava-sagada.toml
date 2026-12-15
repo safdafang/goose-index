@@ -1,0 +1,17 @@
+id = "grepjava-sagada"
+name = "sagada"
+kind = "package"
+category = "networking"
+tags = ["web-framework", "http2", "http3", "websocket", "router", "tls"]
+repo = "https://github.com/grepjava/sagada"
+description = "Async web framework layered on the baguio runtime, with HTTP/1.1, HTTP/2, HTTP/3 and WebTransport servers, typed route enums, extractors, middleware and WebSocket and SSE support."
+platforms = []
+
+[import]
+name = "sagada"
+
+[native]
+c = true
+cmake = false
+system_libs.linux = ["libssl-dev"]
+system_libs.macos = ["openssl"]

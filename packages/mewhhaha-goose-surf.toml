@@ -1,0 +1,14 @@
+id = "mewhhaha-goose-surf"
+name = "goose-surf"
+kind = "app"
+category = "applications"
+tags = ["headless-browser", "javascript-engine", "screenshots", "pdf", "playwright"]
+repo = "https://github.com/mewhhaha/goose-surf"
+description = "A headless browser written in Goose that runs local web pages through a native Linux process, with a built-in JavaScript engine, layout, screenshots and PDF output for UI testing."
+platforms = ["linux"]
+
+[native]
+c = false
+cmake = false
+system_libs.linux = ["libbrotli-dev", "libegl-dev", "libfontconfig1-dev", "libgles-dev", "libicu-dev", "libjson-c-dev", "libsoup-3.0-dev", "libssl-dev"]
+tools = ["curl", "node", "pkg-config", "python3"]

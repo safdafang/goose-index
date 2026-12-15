@@ -1,0 +1,13 @@
+id = "peterkmg-nitpk"
+name = "nitpk"
+kind = "app"
+category = "applications"
+tags = ["wayland", "compositor", "linux", "epoll", "wayland-compositor"]
+repo = "https://github.com/peterkmg/nitpk"
+description = "A Wayland compositor written in Goose, with its own wire protocol codec, epoll event loop and nested-display support, using small C shims for libc and Linux headers."
+platforms = []
+
+[native]
+c = true
+cmake = false
+system_libs.linux = ["libpixman-1-dev", "libvulkan-dev", "libwayland-dev"]

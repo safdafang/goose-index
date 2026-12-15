@@ -1,0 +1,12 @@
+id = "coltsvanilla-sashimono-player"
+name = "sashimono-player"
+kind = "app"
+category = "applications"
+tags = ["video-player", "ffmpeg", "libass", "subtitles", "sdl3"]
+repo = "https://github.com/Coltsvanilla/sashimono-player"
+description = "A desktop video and music player with FFmpeg decoding, libass subtitles and a Vulkan window, calling the shared libraries directly through Goose extern blocks instead of a C layer."
+platforms = ["linux"]
+
+[native]
+c = false
+cmake = false

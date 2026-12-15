@@ -1,0 +1,12 @@
+id = "coltsvanilla-sashimono-editor"
+name = "sashimono-editor"
+kind = "app"
+category = "applications"
+tags = ["text-editor", "gui", "shift-jis", "encoding", "japanese"]
+repo = "https://github.com/Coltsvanilla/sashimono-editor"
+description = "A tabbed text editor for Japanese text that detects and saves UTF-8, Shift_JIS, EUC-JP and UTF-16 files, with search, replace and go-to-line, drawn through Goose's gfx and ui modules."
+platforms = ["linux"]
+
+[native]
+c = false
+cmake = false
