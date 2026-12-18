@@ -1,6 +1,6 @@
 {
  "version": 1,
- "fetched_at": "2026-12-18T11:24:04Z",
+ "fetched_at": "2026-12-18T11:51:14Z",
  "entries": {
   "20chan-aoc": {
    "exists": true,
@@ -48,7 +48,7 @@
    "latest_tag": "v2026.6",
    "tag_count": 7,
    "created": "2026-08-30T21:10:01Z",
-   "stars": 4182,
+   "stars": 4183,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "The Goose Programming Language",
@@ -2614,7 +2614,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": "GotRo is a collection of libraries and a Golang web framework ",
-   "last_commit": "2026-12-18T11:16:03Z",
+   "last_commit": "2026-12-18T11:49:21Z",
    "latest_tag_commit": "d493e7d30a18207e30f6b16130464a67d53df75b"
   },
   "korolenkowork-honk": {
@@ -3288,22 +3288,22 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": null,
-   "last_commit": "2026-12-18T11:12:47Z",
+   "last_commit": "2026-12-18T11:47:42Z",
    "latest_tag_commit": "a99489964d6f1c788e22733e720abbc41d4107b9"
   },
   "mewhhaha-goose-to-wasm": {
    "exists": true,
    "repo_id": "R_kgDOVXov9w",
    "default_branch": "main",
-   "latest_tag": "v2026.6-10",
-   "tag_count": 30,
+   "latest_tag": "v2026.6-11",
+   "tag_count": 31,
    "created": "2026-10-26T07:56:00Z",
    "stars": 4,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Fast, self-hosted Goose compiler targeting direct WebAssembly and native C",
-   "last_commit": "2026-12-18T09:21:27Z",
-   "latest_tag_commit": "e489c09ee32cbef33b1b18f340d7e82e0fa13911"
+   "last_commit": "2026-12-18T11:40:27Z",
+   "latest_tag_commit": "cc40ddcda747a7993e4d91613814728b0c5ded50"
   },
   "mewhhaha-soyouwannagame-dev": {
    "exists": true,

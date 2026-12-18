@@ -1,6 +1,6 @@
 {
  "version": 1,
- "fetched_at": "2026-12-18T11:24:04Z",
+ "fetched_at": "2026-12-18T11:51:14Z",
  "entries": {
   "aardappel-goose": {
    "v2026.6": {
@@ -4326,6 +4326,11 @@
    }
   },
   "mewhhaha-goose-to-wasm": {
+   "v2026.6-11": {
+    "commit": "cc40ddcda747a7993e4d91613814728b0c5ded50",
+    "first_seen": "2026-12-18",
+    "date": "2026-12-18"
+   },
    "v2026.6-10": {
     "commit": "e489c09ee32cbef33b1b18f340d7e82e0fa13911",
     "first_seen": "2026-12-18",
