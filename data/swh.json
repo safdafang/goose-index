@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T14:38:36Z",
+ "updated_at": "2026-12-18T11:24:19Z",
  "entries": {
   "aardappel-goose": {
    "url": "https://github.com/aardappel/goose",
@@ -11,15 +11,17 @@
   },
   "aardappel-goose-gfx": {
    "url": "https://github.com/aardappel/goose_gfx",
-   "status": "pending",
-   "requested_at": "2026-12-17T14:38:20Z",
-   "checked_at": "2026-12-17T14:38:20Z"
+   "status": "archived",
+   "snapshot": "a9c714eba21804e9a0aeec0136d335f3c32f8da6",
+   "last_visit": "2026-12-17T14:38:27Z",
+   "checked_at": "2026-12-18T11:24:08Z"
   },
   "aardappel-goose-physics": {
    "url": "https://github.com/aardappel/goose_physics",
-   "status": "pending",
-   "requested_at": "2026-12-17T14:38:21Z",
-   "checked_at": "2026-12-17T14:38:21Z"
+   "status": "archived",
+   "snapshot": "8c35b1225a2fe710addd464e295ed8a5150e836e",
+   "last_visit": "2026-12-17T14:38:27Z",
+   "checked_at": "2026-12-18T11:24:09Z"
   },
   "anugunjnaman-gander": {
    "url": "https://github.com/AnugunjNaman/gander",
@@ -36,23 +38,54 @@
    "status": "none",
    "checked_at": "2026-12-17T14:38:15Z"
   },
+  "guillochon-goose-linalg": {
+   "url": "https://github.com/guillochon/goose-linalg",
+   "status": "pending",
+   "requested_at": "2026-12-18T11:24:16Z",
+   "checked_at": "2026-12-18T11:24:16Z"
+  },
+  "kaitk-goose-compress": {
+   "url": "https://github.com/kaitk/goose-compress",
+   "status": "pending",
+   "requested_at": "2026-12-18T11:24:17Z",
+   "checked_at": "2026-12-18T11:24:17Z"
+  },
   "kaitk-goose-http": {
    "url": "https://github.com/kaitk/goose-http",
-   "status": "pending",
-   "requested_at": "2026-12-17T14:38:19Z",
-   "checked_at": "2026-12-17T14:38:19Z"
+   "status": "archived",
+   "snapshot": "9384675077a30a3b6f0226ddef0e1464dac85691",
+   "last_visit": "2026-12-17T14:38:27Z",
+   "checked_at": "2026-12-18T11:24:06Z",
+   "refresh_requested_at": "2026-12-18T11:24:06Z"
   },
   "kaitk-goose-ngfx": {
    "url": "https://github.com/kaitk/goose-ngfx",
+   "status": "archived",
+   "snapshot": "d04831335dc564989142bb92d55de2719e584f20",
+   "last_visit": "2026-12-17T14:38:37Z",
+   "checked_at": "2026-12-18T11:24:10Z"
+  },
+  "kaitk-goose-postgres": {
+   "url": "https://github.com/kaitk/goose-postgres",
    "status": "pending",
-   "requested_at": "2026-12-17T14:38:22Z",
-   "checked_at": "2026-12-17T14:38:22Z"
+   "requested_at": "2026-12-18T11:24:14Z",
+   "checked_at": "2026-12-18T11:24:14Z"
   },
   "kaitk-plod": {
    "url": "https://github.com/kaitk/plod",
-   "status": "pending",
-   "requested_at": "2026-12-17T14:38:18Z",
-   "checked_at": "2026-12-17T14:38:18Z"
+   "status": "archived",
+   "snapshot": "2df83650d53eb5396c4336c1731503d1b71b8d09",
+   "last_visit": "2026-12-17T14:38:27Z",
+   "checked_at": "2026-12-18T11:24:04Z",
+   "refresh_requested_at": "2026-12-18T11:24:04Z"
+  },
+  "kokizzu-goadsl": {
+   "url": "https://github.com/kokizzu/goadsl",
+   "status": "archived",
+   "snapshot": "d592b84ac60d7251bfb42636344fe751a99af9d7",
+   "last_visit": "2024-06-08T11:40:21Z",
+   "checked_at": "2026-12-18T11:24:10Z",
+   "refresh_requested_at": "2026-12-18T11:24:10Z"
   },
   "kokizzu-gotro": {
    "url": "https://github.com/kokizzu/gotro",
@@ -74,9 +107,10 @@
   },
   "lemon4ksan-goose-wing": {
    "url": "https://github.com/Lemon4ksan/goose-wing",
-   "status": "pending",
-   "requested_at": "2026-12-17T14:38:21Z",
-   "checked_at": "2026-12-17T14:38:21Z"
+   "status": "archived",
+   "snapshot": "621d7ba07d1aa94587c8d99210e1031988b1433a",
+   "last_visit": "2026-12-17T14:38:27Z",
+   "checked_at": "2026-12-18T11:24:09Z"
   },
   "mg3994-ideatoapp": {
    "url": "https://github.com/mg3994/ideatoapp",
@@ -87,6 +121,12 @@
    "url": "https://github.com/RomanPro100/goose-zed-extension",
    "status": "none",
    "checked_at": "2026-12-17T14:38:16Z"
+  },
+  "sorins-gslib": {
+   "url": "https://github.com/SorinS/gslib",
+   "status": "pending",
+   "requested_at": "2026-12-18T11:24:12Z",
+   "checked_at": "2026-12-18T11:24:12Z"
   },
   "yujieteo-goosestrike": {
    "url": "https://github.com/yujieteo/goosestrike",
