@@ -619,7 +619,7 @@ def card(x, root, cats_by_id, ref_time, goose=None, off=False):
 def mini(x, root):
     tags = "".join(f'<span class="sprout">{esc(t)}</span>' for t in x["tags"][:2])
     stars = f'<span class="stars">{art(root, "i-star", "i star")}{x["stars"] or 0}</span>' if x["repo"] else ""
-    return (f'<li class="mini">{art(root, "pin", "pin")}<a class="mini-pic" href="{root}p/{x["id"]}/" tabindex="-1">{packet(root, x["kind"])}</a>'
+    return (f'<li class="mini"><a class="mini-pic" href="{root}p/{x["id"]}/" tabindex="-1">{packet(root, x["kind"])}</a>'
             f'<div><a class="card-title" href="{root}p/{x["id"]}/">{esc(x["name"])}</a>'
             f'<p class="desc">{esc(x["description"])}</p><div class="mini-foot"><span class="sprouts">{tags}</span>{stars}</div></div></li>')
 
@@ -670,7 +670,7 @@ def home(cats, entries, ref_time, compat_doc):
 <section class="paper panel fresh" id="fresh"><h2 class="rule">Freshly planted</h2>
 <ul class="minis">{''.join(mini(x, root) for x in fresh)}</ul></section>
 <section class="yard" id="index" aria-label="All entries">
-<aside class="note paper filters">{art(root, "pin", "pin")}
+<aside class="note paper filters">
 <div class="filter-head"><h2 class="hand">Filter</h2><button type="button" class="reset-btn" id="reset" hidden>Reset</button></div>
 <p class="hand count" id="count" aria-live="polite">{len(entries)} entries</p>
 <fieldset><legend class="hand">Kind:</legend>{kinds}</fieldset>
@@ -990,7 +990,7 @@ def entry_page(x, cats, entries, ref_time, compat_doc, resolve_req, used_by, tag
 </header>
 {f'<ul class="signs">{"".join(signs)}</ul>' if signs else ''}
 <div class="sheet-wrap">
-<section class="paper sheet">{art(root, "pin", "pin")}
+<section class="paper sheet">
 {use_html}
 {compat_html}
 {native_html}
@@ -1063,7 +1063,7 @@ on GitHub's Linux, macOS and Windows runners on {esc((compat_doc.get('ran_at') o
 <span class="strip">A package is imported into an empty program, its requirements added as the compiler asks for them, then built.
 <a href="{root}stats/">Release history and regressions</a>.</span></p>
 <ul class="signs os-signs">{summ}</ul>
-<section class="paper sheet matrix-sheet">{art(root, "pin", "pin")}
+<section class="paper sheet matrix-sheet">
 <p class="legend"><span class="os s-pass">✓ builds</span> <span class="os s-check">◐ typechecks, native build failed</span>
 <span class="os s-fail">✕ fails to fetch or typecheck</span> <span class="os s-skip">– not built</span>
 <span class="os s-pass old">faded</span> <span class="muted">a result from an earlier Goose release · hover a mark for the first error</span></p>
@@ -1085,7 +1085,7 @@ def about_page(entries):
     cand = ROOT / "discovery" / "candidates.csv"
     n_cand = sum(1 for _ in cand.open(encoding="utf-8")) - 1 if cand.exists() else 0
     body = f"""<div class="about">
-<article class="paper sheet prose">{art(root, "pin", "pin")}
+<article class="paper sheet prose">
 <h1>About the index</h1>
 <p class="lede">A searchable list of what people are building with and for <a href="{UPSTREAM}">Goose</a>,
 the memory-safe systems language with no heap. Goose has no package registry on purpose: a package is a git
@@ -1133,7 +1133,7 @@ license; entries without one are flagged, because without a license nobody may l
 def not_found():
     root = "/goose-index/"  # same origin on Pages, which sprite <use> needs
     body = f"""<section class="lost">
-<div class="paper lost-sign">{art(root, "pin", "pin")}<h1>The goose took this page.</h1></div>
+<div class="paper lost-sign"><h1>The goose took this page.</h1></div>
 <p class="lost-hint"><span class="strip">Nothing lives at this address, or it waddled off.</span></p>
 <a class="btn" href="{SITE}">Back to the index {art(root, "foot", "i")}</a>
 </section>"""
@@ -1236,7 +1236,7 @@ def authors_page(authors, total_repo_entries):
     body = f"""<p class="crumbs"><span class="strip"><a href="{root}">All entries</a> / Authors</span></p>
 <h1><span class="strip">Authors</span></h1>
 <p class="sub"><span class="strip">{len(authors)} authors across {total_repo_entries} repositories.</span></p>
-<section class="paper sheet matrix-sheet">{art(root, "pin", "pin")}
+<section class="paper sheet matrix-sheet">
 <div class="sign small-sign"><label class="sr" for="aq">Filter authors</label><input id="aq" type="search" placeholder="Filter authors…" autocomplete="off">{art(root, "i-search")}</div>
 <div class="scroll"><table class="matrix authors-t" id="authors-t"><thead><tr><th>Author</th><th class="num">Entries</th><th>Breakdown</th><th class="num">Stars</th></tr></thead>
 <tbody>{"".join(rows)}</tbody></table></div>
@@ -1398,7 +1398,7 @@ def stats_page(cats, entries, compat_doc, history_doc, authors, used_by):
             else:
                 diffs_html.append(f'<details class="build-log diff-older"><summary>{head_txt}</summary>{inner}</details>')
 
-        crater_html = f"""<section class="paper sheet stats-sheet">{art(root, "pin", "pin")}
+        crater_html = f"""<section class="paper sheet stats-sheet">
 <h2>Compatibility across Goose releases</h2>
 <p class="muted">How the ecosystem compiles as Goose evolves. Each bar shows passing, typecheck-only and failing builds across all tested packages and programs (<a href="{root}compat/">full matrix</a>).</p>
 <div class="scroll"><table class="matrix crater-t"><thead><tr><th>Release</th><th>Tested</th><th class="num">Entries</th><th>Linux</th><th>macOS</th><th>Windows</th><th>Changes</th></tr></thead>
@@ -1451,13 +1451,13 @@ def stats_page(cats, entries, compat_doc, history_doc, authors, used_by):
 <ul class="signs">{"".join(signs)}</ul>
 {crater_html}
 <div class="stats-grid">
-<section class="paper sheet stats-sheet">{art(root, "pin", "pin")}
+<section class="paper sheet stats-sheet">
 <h2>Ecosystem health</h2>
 <div class="mbars">{health_bars}</div>
 <h2>Top licenses</h2>
 <div class="mbars">{lic_bars}</div>
 </section>
-<section class="paper sheet stats-sheet">{art(root, "pin", "pin")}
+<section class="paper sheet stats-sheet">
 <h2>Most depended on</h2>
 <p class="muted small">Packages required by other indexed entries during build tests.</p>
 <div class="mbars">{deps_bars}</div>
@@ -1465,7 +1465,7 @@ def stats_page(cats, entries, compat_doc, history_doc, authors, used_by):
 <div class="mbars">{kind_bars}</div>
 </section>
 </div>
-<section class="paper sheet stats-sheet">{art(root, "pin", "pin")}
+<section class="paper sheet stats-sheet">
 <h2>Categories</h2>
 <div class="mbars cols">{cat_bars}</div>
 <h2>Subscribe (Atom / RSS)</h2>
