@@ -1,0 +1,16 @@
+id = "carabistouflette-awesome-goose"
+name = "awesome-goose"
+kind = "learning-resource"
+category = "learning"
+tags = ["awesome-list", "directory", "ecosystem", "resources"]
+repo = "https://github.com/carabistouflette/awesome-goose"
+description = "A curated awesome-style list of Goose libraries, tools and editor plugins, paired with an Astro search site and short choice notes comparing competing packages."
+platforms = []
+license_override = "CC0-1.0"
+
+[native]
+c = false
+cmake = false
+
+[compat]
+skip = "an awesome list with no Goose source code"

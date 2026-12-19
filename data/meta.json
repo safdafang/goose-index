@@ -1,6 +1,6 @@
 {
  "version": 1,
- "fetched_at": "2026-12-19T10:49:34Z",
+ "fetched_at": "2026-12-19T12:56:57Z",
  "entries": {
   "20chan-aoc": {
    "exists": true,
@@ -721,6 +721,19 @@
    "license": "Apache-2.0",
    "upstream_description": "Four real-world benchmarks of the Goose language against common and expert C/C++/Rust implementations: Ninja build-graph load, JSON tree, YAML tree, a jq core. Programs, generated C, harnesses, results.",
    "last_commit": "2026-10-26T11:13:40Z"
+  },
+  "carabistouflette-awesome-goose": {
+   "exists": true,
+   "repo_id": "R_kgDOVlNqFg",
+   "default_branch": "main",
+   "latest_tag": null,
+   "tag_count": 0,
+   "created": "2026-11-06T13:38:39Z",
+   "stars": 10,
+   "archived": false,
+   "license": "other",
+   "upstream_description": "A curated flock of libraries, tools, and resources for the Goose programming language.",
+   "last_commit": "2026-11-16T12:45:59Z"
   },
   "carabistouflette-goose": {
    "exists": true,

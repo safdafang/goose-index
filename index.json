@@ -2,8 +2,8 @@
  "$schema": "https://safdafang.github.io/goose-index/schema/index.schema.json",
  "format": "goose-index",
  "version": 1,
- "generated_at": "2026-12-19T10:49:34Z",
- "meta_fetched_at": "2026-12-19T10:49:34Z",
+ "generated_at": "2026-12-19T12:56:57Z",
+ "meta_fetched_at": "2026-12-19T12:56:57Z",
  "compat": {
   "goose": "v2026.6",
   "ran_at": "2026-12-17T13:49:20Z",
@@ -142,7 +142,7 @@
    "id": "learning",
    "title": "Learning",
    "scope": "Tutorials, guides, articles, notes, starter templates and example collections.",
-   "count": 25
+   "count": 26
   }
  ],
  "entries": [
@@ -29758,6 +29758,47 @@
      "ran_at": "2026-12-14T20:04:40Z"
     }
    },
+   "requires": [],
+   "import": null
+  },
+  {
+   "id": "carabistouflette-awesome-goose",
+   "name": "awesome-goose",
+   "kind": "learning-resource",
+   "category": "learning",
+   "tags": [
+    "awesome-list",
+    "directory",
+    "ecosystem",
+    "resources"
+   ],
+   "description": "A curated awesome-style list of Goose libraries, tools and editor plugins, paired with an Astro search site and short choice notes comparing competing packages.",
+   "repo": "https://github.com/carabistouflette/awesome-goose",
+   "url": "https://github.com/carabistouflette/awesome-goose",
+   "page": "https://safdafang.github.io/goose-index/p/carabistouflette-awesome-goose/",
+   "available": true,
+   "archived": false,
+   "latest_tag": null,
+   "tag_count": 0,
+   "default_branch": "main",
+   "last_commit": "2026-11-16T12:45:59Z",
+   "created": "2026-11-06T13:38:39Z",
+   "stars": 10,
+   "license": "CC0-1.0",
+   "license_source": "entry",
+   "platforms": [],
+   "native": {
+    "c": false,
+    "cmake": false,
+    "system_libs": {
+     "linux": [],
+     "macos": [],
+     "windows": []
+    },
+    "tools": []
+   },
+   "upstream_fork": null,
+   "compat": null,
    "requires": [],
    "import": null
   },

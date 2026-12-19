@@ -6,7 +6,7 @@
 <p align="center">
   <a href="https://github.com/safdafang/goose-index/actions/workflows/update.yml"><img alt="update" src="https://github.com/safdafang/goose-index/actions/workflows/update.yml/badge.svg"></a>
   <a href="https://github.com/safdafang/goose-index/actions/workflows/compat.yml"><img alt="compat" src="https://github.com/safdafang/goose-index/actions/workflows/compat.yml/badge.svg"></a>
-  <a href="#contents"><img alt="430 entries" src="https://img.shields.io/badge/entries-430-5E8C61"></a>
+  <a href="#contents"><img alt="431 entries" src="https://img.shields.io/badge/entries-431-5E8C61"></a>
   <a href="https://safdafang.github.io/goose-index/compat/"><img alt="tested against Goose v2026.6" src="https://img.shields.io/badge/goose-v2026.6-F28C28"></a>
   <a href="#licence"><img alt="Licence: MIT and CC0" src="https://img.shields.io/badge/licence-MIT%20%2B%20CC0-blue"></a>
 </p>
@@ -20,7 +20,7 @@ Libraries, tools, editor plugins, programs and guides for the [Goose programming
 
 | Packages | Bindings | Tools | Editors | Apps | Forks | Learning | **Total** |
 |--:|--:|--:|--:|--:|--:|--:|--:|
-| 159 | 46 | 35 | 11 | 125 | 20 | 34 | **430** |
+| 159 | 46 | 35 | 11 | 125 | 20 | 35 | **431** |
 
 ## Legend
 
@@ -55,7 +55,7 @@ Libraries, tools, editor plugins, programs and guides for the [Goose programming
 - [Compilers, forks and runtimes](#compilers-forks-and-runtimes) (30)
 - [Applications](#applications) (108)
 - [Benchmarks](#benchmarks) (13)
-- [Learning](#learning) (25)
+- [Learning](#learning) (26)
 
 ## Networking and web
 
@@ -777,6 +777,7 @@ _Tutorials, guides, articles, notes, starter templates and example collections._
 - **[aoc2026](https://github.com/lsoutter110/aoc2026)** _learning_ — Solutions to Advent of Code 2026 in Goose, one folder per day, with a shared helper library for reading puzzle input and parsing grids and number lists. <img src=".github/assets/icons/warn.svg" width="15" height="15" alt="no license"> no license
 - **[AOC_2026-goose-programming-language](https://github.com/mainos1/AOC_2026-goose-programming-language)** _learning_ — Advent of Code 2026 solutions in Goose, one program per day, reading puzzle input from a file given on the command line and printing both parts.
 - **[AOC_2026_Goose](https://github.com/Arrragorn/AOC_2026_Goose)** _learning_ — Solutions to the first six days of Advent of Code 2026, each day split into a part one and part two program, with a sort-based variant of day four part two. <img src=".github/assets/icons/warn.svg" width="15" height="15" alt="no license"> no license
+- **[awesome-goose](https://github.com/carabistouflette/awesome-goose)** _learning_ — A curated awesome-style list of Goose libraries, tools and editor plugins, paired with an Astro search site and short choice notes comparing competing packages. <img src=".github/assets/icons/star.svg" width="15" height="15" alt="stars"> 10
 - **[goose](https://github.com/vsolanogo/goose)** _learning_ — Six small Goose programs, with Russian comments, that each show a pitfall: a thread-based account transfer race, a signed-to-unsigned cast payout, and a float clock that stops advancing at 10^16 ns. <img src=".github/assets/icons/warn.svg" width="15" height="15" alt="no license"> no license
 - **[Goose lang and Flisk.sh 101 (dev.to series)](https://dev.to/flisk/what-the-goose-language-is-and-where-the-101-starts-544c)** _learning_ — An introductory article series on dev.to that explains what Goose is and walks through first programs, published by the Flisk.sh team.
 - **[Goose language research notes (Japanese)](https://github.com/LightSpeedC/20261101-research-goose-language)** _learning_ — A long Japanese write-up of how Goose works: the heapless memory model, data layout, threads and C interop, how it compares with C++, Rust, Go and JavaScript, and how to read its performance claims. <img src=".github/assets/icons/warn.svg" width="15" height="15" alt="no license"> no license
@@ -809,4 +810,4 @@ Adding a project is one file, `packages/<id>.toml`, in a pull request: see [CONT
 
 The code here (`scripts/`, `web/`, `.github/`) is [MIT](LICENSE); the entry data and descriptions (`packages/`, `data/`, this README and `index.json`) are [CC0 1.0](LICENSE). Listed projects keep their own licenses. Goose is a project of its own authors; this index is not affiliated with it.
 
-<sub>Generated 2026-12-19T10:49:34Z.</sub>
+<sub>Generated 2026-12-19T12:56:57Z.</sub>
