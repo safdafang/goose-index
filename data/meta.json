@@ -1,6 +1,6 @@
 {
  "version": 1,
- "fetched_at": "2026-12-19T12:56:57Z",
+ "fetched_at": "2026-12-19T12:58:13Z",
  "entries": {
   "20chan-aoc": {
    "exists": true,
@@ -48,7 +48,7 @@
    "latest_tag": "v2026.6",
    "tag_count": 7,
    "created": "2026-08-30T21:10:01Z",
-   "stars": 4200,
+   "stars": 4201,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "The Goose Programming Language",
@@ -1551,7 +1551,7 @@
    "archived": false,
    "license": "none",
    "upstream_description": "Hokka — low-RAM web browser written in Goose with V8, Scene IR, and Semantic IR",
-   "last_commit": "2026-12-18T10:55:12Z",
+   "last_commit": "2026-12-19T11:46:58Z",
    "latest_tag_commit": "a61f50ac296874960db607f8d76200af355a3c8d"
   },
   "ddawnlll-sketchdl": {
@@ -2438,7 +2438,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "An experimental HTTP/1.1 server in Goose",
-   "last_commit": "2026-12-19T09:37:20Z",
+   "last_commit": "2026-12-19T12:13:09Z",
    "latest_tag_commit": "731a1ff7f33297471fba6f28e18566fe4cc5548f"
   },
   "kaitk-goose-ngfx": {
@@ -2522,7 +2522,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "A REST framework for Goose, on goose-http: Actix-style scopes, extractors and middleware, with an OpenAPI 3.1 generator. Takes its time, not yours. Mascot: Ari, a banana slug (genus Ariolimax).",
-   "last_commit": "2026-12-19T09:40:42Z",
+   "last_commit": "2026-12-19T12:13:18Z",
    "latest_tag_commit": "f943bf7f4e5ffcf48dee30f24e8618e148b270ed"
   },
   "kajacx-hyperspace": {
@@ -2627,7 +2627,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": "GotRo is a collection of libraries and a Golang web framework ",
-   "last_commit": "2026-12-19T10:47:54Z",
+   "last_commit": "2026-12-19T12:47:28Z",
    "latest_tag_commit": "d493e7d30a18207e30f6b16130464a67d53df75b"
   },
   "korolenkowork-honk": {
