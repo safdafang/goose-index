@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T11:24:19Z",
+ "updated_at": "2026-12-19T10:49:46Z",
  "entries": {
   "aardappel-goose": {
    "url": "https://github.com/aardappel/goose",
@@ -38,17 +38,32 @@
    "status": "none",
    "checked_at": "2026-12-17T14:38:15Z"
   },
+  "elcharitas-goose-bio": {
+   "url": "https://github.com/elcharitas/goose_bio",
+   "status": "pending",
+   "requested_at": "2026-12-19T10:49:40Z",
+   "checked_at": "2026-12-19T10:49:40Z"
+  },
+  "goose-pond-phonelib": {
+   "url": "https://github.com/goose-pond/phonelib",
+   "status": "pending",
+   "requested_at": "2026-12-19T10:49:42Z",
+   "checked_at": "2026-12-19T10:49:42Z"
+  },
   "guillochon-goose-linalg": {
    "url": "https://github.com/guillochon/goose-linalg",
-   "status": "pending",
-   "requested_at": "2026-12-18T11:24:16Z",
-   "checked_at": "2026-12-18T11:24:16Z"
+   "status": "archived",
+   "snapshot": "d7b63f8fd7c6f33cd0646b3aad1373b9d68f9ae5",
+   "last_visit": "2026-12-18T11:24:25Z",
+   "checked_at": "2026-12-19T10:49:36Z"
   },
   "kaitk-goose-compress": {
    "url": "https://github.com/kaitk/goose-compress",
-   "status": "pending",
-   "requested_at": "2026-12-18T11:24:17Z",
-   "checked_at": "2026-12-18T11:24:17Z"
+   "status": "archived",
+   "snapshot": "d85876ac9504a57d514e28d74ef1482b8c4b0cf9",
+   "last_visit": "2026-12-18T11:24:25Z",
+   "checked_at": "2026-12-19T10:49:37Z",
+   "refresh_requested_at": "2026-12-19T10:49:37Z"
   },
   "kaitk-goose-http": {
    "url": "https://github.com/kaitk/goose-http",
@@ -67,9 +82,23 @@
   },
   "kaitk-goose-postgres": {
    "url": "https://github.com/kaitk/goose-postgres",
+   "status": "archived",
+   "snapshot": "df87111d2abc69fe6fa10adfd6512f6d932fc9a4",
+   "last_visit": "2026-12-18T11:24:25Z",
+   "checked_at": "2026-12-19T10:49:35Z",
+   "refresh_requested_at": "2026-12-19T10:49:35Z"
+  },
+  "kaitk-goose-sqlite": {
+   "url": "https://github.com/kaitk/goose-sqlite",
    "status": "pending",
-   "requested_at": "2026-12-18T11:24:14Z",
-   "checked_at": "2026-12-18T11:24:14Z"
+   "requested_at": "2026-12-19T10:49:43Z",
+   "checked_at": "2026-12-19T10:49:43Z"
+  },
+  "kaitk-goose-tls": {
+   "url": "https://github.com/kaitk/goose-tls",
+   "status": "pending",
+   "requested_at": "2026-12-19T10:49:44Z",
+   "checked_at": "2026-12-19T10:49:44Z"
   },
   "kaitk-plod": {
    "url": "https://github.com/kaitk/plod",
@@ -124,9 +153,10 @@
   },
   "sorins-gslib": {
    "url": "https://github.com/SorinS/gslib",
-   "status": "pending",
-   "requested_at": "2026-12-18T11:24:12Z",
-   "checked_at": "2026-12-18T11:24:12Z"
+   "status": "archived",
+   "snapshot": "ff02e3bea2e17953b32a7c41f4f15d0062ca5bbd",
+   "last_visit": "2026-12-18T11:24:15Z",
+   "checked_at": "2026-12-19T10:49:34Z"
   },
   "yujieteo-goosestrike": {
    "url": "https://github.com/yujieteo/goosestrike",
@@ -157,6 +187,12 @@
    "url": "https://github.com/yujieteo/toybox",
    "status": "none",
    "checked_at": "2026-12-17T14:38:17Z"
+  },
+  "zhengsy-goose-tui": {
+   "url": "https://github.com/ZHENGSY/goose-tui",
+   "status": "pending",
+   "requested_at": "2026-12-19T10:49:38Z",
+   "checked_at": "2026-12-19T10:49:38Z"
   }
  }
 }
