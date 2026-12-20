@@ -1,6 +1,6 @@
 {
  "version": 1,
- "fetched_at": "2026-12-19T12:58:13Z",
+ "fetched_at": "2026-12-20T10:53:14Z",
  "entries": {
   "aardappel-goose": {
    "v2026.6": {
@@ -874,7 +874,8 @@
    "v0.1.0": {
     "commit": "fe7b7cdad8730ad72d55b6c5af6caf9a5ca66998",
     "first_seen": "2026-12-17",
-    "date": "2026-11-22"
+    "date": "2026-11-22",
+    "deleted": "2026-12-20"
    }
   },
   "decryptu-goosedex": {
@@ -1045,6 +1046,11 @@
    }
   },
   "flisk-sh-codeql-goose": {
+   "v0.2.2": {
+    "commit": "37ca6a97fa47a9b64fe7371217733229e1fb8638",
+    "first_seen": "2026-12-20",
+    "date": "2026-12-19"
+   },
    "v0.2.1": {
     "commit": "e02b72bd09abe8e94a724edfd1e8bb5560a949d0",
     "first_seen": "2026-12-17",
@@ -1885,6 +1891,16 @@
    }
   },
   "kaitk-goose-hash": {
+   "v0.0.8": {
+    "commit": "546541f8de04970e07a631f98d666ca3724d7b40",
+    "first_seen": "2026-12-20",
+    "date": "2026-12-20"
+   },
+   "v0.0.7": {
+    "commit": "bfbb0af915869d8090b9a1cf8ac296c871f0ab3e",
+    "first_seen": "2026-12-20",
+    "date": "2026-12-20"
+   },
    "v0.0.6": {
     "commit": "96c6a6717f0d6cac1f75a7664d05df5895325f5e",
     "first_seen": "2026-12-17",
@@ -1917,6 +1933,16 @@
    }
   },
   "kaitk-goose-http": {
+   "v0.8.10": {
+    "commit": "3c449e4935caf11fe320b19583d6f58f3c699247",
+    "first_seen": "2026-12-20",
+    "date": "2026-12-20"
+   },
+   "v0.8.9": {
+    "commit": "970f61c8c18995b8701b8b3b7c2cd00b5e549986",
+    "first_seen": "2026-12-20",
+    "date": "2026-12-19"
+   },
    "v0.8.8": {
     "commit": "731a1ff7f33297471fba6f28e18566fe4cc5548f",
     "first_seen": "2026-12-19",
@@ -2378,6 +2404,16 @@
    }
   },
   "kaitk-goose-sqlite": {
+   "v0.0.6": {
+    "commit": "72f6bc83725e48b47d72f4f20bd1ca65089157c0",
+    "first_seen": "2026-12-20",
+    "date": "2026-12-20"
+   },
+   "v0.0.5": {
+    "commit": "a1e403ca6f6765cf6018561c85dccb24fb9603e9",
+    "first_seen": "2026-12-20",
+    "date": "2026-12-20"
+   },
    "v0.0.4": {
     "commit": "12c46ce87207f30e8eab5b126ac5df1e862d55b8",
     "first_seen": "2026-12-17",
@@ -2464,6 +2500,16 @@
    }
   },
   "kaitk-plod": {
+   "v0.5.34": {
+    "commit": "5933fe8a48ecdc9933f6648321a9a4c194c4bbec",
+    "first_seen": "2026-12-20",
+    "date": "2026-12-20"
+   },
+   "v0.5.33": {
+    "commit": "524f57254579167bcc67d3f5d7d432e656d772a2",
+    "first_seen": "2026-12-20",
+    "date": "2026-12-19"
+   },
    "v0.5.32": {
     "commit": "f943bf7f4e5ffcf48dee30f24e8618e148b270ed",
     "first_seen": "2026-12-19",
@@ -3805,6 +3851,11 @@
    }
   },
   "mas-bandwidth-schema": {
+   "main-99e95a2a13d6": {
+    "commit": "99e95a2a13d608042ecdc5012ef0365cc2f84897",
+    "first_seen": "2026-12-20",
+    "date": "2026-12-19"
+   },
    "main-e9016732e7b4": {
     "commit": "e9016732e7b4217e7885ace68274ce2d239cd02e",
     "first_seen": "2026-12-17",
@@ -7849,6 +7900,11 @@
    }
   },
   "tyyuuii-goosecalc": {
+   "v0.5.0-beta": {
+    "commit": "b339749d21fadc34344d83e4dc8f261acc4a53d1",
+    "first_seen": "2026-12-20",
+    "date": "2026-12-19"
+   },
    "v0.4.9": {
     "commit": "ef68496640a22872c323c4dfaaea4b09331cd888",
     "first_seen": "2026-12-17",
