@@ -1204,27 +1204,27 @@
   {
    "goose": "v2026.6",
    "first_seen": "2026-12-14T20:15:08Z",
-   "ran_at": "2026-12-17T13:49:20Z",
-   "run_url": "https://github.com/safdafang/goose-index/actions/runs/50063921730",
-   "entries": 430,
+   "ran_at": "2026-12-21T11:23:48Z",
+   "run_url": "https://github.com/safdafang/goose-index/actions/runs/50787610462",
+   "entries": 431,
    "counts": {
     "linux": {
-     "pass": 235,
-     "check": 16,
+     "pass": 236,
+     "check": 15,
      "fail": 28,
-     "skip": 151
+     "skip": 152
     },
     "macos": {
-     "pass": 222,
+     "pass": 225,
      "check": 25,
-     "fail": 31,
+     "fail": 29,
      "skip": 152
     },
     "windows": {
      "pass": 220,
      "check": 31,
      "fail": 28,
-     "skip": 151
+     "skip": 152
     }
    },
    "statuses": {
@@ -1283,6 +1283,7 @@
     "bubio-gooswan": "ppp",
     "buddy502-goose-game": "sss",
     "calpeyser-goose-evaluations": "sss",
+    "carabistouflette-awesome-goose": "sss",
     "carabistouflette-goose": "sss",
     "carabistouflette-goose-archive": "ppp",
     "carabistouflette-goose-argparse": "ppp",
@@ -1344,7 +1345,7 @@
     "ddawnlll-ddesktop": "ccc",
     "ddawnlll-hokka-browser": "sss",
     "ddawnlll-sketchdl": "pcc",
-    "deactivated0-goosy": "ccc",
+    "deactivated0-goosy": "pcc",
     "decryptu-goosedex": "fff",
     "demoniskk-iptvx-demonisk": "sss",
     "devjysh-rivet": "sss",
@@ -1428,7 +1429,7 @@
     "korolenkowork-honk": "sss",
     "kostya-langarena": "sss",
     "ks250206-goose-poc": "sss",
-    "kumatheworld-advent-of-code-2026": "psp",
+    "kumatheworld-advent-of-code-2026": "ppp",
     "kumatheworld-advent-of-code-goose": "ppp",
     "kyambuthia-ur-goose-is-cooked": "sss",
     "lamweilun-raygoose": "ppp",
@@ -1617,9 +1618,9 @@
     "sstadick-goose-raylib": "ppp",
     "sstadick-goose-seqair": "ppp",
     "sstadick-gooseverse": "sss",
-    "sstadick-goosimd": "pfp",
+    "sstadick-goosimd": "ppp",
     "sstadick-goosio": "ppp",
-    "sstadick-goosopt": "pfp",
+    "sstadick-goosopt": "ppp",
     "sstadick-goostr": "ppp",
     "subhdotsol-goose-guide": "sss",
     "sunel-goose-pg": "ppp",
@@ -1662,13 +1663,21 @@
    "regressed": [],
    "fixed": [
     {
+     "id": "deactivated0-goosy",
+     "oses": [
+      "linux"
+     ],
+     "from": "c-c",
+     "to": "pcc"
+    },
+    {
      "id": "sstadick-goosimd",
      "oses": [
       "linux",
       "windows"
      ],
      "from": "f-f",
-     "to": "pfp"
+     "to": "ppp"
     },
     {
      "id": "sstadick-goosio",
@@ -1684,10 +1693,11 @@
      "id": "sstadick-goosopt",
      "oses": [
       "linux",
+      "macos",
       "windows"
      ],
      "from": "fff",
-     "to": "pfp"
+     "to": "ppp"
     },
     {
      "id": "sstadick-goostr",
