@@ -1,6 +1,6 @@
 {
  "version": 1,
- "fetched_at": "2026-12-21T11:25:00Z",
+ "fetched_at": "2026-12-21T13:03:43Z",
  "entries": {
   "20chan-aoc": {
    "exists": true,
@@ -48,7 +48,7 @@
    "latest_tag": "v2026.6",
    "tag_count": 7,
    "created": "2026-08-30T21:10:01Z",
-   "stars": 4214,
+   "stars": 4216,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "The Goose Programming Language",
@@ -214,7 +214,7 @@
    "archived": false,
    "license": "other",
    "upstream_description": "Do not create PRs for this repo. Instead create any PRs on the main https://github.com/AllBinary/AllBinary-Platform project. This repo is the generated Goose code by the AllBinary Platform for Goose and the like support.",
-   "last_commit": "2026-12-20T20:03:01Z"
+   "last_commit": "2026-12-21T12:27:53Z"
   },
   "anugunjnaman-gander": {
    "exists": false
@@ -2353,7 +2353,7 @@
    "archived": false,
    "license": "other",
    "upstream_description": "The Dew programming language and its self-hosted AOT compiler — static native (x86-64, AArch64, RISC-V) and WebAssembly (WASI, JS) targets, deterministic region memory, zero GC.",
-   "last_commit": "2026-12-21T08:40:02Z",
+   "last_commit": "2026-12-21T11:38:30Z",
    "latest_tag_commit": "0c8dd71d984b6c15ce29f73ea9436ff4e351f173"
   },
   "jtenner-goose": {
@@ -2430,15 +2430,15 @@
    "exists": true,
    "repo_id": "R_kgDOVD0QHw",
    "default_branch": "main",
-   "latest_tag": "v0.8.13",
-   "tag_count": 65,
+   "latest_tag": "v0.8.14",
+   "tag_count": 66,
    "created": "2026-10-10T14:28:54Z",
    "stars": 27,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "An experimental HTTP/1.1 server in Goose",
-   "last_commit": "2026-12-21T10:21:41Z",
-   "latest_tag_commit": "7fe2ae305478d4a93d722f7c82c1c488c9835d10"
+   "last_commit": "2026-12-21T11:51:19Z",
+   "latest_tag_commit": "bf15f369945da23943dd5969f30293bcea455ba6"
   },
   "kaitk-goose-ngfx": {
    "exists": true,
@@ -2514,15 +2514,15 @@
    "exists": true,
    "repo_id": "R_kgDOVHsOIw",
    "default_branch": "main",
-   "latest_tag": "v0.6.0",
-   "tag_count": 49,
+   "latest_tag": "v0.6.1",
+   "tag_count": 50,
    "created": "2026-10-13T15:28:33Z",
    "stars": 30,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "A REST framework for Goose, on goose-http: Actix-style scopes, extractors and middleware, with an OpenAPI 3.1 generator. Takes its time, not yours. Mascot: Ari, a banana slug (genus Ariolimax).",
-   "last_commit": "2026-12-21T08:22:55Z",
-   "latest_tag_commit": "945990053b0d7333707c6142a04e61f2bb3e6b8b"
+   "last_commit": "2026-12-21T11:58:06Z",
+   "latest_tag_commit": "a798ba4642a952eb627e47d1fc4169091eb852f8"
   },
   "kajacx-hyperspace": {
    "exists": true,
@@ -2626,7 +2626,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": "GotRo is a collection of libraries and a Golang web framework ",
-   "last_commit": "2026-12-21T10:42:24Z",
+   "last_commit": "2026-12-21T12:57:42Z",
    "latest_tag_commit": "d493e7d30a18207e30f6b16130464a67d53df75b"
   },
   "korolenkowork-honk": {
@@ -3300,7 +3300,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": null,
-   "last_commit": "2026-12-21T10:32:18Z",
+   "last_commit": "2026-12-21T12:58:30Z",
    "latest_tag_commit": "a99489964d6f1c788e22733e720abbc41d4107b9"
   },
   "mewhhaha-goose-to-wasm": {
@@ -3334,15 +3334,15 @@
    "exists": true,
    "repo_id": "R_kgDOUp4i-A",
    "default_branch": "main",
-   "latest_tag": "v0.18.1",
-   "tag_count": 25,
+   "latest_tag": "v0.19.1",
+   "tag_count": 27,
    "created": "2026-09-24T17:55:57Z",
    "stars": 1,
    "archived": false,
    "license": "MIT",
    "upstream_description": null,
-   "last_commit": "2026-12-21T10:45:50Z",
-   "latest_tag_commit": "ae036cfea80751cdf8288497b36e8620a0388954"
+   "last_commit": "2026-12-21T12:55:59Z",
+   "latest_tag_commit": "44f319ecff43bb19b212446152ead8f39e66e7e6"
   },
   "mg3994-ideatoapp": {
    "exists": false

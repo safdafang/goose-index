@@ -1,6 +1,6 @@
 {
  "version": 1,
- "fetched_at": "2026-12-21T11:25:00Z",
+ "fetched_at": "2026-12-21T13:03:43Z",
  "entries": {
   "aardappel-goose": {
    "v2026.6": {
@@ -1938,6 +1938,11 @@
    }
   },
   "kaitk-goose-http": {
+   "v0.8.14": {
+    "commit": "bf15f369945da23943dd5969f30293bcea455ba6",
+    "first_seen": "2026-12-21",
+    "date": "2026-12-21"
+   },
    "v0.8.13": {
     "commit": "7fe2ae305478d4a93d722f7c82c1c488c9835d10",
     "first_seen": "2026-12-21",
@@ -2525,6 +2530,11 @@
    }
   },
   "kaitk-plod": {
+   "v0.6.1": {
+    "commit": "a798ba4642a952eb627e47d1fc4169091eb852f8",
+    "first_seen": "2026-12-21",
+    "date": "2026-12-21"
+   },
    "v0.6.0": {
     "commit": "945990053b0d7333707c6142a04e61f2bb3e6b8b",
     "first_seen": "2026-12-21",
@@ -4609,6 +4619,16 @@
    }
   },
   "mewhhaha-squid-lang": {
+   "v0.19.1": {
+    "commit": "44f319ecff43bb19b212446152ead8f39e66e7e6",
+    "first_seen": "2026-12-21",
+    "date": "2026-12-21"
+   },
+   "v0.19.0": {
+    "commit": "68c063f1afa1f183980ab0d3a7ab2d38b19283f0",
+    "first_seen": "2026-12-21",
+    "date": "2026-12-21"
+   },
    "v0.18.1": {
     "commit": "ae036cfea80751cdf8288497b36e8620a0388954",
     "first_seen": "2026-12-21",
