@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T12:46:10Z",
+ "updated_at": "2026-12-23T12:23:14Z",
  "entries": {
   "aardappel-goose": {
    "url": "https://github.com/aardappel/goose",
@@ -30,9 +30,58 @@
   },
   "arwalk-goose-protobuf": {
    "url": "https://github.com/Arwalk/goose-protobuf",
+   "status": "archived",
+   "snapshot": "3d22910f4502c3b203ad2c590e89581d91420002",
+   "last_visit": "2026-12-22T12:46:17Z",
+   "checked_at": "2026-12-23T12:23:03Z"
+  },
+  "aviorstudio-godot-goose": {
+   "url": "https://github.com/aviorstudio/godot-goose",
+   "status": "archived",
+   "snapshot": "afe0c8e8e2288f02335e6aefd98e022c46f9743d",
+   "last_visit": "2026-12-22T12:47:34Z",
+   "checked_at": "2026-12-23T12:23:03Z"
+  },
+  "bhare1985-goose-igzip": {
+   "url": "https://github.com/BHare1985/goose-igzip",
+   "status": "archived",
+   "snapshot": "04e6b0d7f41caf954098ad0215167eb9dd8b0ef7",
+   "last_visit": "2026-12-22T12:47:34Z",
+   "checked_at": "2026-12-23T12:23:04Z"
+  },
+  "bhare1985-goose-io": {
+   "url": "https://github.com/BHare1985/goose-io",
+   "status": "archived",
+   "snapshot": "6656e3591088f16a34a55d181733c58220a4cf35",
+   "last_visit": "2026-12-22T12:47:44Z",
+   "checked_at": "2026-12-23T12:23:05Z"
+  },
+  "bhare1985-goose-io-dns": {
+   "url": "https://github.com/BHare1985/goose-io-dns",
+   "status": "archived",
+   "snapshot": "b0665868001585cc5816d26f71ffd300b2da20ad",
+   "last_visit": "2026-12-22T12:47:44Z",
+   "checked_at": "2026-12-23T12:23:05Z"
+  },
+  "bhare1985-goose-io-tcpproxy": {
+   "url": "https://github.com/BHare1985/goose-io-tcpproxy",
+   "status": "archived",
+   "snapshot": "66d6c036cece8381a4b0b098c3644d3d93989266",
+   "last_visit": "2026-12-22T12:47:44Z",
+   "checked_at": "2026-12-23T12:23:05Z"
+  },
+  "bhare1985-goose-postgres-with-io": {
+   "url": "https://github.com/BHare1985/goose-postgres-with-io",
+   "status": "archived",
+   "snapshot": "793a7d6d9a64c5e7e61d5257516bce92426843cc",
+   "last_visit": "2026-12-22T12:47:46Z",
+   "checked_at": "2026-12-23T12:23:06Z"
+  },
+  "binji-goose-gfx2d": {
+   "url": "https://github.com/binji/goose_gfx2d",
    "status": "pending",
-   "requested_at": "2026-12-22T12:46:09Z",
-   "checked_at": "2026-12-22T12:46:09Z"
+   "requested_at": "2026-12-23T12:23:06Z",
+   "checked_at": "2026-12-23T12:23:06Z"
   },
   "binji-goose-imgui": {
    "url": "https://github.com/binji/goose_imgui",
@@ -49,12 +98,42 @@
    "checked_at": "2026-12-20T10:53:21Z",
    "refresh_requested_at": "2026-12-20T10:53:21Z"
   },
+  "carabistouflette-goose-argparse": {
+   "url": "https://github.com/carabistouflette/goose-argparse",
+   "status": "pending",
+   "requested_at": "2026-12-23T12:23:08Z",
+   "checked_at": "2026-12-23T12:23:08Z"
+  },
+  "carabistouflette-goose-artifact": {
+   "url": "https://github.com/carabistouflette/goose-artifact",
+   "status": "pending",
+   "requested_at": "2026-12-23T12:23:09Z",
+   "checked_at": "2026-12-23T12:23:09Z"
+  },
+  "carabistouflette-goose-base64": {
+   "url": "https://github.com/carabistouflette/goose-base64",
+   "status": "pending",
+   "requested_at": "2026-12-23T12:23:10Z",
+   "checked_at": "2026-12-23T12:23:10Z"
+  },
   "carabistouflette-goose-compress": {
    "url": "https://github.com/carabistouflette/goose-compress",
    "status": "archived",
    "snapshot": "73f543375bf2859b74f71ac80b627d5ddb10a699",
    "last_visit": "2026-12-20T10:53:23Z",
    "checked_at": "2026-12-21T13:03:44Z"
+  },
+  "carabistouflette-goose-config": {
+   "url": "https://github.com/carabistouflette/goose-config",
+   "status": "pending",
+   "requested_at": "2026-12-23T12:23:11Z",
+   "checked_at": "2026-12-23T12:23:11Z"
+  },
+  "carabistouflette-goose-crypto": {
+   "url": "https://github.com/carabistouflette/goose-crypto",
+   "status": "pending",
+   "requested_at": "2026-12-23T12:23:13Z",
+   "checked_at": "2026-12-23T12:23:13Z"
   },
   "carabistouflette-goose-json": {
    "url": "https://github.com/carabistouflette/goose-json",
@@ -365,15 +444,17 @@
   },
   "rekanalar-goose-cbor": {
    "url": "https://github.com/rekanalar/goose-cbor",
-   "status": "pending",
-   "requested_at": "2026-12-22T12:46:04Z",
-   "checked_at": "2026-12-22T12:46:04Z"
+   "status": "archived",
+   "snapshot": "6fd88ef58dd4677e0734b241f145cf37def3031e",
+   "last_visit": "2026-12-22T12:46:12Z",
+   "checked_at": "2026-12-23T12:22:57Z"
   },
   "rekanalar-goose-fuzz": {
    "url": "https://github.com/rekanalar/goose-fuzz",
-   "status": "pending",
-   "requested_at": "2026-12-22T12:46:04Z",
-   "checked_at": "2026-12-22T12:46:04Z"
+   "status": "archived",
+   "snapshot": "da6fa7d8e37a43e01f946289283c6f1529fc3709",
+   "last_visit": "2026-12-22T12:46:12Z",
+   "checked_at": "2026-12-23T12:22:58Z"
   },
   "rekanalar-goose-otp": {
    "url": "https://github.com/rekanalar/goose-otp",
@@ -389,15 +470,18 @@
   },
   "ruslano69-lz78-goose": {
    "url": "https://github.com/ruslano69/lz78-goose",
-   "status": "pending",
-   "requested_at": "2026-12-22T12:46:06Z",
-   "checked_at": "2026-12-22T12:46:06Z"
+   "status": "archived",
+   "snapshot": "f58caef39bf3ad6f31d4572ab7d0b4d2a54b43cb",
+   "last_visit": "2026-12-22T12:46:12Z",
+   "checked_at": "2026-12-23T12:22:59Z"
   },
   "rx-bob-silly": {
    "url": "https://github.com/rx-bob/silly",
-   "status": "pending",
-   "requested_at": "2026-12-22T12:46:07Z",
-   "checked_at": "2026-12-22T12:46:07Z"
+   "status": "archived",
+   "snapshot": "d007cc845aff7952bfc66556e36e6d76107f5078",
+   "last_visit": "2026-12-22T12:47:34Z",
+   "checked_at": "2026-12-23T12:22:59Z",
+   "refresh_requested_at": "2026-12-23T12:22:59Z"
   },
   "sorins-gslib": {
    "url": "https://github.com/SorinS/gslib",
@@ -408,9 +492,10 @@
   },
   "sstadick-goosopt": {
    "url": "https://github.com/sstadick/goose-opts",
-   "status": "pending",
-   "requested_at": "2026-12-22T12:46:08Z",
-   "checked_at": "2026-12-22T12:46:08Z"
+   "status": "archived",
+   "snapshot": "b89feab9247dc02e696d39030cbcb02d3805b31f",
+   "last_visit": "2026-12-22T12:46:16Z",
+   "checked_at": "2026-12-23T12:23:02Z"
   },
   "yujieteo-goosestrike": {
    "url": "https://github.com/yujieteo/goosestrike",

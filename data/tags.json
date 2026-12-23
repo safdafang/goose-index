@@ -1,6 +1,6 @@
 {
  "version": 1,
- "fetched_at": "2026-12-22T12:45:58Z",
+ "fetched_at": "2026-12-23T12:22:57Z",
  "entries": {
   "aardappel-goose": {
    "v2026.6": {
@@ -1921,6 +1921,11 @@
    }
   },
   "kaitk-goose-hash": {
+   "v0.0.9": {
+    "commit": "3e9aa38886d16c36f5f89e631727e6cb89511aee",
+    "first_seen": "2026-12-23",
+    "date": "2026-12-23"
+   },
    "v0.0.8": {
     "commit": "546541f8de04970e07a631f98d666ca3724d7b40",
     "first_seen": "2026-12-20",
@@ -1963,6 +1968,16 @@
    }
   },
   "kaitk-goose-http": {
+   "v0.8.22": {
+    "commit": "40fe8ebb9676a71ab9526c10d040df6f6409f352",
+    "first_seen": "2026-12-23",
+    "date": "2026-12-23"
+   },
+   "v0.8.21": {
+    "commit": "e82932a2274e52d411d5f1ae3b9b4c4e4d9ed549",
+    "first_seen": "2026-12-23",
+    "date": "2026-12-22"
+   },
    "v0.8.20": {
     "commit": "58a2ba3a55db2435d7a32047c4b23af511c9f2ed",
     "first_seen": "2026-12-22",
@@ -2605,6 +2620,11 @@
    }
   },
   "kaitk-plod": {
+   "v0.6.4": {
+    "commit": "7a9a35b8451970b9401bdddb43404cce484c24c9",
+    "first_seen": "2026-12-23",
+    "date": "2026-12-22"
+   },
    "v0.6.3": {
     "commit": "d56ce9c9ced34868469a03e20d7e2d155a15ff76",
     "first_seen": "2026-12-22",
@@ -3917,6 +3937,11 @@
    }
   },
   "malotho-naati": {
+   "v0.1.14": {
+    "commit": "e79c0586accd1ec157e678dabfccad3fd8434318",
+    "first_seen": "2026-12-23",
+    "date": "2026-12-22"
+   },
    "v0.1.13": {
     "commit": "35f2b9247a048d2235e1a7c8062d368cb51acd79",
     "first_seen": "2026-12-22",
@@ -4562,6 +4587,21 @@
    }
   },
   "mewhhaha-goose-to-wasm": {
+   "v2026.6-18": {
+    "commit": "1a9e265353dd8cce995c8a628abdde170648394c",
+    "first_seen": "2026-12-23",
+    "date": "2026-12-22"
+   },
+   "v2026.6-17": {
+    "commit": "01daa92e37d3dba4f5b6954808947b565f4d0050",
+    "first_seen": "2026-12-23",
+    "date": "2026-12-22"
+   },
+   "v2026.6-16": {
+    "commit": "79bff4c2e4e192694ef01a749d644b2aab10d325",
+    "first_seen": "2026-12-23",
+    "date": "2026-12-22"
+   },
    "v2026.6-15": {
     "commit": "b77f41fffce8f73235f3dd062a6c3fecb837807c",
     "first_seen": "2026-12-22",
@@ -4739,6 +4779,11 @@
    }
   },
   "mewhhaha-squid-lang": {
+   "v0.20.2": {
+    "commit": "d54ef95bf80caef5a16a000eb90ae5b00c0fdeb2",
+    "first_seen": "2026-12-23",
+    "date": "2026-12-22"
+   },
    "v0.20.1": {
     "commit": "623d05d4677c9e94e5b8c24501205babb38452ab",
     "first_seen": "2026-12-22",
