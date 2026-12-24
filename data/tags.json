@@ -1,8 +1,13 @@
 {
  "version": 1,
- "fetched_at": "2026-12-23T12:22:57Z",
+ "fetched_at": "2026-12-24T12:32:14Z",
  "entries": {
   "aardappel-goose": {
+   "v2026.7": {
+    "commit": "6a4acbf24437950c4b6351f7839840149f2415c6",
+    "first_seen": "2026-12-24",
+    "date": "2026-12-22"
+   },
    "v2026.6": {
     "commit": "052dc6ff8d749decc0346ee1bb73dc2772385115",
     "first_seen": "2026-12-17",
@@ -879,6 +884,11 @@
    }
   },
   "decryptu-goosedex": {
+   "v0.2.0": {
+    "commit": "c7d63ef83805d6751ebea0a7f3cdf5428587ce51",
+    "first_seen": "2026-12-24",
+    "date": "2026-12-23"
+   },
    "v0.1.1": {
     "commit": "ca44f7cd6e9c4853d4cfc772e51146b48e38a34c",
     "first_seen": "2026-12-19",
@@ -1066,6 +1076,11 @@
    }
   },
   "flisk-sh-codeql-goose": {
+   "v0.2.3": {
+    "commit": "fef51849dc23cbada92279fbcab5c5994716ee73",
+    "first_seen": "2026-12-24",
+    "date": "2026-12-23"
+   },
    "v0.2.2": {
     "commit": "37ca6a97fa47a9b64fe7371217733229e1fb8638",
     "first_seen": "2026-12-20",
@@ -1716,6 +1731,11 @@
    }
   },
   "jtenner-dewdrop": {
+   "v0.6.0": {
+    "commit": "16c06df1af6630751ebae176bc8773054f3664ee",
+    "first_seen": "2026-12-24",
+    "date": "2026-12-24"
+   },
    "v0.5.2": {
     "commit": "7dc71b65849eafdadf68cdad0cff2e15b19ef738",
     "first_seen": "2026-12-22",
@@ -1879,6 +1899,11 @@
    }
   },
   "kaitk-goose-compress": {
+   "v0.1.8": {
+    "commit": "961c4aeb284ba5170ec7f0d26adb4c78ec9e8016",
+    "first_seen": "2026-12-24",
+    "date": "2026-12-24"
+   },
    "v0.1.7": {
     "commit": "fe68b2440bedad1277af7b65e2fcf784ed9bd76b",
     "first_seen": "2026-12-17",
@@ -1921,6 +1946,11 @@
    }
   },
   "kaitk-goose-hash": {
+   "v0.0.10": {
+    "commit": "efb7042bbfda704a326fd334764c8cb82b74589f",
+    "first_seen": "2026-12-24",
+    "date": "2026-12-23"
+   },
    "v0.0.9": {
     "commit": "3e9aa38886d16c36f5f89e631727e6cb89511aee",
     "first_seen": "2026-12-23",
@@ -1968,6 +1998,21 @@
    }
   },
   "kaitk-goose-http": {
+   "v0.8.25": {
+    "commit": "2aba87b901c5a149e6f6bf29087f2b3e471f39b6",
+    "first_seen": "2026-12-24",
+    "date": "2026-12-24"
+   },
+   "v0.8.24": {
+    "commit": "55d1e794b04d23912a269d8f89e09ee59d2128ad",
+    "first_seen": "2026-12-24",
+    "date": "2026-12-23"
+   },
+   "v0.8.23": {
+    "commit": "e222932b7c08c612f8c579c298fd059132944a36",
+    "first_seen": "2026-12-24",
+    "date": "2026-12-23"
+   },
    "v0.8.22": {
     "commit": "40fe8ebb9676a71ab9526c10d040df6f6409f352",
     "first_seen": "2026-12-23",
@@ -2504,6 +2549,11 @@
    }
   },
   "kaitk-goose-sqlite": {
+   "v0.0.11": {
+    "commit": "001fc42adfdb0190232a24f5257da97ddda570f9",
+    "first_seen": "2026-12-24",
+    "date": "2026-12-23"
+   },
    "v0.0.10": {
     "commit": "4021d407c8785905795004f9cff845258c8f1876",
     "first_seen": "2026-12-22",
@@ -2568,6 +2618,11 @@
    }
   },
   "kaitk-goose-tls": {
+   "v0.0.11": {
+    "commit": "22117e62e8efa1a53d8e6ba362aeb1e209c740d5",
+    "first_seen": "2026-12-24",
+    "date": "2026-12-23"
+   },
    "v0.0.10": {
     "commit": "9c58b6706b87fe2a75ba4f70979056db87e085fb",
     "first_seen": "2026-12-17",
@@ -2620,6 +2675,11 @@
    }
   },
   "kaitk-plod": {
+   "v0.6.5": {
+    "commit": "46e4c652f03399b83c1cbb20b3902fa48c1eb85e",
+    "first_seen": "2026-12-24",
+    "date": "2026-12-23"
+   },
    "v0.6.4": {
     "commit": "7a9a35b8451970b9401bdddb43404cce484c24c9",
     "first_seen": "2026-12-23",
@@ -3486,6 +3546,11 @@
    }
   },
   "lamweilun-raygoose": {
+   "v0.2.0": {
+    "commit": "bd4092dfa761eacbfe7c8667d1172d3a6bcd29de",
+    "first_seen": "2026-12-24",
+    "date": "2026-12-23"
+   },
    "v0.1.1": {
     "commit": "a45a370e24271f8d71703143414fd69c6eb82f18",
     "first_seen": "2026-12-17",
@@ -4565,6 +4630,31 @@
    }
   },
   "mewhhaha-goose-surf": {
+   "v0.1.0-alpha.9": {
+    "commit": "af50b2872cfec6add22679faa40aecf55637af85",
+    "first_seen": "2026-12-24",
+    "date": "2026-12-24"
+   },
+   "v0.1.0-alpha.8": {
+    "commit": "896dcd14a76eddc5e0153c1825120203a9175beb",
+    "first_seen": "2026-12-24",
+    "date": "2026-12-23"
+   },
+   "v0.1.0-alpha.7": {
+    "commit": "760dbfc585c4d212d6080e21b686432f4ce2935f",
+    "first_seen": "2026-12-24",
+    "date": "2026-12-23"
+   },
+   "v0.1.0-alpha.6": {
+    "commit": "928910e2cb5001905d806fc512416fc7a0755fed",
+    "first_seen": "2026-12-24",
+    "date": "2026-12-23"
+   },
+   "v0.1.0-alpha.5": {
+    "commit": "3ce27b7063295d5acf8b7e7648ab67f822afb04d",
+    "first_seen": "2026-12-24",
+    "date": "2026-12-23"
+   },
    "v0.1.0-alpha.4": {
     "commit": "4088846c90d285f08aa0cd842f66f700cbede383",
     "first_seen": "2026-12-22",
@@ -4587,6 +4677,36 @@
    }
   },
   "mewhhaha-goose-to-wasm": {
+   "v2026.6-24": {
+    "commit": "cc607dbc22eb9429d8334f68efab255e057295fa",
+    "first_seen": "2026-12-24",
+    "date": "2026-12-24"
+   },
+   "v2026.6-23": {
+    "commit": "30f6a65890eb5d37f7b41844c3cbc6eb1d90421d",
+    "first_seen": "2026-12-24",
+    "date": "2026-12-24"
+   },
+   "v2026.6-22": {
+    "commit": "7ac63026e43c9cd0f58c28e35160a1c3a8dded88",
+    "first_seen": "2026-12-24",
+    "date": "2026-12-24"
+   },
+   "v2026.6-21": {
+    "commit": "e2ec932f8361922b9cb1ec0bc2335ffce6475270",
+    "first_seen": "2026-12-24",
+    "date": "2026-12-23"
+   },
+   "v2026.6-20": {
+    "commit": "948884e2b5c58ae8100b8a66e2e529275b2a601c",
+    "first_seen": "2026-12-24",
+    "date": "2026-12-23"
+   },
+   "v2026.6-19": {
+    "commit": "bd561c959ba13434979ad4a436e38edb9b1ec7bf",
+    "first_seen": "2026-12-24",
+    "date": "2026-12-23"
+   },
    "v2026.6-18": {
     "commit": "1a9e265353dd8cce995c8a628abdde170648394c",
     "first_seen": "2026-12-23",
@@ -4779,6 +4899,26 @@
    }
   },
   "mewhhaha-squid-lang": {
+   "v0.22.0": {
+    "commit": "b0efcf618ff3bede42566231b68c8c512d98669a",
+    "first_seen": "2026-12-24",
+    "date": "2026-12-24"
+   },
+   "v0.21.1": {
+    "commit": "8826fa9597c6b7e6873767de7213d6d430aecbc5",
+    "first_seen": "2026-12-24",
+    "date": "2026-12-24"
+   },
+   "v0.21.0": {
+    "commit": "4645c0293909b290594fb7055567162c1b4ee2ee",
+    "first_seen": "2026-12-24",
+    "date": "2026-12-23"
+   },
+   "v0.20.3": {
+    "commit": "e1ed06a115fa1f02fe5683d30607b0de8585ea96",
+    "first_seen": "2026-12-24",
+    "date": "2026-12-23"
+   },
    "v0.20.2": {
     "commit": "d54ef95bf80caef5a16a000eb90ae5b00c0fdeb2",
     "first_seen": "2026-12-23",

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-23T12:23:14Z",
+ "updated_at": "2026-12-24T12:34:36Z",
  "entries": {
   "aardappel-goose": {
    "url": "https://github.com/aardappel/goose",
@@ -79,9 +79,10 @@
   },
   "binji-goose-gfx2d": {
    "url": "https://github.com/binji/goose_gfx2d",
-   "status": "pending",
-   "requested_at": "2026-12-23T12:23:06Z",
-   "checked_at": "2026-12-23T12:23:06Z"
+   "status": "archived",
+   "snapshot": "9b7c0c0c71ff9509c1a28cdf0ffa522ed4b71f7b",
+   "last_visit": "2026-12-23T12:23:12Z",
+   "checked_at": "2026-12-24T12:32:14Z"
   },
   "binji-goose-imgui": {
    "url": "https://github.com/binji/goose_imgui",
@@ -100,15 +101,17 @@
   },
   "carabistouflette-goose-argparse": {
    "url": "https://github.com/carabistouflette/goose-argparse",
-   "status": "pending",
-   "requested_at": "2026-12-23T12:23:08Z",
-   "checked_at": "2026-12-23T12:23:08Z"
+   "status": "archived",
+   "snapshot": "9436db7f89fe16fa1d1bc6a71c0d06cb543e6c9d",
+   "last_visit": "2026-12-23T12:23:12Z",
+   "checked_at": "2026-12-24T12:32:23Z"
   },
   "carabistouflette-goose-artifact": {
    "url": "https://github.com/carabistouflette/goose-artifact",
-   "status": "pending",
-   "requested_at": "2026-12-23T12:23:09Z",
-   "checked_at": "2026-12-23T12:23:09Z"
+   "status": "archived",
+   "snapshot": "66edf02423af1330a52a4f186d320842099930c4",
+   "last_visit": "2026-12-23T12:23:12Z",
+   "checked_at": "2026-12-24T12:32:27Z"
   },
   "carabistouflette-goose-base64": {
    "url": "https://github.com/carabistouflette/goose-base64",
@@ -125,9 +128,10 @@
   },
   "carabistouflette-goose-config": {
    "url": "https://github.com/carabistouflette/goose-config",
-   "status": "pending",
-   "requested_at": "2026-12-23T12:23:11Z",
-   "checked_at": "2026-12-23T12:23:11Z"
+   "status": "archived",
+   "snapshot": "17e27282d42933e38cf442d1219fbd36afc568b7",
+   "last_visit": "2026-12-23T12:23:22Z",
+   "checked_at": "2026-12-24T12:32:31Z"
   },
   "carabistouflette-goose-crypto": {
    "url": "https://github.com/carabistouflette/goose-crypto",
@@ -135,12 +139,52 @@
    "requested_at": "2026-12-23T12:23:13Z",
    "checked_at": "2026-12-23T12:23:13Z"
   },
+  "carabistouflette-goose-diff": {
+   "url": "https://github.com/carabistouflette/goose-diff",
+   "status": "archived",
+   "snapshot": "6511dde295b5e0e7f5148da3a9670bced7beaa28",
+   "last_visit": "2026-12-23T12:26:45Z",
+   "checked_at": "2026-12-24T12:32:38Z"
+  },
+  "carabistouflette-goose-fs": {
+   "url": "https://github.com/carabistouflette/goose-fs",
+   "status": "archived",
+   "snapshot": "1b87bfe07461ad44973cbad94d07b00b075d12b8",
+   "last_visit": "2026-12-23T12:26:44Z",
+   "checked_at": "2026-12-24T12:32:39Z"
+  },
+  "carabistouflette-goose-glob": {
+   "url": "https://github.com/carabistouflette/goose-glob",
+   "status": "archived",
+   "snapshot": "a06725e06aa1a07e4c29d7d9b165d404f357aef6",
+   "last_visit": "2026-12-23T12:26:44Z",
+   "checked_at": "2026-12-24T12:32:42Z"
+  },
+  "carabistouflette-goose-http": {
+   "url": "https://github.com/carabistouflette/goose-http",
+   "status": "archived",
+   "snapshot": "3af9065992bce3a3ba6ea95983bd8b41ec33a1a4",
+   "last_visit": "2026-12-23T12:26:44Z",
+   "checked_at": "2026-12-24T12:32:45Z"
+  },
   "carabistouflette-goose-json": {
    "url": "https://github.com/carabistouflette/goose-json",
    "status": "archived",
    "snapshot": "1ae8e76417838d232a6001a5ee2e9d375d80b67b",
    "last_visit": "2026-12-20T10:53:34Z",
    "checked_at": "2026-12-21T13:03:50Z"
+  },
+  "carabistouflette-goose-process": {
+   "url": "https://github.com/carabistouflette/goose-process",
+   "status": "pending",
+   "requested_at": "2026-12-24T12:32:50Z",
+   "checked_at": "2026-12-24T12:32:50Z"
+  },
+  "carabistouflette-goose-url": {
+   "url": "https://github.com/carabistouflette/goose-url",
+   "status": "pending",
+   "requested_at": "2026-12-24T12:33:21Z",
+   "checked_at": "2026-12-24T12:33:21Z"
   },
   "clintecker-goose-inflate": {
    "url": "https://github.com/clintecker/goose-inflate",
