@@ -1,6 +1,6 @@
 {
  "version": 1,
- "fetched_at": "2026-12-24T12:32:14Z",
+ "fetched_at": "2026-12-25T12:17:50Z",
  "entries": {
   "aardappel-goose": {
    "v2026.7": {
@@ -1998,6 +1998,21 @@
    }
   },
   "kaitk-goose-http": {
+   "v0.8.28": {
+    "commit": "75fcf8f90bd0968ac65692ebd355216749a1d68b",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-25"
+   },
+   "v0.8.27": {
+    "commit": "d3650b212f3c8875866aaa1276593503c3e82ece",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-24"
+   },
+   "v0.8.26": {
+    "commit": "62578265372a07dcaa33a6c11745a0b22c04a976",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-24"
+   },
    "v0.8.25": {
     "commit": "2aba87b901c5a149e6f6bf29087f2b3e471f39b6",
     "first_seen": "2026-12-24",
@@ -2675,6 +2690,21 @@
    }
   },
   "kaitk-plod": {
+   "v0.6.8": {
+    "commit": "f75ccf1008ad242d39906ac508257947423863bb",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-25"
+   },
+   "v0.6.7": {
+    "commit": "bca647e75260e05f53f8d12b1dd4c937c4ed7c91",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-25"
+   },
+   "v0.6.6": {
+    "commit": "9aecf3c1943930a999a227a26defb15bce245c24",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-24"
+   },
    "v0.6.5": {
     "commit": "46e4c652f03399b83c1cbb20b3902fa48c1eb85e",
     "first_seen": "2026-12-24",
@@ -3606,6 +3636,11 @@
    }
   },
   "lemon4ksan-goose-raven": {
+   "v0.7.0": {
+    "commit": "6dee534621c4c13d8efbde3e6b4221faf7bd0d6f",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-25"
+   },
    "v0.6.3": {
     "commit": "2cb34f3cd76c1107c88f46816ec906978af55ade",
     "first_seen": "2026-12-22",
@@ -4091,6 +4126,41 @@
    }
   },
   "mas-bandwidth-schema": {
+   "v3.1.0": {
+    "commit": "3419ee385b9a35f42d84c90f9911e3b2750d5655",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-25"
+   },
+   "main-d0d651d8c661": {
+    "commit": "d0d651d8c661fd52fff01260af85e87e33537046",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-25"
+   },
+   "main-3419ee385b9a": {
+    "commit": "3419ee385b9a35f42d84c90f9911e3b2750d5655",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-25"
+   },
+   "main-493c1613a93c": {
+    "commit": "493c1613a93ca12fc9eaf31c3cbdcdc30df4fa4b",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-24"
+   },
+   "main-043c340187cb": {
+    "commit": "043c340187cb1754845169fe1f9a199bd5a2ae4b",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-24"
+   },
+   "main-7b94124db165": {
+    "commit": "7b94124db1652374391afaa6e6833da1cd8bafb5",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-24"
+   },
+   "main-4d88fcc34def": {
+    "commit": "4d88fcc34def69418dcd2a7a98fef657b9f64127",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-24"
+   },
    "main-99e95a2a13d6": {
     "commit": "99e95a2a13d608042ecdc5012ef0365cc2f84897",
     "first_seen": "2026-12-20",
@@ -4598,6 +4668,11 @@
    }
   },
   "mas-bandwidth-serialize-goose": {
+   "v2.2.0": {
+    "commit": "4891a8dc7068c377a468e870efda4aae92b999ec",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-24"
+   },
    "v2.1.3": {
     "commit": "2f65ef1f14c709133d199908620eaf05c39eb7cf",
     "first_seen": "2026-12-17",
@@ -4630,6 +4705,26 @@
    }
   },
   "mewhhaha-goose-surf": {
+   "v0.1.0-alpha.13": {
+    "commit": "a56df418d186a3156d4888e32efb7116c5ef195c",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-25"
+   },
+   "v0.1.0-alpha.12": {
+    "commit": "2b24d7191511a22a70922b4d1278eec935037b42",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-25"
+   },
+   "v0.1.0-alpha.11": {
+    "commit": "a6ed67f9d026f7f79e5b1be5332282ff3642a4a2",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-24"
+   },
+   "v0.1.0-alpha.10": {
+    "commit": "368c9016f0742b64962e185d5a88a83442cc7b65",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-24"
+   },
    "v0.1.0-alpha.9": {
     "commit": "af50b2872cfec6add22679faa40aecf55637af85",
     "first_seen": "2026-12-24",
@@ -4677,6 +4772,16 @@
    }
   },
   "mewhhaha-goose-to-wasm": {
+   "v2026.6-26": {
+    "commit": "802bc5b62d0cce2bc9f708f2a612dbaa8193bd14",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-25"
+   },
+   "v2026.6-25": {
+    "commit": "f9a707495fb7ff67095bffdf5a814fc79d37d5b0",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-25"
+   },
    "v2026.6-24": {
     "commit": "cc607dbc22eb9429d8334f68efab255e057295fa",
     "first_seen": "2026-12-24",
@@ -4899,6 +5004,21 @@
    }
   },
   "mewhhaha-squid-lang": {
+   "v0.24.0": {
+    "commit": "f36277fda4406f2cd04d2d45274815da0699d977",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-25"
+   },
+   "v0.23.0": {
+    "commit": "03a764a137b782ef4fbdeec3d43624be33d28d41",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-24"
+   },
+   "v0.22.1": {
+    "commit": "42bf077d250a929a0d83ce938d024957e1ad4ac3",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-24"
+   },
    "v0.22.0": {
     "commit": "b0efcf618ff3bede42566231b68c8c512d98669a",
     "first_seen": "2026-12-24",
@@ -7335,6 +7455,11 @@
    }
   },
   "shuklarnav-gander": {
+   "v1.2.0": {
+    "commit": "03ab680c8321a81eeb0f0f3eec8a8d0e444033f5",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-25"
+   },
    "v1.0.1": {
     "commit": "e335aca40eb683b9120bc3606ca9b067ee3c39ae",
     "first_seen": "2026-12-17",
@@ -7408,6 +7533,11 @@
    }
   },
   "sorins-goose-compress": {
+   "v1.0.0": {
+    "commit": "43584d50f849111df4c306c92cc8dcf42d5d0840",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-24"
+   },
    "v0.9.9": {
     "commit": "a7038c0280e9d3e05b24f535811ea02312fae7d6",
     "first_seen": "2026-12-17",
@@ -7435,6 +7565,11 @@
    }
   },
   "sorins-goose-crypto": {
+   "v1.0.0": {
+    "commit": "03ddabd368d76d2e12586c453e2400a44a1e9aaf",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-23"
+   },
    "v0.9.9": {
     "commit": "eb6a658ddb13c8a3a28a79acb8e41d7ff84e5897",
     "first_seen": "2026-12-17",
@@ -7523,6 +7658,11 @@
    }
   },
   "sorins-goose-krb5": {
+   "v1.0.0": {
+    "commit": "360b3fa88e0f11fa72f9591cbe1ec4bc2d753be1",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-24"
+   },
    "v0.9.9": {
     "commit": "434f561acb1442ce3bc119ba631174055af77abd",
     "first_seen": "2026-12-17",
@@ -7545,6 +7685,11 @@
    }
   },
   "sorins-goose-mime": {
+   "v1.0.0": {
+    "commit": "4a21ee6e8bf2495b2e27c89d7d538314daddefb7",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-24"
+   },
    "v0.9.9": {
     "commit": "423edf988e14639549af651021d863a1059a9833",
     "first_seen": "2026-12-17",
@@ -7572,6 +7717,11 @@
    }
   },
   "sorins-goose-net": {
+   "v1.0.0": {
+    "commit": "a2e8f1156862b854a84cc5879ad303e0e4fe5c92",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-24"
+   },
    "v0.9.9": {
     "commit": "df8f0136a0a31fec381e01ae832b6709e0600358",
     "first_seen": "2026-12-17",
@@ -7599,6 +7749,11 @@
    }
   },
   "sorins-goose-ntlm": {
+   "v1.0.0": {
+    "commit": "6ca25e6e0dfe8f27ce5c2c7f120d5e8b626ccc8e",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-24"
+   },
    "v0.9.9": {
     "commit": "fd9ede003ce314ed93eaa7da418626ea9b12e6cf",
     "first_seen": "2026-12-17",
@@ -7626,6 +7781,11 @@
    }
   },
   "sorins-goose-os": {
+   "v1.0.0": {
+    "commit": "3b6c13d62609bc25ea4f00864c9aabb45de0065d",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-24"
+   },
    "v0.9.9": {
     "commit": "a8a7b03e290b992e265510855a5e6da8579f8a4f",
     "first_seen": "2026-12-17",
@@ -7672,6 +7832,11 @@
    }
   },
   "sorins-goose-radius": {
+   "v1.0.0": {
+    "commit": "66c22f830f1fa46763746f76d1f515fda28ca4da",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-24"
+   },
    "v0.9.9": {
     "commit": "5f78d23a657d1e6aaa9f48c0e19afae8f4997b65",
     "first_seen": "2026-12-17",
@@ -7694,6 +7859,11 @@
    }
   },
   "sorins-goose-regex": {
+   "v1.0.0": {
+    "commit": "ff6e1ef91b905afd0a02cc9a11b40fe4ddfebea7",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-24"
+   },
    "v0.9.9": {
     "commit": "26a3042935642cb6cd35487e9263e924533bc4a3",
     "first_seen": "2026-12-17",
@@ -7711,6 +7881,11 @@
    }
   },
   "sorins-goose-service": {
+   "v1.0.0": {
+    "commit": "abf6e412d1434f0d4ea5a550365a477831bf5ef6",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-24"
+   },
    "v0.9.9": {
     "commit": "7b00c097fecea4e039f01a857717d9a62648b97b",
     "first_seen": "2026-12-17",
@@ -7738,6 +7913,11 @@
    }
   },
   "sorins-goose-smb": {
+   "v1.0.0": {
+    "commit": "f2d0e0b3e1c08193414ecb919347ae514cd96e74",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-24"
+   },
    "v0.9.9": {
     "commit": "9d045bad34a67ff8e7874cc157c4b3ee6a9d7aef",
     "first_seen": "2026-12-17",
@@ -7760,6 +7940,11 @@
    }
   },
   "sorins-goose-sspi": {
+   "v1.0.0": {
+    "commit": "2a1d16c4caf753332b1559eee21275685072cd10",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-24"
+   },
    "v0.9.9": {
     "commit": "99cdf8ffd49d3c90022a34b95a812099bdf4dda8",
     "first_seen": "2026-12-17",
@@ -7787,6 +7972,11 @@
    }
   },
   "sorins-gslib": {
+   "v1.0.0": {
+    "commit": "eda4ddbd6c06cc0aa9a4663ca8f6013f07ae4f12",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-24"
+   },
    "v0.9.9": {
     "commit": "1c23e17c87a71ffdc021ec5b128122d83a33d0a8",
     "first_seen": "2026-12-17",
@@ -7839,6 +8029,11 @@
    }
   },
   "sorins-httpgoose": {
+   "v1.0.0": {
+    "commit": "8f60c2655224a53eea72b2497fe81633cd97cd6d",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-24"
+   },
    "v0.9.9": {
     "commit": "a19d2e856d38ac05f07b4354c8485f9adc3e0d77",
     "first_seen": "2026-12-17",
@@ -7866,6 +8061,11 @@
    }
   },
   "sorins-kmipgoose": {
+   "v1.0.0": {
+    "commit": "7a6b23164e305d00a3cc86f9922badd3d73787f2",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-24"
+   },
    "v0.9.9": {
     "commit": "a0fef04e876d461e9b3824dd60d3ab8dad9bb062",
     "first_seen": "2026-12-17",
@@ -7888,6 +8088,11 @@
    }
   },
   "sorins-ldapgoose": {
+   "v1.0.0": {
+    "commit": "1631fee9c3cdf9edf29cf2a6080eb2356d64da48",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-24"
+   },
    "v0.9.9": {
     "commit": "39729169d80d9e247b191135352e0cbf0d3f1f02",
     "first_seen": "2026-12-17",
@@ -7978,6 +8183,11 @@
    }
   },
   "sorins-xmlgoose": {
+   "v1.0.0": {
+    "commit": "791ac71abaaf0feafebb6550e728e60d356a33a9",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-24"
+   },
    "v0.9.9": {
     "commit": "e31eaa7897f0d3440d812514ed593712dd2537b1",
     "first_seen": "2026-12-17",
@@ -8000,6 +8210,11 @@
    }
   },
   "sorins-yamlgoose": {
+   "v1.0.0": {
+    "commit": "2e73e5a1b3afe84a27e0b4a0a2862c943fa3ff44",
+    "first_seen": "2026-12-25",
+    "date": "2026-12-24"
+   },
    "v0.9.9": {
     "commit": "cb24c90882402082ce5a8a50782635fac4584186",
     "first_seen": "2026-12-17",
