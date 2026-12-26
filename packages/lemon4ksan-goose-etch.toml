@@ -1,0 +1,15 @@
+id = "lemon4ksan-goose-etch"
+name = "goose-etch"
+kind = "package"
+category = "encoding-and-serialization"
+tags = ["metadata", "id3", "flac", "ogg", "mp4", "exif", "sans-io", "wasm32"]
+repo = "https://github.com/Lemon4ksan/goose-etch"
+description = "Freestanding metadata parser, rewriter, and privacy stripper for 17 audio, video, and image containers, supporting range-based Sans-IO probing without dynamic heap allocation."
+platforms = ["linux", "macos", "windows"]
+
+[import]
+name = "etch"
+
+[native]
+c = false
+cmake = false
