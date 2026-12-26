@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-25T12:18:02Z",
+ "updated_at": "2026-12-26T11:44:53Z",
  "entries": {
   "aardappel-goose": {
    "url": "https://github.com/aardappel/goose",
@@ -206,33 +206,38 @@
   },
   "carabistouflette-goose-regex": {
    "url": "https://github.com/carabistouflette/goose-regex",
-   "status": "pending",
-   "requested_at": "2026-12-25T12:17:53Z",
-   "checked_at": "2026-12-25T12:17:53Z"
+   "status": "archived",
+   "snapshot": "148c547519a43a06bfa9aedec77d9f7a78bd0130",
+   "last_visit": "2026-12-25T12:18:04Z",
+   "checked_at": "2026-12-26T11:44:41Z"
   },
   "carabistouflette-goose-semver": {
    "url": "https://github.com/carabistouflette/goose-semver",
-   "status": "pending",
-   "requested_at": "2026-12-25T12:17:55Z",
-   "checked_at": "2026-12-25T12:17:55Z"
+   "status": "archived",
+   "snapshot": "cbd99ab755e9896f30afd3bcffcd405a866d3beb",
+   "last_visit": "2026-12-25T12:18:04Z",
+   "checked_at": "2026-12-26T11:44:41Z"
   },
   "carabistouflette-goose-task": {
    "url": "https://github.com/carabistouflette/goose-task",
-   "status": "pending",
-   "requested_at": "2026-12-25T12:17:56Z",
-   "checked_at": "2026-12-25T12:17:56Z"
+   "status": "archived",
+   "snapshot": "542f652036412503fd649755dc2e586b0d84fb60",
+   "last_visit": "2026-12-25T12:18:04Z",
+   "checked_at": "2026-12-26T11:44:41Z"
   },
   "carabistouflette-goose-terminal": {
    "url": "https://github.com/carabistouflette/goose-terminal",
-   "status": "pending",
-   "requested_at": "2026-12-25T12:17:57Z",
-   "checked_at": "2026-12-25T12:17:57Z"
+   "status": "archived",
+   "snapshot": "22215431977159137240e541348ab7654648d13e",
+   "last_visit": "2026-12-25T12:18:04Z",
+   "checked_at": "2026-12-26T11:44:42Z"
   },
   "carabistouflette-goose-text": {
    "url": "https://github.com/carabistouflette/goose-text",
-   "status": "pending",
-   "requested_at": "2026-12-25T12:17:58Z",
-   "checked_at": "2026-12-25T12:17:58Z"
+   "status": "archived",
+   "snapshot": "1a6a7a601573031f90b5211eadaaec0f3daed3d9",
+   "last_visit": "2026-12-25T12:18:04Z",
+   "checked_at": "2026-12-26T11:44:42Z"
   },
   "carabistouflette-goose-time": {
    "url": "https://github.com/carabistouflette/goose-time",
@@ -243,15 +248,17 @@
   },
   "carabistouflette-goose-toml": {
    "url": "https://github.com/carabistouflette/goose-toml",
-   "status": "pending",
-   "requested_at": "2026-12-25T12:18:00Z",
-   "checked_at": "2026-12-25T12:18:00Z"
+   "status": "archived",
+   "snapshot": "34952d54c0173d0c146b9308dcd59366fb8e15d5",
+   "last_visit": "2026-12-25T12:18:04Z",
+   "checked_at": "2026-12-26T11:44:42Z"
   },
   "carabistouflette-goose-toml-edit": {
    "url": "https://github.com/carabistouflette/goose-toml-edit",
-   "status": "pending",
-   "requested_at": "2026-12-25T12:18:01Z",
-   "checked_at": "2026-12-25T12:18:01Z"
+   "status": "archived",
+   "snapshot": "6b50c25a8a30304e1fdcfa0ead92000d93228bd4",
+   "last_visit": "2026-12-25T12:18:04Z",
+   "checked_at": "2026-12-26T11:44:43Z"
   },
   "carabistouflette-goose-url": {
    "url": "https://github.com/carabistouflette/goose-url",
@@ -260,12 +267,47 @@
    "last_visit": "2026-12-24T12:33:34Z",
    "checked_at": "2026-12-25T12:17:51Z"
   },
+  "carabistouflette-goose-watch": {
+   "url": "https://github.com/carabistouflette/goose-watch",
+   "status": "archived",
+   "snapshot": "47b1278e1aee4a6d8aa3f695c196c3b7de3d20ec",
+   "last_visit": "2026-12-24T12:36:47Z",
+   "checked_at": "2026-12-26T11:44:43Z"
+  },
+  "clintecker-goose-date": {
+   "url": "https://github.com/clintecker/goose-date",
+   "status": "archived",
+   "snapshot": "7d87887672ea878f407fbb7d3c83970ba4ed62f7",
+   "last_visit": "2026-12-24T12:36:47Z",
+   "checked_at": "2026-12-26T11:44:43Z"
+  },
+  "clintecker-goose-file": {
+   "url": "https://github.com/clintecker/goose-file",
+   "status": "archived",
+   "snapshot": "493aa2d7339f6d564f9d6b13397d931f1aed5db7",
+   "last_visit": "2026-12-25T12:21:27Z",
+   "checked_at": "2026-12-26T11:44:44Z"
+  },
   "clintecker-goose-inflate": {
    "url": "https://github.com/clintecker/goose-inflate",
    "status": "archived",
    "snapshot": "4db5cb986898014aece5f88e6705481240fef0e6",
    "last_visit": "2026-12-20T10:53:34Z",
    "checked_at": "2026-12-21T13:03:51Z"
+  },
+  "clintecker-goose-layout": {
+   "url": "https://github.com/clintecker/goose-layout",
+   "status": "archived",
+   "snapshot": "56038606ea0c5f02c4124160eb645cc89729c5d4",
+   "last_visit": "2026-12-25T12:21:27Z",
+   "checked_at": "2026-12-26T11:44:44Z"
+  },
+  "clintecker-goose-sha256": {
+   "url": "https://github.com/clintecker/goose-sha256",
+   "status": "archived",
+   "snapshot": "b3414bd00e4db7a79fb0757bce2c51e3fa26b154",
+   "last_visit": "2026-12-25T12:21:27Z",
+   "checked_at": "2026-12-26T11:44:44Z"
   },
   "clintecker-goose-tar": {
    "url": "https://github.com/clintecker/goose-tar",
@@ -291,12 +333,26 @@
    "status": "none",
    "checked_at": "2026-12-17T14:38:15Z"
   },
+  "dnf-sayable": {
+   "url": "https://github.com/dnf/sayable",
+   "status": "archived",
+   "snapshot": "a3cb84b1779b8f9f7d09566851f4ff3b286dd6a1",
+   "last_visit": "2026-12-25T12:21:28Z",
+   "checked_at": "2026-12-26T11:44:45Z"
+  },
   "elcharitas-goose-bio": {
    "url": "https://github.com/elcharitas/goose_bio",
    "status": "archived",
    "snapshot": "6f7d952fd092de138863962d4ea7634d5ed02c5a",
    "last_visit": "2026-12-19T10:50:41Z",
    "checked_at": "2026-12-20T10:53:15Z"
+  },
+  "epidemicz-goose-watcher": {
+   "url": "https://github.com/epidemicz/goose_watcher",
+   "status": "archived",
+   "snapshot": "309f72360365bbb18ebf7d99802228c3e109cf12",
+   "last_visit": "2026-12-25T12:21:27Z",
+   "checked_at": "2026-12-26T11:44:45Z"
   },
   "felmond13-goose-net": {
    "url": "https://github.com/Felmond13/goose-net",
@@ -339,6 +395,58 @@
    "snapshot": "6fcbca2d6a9fa1939f20ea260d62c3b8c35a86a4",
    "last_visit": "2026-12-20T10:55:28Z",
    "checked_at": "2026-12-21T13:04:03Z"
+  },
+  "jdrobertso-net": {
+   "url": "https://github.com/jdrobertso/net",
+   "status": "archived",
+   "snapshot": "8267a8cd42f13c76abfdadec15a7f025e82ce835",
+   "last_visit": "2026-12-25T12:21:27Z",
+   "checked_at": "2026-12-26T11:44:45Z"
+  },
+  "johmaru-goose-meiryo": {
+   "url": "https://github.com/johmaru/goose-meiryo",
+   "status": "archived",
+   "snapshot": "6ef90c7d0cb0d8acb30c4c6fb461db8908427ae8",
+   "last_visit": "2026-12-25T12:21:38Z",
+   "checked_at": "2026-12-26T11:44:46Z"
+  },
+  "josephheinz-goose-blob": {
+   "url": "https://github.com/josephheinz/goose-blob",
+   "status": "pending",
+   "requested_at": "2026-12-26T11:44:46Z",
+   "checked_at": "2026-12-26T11:44:46Z"
+  },
+  "josephheinz-goose-image": {
+   "url": "https://github.com/josephheinz/goose-image",
+   "status": "pending",
+   "requested_at": "2026-12-26T11:44:47Z",
+   "checked_at": "2026-12-26T11:44:47Z"
+  },
+  "josephheinz-goose-net": {
+   "url": "https://github.com/josephheinz/goose-net",
+   "status": "archived",
+   "snapshot": "8ca1ff998502d63d6a40016634be746b5d52c458",
+   "last_visit": "2026-12-24T12:37:38Z",
+   "checked_at": "2026-12-26T11:44:48Z"
+  },
+  "josephheinz-goose-postgres": {
+   "url": "https://github.com/josephheinz/goose-postgres",
+   "status": "archived",
+   "snapshot": "78eaabccb232b22cb9cbc9942a83325e3247bb21",
+   "last_visit": "2026-12-24T12:37:58Z",
+   "checked_at": "2026-12-26T11:44:48Z"
+  },
+  "josephheinz-goose-sqlite": {
+   "url": "https://github.com/josephheinz/goose-sqlite",
+   "status": "pending",
+   "requested_at": "2026-12-26T11:44:48Z",
+   "checked_at": "2026-12-26T11:44:48Z"
+  },
+  "josephheinz-goose-unicode": {
+   "url": "https://github.com/josephheinz/goose-unicode",
+   "status": "pending",
+   "requested_at": "2026-12-26T11:44:49Z",
+   "checked_at": "2026-12-26T11:44:49Z"
   },
   "josephheinz-gweb": {
    "url": "https://github.com/josephheinz/gweb",
@@ -399,6 +507,12 @@
    "last_visit": "2026-12-19T10:50:45Z",
    "checked_at": "2026-12-20T10:53:16Z",
    "refresh_requested_at": "2026-12-20T10:53:16Z"
+  },
+  "kaitk-goose-template": {
+   "url": "https://github.com/kaitk/goose-template",
+   "status": "pending",
+   "requested_at": "2026-12-26T11:44:50Z",
+   "checked_at": "2026-12-26T11:44:50Z"
   },
   "kaitk-goose-tls": {
    "url": "https://github.com/kaitk/goose-tls",
@@ -518,6 +632,18 @@
    "snapshot": "72ef3bb7a19dcf038a6f797387e531f1782088b0",
    "last_visit": "2026-12-21T13:09:31Z",
    "checked_at": "2026-12-22T12:46:01Z"
+  },
+  "macho0x-goose-ethereum": {
+   "url": "https://github.com/Macho0x/goose-ethereum",
+   "status": "pending",
+   "requested_at": "2026-12-26T11:44:51Z",
+   "checked_at": "2026-12-26T11:44:51Z"
+  },
+  "macho0x-goose-hyperliquid": {
+   "url": "https://github.com/Macho0x/goose-hyperliquid",
+   "status": "pending",
+   "requested_at": "2026-12-26T11:44:52Z",
+   "checked_at": "2026-12-26T11:44:52Z"
   },
   "macho0x-goose-logger": {
    "url": "https://github.com/Macho0x/goose-logger",
