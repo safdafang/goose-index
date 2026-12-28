@@ -1,6 +1,6 @@
 {
  "version": 1,
- "fetched_at": "2026-12-28T12:44:22Z",
+ "fetched_at": "2026-12-28T14:24:12Z",
  "entries": {
   "20chan-aoc": {
    "exists": true,
@@ -2354,7 +2354,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": "The Dew programming language and its self-hosted AOT compiler — static native (x86-64, AArch64, RISC-V) and WebAssembly (WASI, JS) targets, deterministic region memory, zero GC.",
-   "last_commit": "2026-12-27T17:45:59Z",
+   "last_commit": "2026-12-28T14:00:10Z",
    "latest_tag_commit": "b597e3d9b87a26e34c43fe27b2f3f4813cf7f7f7"
   },
   "jtenner-goose": {
@@ -3301,7 +3301,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": null,
-   "last_commit": "2026-12-28T12:25:02Z",
+   "last_commit": "2026-12-28T13:28:47Z",
    "latest_tag_commit": "f2dd906c6a4e192375db1b8bf35e9970c6a7d8a0"
   },
   "mewhhaha-goose-to-wasm": {
@@ -3342,7 +3342,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": null,
-   "last_commit": "2026-12-28T12:37:22Z",
+   "last_commit": "2026-12-28T14:04:49Z",
    "latest_tag_commit": "c5e670c269e2be9737ea331c067f39ae89f72995"
   },
   "mg3994-ideatoapp": {
