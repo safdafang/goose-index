@@ -1204,27 +1204,27 @@
   {
    "goose": "v2026.6",
    "first_seen": "2026-12-14T20:15:08Z",
-   "ran_at": "2026-12-21T11:23:48Z",
-   "run_url": "https://github.com/safdafang/goose-index/actions/runs/50787610462",
+   "ran_at": "2026-12-28T12:43:16Z",
+   "run_url": "https://github.com/safdafang/goose-index/actions/runs/52294482494",
    "entries": 431,
    "counts": {
     "linux": {
-     "pass": 236,
-     "check": 15,
-     "fail": 28,
-     "skip": 152
+     "pass": 234,
+     "check": 14,
+     "fail": 30,
+     "skip": 153
     },
     "macos": {
      "pass": 225,
-     "check": 25,
-     "fail": 29,
-     "skip": 152
+     "check": 23,
+     "fail": 30,
+     "skip": 153
     },
     "windows": {
-     "pass": 220,
-     "check": 31,
-     "fail": 28,
-     "skip": 152
+     "pass": 219,
+     "check": 29,
+     "fail": 30,
+     "skip": 153
     }
    },
    "statuses": {
@@ -1468,7 +1468,7 @@
     "mackenziebowes-goose-unixd": "ppp",
     "mackenziebowes-gqmd": "ppp",
     "mainos1-aoc-2026-goose-programming-language": "sss",
-    "malotho-naati": "ccc",
+    "malotho-naati": "fff",
     "manymids-goose-sharp-x68000": "ccp",
     "mariusgxt-zoo-launcher": "ppp",
     "markxyang-goosediary": "ccc",
@@ -1560,7 +1560,7 @@
     "s2lq-awl": "sss",
     "sablerite-rust-goose-template": "sss",
     "safdafang-c2goose": "sss",
-    "sahersec-almap": "pcc",
+    "sahersec-almap": "sss",
     "salahraja-football-scores": "sss",
     "satyaprakashere-homework": "sss",
     "sco3-dom-json": "ppp",
@@ -1573,7 +1573,7 @@
     "shetautnetjer-goose-sqlite": "ppp",
     "shetautnetjer-goose-treesitter": "ppc",
     "shetautnetjer-swan": "ccc",
-    "shuklarnav-gander": "ppp",
+    "shuklarnav-gander": "fpf",
     "sjdsjadjajdjsa-gosling": "ccc",
     "sorins-asn1goose": "ppp",
     "sorins-bigmongoose": "ppp",
@@ -1660,7 +1660,17 @@
     "zhengsy-goose-tui": "ppp",
     "zhengsy-goose-zed": "sss"
    },
-   "regressed": [],
+   "regressed": [
+    {
+     "id": "shuklarnav-gander",
+     "oses": [
+      "linux",
+      "windows"
+     ],
+     "from": "ppp",
+     "to": "fpf"
+    }
+   ],
    "fixed": [
     {
      "id": "deactivated0-goosy",
