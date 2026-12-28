@@ -1,6 +1,6 @@
 {
  "version": 1,
- "fetched_at": "2026-12-27T11:51:15Z",
+ "fetched_at": "2026-12-28T12:44:22Z",
  "entries": {
   "20chan-aoc": {
    "exists": true,
@@ -48,11 +48,11 @@
    "latest_tag": "v2026.7",
    "tag_count": 8,
    "created": "2026-08-30T21:10:01Z",
-   "stars": 4267,
+   "stars": 4274,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "The Goose Programming Language",
-   "last_commit": "2026-12-26T18:18:07Z",
+   "last_commit": "2026-12-27T16:40:30Z",
    "latest_tag_commit": "6a4acbf24437950c4b6351f7839840149f2415c6"
   },
   "aardappel-goose-gfx": {
@@ -121,7 +121,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": null,
-   "last_commit": "2026-12-27T02:30:56Z",
+   "last_commit": "2026-12-28T10:18:08Z",
    "latest_tag_commit": "8932735b83553b299d95741140c5a3af3924600c"
   },
   "aguspiza-raytracing-goose": {
@@ -308,7 +308,7 @@
    "archived": false,
    "license": "none",
    "upstream_description": "advent of code 2026 in goose",
-   "last_commit": "2026-12-18T21:33:37Z"
+   "last_commit": "2026-12-28T06:00:53Z"
   },
   "artsensiva-symidx": {
    "exists": true,
@@ -680,7 +680,7 @@
    "archived": false,
    "license": "BSL-1.0",
    "upstream_description": "Fork of the boost.org repository, where all implementations are done with Goose.",
-   "last_commit": "2026-12-26T20:15:57Z"
+   "last_commit": "2026-12-27T20:08:21Z"
   },
   "bubio-gooswan": {
    "exists": true,
@@ -729,7 +729,7 @@
    "latest_tag": null,
    "tag_count": 0,
    "created": "2026-11-06T13:38:39Z",
-   "stars": 11,
+   "stars": 10,
    "archived": false,
    "license": "other",
    "upstream_description": "A curated flock of libraries, tools, and resources for the Goose programming language.",
@@ -1551,7 +1551,7 @@
    "archived": false,
    "license": "none",
    "upstream_description": "Hokka — low-RAM web browser written in Goose with V8, Scene IR, and Semantic IR",
-   "last_commit": "2026-12-19T16:16:37Z",
+   "last_commit": "2026-12-28T08:44:13Z",
    "latest_tag_commit": "a61f50ac296874960db607f8d76200af355a3c8d"
   },
   "ddawnlll-sketchdl": {
@@ -1578,7 +1578,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": "Fast, lightweight native Wayland terminal emulator written in Goose with Pixman rendering",
-   "last_commit": "2026-12-21T17:22:02Z"
+   "last_commit": "2026-12-27T13:28:37Z"
   },
   "decryptu-goosedex": {
    "exists": true,
@@ -1839,7 +1839,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": "Unofficial community Goose checks that report to GitHub Code scanning via SARIF. Not made or endorsed by GitHub, the CodeQL team or the Goose authors. https://github.com/marketplace/actions/goose-analyzer-for-code-scanning-unofficial",
-   "last_commit": "2026-12-27T06:46:00Z",
+   "last_commit": "2026-12-27T23:03:59Z",
    "latest_tag_commit": "fef51849dc23cbada92279fbcab5c5994716ee73"
   },
   "frontal-labs-incremental": {
@@ -1876,7 +1876,7 @@
    "latest_tag": null,
    "tag_count": 0,
    "created": "2026-12-01T09:30:07Z",
-   "stars": 0,
+   "stars": 1,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "bit lang — an independent systems programming language based on Goose, with a compiler, standard library and developer tools.",
@@ -2354,7 +2354,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": "The Dew programming language and its self-hosted AOT compiler — static native (x86-64, AArch64, RISC-V) and WebAssembly (WASI, JS) targets, deterministic region memory, zero GC.",
-   "last_commit": "2026-12-27T00:33:14Z",
+   "last_commit": "2026-12-27T17:45:59Z",
    "latest_tag_commit": "b597e3d9b87a26e34c43fe27b2f3f4813cf7f7f7"
   },
   "jtenner-goose": {
@@ -2378,7 +2378,7 @@
    "latest_tag": "v1.0.1",
    "tag_count": 14,
    "created": "2026-11-09T05:05:37Z",
-   "stars": 6,
+   "stars": 7,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "A calm draughts game for Android, written in Goose",
@@ -2518,7 +2518,7 @@
    "latest_tag": "v0.6.10",
    "tag_count": 59,
    "created": "2026-10-13T15:28:33Z",
-   "stars": 32,
+   "stars": 31,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "A REST framework for Goose, on goose-http: Actix-style scopes, extractors and middleware, with an OpenAPI 3.1 generator. Takes its time, not yours. Mascot: Ari, a banana slug (genus Ariolimax).",
@@ -2627,7 +2627,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": "GotRo is a collection of libraries and a Golang web framework ",
-   "last_commit": "2026-12-27T11:35:38Z",
+   "last_commit": "2026-12-27T16:07:03Z",
    "latest_tag_commit": "d493e7d30a18207e30f6b16130464a67d53df75b"
   },
   "korolenkowork-honk": {
@@ -2672,7 +2672,7 @@
    "archived": false,
    "license": "other",
    "upstream_description": "My Advent of Code 2026 solutions 🪿",
-   "last_commit": "2026-12-25T00:50:32Z"
+   "last_commit": "2026-12-27T12:20:43Z"
   },
   "kumatheworld-advent-of-code-goose": {
    "exists": true,
@@ -2833,15 +2833,15 @@
    "exists": true,
    "repo_id": "R_kgDOV-f62Q",
    "default_branch": "main",
-   "latest_tag": "v0.7.0",
-   "tag_count": 7,
+   "latest_tag": "v0.8.0",
+   "tag_count": 8,
    "created": "2026-11-27T19:17:29Z",
    "stars": 16,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Zero-allocation HTTP/1.1, HTTP/2, HTTP/3, QUIC, and TLS 1.3 protocol engine and web framework for the Goose language",
-   "last_commit": "2026-12-27T11:42:08Z",
-   "latest_tag_commit": "0c67e009dd62215366aba582bd219a4a607e35f0"
+   "last_commit": "2026-12-27T17:47:20Z",
+   "latest_tag_commit": "7949e835bc0fbd388f1a36b58568aad107f646fe"
   },
   "lenstr-project-frontier": {
    "exists": true,
@@ -3176,7 +3176,7 @@
    "latest_tag": null,
    "tag_count": 0,
    "created": "2026-12-01T13:24:59Z",
-   "stars": 0,
+   "stars": 1,
    "archived": false,
    "license": "MIT",
    "upstream_description": "Advent of Code in goose programming language",
@@ -3294,15 +3294,15 @@
    "exists": true,
    "repo_id": "R_kgDOWL1pTA",
    "default_branch": "main",
-   "latest_tag": "v0.1.0-alpha.18",
-   "tag_count": 18,
+   "latest_tag": "v0.1.0-alpha.19",
+   "tag_count": 19,
    "created": "2026-12-08T17:32:22Z",
    "stars": 0,
    "archived": false,
    "license": "MIT",
    "upstream_description": null,
-   "last_commit": "2026-12-27T07:42:13Z",
-   "latest_tag_commit": "5508e596f4371e395de78cb19e855523f5536d6e"
+   "last_commit": "2026-12-28T12:25:02Z",
+   "latest_tag_commit": "f2dd906c6a4e192375db1b8bf35e9970c6a7d8a0"
   },
   "mewhhaha-goose-to-wasm": {
    "exists": true,
@@ -3342,7 +3342,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": null,
-   "last_commit": "2026-12-27T11:46:31Z",
+   "last_commit": "2026-12-28T12:37:22Z",
    "latest_tag_commit": "c5e670c269e2be9737ea331c067f39ae89f72995"
   },
   "mg3994-ideatoapp": {
@@ -4583,7 +4583,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Gander is CLI library written in Goose",
-   "last_commit": "2026-12-25T21:14:42Z",
+   "last_commit": "2026-12-28T06:18:49Z",
    "latest_tag_commit": "03ab680c8321a81eeb0f0f3eec8a8d0e444033f5"
   },
   "sjdsjadjajdjsa-gosling": {
@@ -4673,29 +4673,29 @@
    "exists": true,
    "repo_id": "R_kgDOWNOcfQ",
    "default_branch": "main",
-   "latest_tag": "v0.5.0",
-   "tag_count": 1,
+   "latest_tag": "v0.6.0",
+   "tag_count": 2,
    "created": "2026-12-09T17:57:29Z",
    "stars": 0,
    "archived": false,
    "license": "none",
    "upstream_description": null,
-   "last_commit": "2026-12-26T20:28:25Z",
-   "latest_tag_commit": "5097637d45bdf3d5ee51765fe0173d095450459d"
+   "last_commit": "2026-12-27T18:18:42Z",
+   "latest_tag_commit": "4791cdf04c5d6e3b75d0c0841ab81fe2427f7f9c"
   },
   "sorins-goose-debugger": {
    "exists": true,
    "repo_id": "R_kgDOV3dhjg",
    "default_branch": "main",
-   "latest_tag": "v0.5.0",
-   "tag_count": 5,
+   "latest_tag": "v0.6.0",
+   "tag_count": 6,
    "created": "2026-11-22T10:27:07Z",
    "stars": 0,
    "archived": false,
    "license": "none",
    "upstream_description": null,
-   "last_commit": "2026-12-26T20:58:22Z",
-   "latest_tag_commit": "d175c846a33a4cdd202f8a9232450c297ee013ef"
+   "last_commit": "2026-12-27T18:18:42Z",
+   "latest_tag_commit": "0e00ed5ad39ef1854926f80d5fbe238888b415a0"
   },
   "sorins-goose-entropy": {
    "exists": true,
@@ -4728,15 +4728,15 @@
    "exists": true,
    "repo_id": "R_kgDOVuBEng",
    "default_branch": "main",
-   "latest_tag": "v0.4.0",
-   "tag_count": 5,
+   "latest_tag": "v0.6.0",
+   "tag_count": 6,
    "created": "2026-11-14T08:18:40Z",
    "stars": 0,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "IDEA plugin for Goose",
-   "last_commit": "2026-12-05T11:14:18Z",
-   "latest_tag_commit": "0fc1c824a658711ca47fb44b47c7a8989709d765"
+   "last_commit": "2026-12-27T18:18:42Z",
+   "latest_tag_commit": "3483a537fb1b95938e8cc5db7004feb4d6b8c352"
   },
   "sorins-goose-krb5": {
    "exists": true,
@@ -4812,15 +4812,15 @@
    "exists": true,
    "repo_id": "R_kgDOWAgjyQ",
    "default_branch": "main",
-   "latest_tag": "v0.5.0",
-   "tag_count": 2,
+   "latest_tag": "v0.6.0",
+   "tag_count": 3,
    "created": "2026-11-29T18:20:51Z",
    "stars": 0,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Goose profiler",
-   "last_commit": "2026-12-26T21:28:01Z",
-   "latest_tag_commit": "8480a4cd07056eaebfe3b979a98c839f583ace31"
+   "last_commit": "2026-12-27T18:18:42Z",
+   "latest_tag_commit": "c7e97a7c004cb7fb4fa0613bb8e5ab9c0d7622ed"
   },
   "sorins-goose-quic": {
    "exists": true,
@@ -5513,7 +5513,7 @@
    "latest_tag": "v0.1.0",
    "tag_count": 1,
    "created": "2026-12-01T18:31:00Z",
-   "stars": 0,
+   "stars": 1,
    "archived": false,
    "license": "MIT",
    "upstream_description": "Deterministic bounded memory policies for the Goose programming language",
@@ -5596,7 +5596,7 @@
    "archived": false,
    "license": "none",
    "upstream_description": "Source for teoyujie.org: posts by Yu Jie Teo, built into a static site with Bun.",
-   "last_commit": "2026-12-23T13:58:01Z"
+   "last_commit": "2026-12-28T08:46:10Z"
   },
   "yujieteo-skein": {
    "exists": false

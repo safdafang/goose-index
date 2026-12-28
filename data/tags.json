@@ -1,6 +1,6 @@
 {
  "version": 1,
- "fetched_at": "2026-12-27T11:51:15Z",
+ "fetched_at": "2026-12-28T12:44:22Z",
  "entries": {
   "aardappel-goose": {
    "v2026.7": {
@@ -3762,6 +3762,11 @@
    }
   },
   "lemon4ksan-goose-wing": {
+   "v0.8.0": {
+    "commit": "7949e835bc0fbd388f1a36b58568aad107f646fe",
+    "first_seen": "2026-12-28",
+    "date": "2026-12-27"
+   },
    "v0.7.0": {
     "commit": "0c67e009dd62215366aba582bd219a4a607e35f0",
     "first_seen": "2026-12-27",
@@ -4770,6 +4775,11 @@
    }
   },
   "mewhhaha-goose-surf": {
+   "v0.1.0-alpha.19": {
+    "commit": "f2dd906c6a4e192375db1b8bf35e9970c6a7d8a0",
+    "first_seen": "2026-12-28",
+    "date": "2026-12-28"
+   },
    "v0.1.0-alpha.18": {
     "commit": "5508e596f4371e395de78cb19e855523f5536d6e",
     "first_seen": "2026-12-26",
@@ -7737,6 +7747,11 @@
    }
   },
   "sorins-goose-dap-adapter": {
+   "v0.6.0": {
+    "commit": "4791cdf04c5d6e3b75d0c0841ab81fe2427f7f9c",
+    "first_seen": "2026-12-28",
+    "date": "2026-12-27"
+   },
    "v0.5.0": {
     "commit": "5097637d45bdf3d5ee51765fe0173d095450459d",
     "first_seen": "2026-12-27",
@@ -7744,6 +7759,11 @@
    }
   },
   "sorins-goose-debugger": {
+   "v0.6.0": {
+    "commit": "0e00ed5ad39ef1854926f80d5fbe238888b415a0",
+    "first_seen": "2026-12-28",
+    "date": "2026-12-27"
+   },
    "v0.5.0": {
     "commit": "d175c846a33a4cdd202f8a9232450c297ee013ef",
     "first_seen": "2026-12-27",
@@ -7783,6 +7803,11 @@
    }
   },
   "sorins-goose-idea": {
+   "v0.6.0": {
+    "commit": "3483a537fb1b95938e8cc5db7004feb4d6b8c352",
+    "first_seen": "2026-12-28",
+    "date": "2026-12-27"
+   },
    "v0.4.0": {
     "commit": "0fc1c824a658711ca47fb44b47c7a8989709d765",
     "first_seen": "2026-12-17",
@@ -7965,6 +7990,11 @@
    }
   },
   "sorins-goose-profiler": {
+   "v0.6.0": {
+    "commit": "c7e97a7c004cb7fb4fa0613bb8e5ab9c0d7622ed",
+    "first_seen": "2026-12-28",
+    "date": "2026-12-27"
+   },
    "v0.5.0": {
     "commit": "8480a4cd07056eaebfe3b979a98c839f583ace31",
     "first_seen": "2026-12-27",
