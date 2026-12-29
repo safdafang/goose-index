@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-28T14:24:31Z",
+ "updated_at": "2026-12-29T13:37:11Z",
  "entries": {
   "aardappel-goose": {
    "url": "https://github.com/aardappel/goose",
@@ -865,37 +865,37 @@
    "url": "https://github.com/rekanalar/goose-statistics",
    "status": "pending",
    "requested_at": "2026-12-28T14:24:22Z",
-   "checked_at": "2026-12-28T14:24:22Z"
+   "checked_at": "2026-12-29T13:37:03Z"
   },
   "rekanalar-goose-testkit": {
    "url": "https://github.com/rekanalar/goose-testkit",
    "status": "pending",
    "requested_at": "2026-12-28T14:24:24Z",
-   "checked_at": "2026-12-28T14:24:24Z"
+   "checked_at": "2026-12-29T13:37:04Z"
   },
   "rekanalar-goose-unicode": {
    "url": "https://github.com/rekanalar/goose-unicode",
    "status": "pending",
    "requested_at": "2026-12-28T14:24:25Z",
-   "checked_at": "2026-12-28T14:24:25Z"
+   "checked_at": "2026-12-29T13:37:06Z"
   },
   "rekanalar-goose-url": {
    "url": "https://github.com/rekanalar/goose-url",
    "status": "pending",
    "requested_at": "2026-12-28T14:24:26Z",
-   "checked_at": "2026-12-28T14:24:26Z"
+   "checked_at": "2026-12-29T13:37:07Z"
   },
   "rekanalar-goose-watch": {
    "url": "https://github.com/rekanalar/goose-watch",
    "status": "pending",
    "requested_at": "2026-12-28T14:24:28Z",
-   "checked_at": "2026-12-28T14:24:28Z"
+   "checked_at": "2026-12-29T13:37:08Z"
   },
   "rekanalar-goose-xml": {
    "url": "https://github.com/rekanalar/goose-xml",
    "status": "pending",
    "requested_at": "2026-12-28T14:24:29Z",
-   "checked_at": "2026-12-28T14:24:29Z"
+   "checked_at": "2026-12-29T13:37:10Z"
   },
   "romanpro100-goose-zed-extension": {
    "url": "https://github.com/RomanPro100/goose-zed-extension",
@@ -940,7 +940,7 @@
    "url": "https://github.com/Xs-and-10s/goosemem",
    "status": "pending",
    "requested_at": "2026-12-28T14:24:16Z",
-   "checked_at": "2026-12-28T14:24:16Z"
+   "checked_at": "2026-12-29T13:37:01Z"
   },
   "yujieteo-goosestrike": {
    "url": "https://github.com/yujieteo/goosestrike",
