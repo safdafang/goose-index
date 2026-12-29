@@ -1,0 +1,16 @@
+id = "qeekuu-squawk"
+name = "squawk"
+kind = "package"
+category = "text-and-templates"
+tags = ["diagnostics", "error-messages", "error-reporting", "source-locations", "parser"]
+repo = "https://github.com/qeekuu/squawk"
+description = "Shows users where a problem is in the text a program reads: a message, the offending line and a ^~~~ underline, laid out like the Goose compiler's own errors. Written in pure Goose, with optional color."
+platforms = ["linux"]
+
+[import]
+name = "squawk"
+modules = ["squawk.term.tty"]
+
+[native]
+c = false
+cmake = false
