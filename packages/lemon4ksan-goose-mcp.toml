@@ -1,0 +1,16 @@
+id = "lemon4ksan-goose-mcp"
+name = "goose-mcp"
+kind = "package"
+category = "networking"
+tags = ["mcp", "json-rpc", "server", "client", "stdio", "sse", "http", "sans-io"]
+repo = "https://github.com/Lemon4ksan/goose-mcp"
+description = "Model Context Protocol server and client with JSON-RPC 2.0 wire framing, Draft 2020-12 schema checks, stdio pipes, and an optional Streamable HTTP/SSE transport over goose-wing."
+platforms = ["linux", "macos", "windows"]
+
+[import]
+name = "mcp"
+modules = ["mcp_http"]
+
+[native]
+c = false
+cmake = false

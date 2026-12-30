@@ -1,0 +1,15 @@
+id = "lemon4ksan-goose-l10n"
+name = "goose-l10n"
+kind = "package"
+category = "text-and-templates"
+tags = ["l10n", "i18n", "localization", "xcstrings", "cldr", "plural", "bcp47", "wasm32"]
+repo = "https://github.com/Lemon4ksan/goose-l10n"
+description = "Fixed-buffer i18n runtime with six-form CLDR cardinal plurals, transactional printf formatting, and RFC 9110 Accept-Language matching, paired with a Python .xcstrings table generator."
+platforms = ["linux", "macos", "windows"]
+
+[import]
+name = "l10n"
+
+[native]
+c = false
+cmake = false
