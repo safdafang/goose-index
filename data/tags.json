@@ -1,6 +1,6 @@
 {
  "version": 1,
- "fetched_at": "2026-12-29T13:37:01Z",
+ "fetched_at": "2026-12-30T12:53:55Z",
  "entries": {
   "aardappel-goose": {
    "v2026.7": {
@@ -1753,6 +1753,11 @@
    }
   },
   "jtenner-dewdrop": {
+   "v0.8.0": {
+    "commit": "f3488c99088d0a06550117cc831f30ed58cc9069",
+    "first_seen": "2026-12-30",
+    "date": "2026-12-29"
+   },
    "v0.7.0": {
     "commit": "b597e3d9b87a26e34c43fe27b2f3f4813cf7f7f7",
     "first_seen": "2026-12-26",
@@ -1899,6 +1904,11 @@
    }
   },
   "kaitk-goose-acme": {
+   "v0.0.9": {
+    "commit": "b64cd609db03fa7b5b049b8392e51e814338486f",
+    "first_seen": "2026-12-30",
+    "date": "2026-12-30"
+   },
    "v0.0.8": {
     "commit": "0c1fa0ea03dfa795e38d3f0765177c5ca2ae60d4",
     "first_seen": "2026-12-29",
@@ -2040,6 +2050,11 @@
    }
   },
   "kaitk-goose-http": {
+   "v0.10.0": {
+    "commit": "4131eee8ecb98fe98be5f223bfeaf7c78d5e86e6",
+    "first_seen": "2026-12-30",
+    "date": "2026-12-29"
+   },
    "v0.9.0": {
     "commit": "51f01966a1ccd3dc4ffdc2ad649b6837b3cd9078",
     "first_seen": "2026-12-29",
@@ -2762,6 +2777,11 @@
    }
   },
   "kaitk-plod": {
+   "v0.7.1": {
+    "commit": "a20189aa3a0d637bb5cd2ae2e085c4becd4ce63c",
+    "first_seen": "2026-12-30",
+    "date": "2026-12-30"
+   },
    "v0.7.0": {
     "commit": "9e03e4649c8f6191db0ea810e2f71fedb9eec78d",
     "first_seen": "2026-12-29",
@@ -3690,6 +3710,11 @@
    }
   },
   "lemon4ksan-clutch": {
+   "v0.2.2": {
+    "commit": "86032fc22cda72e3ecd11233b4c9e3d6feffcd0f",
+    "first_seen": "2026-12-30",
+    "date": "2026-12-29"
+   },
    "v0.2.1": {
     "commit": "f9bf8d2694e445a7da1239699eb506219230fb7a",
     "first_seen": "2026-12-29",
@@ -3741,6 +3766,11 @@
    }
   },
   "lemon4ksan-goose-lit": {
+   "v0.1.1": {
+    "commit": "90daa6b347906dee1eb2ba6fb11406f1575dcabd",
+    "first_seen": "2026-12-30",
+    "date": "2026-12-29"
+   },
    "v0.1.0": {
     "commit": "231a5a99d71bfd570ac7aba993a5da456086a233",
     "first_seen": "2026-12-17",
@@ -5415,6 +5445,11 @@
    }
   },
   "mopsgamer-spacelint": {
+   "v0.4.0": {
+    "commit": "bb8c993082d8706e9922239b393db466aac1f78c",
+    "first_seen": "2026-12-30",
+    "date": "2026-12-29"
+   },
    "v0.3.1": {
     "commit": "bf7a86ff13728007fb6fec71a5faa5a065bbbc82",
     "first_seen": "2026-12-17",
