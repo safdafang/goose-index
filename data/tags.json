@@ -1,8 +1,13 @@
 {
  "version": 1,
- "fetched_at": "2026-12-30T12:53:55Z",
+ "fetched_at": "2026-12-31T13:11:32Z",
  "entries": {
   "aardappel-goose": {
+   "v2026.8": {
+    "commit": "d836a85f46c9ef2b4b7fbd181f6e024bb6452b26",
+    "first_seen": "2026-12-31",
+    "date": "2026-12-30"
+   },
    "v2026.7": {
     "commit": "6a4acbf24437950c4b6351f7839840149f2415c6",
     "first_seen": "2026-12-24",
@@ -2715,6 +2720,11 @@
    }
   },
   "kaitk-goose-tls": {
+   "v0.0.13": {
+    "commit": "d6ff3f8a4afe3d00126ef435727ad198ae927448",
+    "first_seen": "2026-12-31",
+    "date": "2026-12-30"
+   },
    "v0.0.12": {
     "commit": "876191fa5cb7c1c5e2972b642a82e15746e3217b",
     "first_seen": "2026-12-29",
@@ -3849,6 +3859,11 @@
    }
   },
   "lemon4ksan-goose-wing": {
+   "v0.9.0": {
+    "commit": "973a8597f7e2330978eb07b2634d48691381fb5d",
+    "first_seen": "2026-12-31",
+    "date": "2026-12-30"
+   },
    "v0.8.0": {
     "commit": "7949e835bc0fbd388f1a36b58568aad107f646fe",
     "first_seen": "2026-12-28",
@@ -5445,6 +5460,11 @@
    }
   },
   "mopsgamer-spacelint": {
+   "v0.4.1": {
+    "commit": "38db39d05e8cb627d55fab85e5289071fa79ec2f",
+    "first_seen": "2026-12-31",
+    "date": "2026-12-30"
+   },
    "v0.4.0": {
     "commit": "bb8c993082d8706e9922239b393db466aac1f78c",
     "first_seen": "2026-12-30",

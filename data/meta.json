@@ -1,6 +1,6 @@
 {
  "version": 1,
- "fetched_at": "2026-12-30T12:53:55Z",
+ "fetched_at": "2026-12-31T13:11:32Z",
  "entries": {
   "20chan-aoc": {
    "exists": true,
@@ -16,17 +16,8 @@
    "last_commit": "2026-12-10T03:36:35Z"
   },
   "99gamer-99-avis-kernel": {
-   "exists": true,
-   "repo_id": "R_kgDOWSTTbw",
-   "default_branch": "main",
-   "latest_tag": null,
-   "tag_count": 0,
-   "created": "2026-12-13T23:08:50Z",
-   "stars": 1,
-   "archived": false,
-   "license": "none",
-   "upstream_description": "This is a new kernel and its not linux, its not windows but you can use .exe files and linux apps so what you call it \"Avis\"",
-   "last_commit": "2026-12-22T22:54:48Z"
+   "exists": false,
+   "repo_id": "R_kgDOWSTTbw"
   },
   "a55uka-zed-goose": {
    "exists": true,
@@ -45,15 +36,15 @@
    "exists": true,
    "repo_id": "R_kgDOUJINOw",
    "default_branch": "master",
-   "latest_tag": "v2026.7",
-   "tag_count": 8,
+   "latest_tag": "v2026.8",
+   "tag_count": 9,
    "created": "2026-08-30T21:10:01Z",
-   "stars": 4280,
+   "stars": 4285,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "The Goose Programming Language",
-   "last_commit": "2026-12-30T00:45:26Z",
-   "latest_tag_commit": "6a4acbf24437950c4b6351f7839840149f2415c6"
+   "last_commit": "2026-12-31T06:47:46Z",
+   "latest_tag_commit": "d836a85f46c9ef2b4b7fbd181f6e024bb6452b26"
   },
   "aardappel-goose-gfx": {
    "exists": true,
@@ -121,7 +112,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": null,
-   "last_commit": "2026-12-30T11:43:15Z",
+   "last_commit": "2026-12-31T13:05:13Z",
    "latest_tag_commit": "8932735b83553b299d95741140c5a3af3924600c"
   },
   "aguspiza-raytracing-goose": {
@@ -681,7 +672,7 @@
    "archived": false,
    "license": "BSL-1.0",
    "upstream_description": "Fork of the boost.org repository, where all implementations are done with Goose.",
-   "last_commit": "2026-12-29T21:05:15Z"
+   "last_commit": "2026-12-30T19:44:24Z"
   },
   "bubio-gooswan": {
    "exists": true,
@@ -2351,11 +2342,11 @@
    "latest_tag": "v0.8.0",
    "tag_count": 11,
    "created": "2025-02-20T12:21:30Z",
-   "stars": 11,
+   "stars": 16,
    "archived": false,
    "license": "MIT",
    "upstream_description": "The Dew programming language and its self-hosted AOT compiler — static native (x86-64, AArch64, RISC-V) and WebAssembly (WASI, JS) targets, deterministic region memory, zero GC.",
-   "last_commit": "2026-12-30T12:31:13Z",
+   "last_commit": "2026-12-31T10:01:20Z",
    "latest_tag_commit": "f3488c99088d0a06550117cc831f30ed58cc9069"
   },
   "jtenner-goose": {
@@ -2439,7 +2430,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "An experimental HTTP/1.1 server in Goose",
-   "last_commit": "2026-12-30T06:08:29Z",
+   "last_commit": "2026-12-31T09:19:08Z",
    "latest_tag_commit": "4131eee8ecb98fe98be5f223bfeaf7c78d5e86e6"
   },
   "kaitk-goose-ngfx": {
@@ -2502,15 +2493,15 @@
    "exists": true,
    "repo_id": "R_kgDOVPlsKQ",
    "default_branch": "main",
-   "latest_tag": "v0.0.12",
-   "tag_count": 12,
+   "latest_tag": "v0.0.13",
+   "tag_count": 13,
    "created": "2026-10-19T13:08:23Z",
    "stars": 2,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "TLS for Goose over OpenSSL 3: server, client, kTLS, and the hooks ACME needs",
-   "last_commit": "2026-12-30T07:46:41Z",
-   "latest_tag_commit": "876191fa5cb7c1c5e2972b642a82e15746e3217b"
+   "last_commit": "2026-12-30T20:02:41Z",
+   "latest_tag_commit": "d6ff3f8a4afe3d00126ef435727ad198ae927448"
   },
   "kaitk-plod": {
    "exists": true,
@@ -2628,7 +2619,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": "GotRo is a collection of libraries and a Golang web framework ",
-   "last_commit": "2026-12-27T16:07:03Z",
+   "last_commit": "2026-12-30T14:17:05Z",
    "latest_tag_commit": "d493e7d30a18207e30f6b16130464a67d53df75b"
   },
   "korolenkowork-honk": {
@@ -2673,7 +2664,7 @@
    "archived": false,
    "license": "other",
    "upstream_description": "My Advent of Code 2026 solutions 🪿",
-   "last_commit": "2026-12-28T22:02:00Z"
+   "last_commit": "2026-12-30T23:56:45Z"
   },
   "kumatheworld-advent-of-code-goose": {
    "exists": true,
@@ -2717,7 +2708,7 @@
    "archived": false,
    "license": "none",
    "upstream_description": null,
-   "last_commit": "2026-12-25T14:43:29Z"
+   "last_commit": "2026-12-31T00:58:32Z"
   },
   "lazychicken-goose-commands": {
    "exists": true,
@@ -2834,15 +2825,15 @@
    "exists": true,
    "repo_id": "R_kgDOV-f62Q",
    "default_branch": "main",
-   "latest_tag": "v0.8.0",
-   "tag_count": 8,
+   "latest_tag": "v0.9.0",
+   "tag_count": 9,
    "created": "2026-11-27T19:17:29Z",
    "stars": 16,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Zero-allocation HTTP/1.1, HTTP/2, HTTP/3, QUIC, and TLS 1.3 protocol engine and web framework for the Goose language",
-   "last_commit": "2026-12-30T09:42:05Z",
-   "latest_tag_commit": "7949e835bc0fbd388f1a36b58568aad107f646fe"
+   "last_commit": "2026-12-31T11:29:07Z",
+   "latest_tag_commit": "973a8597f7e2330978eb07b2634d48691381fb5d"
   },
   "lenstr-project-frontier": {
    "exists": true,
@@ -3206,9 +3197,9 @@
    "created": "2026-10-31T16:08:45Z",
    "stars": 1,
    "archived": false,
-   "license": "other",
-   "upstream_description": "Goose 言語で CPU・メモリ・周辺機器・描画を実装した、Windows 向けの Sharp X68000 エミュレータです。Win32 GUI と、stdio 経由で外部ツールから操作する ARCL MCP に対応します。",
-   "last_commit": "2026-12-22T16:33:31Z"
+   "license": "GPL-2.0",
+   "upstream_description": "Sharp X68000 emulator for Windows and Linux written in Goose, implementing the CPU, memory, peripherals, and rendering. Supports Win32/SDL2 GUIs and ARCL MCP over stdio for external tool control.",
+   "last_commit": "2026-12-31T07:12:12Z"
   },
   "mariusgxt-zoo-launcher": {
    "exists": true,
@@ -3276,7 +3267,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": "A Nostr relay server written in Goose",
-   "last_commit": "2026-12-21T08:17:35Z"
+   "last_commit": "2026-12-31T12:51:19Z"
   },
   "mel0k1-faloya": {
    "exists": true,
@@ -3302,7 +3293,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": null,
-   "last_commit": "2026-12-30T12:15:49Z",
+   "last_commit": "2026-12-31T13:06:14Z",
    "latest_tag_commit": "f2dd906c6a4e192375db1b8bf35e9970c6a7d8a0"
   },
   "mewhhaha-goose-to-wasm": {
@@ -3343,7 +3334,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": null,
-   "last_commit": "2026-12-30T12:36:23Z",
+   "last_commit": "2026-12-31T12:08:24Z",
    "latest_tag_commit": "c5e670c269e2be9737ea331c067f39ae89f72995"
   },
   "mg3994-ideatoapp": {
@@ -3406,15 +3397,15 @@
    "exists": true,
    "repo_id": "R_kgDOVjQCqQ",
    "default_branch": "main",
-   "latest_tag": "v0.4.0",
-   "tag_count": 6,
+   "latest_tag": "v0.4.1",
+   "tag_count": 7,
    "created": "2026-11-04T22:06:32Z",
    "stars": 3,
    "archived": false,
    "license": "none",
    "upstream_description": "Oxlint-based, but non-intrusive linter. Fixes trailing spaces, indentation and carriage returns.",
-   "last_commit": "2026-12-30T11:41:38Z",
-   "latest_tag_commit": "bb8c993082d8706e9922239b393db466aac1f78c"
+   "last_commit": "2026-12-31T12:02:03Z",
+   "latest_tag_commit": "38db39d05e8cb627d55fab85e5289071fa79ec2f"
   },
   "mossajehad-loose-goose": {
    "exists": true,
@@ -3458,18 +3449,8 @@
    "latest_tag_commit": "971c13b36ef23c56f9061f81a975942c080949d6"
   },
   "mrfentmen-meta-os": {
-   "exists": true,
-   "repo_id": "R_kgDOVaYZRA",
-   "default_branch": "main",
-   "latest_tag": "v1.0.0",
-   "tag_count": 2,
-   "created": "2026-10-28T10:47:33Z",
-   "stars": 0,
-   "archived": false,
-   "license": "none",
-   "upstream_description": "Meta OS. A platform that never sleeps. Systems that watch, learn, build, and play. Meta Global AI Developer Hackathon 2026.",
-   "last_commit": "2026-11-04T22:36:34Z",
-   "latest_tag_commit": "25c2825ed30ba9d48a03f86ded3f7eef601eb697"
+   "exists": false,
+   "repo_id": "R_kgDOVaYZRA"
   },
   "mrsamdell-goose": {
    "exists": true,
@@ -3544,7 +3525,7 @@
    "latest_tag": "v0.9.1",
    "tag_count": 15,
    "created": "2026-12-08T03:39:31Z",
-   "stars": 1,
+   "stars": 2,
    "archived": false,
    "license": "none",
    "upstream_description": null,
@@ -3966,7 +3947,7 @@
    "latest_tag": "v1.1.0",
    "tag_count": 8,
    "created": "2026-11-09T06:36:58Z",
-   "stars": 2,
+   "stars": 3,
    "archived": false,
    "license": "MIT",
    "upstream_description": "HOTP and TOTP one-time passwords, RFC 4226 and RFC 6238, for Goose",
@@ -4252,17 +4233,8 @@
    "repo_id": "R_kgDOVTbD0Q"
   },
   "rosaaalfi-flyway": {
-   "exists": true,
-   "repo_id": "R_kgDOWKk8cQ",
-   "default_branch": "main",
-   "latest_tag": null,
-   "tag_count": 0,
-   "created": "2026-12-07T19:01:27Z",
-   "stars": 0,
-   "archived": false,
-   "license": "none",
-   "upstream_description": null,
-   "last_commit": "2026-12-07T20:28:38Z"
+   "exists": false,
+   "repo_id": "R_kgDOWKk8cQ"
   },
   "rosaaalfi-genovizaquest": {
    "exists": true,
@@ -4278,18 +4250,8 @@
    "last_commit": "2026-11-26T18:54:06Z"
   },
   "rosaaalfi-laravel-goose": {
-   "exists": true,
-   "repo_id": "R_kgDOWKED5w",
-   "default_branch": "main",
-   "latest_tag": "v0.0.1-alpha",
-   "tag_count": 1,
-   "created": "2026-12-07T11:26:41Z",
-   "stars": 0,
-   "archived": false,
-   "license": "MIT",
-   "upstream_description": "Rewrite the Laravel-style Rust Framework in Goose Lang",
-   "last_commit": "2026-12-07T17:31:36Z",
-   "latest_tag_commit": "82df758544c34f0c5055679765797320c2a49f4e"
+   "exists": false,
+   "repo_id": "R_kgDOWKED5w"
   },
   "ruslano69-lz78-goose": {
    "exists": true,
@@ -4367,7 +4329,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "A High Performance Web-framework for Goose",
-   "last_commit": "2026-12-24T21:52:59Z"
+   "last_commit": "2026-12-29T23:27:13Z"
   },
   "s2lq-awl": {
    "exists": true,
@@ -5597,7 +5559,7 @@
    "archived": false,
    "license": "none",
    "upstream_description": "Source for teoyujie.org: posts by Yu Jie Teo, built into a static site with Bun.",
-   "last_commit": "2026-12-30T09:17:08Z"
+   "last_commit": "2026-12-30T16:10:32Z"
   },
   "yujieteo-skein": {
    "exists": false

@@ -1,7 +1,12 @@
 {
  "version": 1,
- "updated_at": "2026-12-30T12:54:07Z",
+ "updated_at": "2026-12-31T13:11:45Z",
  "entries": {
+  "99gamer-99-avis-kernel": {
+   "url": "https://github.com/99Gamer-99/Avis-Kernel",
+   "status": "none",
+   "checked_at": "2026-12-31T13:11:32Z"
+  },
   "aardappel-goose": {
    "url": "https://github.com/aardappel/goose",
    "status": "archived",
@@ -713,6 +718,11 @@
    "last_visit": "2026-12-21T13:09:34Z",
    "checked_at": "2026-12-22T12:46:02Z"
   },
+  "mrfentmen-meta-os": {
+   "url": "https://github.com/mrfentmen/meta-os",
+   "status": "none",
+   "checked_at": "2026-12-31T13:11:33Z"
+  },
   "nicodes-loon": {
    "url": "https://github.com/nicodes/loon",
    "status": "archived",
@@ -865,42 +875,52 @@
    "url": "https://github.com/rekanalar/goose-statistics",
    "status": "pending",
    "requested_at": "2026-12-28T14:24:22Z",
-   "checked_at": "2026-12-30T12:53:58Z"
+   "checked_at": "2026-12-31T13:11:36Z"
   },
   "rekanalar-goose-testkit": {
    "url": "https://github.com/rekanalar/goose-testkit",
    "status": "pending",
    "requested_at": "2026-12-28T14:24:24Z",
-   "checked_at": "2026-12-30T12:53:59Z"
+   "checked_at": "2026-12-31T13:11:38Z"
   },
   "rekanalar-goose-unicode": {
    "url": "https://github.com/rekanalar/goose-unicode",
    "status": "pending",
    "requested_at": "2026-12-28T14:24:25Z",
-   "checked_at": "2026-12-30T12:54:01Z"
+   "checked_at": "2026-12-31T13:11:39Z"
   },
   "rekanalar-goose-url": {
    "url": "https://github.com/rekanalar/goose-url",
    "status": "pending",
    "requested_at": "2026-12-28T14:24:26Z",
-   "checked_at": "2026-12-30T12:54:02Z"
+   "checked_at": "2026-12-31T13:11:40Z"
   },
   "rekanalar-goose-watch": {
    "url": "https://github.com/rekanalar/goose-watch",
    "status": "pending",
    "requested_at": "2026-12-28T14:24:28Z",
-   "checked_at": "2026-12-30T12:54:04Z"
+   "checked_at": "2026-12-31T13:11:42Z"
   },
   "rekanalar-goose-xml": {
    "url": "https://github.com/rekanalar/goose-xml",
    "status": "pending",
    "requested_at": "2026-12-28T14:24:29Z",
-   "checked_at": "2026-12-30T12:54:05Z"
+   "checked_at": "2026-12-31T13:11:43Z"
   },
   "romanpro100-goose-zed-extension": {
    "url": "https://github.com/RomanPro100/goose-zed-extension",
    "status": "none",
    "checked_at": "2026-12-17T14:38:16Z"
+  },
+  "rosaaalfi-flyway": {
+   "url": "https://github.com/Rosaaalfi/flyway",
+   "status": "none",
+   "checked_at": "2026-12-31T13:11:34Z"
+  },
+  "rosaaalfi-laravel-goose": {
+   "url": "https://github.com/Rosaaalfi/laravel-goose",
+   "status": "none",
+   "checked_at": "2026-12-31T13:11:34Z"
   },
   "ruslano69-lz78-goose": {
    "url": "https://github.com/ruslano69/lz78-goose",
@@ -940,7 +960,7 @@
    "url": "https://github.com/Xs-and-10s/goosemem",
    "status": "pending",
    "requested_at": "2026-12-28T14:24:16Z",
-   "checked_at": "2026-12-30T12:53:56Z"
+   "checked_at": "2026-12-31T13:11:35Z"
   },
   "yujieteo-goosestrike": {
    "url": "https://github.com/yujieteo/goosestrike",
