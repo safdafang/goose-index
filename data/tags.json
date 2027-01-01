@@ -1,6 +1,6 @@
 {
  "version": 1,
- "fetched_at": "2026-12-31T13:11:32Z",
+ "fetched_at": "2027-01-01T13:43:48Z",
  "entries": {
   "aardappel-goose": {
    "v2026.8": {
@@ -1758,6 +1758,11 @@
    }
   },
   "jtenner-dewdrop": {
+   "v0.9.0": {
+    "commit": "1038bb4d198d38b2fad9076bec6a84897db76ff8",
+    "first_seen": "2027-01-01",
+    "date": "2027-01-01"
+   },
    "v0.8.0": {
     "commit": "f3488c99088d0a06550117cc831f30ed58cc9069",
     "first_seen": "2026-12-30",
@@ -3720,6 +3725,11 @@
    }
   },
   "lemon4ksan-clutch": {
+   "v0.2.3": {
+    "commit": "5d68b8e794cdb7e7ff825e73a94dbd694567f024",
+    "first_seen": "2027-01-01",
+    "date": "2027-01-01"
+   },
    "v0.2.2": {
     "commit": "86032fc22cda72e3ecd11233b4c9e3d6feffcd0f",
     "first_seen": "2026-12-30",
@@ -4974,6 +4984,16 @@
    }
   },
   "mewhhaha-goose-to-wasm": {
+   "v2026.6-37": {
+    "commit": "d58e4fb4d6b9e19b5b6e51b755850b0f9c2bd2e4",
+    "first_seen": "2027-01-01",
+    "date": "2027-01-01"
+   },
+   "v2026.6-36": {
+    "commit": "dd74a118fcecbdfadc144a675f8abf612fe60da6",
+    "first_seen": "2027-01-01",
+    "date": "2027-01-01"
+   },
    "v2026.6-35": {
     "commit": "0a33156fd9f79d8ec3b248f3ae6e276e31383971",
     "first_seen": "2026-12-27",
