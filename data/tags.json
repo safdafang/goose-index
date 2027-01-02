@@ -1,6 +1,6 @@
 {
  "version": 1,
- "fetched_at": "2027-01-01T13:43:48Z",
+ "fetched_at": "2027-01-02T12:19:10Z",
  "entries": {
   "aardappel-goose": {
    "v2026.8": {
@@ -4984,6 +4984,26 @@
    }
   },
   "mewhhaha-goose-to-wasm": {
+   "v2026.6-41": {
+    "commit": "8f3d8e2c5035064f366c79faba2750dddabb91f2",
+    "first_seen": "2027-01-02",
+    "date": "2027-01-02"
+   },
+   "v2026.6-40": {
+    "commit": "140c11c35178e3992ff82e22bc7ffcc1d4cfff22",
+    "first_seen": "2027-01-02",
+    "date": "2027-01-02"
+   },
+   "v2026.6-39": {
+    "commit": "0cd71aee8025237138e2d7040246c621988a4bd5",
+    "first_seen": "2027-01-02",
+    "date": "2027-01-02"
+   },
+   "v2026.6-38": {
+    "commit": "40c91a8e703892b151fe59a874c0592d1ccc38b2",
+    "first_seen": "2027-01-02",
+    "date": "2027-01-01"
+   },
    "v2026.6-37": {
     "commit": "d58e4fb4d6b9e19b5b6e51b755850b0f9c2bd2e4",
     "first_seen": "2027-01-01",
@@ -5271,6 +5291,11 @@
    }
   },
   "mewhhaha-squid-lang": {
+   "v0.26.0": {
+    "commit": "3ab5fabfe1f9f5bf5a4a00539a69bd97d9a3d557",
+    "first_seen": "2027-01-02",
+    "date": "2027-01-01"
+   },
    "v0.25.0": {
     "commit": "c5e670c269e2be9737ea331c067f39ae89f72995",
     "first_seen": "2026-12-26",

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "fetched_at": "2027-01-01T13:43:48Z",
+ "fetched_at": "2027-01-02T12:19:10Z",
  "entries": {
   "20chan-aoc": {
    "exists": true,
@@ -39,11 +39,11 @@
    "latest_tag": "v2026.8",
    "tag_count": 9,
    "created": "2026-08-30T21:10:01Z",
-   "stars": 4290,
+   "stars": 4294,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "The Goose Programming Language",
-   "last_commit": "2026-12-31T20:55:21Z",
+   "last_commit": "2027-01-02T00:20:23Z",
    "latest_tag_commit": "d836a85f46c9ef2b4b7fbd181f6e024bb6452b26"
   },
   "aardappel-goose-gfx": {
@@ -57,7 +57,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": null,
-   "last_commit": "2026-12-30T01:14:20Z",
+   "last_commit": "2026-12-31T22:54:07Z",
    "latest_tag_commit": "73c712244c647d399330fbb774eab91db96da8af"
   },
   "aardappel-goose-physics": {
@@ -94,7 +94,7 @@
    "latest_tag": "v0.1.1",
    "tag_count": 2,
    "created": "2026-10-29T21:17:01Z",
-   "stars": 4,
+   "stars": 5,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Package manager for Goose, written in Goose",
@@ -112,7 +112,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": null,
-   "last_commit": "2027-01-01T11:16:26Z",
+   "last_commit": "2027-01-02T12:14:01Z",
    "latest_tag_commit": "8932735b83553b299d95741140c5a3af3924600c"
   },
   "aguspiza-raytracing-goose": {
@@ -295,7 +295,7 @@
    "latest_tag": null,
    "tag_count": 0,
    "created": "2026-12-01T20:13:45Z",
-   "stars": 1,
+   "stars": 2,
    "archived": false,
    "license": "none",
    "upstream_description": "advent of code 2026 in goose",
@@ -406,7 +406,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Arwad: R, compiled. Open-source statistics for researchers: panel data, time series, GARCH, meta-analysis, DEA and PLS-SEM as native code, with a check of whether the conclusion holds.",
-   "last_commit": "2026-12-24T09:33:17Z",
+   "last_commit": "2027-01-02T09:55:47Z",
    "latest_tag_commit": "93deb4191ca5024120895b2738923309a4af7c86"
   },
   "bearing-research-greylag": {
@@ -672,7 +672,7 @@
    "archived": false,
    "license": "BSL-1.0",
    "upstream_description": "Fork of the boost.org repository, where all implementations are done with Goose.",
-   "last_commit": "2026-12-31T18:20:11Z"
+   "last_commit": "2027-01-01T18:52:59Z"
   },
   "bubio-gooswan": {
    "exists": true,
@@ -1831,7 +1831,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": "Unofficial community Goose checks that report to GitHub Code scanning via SARIF. Not made or endorsed by GitHub, the CodeQL team or the Goose authors. https://github.com/marketplace/actions/goose-analyzer-for-code-scanning-unofficial",
-   "last_commit": "2026-12-31T19:43:17Z",
+   "last_commit": "2027-01-02T07:29:42Z",
    "latest_tag_commit": "fef51849dc23cbada92279fbcab5c5994716ee73"
   },
   "frontal-labs-incremental": {
@@ -2346,7 +2346,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": "The Dew programming language and its self-hosted AOT compiler — static native (x86-64, AArch64, RISC-V) and WebAssembly (WASI, JS) targets, deterministic region memory, zero GC.",
-   "last_commit": "2027-01-01T08:27:38Z",
+   "last_commit": "2027-01-02T11:14:38Z",
    "latest_tag_commit": "1038bb4d198d38b2fad9076bec6a84897db76ff8"
   },
   "jtenner-goose": {
@@ -2430,7 +2430,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "An experimental HTTP/1.1 server in Goose",
-   "last_commit": "2026-12-31T09:19:08Z",
+   "last_commit": "2027-01-02T04:21:33Z",
    "latest_tag_commit": "4131eee8ecb98fe98be5f223bfeaf7c78d5e86e6"
   },
   "kaitk-goose-ngfx": {
@@ -2619,7 +2619,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": "GotRo is a collection of libraries and a Golang web framework ",
-   "last_commit": "2027-01-01T13:42:15Z",
+   "last_commit": "2027-01-02T08:14:01Z",
    "latest_tag_commit": "d493e7d30a18207e30f6b16130464a67d53df75b"
   },
   "korolenkowork-honk": {
@@ -2832,7 +2832,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Zero-allocation HTTP/1.1, HTTP/2, HTTP/3, QUIC, and TLS 1.3 protocol engine and web framework for the Goose language",
-   "last_commit": "2027-01-01T11:54:02Z",
+   "last_commit": "2027-01-02T12:08:52Z",
    "latest_tag_commit": "973a8597f7e2330978eb07b2634d48691381fb5d"
   },
   "lenstr-project-frontier": {
@@ -2856,10 +2856,10 @@
    "tag_count": 0,
    "created": "2026-11-18T01:41:15Z",
    "stars": 0,
-   "archived": false,
+   "archived": true,
    "license": "MIT",
    "upstream_description": null,
-   "last_commit": "2026-11-24T00:33:06Z"
+   "last_commit": "2027-01-01T16:57:54Z"
   },
   "levkoldas-goose-wire": {
    "exists": true,
@@ -3185,7 +3185,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "A faster, more secure drop-in replacement for NGINX",
-   "last_commit": "2026-12-27T04:40:35Z",
+   "last_commit": "2027-01-02T04:50:07Z",
    "latest_tag_commit": "e79c0586accd1ec157e678dabfccad3fd8434318"
   },
   "manymids-goose-sharp-x68000": {
@@ -3199,7 +3199,7 @@
    "archived": false,
    "license": "GPL-2.0",
    "upstream_description": "Sharp X68000 emulator for Windows and Linux written in Goose, implementing the CPU, memory, peripherals, and rendering. Supports Win32/SDL2 GUIs and ARCL MCP over stdio for external tool control.",
-   "last_commit": "2027-01-01T11:42:54Z"
+   "last_commit": "2027-01-02T01:55:54Z"
   },
   "mariusgxt-zoo-launcher": {
    "exists": true,
@@ -3293,22 +3293,22 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": null,
-   "last_commit": "2027-01-01T13:15:29Z",
+   "last_commit": "2027-01-02T12:11:20Z",
    "latest_tag_commit": "f2dd906c6a4e192375db1b8bf35e9970c6a7d8a0"
   },
   "mewhhaha-goose-to-wasm": {
    "exists": true,
    "repo_id": "R_kgDOVXov9w",
    "default_branch": "main",
-   "latest_tag": "v2026.6-37",
-   "tag_count": 57,
+   "latest_tag": "v2026.6-41",
+   "tag_count": 61,
    "created": "2026-10-26T07:56:00Z",
    "stars": 7,
    "archived": false,
    "license": "MIT",
    "upstream_description": "Fast, self-hosted Goose compiler targeting direct WebAssembly and native C",
-   "last_commit": "2027-01-01T13:31:33Z",
-   "latest_tag_commit": "d58e4fb4d6b9e19b5b6e51b755850b0f9c2bd2e4"
+   "last_commit": "2027-01-02T11:33:14Z",
+   "latest_tag_commit": "8f3d8e2c5035064f366c79faba2750dddabb91f2"
   },
   "mewhhaha-soyouwannagame-dev": {
    "exists": true,
@@ -3327,15 +3327,15 @@
    "exists": true,
    "repo_id": "R_kgDOUp4i-A",
    "default_branch": "main",
-   "latest_tag": "v0.25.0",
-   "tag_count": 40,
+   "latest_tag": "v0.26.0",
+   "tag_count": 41,
    "created": "2026-09-24T17:55:57Z",
    "stars": 1,
    "archived": false,
    "license": "MIT",
    "upstream_description": null,
-   "last_commit": "2027-01-01T09:46:02Z",
-   "latest_tag_commit": "c5e670c269e2be9737ea331c067f39ae89f72995"
+   "last_commit": "2027-01-02T11:28:43Z",
+   "latest_tag_commit": "3ab5fabfe1f9f5bf5a4a00539a69bd97d9a3d557"
   },
   "mg3994-ideatoapp": {
    "exists": false
@@ -4320,7 +4320,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "A High Performance Web-framework for Goose",
-   "last_commit": "2026-12-30T20:15:12Z"
+   "last_commit": "2027-01-01T21:11:03Z"
   },
   "s2lq-awl": {
    "exists": true,
@@ -4346,7 +4346,7 @@
    "archived": false,
    "license": "none",
    "upstream_description": null,
-   "last_commit": "2027-01-01T12:14:29Z"
+   "last_commit": "2027-01-01T15:16:48Z"
   },
   "safdafang-c2goose": {
    "exists": true,
@@ -4376,7 +4376,7 @@
    "archived": false,
    "license": "MPL-2.0",
    "upstream_description": null,
-   "last_commit": "2026-12-24T04:48:06Z"
+   "last_commit": "2027-01-01T14:56:41Z"
   },
   "satyaprakashere-homework": {
    "exists": true,

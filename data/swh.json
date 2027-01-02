@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2027-01-01T13:43:57Z",
+ "updated_at": "2027-01-02T12:21:10Z",
  "entries": {
   "99gamer-99-avis-kernel": {
    "url": "https://github.com/99Gamer-99/Avis-Kernel",
@@ -875,7 +875,7 @@
    "url": "https://github.com/rekanalar/goose-statistics",
    "status": "pending",
    "requested_at": "2026-12-28T14:24:22Z",
-   "checked_at": "2027-01-01T13:43:50Z"
+   "checked_at": "2027-01-02T12:19:12Z"
   },
   "rekanalar-goose-testkit": {
    "url": "https://github.com/rekanalar/goose-testkit",
@@ -946,6 +946,42 @@
    "url": "https://github.com/SaherSec/Almap",
    "status": "none",
    "checked_at": "2026-12-27T11:51:15Z"
+  },
+  "shetautnetjer-goose-treesitter": {
+   "url": "https://github.com/shetautnetjer/goose-treesitter",
+   "status": "pending",
+   "requested_at": "2027-01-02T12:19:59Z",
+   "checked_at": "2027-01-02T12:19:59Z"
+  },
+  "sorins-goose-mime": {
+   "url": "https://github.com/SorinS/goose-mime",
+   "status": "pending",
+   "requested_at": "2027-01-02T12:20:39Z",
+   "checked_at": "2027-01-02T12:20:39Z"
+  },
+  "sorins-goose-ntlm": {
+   "url": "https://github.com/SorinS/goose-ntlm",
+   "status": "pending",
+   "requested_at": "2027-01-02T12:20:45Z",
+   "checked_at": "2027-01-02T12:20:45Z"
+  },
+  "sorins-goose-os": {
+   "url": "https://github.com/SorinS/goose-os",
+   "status": "pending",
+   "requested_at": "2027-01-02T12:20:51Z",
+   "checked_at": "2027-01-02T12:20:51Z"
+  },
+  "sorins-goose-regex": {
+   "url": "https://github.com/SorinS/goose-regex",
+   "status": "pending",
+   "requested_at": "2027-01-02T12:21:03Z",
+   "checked_at": "2027-01-02T12:21:03Z"
+  },
+  "sorins-goose-service": {
+   "url": "https://github.com/SorinS/goose-service",
+   "status": "pending",
+   "requested_at": "2027-01-02T12:21:06Z",
+   "checked_at": "2027-01-02T12:21:06Z"
   },
   "sorins-gslib": {
    "url": "https://github.com/SorinS/gslib",
